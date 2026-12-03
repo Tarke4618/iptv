@@ -252,7 +252,8 @@ async fn verify_channel(
         };
 
         let text = String::from_utf8_lossy(&body);
-        let head = if text.len() > 300 {
+        // Use byte-based slicing to avoid UTF-8 char boundary panic
+        let head = if text.as_bytes().len() > 300 {
             &text[..300]
         } else {
             &text
