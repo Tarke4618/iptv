@@ -41,11 +41,11 @@ jobs:
           restore-keys: |
             iptv-rust-v5-
 
-      # Install system dependencies needed for reqwest/scraper (GTK/SSL)
+      # Install system dependencies needed for reqwest/scraper (GTK/SSL/Soup)
       - name: Install build dependencies (Linux)
         run: |
           sudo apt-get update
-          sudo apt-get install -y libgtk-3-dev libssl-dev pkg-config
+          sudo apt-get install -y libgtk-3-dev libsoup-3.0-dev libssl-dev pkg-config
 
       - name: Pre-flight checks
         run: |
