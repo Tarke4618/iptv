@@ -253,8 +253,14 @@ async fn verify_channel(
 
         let text = String::from_utf8_lossy(&body);
         // Use byte-based slicing to avoid UTF-8 char boundary panic
-        let head = if text.as_bytes().len() > 300 {
-            &text[..300]
+        let head = if text.len() > 300 {
+            // text is a Cow<str> from from_utf8_lossy, so byte index == char index for ASCII
+            // but we need to handle multi-byte chars at boundary
+            let bytes = text.as_bytes();
+            let len = bytes.len().min(300);
+            // Find valid UTF-8 boundary at or before 300 bytes
+            let end = std::str::from_utf8(&bytes[..len]).map(|_| len).unwrap_or_else(|e| e.valid_up_to());
+            &text[..end]
         } else {
             &text
         };
