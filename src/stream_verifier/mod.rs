@@ -259,7 +259,9 @@ async fn verify_channel(
             let bytes = text.as_bytes();
             let len = bytes.len().min(300);
             // Find valid UTF-8 boundary at or before 300 bytes
-            let end = std::str::from_utf8(&bytes[..len]).map(|_| len).unwrap_or_else(|e| e.valid_up_to());
+            let end = std::str::from_utf8(&bytes[..len])
+                .map(|_| len)
+                .unwrap_or_else(|e| e.valid_up_to());
             &text[..end]
         } else {
             &text
