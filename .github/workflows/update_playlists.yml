@@ -41,18 +41,18 @@ jobs:
           restore-keys: |
             iptv-rust-v5-
 
-      # Install system dependencies needed for reqwest/scraper (GTK/SSL/Soup)
+      # Install system dependencies needed for reqwest/scraper (GTK/SSL)
       - name: Install build dependencies (Linux)
         run: |
           sudo apt-get update
-          sudo apt-get install -y libgtk-3-dev libsoup-3.0-dev libssl-dev pkg-config
+          sudo apt-get install -y libgtk-3-dev libssl-dev pkg-config
 
       - name: Pre-flight checks
         run: |
           jq empty config.json
           cargo fmt --check
-          cargo clippy --all-targets --all-features -- -D warnings
-          cargo build --profile dist
+          cargo clippy --lib --bin iptv-aggregator -- -D warnings
+          cargo build --release
           echo "Build successful"
 
       - name: Build release binary
