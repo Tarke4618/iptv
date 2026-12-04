@@ -2,8 +2,9 @@ name: Build & Release Tauri App
 
 on:
   schedule:
-    # Weekly build on Monday at 00:00 UTC
-    - cron: '0 0 * * 1'
+    # Every 3-4 days: Monday and Thursday at 00:00 UTC
+    - cron: '0 0 * * 1'  # Monday
+    - cron: '0 0 * * 4'  # Thursday
   workflow_dispatch:
     inputs:
       target:
