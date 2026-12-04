@@ -197,15 +197,11 @@ impl M3UParser {
                     ch.stream_url = clean_url;
                     ch.extra_headers = merged_headers;
 
-                    // Apply language classification
+                    // Apply language classification (always use normalized results)
                     let (detected_lang, detected_country) =
                         lang_classifier.classify(&ch.name, &ch.language, &ch.category, &ch.country);
-                    if ch.language.is_empty() {
-                        ch.language = detected_lang;
-                    }
-                    if ch.country.is_empty() {
-                        ch.country = detected_country;
-                    }
+                    ch.language = detected_lang;
+                    ch.country = detected_country;
 
                     // Validate name
                     if !valid_name(&ch.name) {

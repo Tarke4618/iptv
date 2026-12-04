@@ -15,16 +15,24 @@ pub struct LanguageClassifier {
     supported_languages: DashSet<String>,
     // ISO 639-3 code mapping
     iso_codes: HashMap<String, String>,
+    // ISO code to language name mapping
+    iso_to_name: HashMap<String, String>,
 }
 
 impl LanguageClassifier {
     pub fn new(catalog: &IPTVOrgCatalog) -> Self {
+        let iso_codes = Self::build_iso_codes();
+        let mut iso_to_name = HashMap::new();
+        for (name, code) in &iso_codes {
+            iso_to_name.insert(code.clone(), name.clone());
+        }
         let mut classifier = Self {
             language_patterns: HashMap::new(),
             exclusion_patterns: HashMap::new(),
             catalog: catalog.channels.clone(),
             supported_languages: DashSet::new(),
-            iso_codes: Self::build_iso_codes(),
+            iso_codes,
+            iso_to_name,
         };
         classifier.init_patterns();
         classifier
@@ -632,21 +640,44 @@ impl LanguageClassifier {
         }
 
         // 5. Pick highest scoring language
-        if let Some((best_lang, _)) = scores.into_iter().max_by_key(|(_, s)| *s) {
-            let c = self.infer_country(&name_lower, &cat_lower, &best_lang);
-            self.supported_languages.insert(best_lang.clone());
-            return (best_lang, c);
+        if let Some((best_lang_raw, _)) = scores.into_iter().max_by_key(|(_, s)| *s) {
+            let normalized = self.normalize_language(&best_lang_raw);
+            let c = self.infer_country(&name_lower, &cat_lower, &normalized);
+            self.supported_languages.insert(normalized.clone());
+            return (normalized, c);
         }
 
         // 6. Fallback to country-based inference
         let lang = self.infer_language_from_country(&country_lower);
-        let c = self.infer_country(&name_lower, &cat_lower, &lang);
-        self.supported_languages.insert(lang.clone());
-        (lang, c)
+        let normalized = self.normalize_language(&lang);
+        let c = self.infer_country(&name_lower, &cat_lower, &normalized);
+        self.supported_languages.insert(normalized.clone());
+        (normalized, c)
     }
 
     fn normalize_language(&self, lang: &str) -> String {
         let lower = lang.to_lowercase().trim().to_string();
+
+        // Handle multiple languages (e.g. "eng;hin;tam" or "English, Hindi")
+        if lower.contains(';') || lower.contains(',') || lower.contains('|') {
+            let split_chars = [';', ',', '|'];
+            let parts: Vec<&str> = lower.split(|c| split_chars.contains(&c)).collect();
+            let mut normalized_parts = Vec::new();
+            for part in parts {
+                let norm = self.normalize_language(part.trim());
+                if !norm.is_empty() && norm != "Unknown" {
+                    normalized_parts.push(norm);
+                }
+            }
+            if !normalized_parts.is_empty() {
+                // Return unique sorted parts joined by semicolon
+                let mut unique: Vec<_> = normalized_parts.into_iter().collect();
+                unique.sort();
+                unique.dedup();
+                return unique.join(";");
+            }
+        }
+
         match lower.as_str() {
             "eng" | "english" => "English".to_string(),
             "hin" | "hindi" => "Hindi".to_string(),
@@ -661,16 +692,18 @@ impl LanguageClassifier {
             "urd" | "urdu" => "Urdu".to_string(),
             "ori" | "odia" | "oriya" => "Odia".to_string(),
             "asm" | "assamese" => "Assamese".to_string(),
-            "spa" | "spanish" => "Spanish".to_string(),
-            "fra" | "french" => "French".to_string(),
-            "deu" | "german" => "German".to_string(),
+            "bho" | "bhojpuri" => "Bhojpuri".to_string(),
+            "nep" | "nepali" => "Nepali".to_string(),
+            "spa" | "spanish" | "esp" => "Spanish".to_string(),
+            "fra" | "french" | "fre" => "French".to_string(),
+            "deu" | "german" | "ger" => "German".to_string(),
             "ara" | "arabic" => "Arabic".to_string(),
             "rus" | "russian" => "Russian".to_string(),
             "por" | "portuguese" => "Portuguese".to_string(),
             "ita" | "italian" => "Italian".to_string(),
             "jpn" | "japanese" => "Japanese".to_string(),
             "kor" | "korean" => "Korean".to_string(),
-            "zho" | "chinese" => "Chinese".to_string(),
+            "zho" | "chinese" | "chi" => "Chinese".to_string(),
             "tur" | "turkish" => "Turkish".to_string(),
             "fas" | "persian" => "Persian".to_string(),
             "tha" | "thai" => "Thai".to_string(),
@@ -688,13 +721,20 @@ impl LanguageClassifier {
             "fin" | "finnish" => "Finnish".to_string(),
             "ces" | "czech" => "Czech".to_string(),
             "hun" | "hungarian" => "Hungarian".to_string(),
+            "global" => "Global".to_string(),
+            "" => "".to_string(),
             _ => title_case(&lower),
         }
     }
 
     fn is_valid_language(&self, lang: &str) -> bool {
-        self.iso_codes.values().any(|v| *v == lang.to_lowercase())
-            || self.language_patterns.contains_key(&lang.to_lowercase())
+        let lower = lang.to_lowercase();
+        // Check if it's a known ISO code
+        self.iso_to_name.contains_key(&lower)
+            // Check if it's a known language name (full name)
+            || self.iso_codes.contains_key(&lower)
+            // Check if it's a known pattern
+            || self.language_patterns.contains_key(&lower)
     }
 
     fn country_matches_language(&self, country: &str, lang: &str) -> bool {
