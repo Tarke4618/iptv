@@ -28,12 +28,12 @@ https://araxhls.wns.live/hls/stream.m3u8
 https://arkhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ArvanTV.ir@SD" tvg-name="Arvan TV" tvg-logo="" tvg-country="IR" tvg-language="English" group-title="Undefined",Arvan TV
 https://arvhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="AsilTV.ir@SD" tvg-name="Asil TV" tvg-logo="https://i.imgur.com/gROQqFD.png" tvg-country="IR" tvg-language="English" group-title="Undefined",Asil TV [480p]
-https://live.asil.tv/asiltv/index.m3u8
 #EXTINF:-1 tvg-id="AssiratTV.ir@SD" tvg-name="Assirat TV" tvg-logo="https://i.imgur.com/ps4Gtj0.png" tvg-country="IR" tvg-language="English" group-title="Religious",Assirat TV [1080p]
 https://softverse.b-cdn.net/Assirat/assiratobs/playlist.m3u8
 #EXTINF:-1 tvg-id="AtrakTV.ir@SD" tvg-name="Atrak TV" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/2/28/Bojnourd_ATRAK_TV.svg/960px-Bojnourd_ATRAK_TV.svg.png" tvg-country="IR" tvg-language="English" group-title="General",Atrak TV [480p]
 https://ncdn.telewebion.ir/atrak/live/playlist.m3u8
+#EXTINF:-1 tvg-id="AVAFamily.ir@SD" tvg-name="AVA Family" tvg-logo="" tvg-country="IR" tvg-language="English" group-title="Family",AVA Family [1080p]
+https://familyhls.avatv.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="AVASeries.ir@SD" tvg-name="AVA Series" tvg-logo="https://i.imgur.com/8AfAfZE.png" tvg-country="IR" tvg-language="English" group-title="Series",AVA Series
 https://avaserieshls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="BaranTV.ir@SD" tvg-name="Baran TV" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/b/b9/TV_Baran.svg/500px-TV_Baran.svg.png" tvg-country="IR" tvg-language="English" group-title="General",Baran TV [1080p]
@@ -110,8 +110,6 @@ https://ncdn.telewebion.ir/labbayk/live/playlist.m3u8
 https://ncdn.telewebion.ir/mahabad/live/playlist.m3u8
 #EXTINF:-1 tvg-id="MetaFilmTV.ir@SD" tvg-name="Meta Film TV" tvg-logo="" tvg-country="IR" tvg-language="English" group-title="Movies",Meta Film TV
 https://metafilmhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="MihanTV.ir@SD" tvg-name="Mihan TV" tvg-logo="https://i.imgur.com/XEMsM7w.png" tvg-country="IR" tvg-language="English" group-title="News",Mihan TV [1080p]
-https://iptv.mihantv.com/mihantv/playlist.m3u8
 #EXTINF:-1 tvg-id="NamayeshTV.ir@SD" tvg-name="Namayesh TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Namayesh_TV_logo.svg/960px-Namayesh_TV_logo.svg.png" tvg-country="IR" tvg-language="English" group-title="Entertainment",Namayesh TV [1080p]
 https://ncdn.telewebion.ir/namayesh/live/playlist.m3u8
 #EXTINF:-1 tvg-id="Nasim.ir@SD" tvg-name="Nasim" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Nasim_TV_logo.svg/960px-Nasim_TV_logo.svg.png" tvg-country="IR" tvg-language="English" group-title="Entertainment",Nasim [1080p]
@@ -128,6 +126,8 @@ https://hls.oxir.live/hls/stream.m3u8
 https://uni6rtmp.tulix.tv/ucur1/Payvand/playlist.m3u8
 #EXTINF:-1 tvg-id="PooyaTV.ir@SD" tvg-name="Pooya TV" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/5/5a/POOYA_tv_2.png" tvg-country="IR" tvg-language="English" group-title="Kids",Pooya TV [1080p]
 https://ncdn.telewebion.ir/pooya/live/playlist.m3u8
+#EXTINF:-1 tvg-id="PressTVFrench.ir@SD" tvg-name="Press TV French" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Press_TV_logo.svg/960px-Press_TV_logo.svg.png" tvg-country="IR" tvg-language="English" group-title="News",Press TV French
+https://live4.presstv.ir/live/smil:presstvfr.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="QazvinTV.ir@SD" tvg-name="Qazvin TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/QazvinTV.svg/960px-QazvinTV.svg.png" tvg-country="IR" tvg-language="English" group-title="Undefined",Qazvin TV [480p]
 https://ncdn.telewebion.ir/qazvin/live/playlist.m3u8
 #EXTINF:-1 tvg-id="RazaviTV.ir@SD" tvg-name="Razavi TV" tvg-logo="https://static.telewebion.com/channelsLogo/85f466a7-7d17-4ce8-bee6-13da4ff5deb1/default" tvg-country="IR" tvg-language="English" group-title="Undefined",Razavi TV [720p]

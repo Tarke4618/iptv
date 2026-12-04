@@ -2,13 +2,11 @@
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
 #EXTINF:-1 tvg-id="BreadTV.cn@SD" tvg-name="Bread TV" tvg-logo="https://bread-tv.com/uploads/allimg/241202/9_1836542371.png" tvg-country="CN" tvg-language="English" group-title="Undefined",Bread TV
 https://video.bread-tv.com:8091/hls-live24/online/index.m3u8
-#EXTINF:-1 tvg-id="CCTV1.cn@HD" tvg-name="CCTV-1 HD" tvg-logo="https://i.imgur.com/TpA3cUl.png" tvg-country="CN" tvg-language="English" group-title="General",CCTV-1 HD
-http://69.30.245.50/live/cctv1.m3u8
-#EXTINF:-1 tvg-id="CCTV1.cn@SD" tvg-name="CCTV-1 HD [Mirror 2]" tvg-logo="https://i.imgur.com/TpA3cUl.png" tvg-country="CN" tvg-language="English" group-title="General",CCTV-1 HD [Mirror 2]
+#EXTINF:-1 tvg-id="CCTVPlus1.cn@SD" tvg-name="CCTV-1" tvg-logo="https://i.imgur.com/U8d4Is6.png" tvg-country="CN" tvg-language="English" group-title="News",CCTV-1 [480p]
+https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="CCTV1.cn@SD" tvg-name="CCTV-1 [Mirror 2]" tvg-logo="https://i.imgur.com/TpA3cUl.png" tvg-country="CN" tvg-language="English" group-title="General",CCTV-1 [Mirror 2]
 http://74.91.26.218:82/live/cctv1hd.m3u8
-#EXTINF:-1 tvg-id="CCTV10.cn@SD" tvg-name="CCTV-10" tvg-logo="https://i.imgur.com/sSSO7UD.png" tvg-country="CN" tvg-language="English" group-title="Education",CCTV-10 [720p]
-https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8#0495fdbfeb15ea4aeb7e3a0722028ddd9c20968e381dc843cb9ec251e72ac461
-#EXTINF:-1 tvg-id="CCTV10.cn@SD" tvg-name="CCTV-10 [Mirror 2]" tvg-logo="https://i.imgur.com/sSSO7UD.png" tvg-country="CN" tvg-language="English" group-title="Education",CCTV-10 [Mirror 2]
+#EXTINF:-1 tvg-id="CCTV10.cn@SD" tvg-name="CCTV-10" tvg-logo="https://i.imgur.com/sSSO7UD.png" tvg-country="CN" tvg-language="English" group-title="Education",CCTV-10
 http://74.91.26.218:82/live/cctv10hd.m3u8
 #EXTINF:-1 tvg-id="CCTV11.cn@SD" tvg-name="CCTV-11" tvg-logo="https://i.imgur.com/CjOWx7L.png" tvg-country="CN" tvg-language="English" group-title="Music",CCTV-11
 http://74.91.26.218:82/live/cctv11hd.m3u8
@@ -28,12 +26,12 @@ https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
 http://74.91.26.218:82/live/cctv2hd.m3u8
 #EXTINF:-1 tvg-id="CCTV3.cn@SD" tvg-name="CCTV-3" tvg-logo="https://i.imgur.com/iFlkIuw.png" tvg-country="CN" tvg-language="English" group-title="Entertainment",CCTV-3
 http://74.91.26.218:82/live/cctv3hd.m3u8
-#EXTINF:-1 tvg-id="CCTV4America.cn@SD" tvg-name="CCTV-4 America" tvg-logo="https://i.imgur.com/gBbLyqh.png" tvg-country="CN" tvg-language="English" group-title="General",CCTV-4 America
-https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
+#EXTINF:-1 tvg-id="CCTV4America.cn@SD" tvg-name="CCTV-4 America" tvg-logo="https://i.imgur.com/gBbLyqh.png" tvg-country="CN" tvg-language="English" group-title="General",CCTV-4 America [480p]
+https://cdnbarinas.tvzamora.com/cctv/index.m3u8
 #EXTINF:-1 tvg-id="CCTV4Asia.cn@SD" tvg-name="CCTV-4 Asia" tvg-logo="https://i.imgur.com/tWt4Wou.png" tvg-country="CN" tvg-language="English" group-title="General",CCTV-4 Asia
 http://74.91.26.218:82/live/cctv4hd.m3u8
-#EXTINF:-1 tvg-id="CCTV6.cn@HD" tvg-name="CCTV-6 HD" tvg-logo="https://i.imgur.com/rFiaef7.png" tvg-country="CN" tvg-language="English" group-title="Movies",CCTV-6 HD
-http://69.30.245.50/live/cctv6.m3u8
+#EXTINF:-1 tvg-id="CCTV4Europe.cn" tvg-name="CCTV-4 中文国际（欧）" tvg-logo="https://i.imgur.com/kx8metk.png" tvg-country="CN" tvg-language="English" group-title="China",CCTV-4 中文国际（欧）
+https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="CCTV7.cn@SD" tvg-name="CCTV-7" tvg-logo="https://i.imgur.com/CKcPMQC.png" tvg-country="CN" tvg-language="English" group-title="Education",CCTV-7
 http://74.91.26.218:82/live/cctv7hd.m3u8
 #EXTINF:-1 tvg-id="CCTV8.cn@SD" tvg-name="CCTV-8" tvg-logo="https://i.imgur.com/GyHaZ8X.png" tvg-country="CN" tvg-language="English" group-title="Culture",CCTV-8
@@ -66,16 +64,8 @@ http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub
 http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CCTVWorldGeography.cn@SD" tvg-name="CCTV-World Geography SD" tvg-logo="https://i.imgur.com/V2ncOXi.png" tvg-country="CN" tvg-language="English" group-title="Education",CCTV-World Geography SD
 http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CCTV4Europe.cn" tvg-name="Cctv4" tvg-logo="https://i.imgur.com/kx8metk.png" tvg-country="CN" tvg-language="English" group-title="China",Cctv4
-https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="cctv4.mirror.2" tvg-name="Cctv4 [Mirror 2]" tvg-logo="" tvg-country="CN" tvg-language="English" group-title="CN",Cctv4 [Mirror 2]
-https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8#4f7a756c09477061775163742c944575b4a1f851e55e7d169252601ccfeffe6c
 #EXTINF:-1 tvg-id="CGTN.cn@SD" tvg-name="CGTN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CGTN.svg/960px-CGTN.svg.png" tvg-country="CN" tvg-language="English" group-title="News",CGTN [1080p]
 https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
-#EXTINF:-1 tvg-id="cgtn.mirror.2" tvg-name="CGTN [Mirror 2]" tvg-logo="" tvg-country="CN" tvg-language="English" group-title="CN",CGTN [Mirror 2]
-https://h5cul1yar48um3t.wcetv.com/hls/cgtn.m3u8#e394d3735e505d4705a2b55e9e3d9ee5064508664af7240bbe0af705db09d0a1
-#EXTINF:-1 tvg-id="cgtn.mirror.3" tvg-name="CGTN [Mirror 3]" tvg-logo="" tvg-country="CN" tvg-language="English" group-title="CN",CGTN [Mirror 3]
-https://0472.org/hls/cgtn.m3u8#d9d5773a7bbff824b3501891d6cb1c6a398de055f78056f6c64a031fb30cecff
 #EXTINF:-1 tvg-id="CGTNArabic.cn@SD" tvg-name="CGTN Arabic" tvg-logo="https://i.imgur.com/AkFFrS7.png" tvg-country="CN" tvg-language="English" group-title="News",CGTN Arabic
 https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
 #EXTINF:-1 tvg-id="CGTNDocumentary.cn@SD" tvg-name="Cgtn Documentary" tvg-logo="https://i.imgur.com/JHv0WxM.png" tvg-country="CN" tvg-language="English" group-title="Documentary",Cgtn Documentary [1080p]
@@ -108,10 +98,8 @@ https://cdn-live.dltv.ac.th/dltv06.m3u8
 https://cdn-live.dltv.ac.th/dltv07.m3u8
 #EXTINF:-1 tvg-id="FTV.uz@SD" tvg-name="FTV" tvg-logo="https://i.imgur.com/7lpISyN.jpg" tvg-country="CN" tvg-language="English" group-title="Music",FTV [1080p]
 https://stream8.cinerama.uz/1018/playlist.m3u8
-#EXTINF:-1 tvg-id="FZTV1.cn" tvg-name="FZTV-1 News 新闻综合频道" tvg-logo="https://i.imgur.com/QvBxGw3.png" tvg-country="CN" tvg-language="chinese" group-title="China",FZTV-1 News 新闻综合频道
-http://live.zohi.tv/video/s10001-fztv-1/index.m3u8
-#EXTINF:-1 tvg-id="FZTV3.cn" tvg-name="FZTV-3 Lifestyle Channel 生活频道" tvg-logo="https://i.imgur.com/jt7CWDT.png" tvg-country="CN" tvg-language="chinese" group-title="China",FZTV-3 Lifestyle Channel 生活频道
-http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
+#EXTINF:-1 tvg-id="FTV.bo@SD" tvg-name="FTV [Mirror 2]" tvg-logo="https://i.imgur.com/YOr1Oac.png" tvg-country="CN" tvg-language="English" group-title="Sports",FTV [Mirror 2] [720p]
+https://master.tucableip.com/ftvhd/index.m3u8
 #EXTINF:-1 tvg-id="GamePlus.ca@SD" tvg-name="Game+" tvg-logo="https://i.imgur.com/Lj69WbR.png" tvg-country="CN" tvg-language="English" group-title="Sports",Game+ [720p]
 https://a-cdn.klowdtv.com/live2/fntsy_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="GuangdongSatelliteTV.cn@SD" tvg-name="Guangdong Satellite TV" tvg-logo="https://parco-zh.github.io/demo/guangdong.jpg" tvg-country="CN" tvg-language="English" group-title="Undefined",Guangdong Satellite TV
@@ -120,10 +108,14 @@ https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8
 https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
 #EXTINF:-1 tvg-id="HarbinMovieChannel.cn@SD" tvg-name="Harbin Movie Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/haerbin.jpg" tvg-country="CN" tvg-language="English" group-title="Movies",Harbin Movie Channel
 https://stream.hrbtv.net/yspd/playlist.m3u8
+#EXTINF:-1 tvg-id="hightv.gr" tvg-name="High TV" tvg-logo="https://i.imgur.com/wHzCGry.png" tvg-country="CN" tvg-language="English" group-title="Greece",High TV [720p]
+https://live.streams.ovh/hightv/hightv/playlist.m3u8
 #EXTINF:-1 tvg-id="HighTV.gr@SD" tvg-name="High TV [Mirror 2]" tvg-logo="https://i.imgur.com/8gHuwt7.png" tvg-country="CN" tvg-language="English" group-title="Shop",High TV [Mirror 2] [720p]
 http://live.streams.ovh:1935/hightv/hightv/playlist.m3u8
 #EXTINF:-1 tvg-id="HunanTV.cn@SD" tvg-name="Hunan TV" tvg-logo="https://parco-zh.github.io/demo/HNWS.png" tvg-country="CN" tvg-language="English" group-title="Undefined",Hunan TV
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+#EXTINF:-1 tvg-id="JingmenComprehensiveNewsChannel.cn@SD" tvg-name="Jingmen Comprehensive News Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/jmsxwpd.jpg" tvg-country="CN" tvg-language="English" group-title="News",Jingmen Comprehensive News Channel
+https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036
 #EXTINF:-1 tvg-id="KangbaTV.cn@SD" tvg-name="Kangba TV" tvg-logo="https://www.tvchinese.net/uploads/tv/kangbatv.jpg" tvg-country="CN" tvg-language="English" group-title="General",Kangba TV
 http://110.185.237.164:8888/hls/30/index.m3u8
 #EXTINF:-1 tvg-id="LanzhouComprehensiveNewsChannel.cn@SD" tvg-name="Lanzhou Comprehensive News Channel" tvg-logo="https://p3-pc.douyinpic.com/img/aweme-avatar/tos-cn-avt-0015_c2a13a952c0111b21f081d672798c8ed~c5_300x300.jpeg?from=2956013662" tvg-country="CN" tvg-language="English" group-title="News",Lanzhou Comprehensive News Channel

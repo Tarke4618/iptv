@@ -1,20 +1,16 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="30atvmovies" tvg-name="30atvmovies" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Movie",30atvmovies [720p]
-https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8#3ec05cbd39a5c0b30b3b4d0b3c925dbd7ab81c013a1d839e74ae12ba8db5151b
 #EXTINF:-1 tvg-id="a001" tvg-name="A001" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Movie",A001
-http://181.78.121.15:8000/play/a001/index.m3u8#fb94bacaabd2c2e56eb2330a7b43dd5758a1a9fc97cdedf4a071eae402cc429e
+http://200.59.191.177:8000/play/a001/index.m3u8#1954ceeaa0b0adedf6b4b24b8dd3cca95b67b6d300f56746f5b5fe9a28078cff
 #EXTINF:-1 tvg-id="a001.mirror.2" tvg-name="A001 [Mirror 2]" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Movie",A001 [Mirror 2]
 http://177.234.218.66:8084/play/a001/index.m3u8#cea3a2e5fa6466a74600872dad23869075d76c502d65173e348f7665e74ece56
-#EXTINF:-1 tvg-id="a007.mirror.2" tvg-name="A007 [Mirror 2]" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Movie",A007 [Mirror 2]
+#EXTINF:-1 tvg-id="a007.mirror.3" tvg-name="A007 [Mirror 3]" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Movie",A007 [Mirror 3]
 http://92.114.85.87:8008/play/a007/index.m3u8#3fa227850d34196c3e52c51bf9a6628b268acc13ed5ea9267220cecc5690059c
 #EXTINF:-1 tvg-id="a009" tvg-name="A009" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Movie",A009
-http://92.114.85.87:8009/play/a009/index.m3u8#29cb2ea0661365ad6ae88787751ec905bae3f516fb67d820932a127c6f084c93
-#EXTINF:-1 tvg-id="a009.mirror.3" tvg-name="A009 [Mirror 3]" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Movie",A009 [Mirror 3]
 http://92.114.85.87:8018/play/a009/index.m3u8#e031db64dbd64acfb2958db4eee8ea98fd3cb593c4f99814d7ed9858a6e4d26c
 #EXTINF:-1 tvg-id="abnbiblemovies.mirror.2" tvg-name="Abnbiblemovies [Mirror 2]" tvg-logo="" tvg-country="US" tvg-language="English" group-title="Movie",Abnbiblemovies [Mirror 2]
 https://mediaserver.abnvideos.com/streams/abnbiblemovies.m3u8#c7571e93071d3da123de0b681425226a3ba6eaeb6cf2f04de1f20bf74b40a75c
-#EXTINF:-1 tvg-id="actiontv" tvg-name="Actiontv" tvg-logo="" tvg-country="Global" tvg-language="russian" group-title="Movie",Actiontv [1080p]
+#EXTINF:-1 tvg-id="actiontv" tvg-name="Actiontv" tvg-logo="" tvg-country="Russia" tvg-language="Russian" group-title="Movie",Actiontv [1080p]
 http://actionlive.siliconweb.com/actionabr/actiontv/playlist.m3u8#d51239b5f0bffa2bf15662561d082a85bbc69282b1345e4db66aaa70cca69f82
 #EXTINF:-1 tvg-id="auroramflive" tvg-name="Auroramflive" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Movie",Auroramflive
 https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8#1c2124b29ccafb0b78efb33e9576d0202431eff7ea674b29ca86cbb746d6680b
@@ -42,7 +38,7 @@ https://nosignal1.antenaplay.ro/hls/fb-hits-sd/index.m3u8#5f9257723cc46d7897f5af
 https://nosignal1.antenaplay.ro/hls/fb-love-and-crime-sd/index.m3u8#d795f6b08ed3a13387c6f64db671a50ff9dc741639575288e1cfe2f7982d4865
 #EXTINF:-1 tvg-id="fb.one.sd" tvg-name="Fb One Sd" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Movie",Fb One Sd
 https://nosignal1.antenaplay.ro/hls/fb-one-sd/index.m3u8#b1ce5b07089689bc7180a85a1a4417850c129bf6914edaf37927726957781685
-#EXTINF:-1 tvg-id="filmbox.arthouse" tvg-name="Filmbox Arthouse" tvg-logo="" tvg-country="Global" tvg-language="spanish" group-title="Movie",Filmbox Arthouse [720p]
+#EXTINF:-1 tvg-id="filmbox.arthouse" tvg-name="Filmbox Arthouse" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Movie",Filmbox Arthouse [720p]
 https://webtvstream.bhtelecom.ba/filmbox_arthouse.m3u8#e26fc69ae7a35a61388c716794fab8366389663993792aede1395a56f515a899
 #EXTINF:-1 tvg-id="filmbox.extra" tvg-name="Filmbox Extra" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Movie",Filmbox Extra [720p]
 https://webtvstream.bhtelecom.ba/filmbox_extra.m3u8#8d3fd4d4a23da14d897ad7a009cc89cf9590e5a83ff61cb89121b46aa2b241d7
@@ -56,6 +52,8 @@ http://web.onair-radio.eu:1935/groovytv/groovytv/playlist.m3u8#2b26717999dd712b9
 https://cdn.mycloudstream.io/hls/live/broadcast/l3vslw4i/index.m3u8#f1aa0b57bfe1c452f019cba8ee9606430d9523632789058bd61c663b8b87cd39
 #EXTINF:-1 tvg-id="mcitelevision.mirror.2" tvg-name="Mcitelevision [Mirror 2]" tvg-logo="" tvg-country="CO" tvg-language="English" group-title="Movie",Mcitelevision [Mirror 2]
 https://video.ejeserver.com/live/mcitelevision.m3u8#f66c4bdc0eaf2b29725aef39e346bd85dd9523305b03246e8fbc0fe13dedcff9
+#EXTINF:-1 tvg-id="megacinetv" tvg-name="Megacinetv" tvg-logo="" tvg-country="India" tvg-language="Telugu" group-title="Movie",Megacinetv [1080p]
+https://cnn.hostlagarto.com/megacinetv/playlist.m3u8#8caf8885be83cbf7ff9a2077d0a8fdbcf4408f3956b72f498a18dd4afda36286
 #EXTINF:-1 tvg-id="moviebox.mirror.2" tvg-name="Moviebox [Mirror 2]" tvg-logo="" tvg-country="MN" tvg-language="English" group-title="Movie",Moviebox [Mirror 2] [720p]
 https://cdn4.skygo.mn/live/disk1/Moviebox/HLSv3-FTA/Moviebox.m3u8#3c1a58f1b57065985c510ee217fe52ae2c76518313b889c3be4e4dbb7e9fe707
 #EXTINF:-1 tvg-id="nexthd" tvg-name="Nexthd" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Movie",Nexthd [1080p]
@@ -78,13 +76,13 @@ http://88.212.15.50/live/test_film_boxpremium_hd_hevc/playlist.m3u8#077e359410c3
 http://88.212.15.50/live/test_film_plus_25p/playlist.m3u8#859ce6a671b68e73c2a48320bf1374a3d399d27e9d36a9ad1978c06979212a23
 #EXTINF:-1 tvg-id="test.filmbox" tvg-name="Test Filmbox" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Movie",Test Filmbox
 http://88.212.15.50/live/test_filmbox/playlist.m3u8#9b328b825f4fdd8a874515465ffb6097aaa93422a2935a82f28bf3eaae11f914
-#EXTINF:-1 tvg-id="test.filmbox.arthouse.atk.1200" tvg-name="Test Filmbox Arthouse Atk 1200" tvg-logo="" tvg-country="Global" tvg-language="english" group-title="Movie",Test Filmbox Arthouse Atk 1200
+#EXTINF:-1 tvg-id="test.filmbox.arthouse.atk.1200" tvg-name="Test Filmbox Arthouse Atk 1200" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Movie",Test Filmbox Arthouse Atk 1200
 https://dash3.antik.sk/live/test_filmbox_arthouse_atk_1200/playlist.m3u8#4a94ee567dde4d3eba72da0bbc028ac952a85a09e9b9f38302100fc1ffd13120
-#EXTINF:-1 tvg-id="test.hbo.hd.hevc" tvg-name="Test Hbo Hd Hevc" tvg-logo="" tvg-country="Global" tvg-language="english" group-title="Movie",Test Hbo Hd Hevc
+#EXTINF:-1 tvg-id="test.hbo.hd.hevc" tvg-name="Test Hbo Hd Hevc" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Movie",Test Hbo Hd Hevc
 http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8#e6ea549ba68a19da3b9bd53d9536915f972cf9dde90c1421c03192dacae526de
-#EXTINF:-1 tvg-id="test.hbo2.hd.hevc" tvg-name="Test Hbo2 Hd Hevc" tvg-logo="" tvg-country="Global" tvg-language="english" group-title="Movie",Test Hbo2 Hd Hevc
+#EXTINF:-1 tvg-id="test.hbo2.hd.hevc" tvg-name="Test Hbo2 Hd Hevc" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Movie",Test Hbo2 Hd Hevc
 http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8#dccd3ae0e857784a6f2c83be42d5ee1e86029b9526c4dc0c502e2bf38a8ff712
-#EXTINF:-1 tvg-id="test.hbo3.hd.hevc" tvg-name="Test Hbo3 Hd Hevc" tvg-logo="" tvg-country="Global" tvg-language="english" group-title="Movie",Test Hbo3 Hd Hevc
+#EXTINF:-1 tvg-id="test.hbo3.hd.hevc" tvg-name="Test Hbo3 Hd Hevc" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Movie",Test Hbo3 Hd Hevc
 http://88.212.15.50/live/test_hbo3_hd_hevc/playlist.m3u8#b13385ee226e30e25d7b9fe4049a6094e9e56be0c1ad4dd262041cf6749b7419
 #EXTINF:-1 tvg-id="whiplash.cinema.mirror.2" tvg-name="Whiplash Cinema [Mirror 2]" tvg-logo="" tvg-country="US" tvg-language="English" group-title="Movie",Whiplash Cinema [Mirror 2] [720p]
 https://cdn.whiplash.cc/whiplash-cinema/index.m3u8#2e93f662638ccf8d259e6370bb8a43effa95bc1c4f6d5bd509b9cf980032f1e7

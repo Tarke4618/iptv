@@ -1,18 +1,38 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="1.1.1.power.tv" tvg-name="1 1 1.power Tv" tvg-logo="" tvg-country="Global" tvg-language="kannada" group-title="Global",1 1 1.power Tv [720p]
+#EXTINF:-1 tvg-id="1.1.1.power.tv" tvg-name="1 1 1.power Tv" tvg-logo="" tvg-country="India" tvg-language="Kannada" group-title="India",1 1 1.power Tv [720p]
 https://live2.tensila.com/1-1-1.power-tv/hls/master.m3u8#71f5afe5b06d5fe354d0abf61c1e82620afc824812caed408685d95734667d67
-#EXTINF:-1 tvg-id="10" tvg-name="10 TV9 Kannada" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/ivzkvy.png" tvg-country="India" tvg-language="kannada" group-title="India",10 TV9 Kannada [720p]
+#EXTINF:-1 tvg-id="10" tvg-name="10 TV9 Kannada" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/ivzkvy.png" tvg-country="India" tvg-language="Kannada" group-title="India",10 TV9 Kannada [720p]
 https://tv9live.yuppcdn.net/vglive-sk-925915/v1/019e0190f22015fc600b774ea53d1/019e0191a34a15fc600b774ea53d4/main.m3u8?hdnts=st=1794278448~exp=1794300048~acl=!*/vglive-sk-925915/v1/019e0190f22015fc600b774ea53d1/019e0191a34a15fc600b774ea53d4/*!/payload/yupptvott_5_-1_3b6f5839-0b53-aa06-7a80-023047a6357c_US_130.131.231.50_yuppfast_2_channel_10_-1/*~data=yupptvott_5_-1_3b6f5839-0b53-aa06-7a80-023047a6357c_US_130.131.231.50_yuppfast_2_channel_10_-1~hmac=da3f0a9bebcc5e4a75965edcebb41f63e15e7f0d835f786ef48f63d227e3bbfd&ads.network_name=yuppfast&ads.app_store_url=&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=NEWS&ads.channel_name=TV9Kannada&ads.language=KAN&ads.user=0
-#EXTINF:-1 tvg-id="o5aw8zn3svbc3kannada" tvg-name="O5aw8zn3svbc3kannada" tvg-logo="" tvg-country="Global" tvg-language="kannada" group-title="Global",O5aw8zn3svbc3kannada [720p]
+#EXTINF:-1 tvg-id="AasthaKannada.in" tvg-name="Aastha Kannada" tvg-logo="https://dtil.tmsimg.com/assets/s158134_ld_h15_aa.png?lock=720x540" tvg-country="India" tvg-language="Kannada" group-title="Religious",Aastha Kannada [480p]
+https://cdn.pishow.tv/ott/live/234/master.m3u8
+#EXTINF:-1 tvg-id="AyushTV.in" tvg-name="Ayush TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/AYTV_transparent.png" tvg-country="India" tvg-language="Kannada" group-title="Lifestyle",Ayush TV [720p]
+https://mumt07.tangotv.in/zHjX9OFlAYUSHTV/index.m3u8
+#EXTINF:-1 tvg-id="News1st.in" tvg-name="News1st" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/NewsFirst%20Kannada%20Logo_Transparent.png" tvg-country="India" tvg-language="Kannada" group-title="News",News1st [720p]
+https://samitaorigin.tangotv.in/NEWS1STKANNADA/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="o5aw8zn3svbc3kannada" tvg-name="O5aw8zn3svbc3kannada" tvg-logo="" tvg-country="India" tvg-language="Kannada" group-title="India",O5aw8zn3svbc3kannada [720p]
 https://mumt01.tangotv.in/O5aw8Zn3SVBC3KANNADA/index.m3u8#c17dd872d975d7a7a8a0db506ae91625e74e0f1a60155c9d99c8ac822a1bee37
-#EXTINF:-1 tvg-id="smil.aasthakannada" tvg-name="Smil:aasthakannada" tvg-logo="" tvg-country="Global" tvg-language="kannada" group-title="Global",Smil:aasthakannada
+#EXTINF:-1 tvg-id="PublicTV.in" tvg-name="Public 4K TV HD" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Public%20TV.png" tvg-country="India" tvg-language="Kannada" group-title="News",Public 4K TV HD [720p]
+https://streams.tangotv.in/PUBLICTV/ORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="PublicMovies.in" tvg-name="Public Movies" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/PUBLIC-MOVIES_transperncy.png" tvg-country="India" tvg-language="Kannada" group-title="Movies",Public Movies [720p]
+https://mumt04.tangotv.in/m18aqlK4PUBLICMOVIES/index.m3u8
+#EXTINF:-1 tvg-id="PublicMusic.in" tvg-name="Public Music" tvg-logo="https://dtil.tmsimg.com/assets/s143687_ld_h15_aa.png?lock=720x540" tvg-country="India" tvg-language="Kannada" group-title="Music",Public Music [720p]
+https://mumt04.tangotv.in/m18aqlK4PUBLICMUSIC/index.m3u8
+#EXTINF:-1 tvg-id="RajMusixKannada.in" tvg-name="Raj Musix Kannada [Mirror 2]" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Raj%20Musix%20Kannada.png" tvg-country="India" tvg-language="Kannada" group-title="Music",Raj Musix Kannada [Mirror 2] [720p]
+https://samitaorigin.tangotv.in/RAJMUSIXKANDA/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="SiriKannada.in" tvg-name="Siri Kannada" tvg-logo="https://dtil.tmsimg.com/assets/s143790_ld_h9_aa.png?lock=720x540" tvg-country="India" tvg-language="Kannada" group-title="Entertainment",Siri Kannada [720p]
+https://samitaorigin.tangotv.in/SIRIKANNADA/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="smil.aasthakannada" tvg-name="Smil:aasthakannada" tvg-logo="" tvg-country="India" tvg-language="Kannada" group-title="India",Smil:aasthakannada
 https://aasthaott.akamaized.net/110923/smil:aasthakannada.smil/playlist.m3u8#0d8106b26ecd94a3450a696cf8013f90a53bb03d9be361564b2ef0e75ff470a7
-#EXTINF:-1 tvg-id="smil.colorskannadahd1" tvg-name="Smil:colorskannadahd1" tvg-logo="" tvg-country="Global" tvg-language="kannada" group-title="Global",Smil:colorskannadahd1 [720p]
+#EXTINF:-1 tvg-id="smil.colorskannadahd1" tvg-name="Smil:colorskannadahd1" tvg-logo="" tvg-country="India" tvg-language="Kannada" group-title="India",Smil:colorskannadahd1 [720p]
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorskannadahd1.smil/playlist.m3u8#2d125bdcc28d7bc760755f2fdf402f3c129c0b1a8d133867e48cfff7ed0aa92d
-#EXTINF:-1 tvg-id="smil.zeekannadahd" tvg-name="Smil:zeekannadahd" tvg-logo="" tvg-country="Global" tvg-language="kannada" group-title="Global",Smil:zeekannadahd [720p]
+#EXTINF:-1 tvg-id="smil.zeekannadahd" tvg-name="Smil:zeekannadahd" tvg-logo="" tvg-country="India" tvg-language="Kannada" group-title="India",Smil:zeekannadahd [720p]
 https://yuppnimresmum.akamaized.net/28072023/smil:zeekannadahd.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b#585ec1da0406cc4fa061b8b3a286f3bae924e6a2d8c4e40608153620e14d24ce
-#EXTINF:-1 tvg-id="zhjx9oflsirikannadaalltime" tvg-name="Zhjx9oflsirikannadaalltime" tvg-logo="" tvg-country="Global" tvg-language="kannada" group-title="Global",Zhjx9oflsirikannadaalltime [720p]
+#EXTINF:-1 tvg-id="SuvarnaNews.in" tvg-name="Suvarna News" tvg-logo="https://i.imgur.com/0H1HObK.png" tvg-country="India" tvg-language="Kannada" group-title="News",Suvarna News [720p]
+https://mumt04.tangotv.in/m18aqlK4SUVARNANEWS/index.m3u8
+#EXTINF:-1 tvg-id="TV5Kannada.in" tvg-name="TV5 Kannada [Mirror 2]" tvg-logo="https://dtil.tmsimg.com/assets/s144024_ld_h15_aa.png?lock=720x540" tvg-country="India" tvg-language="Kannada" group-title="News",TV5 Kannada [Mirror 2] [480p]
+https://cdn.pishow.tv/ott/live/1526/master.m3u8
+#EXTINF:-1 tvg-id="zhjx9oflsirikannadaalltime" tvg-name="Zhjx9oflsirikannadaalltime" tvg-logo="" tvg-country="India" tvg-language="Kannada" group-title="India",Zhjx9oflsirikannadaalltime [720p]
 https://mumt07.tangotv.in/zHjX9OFlSIRIKANNADAALLTIME/index.m3u8#540235171671a68562cf4cb702612279b706b3d8c446976451e0747378e79f47
-#EXTINF:-1 tvg-id="zhjx9ofltv5kannada" tvg-name="Zhjx9ofltv5kannada" tvg-logo="" tvg-country="Global" tvg-language="kannada" group-title="Global",Zhjx9ofltv5kannada [720p]
+#EXTINF:-1 tvg-id="zhjx9ofltv5kannada" tvg-name="Zhjx9ofltv5kannada" tvg-logo="" tvg-country="India" tvg-language="Kannada" group-title="India",Zhjx9ofltv5kannada [720p]
 https://mumt07.tangotv.in/zHjX9OFlTV5KANNADA/index.m3u8#f3465e233cb25e39a526a122dcfdb3902586b202297332a3d440ebfae3051a6b

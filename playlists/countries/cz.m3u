@@ -18,9 +18,15 @@ http://88.212.15.50/live/test_ct2_25p/playlist.m3u8
 http://88.212.15.50/live/test_ct24_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="CurrentTimeTV.cz@SD" tvg-name="Current Time TV" tvg-logo="https://i.imgur.com/hKo8ApU.png" tvg-country="CZ" tvg-language="English" group-title="News",Current Time TV [1080p]
 https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8
-#EXTINF:-1 tvg-id="GolfChannel.us@SD" tvg-name="Golf Channel" tvg-logo="https://i.imgur.com/Lgux6Ik.png" tvg-country="CZ" tvg-language="English" group-title="Sports",Golf Channel
+#EXTINF:-1 tvg-id="ElektrikaTV.cz@SD" tvg-name="Elektrika TV" tvg-logo="https://i.imgur.com/OLd5od5.png" tvg-country="CZ" tvg-language="English" group-title="Undefined",Elektrika TV
+https://rtmp.elektrika.cz/live/myStream.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="Film+.hu" tvg-name="Film+" tvg-logo="https://www.tvmustra.hu/logok/csatikon/filmplussz.gif" tvg-country="CZ" tvg-language="English" group-title="Hungary",Film+ [1080p]
+http://141.94.193.53:80/Film+_HD/index.m3u8
+#EXTINF:-1 tvg-id="GolfChannel.us@SD" tvg-name="GOLF" tvg-logo="https://i.imgur.com/Lgux6Ik.png" tvg-country="CZ" tvg-language="English" group-title="Sports",GOLF [720p]
+https://30a-tv.com/feeds/vidaa/golf.m3u8#d513cdcfc18f8e2aa9edd38016dbd57a4c0ea7abec2943a8ebd0623712df8766
+#EXTINF:-1 tvg-id="GolfChannel.us@SD" tvg-name="GOLF [Mirror 2]" tvg-logo="https://i.imgur.com/Lgux6Ik.png" tvg-country="CZ" tvg-language="English" group-title="Sports",GOLF [Mirror 2]
 https://tvsen6.aynaott.com/golfchannel/index.m3u8
-#EXTINF:-1 tvg-id="GolfChannel.cz@SD" tvg-name="Golf Channel [Mirror 2]" tvg-logo="https://www.sms.cz/kategorie/televize/bmp/loga/velka/golfchannel.png" tvg-country="CZ" tvg-language="English" group-title="Sports",Golf Channel [Mirror 2]
+#EXTINF:-1 tvg-id="GolfChannel.cz@SD" tvg-name="GOLF [Mirror 3]" tvg-logo="https://www.sms.cz/kategorie/televize/bmp/loga/velka/golfchannel.png" tvg-country="CZ" tvg-language="English" group-title="Sports",GOLF [Mirror 3]
 https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8
 #EXTINF:-1 tvg-id="HBO3.pl@SD" tvg-name="Hbo 3 Hd" tvg-logo="https://i.imgur.com/3QIHh2V.png" tvg-country="CZ" tvg-language="English" group-title="Undefined",Hbo 3 Hd [1080p]
 http://185.227.34.179:8080/hbo-3-hd/index.m3u8
@@ -34,6 +40,8 @@ https://stream.jc1.cz/hls/jc1.m3u8
 https://vysilani.zaktv.cz/broadcast/hls/jtv/index.m3u8
 #EXTINF:-1 tvg-id="MinimaxCEE.cz@SD" tvg-name="Minimax CEE" tvg-logo="https://i.imgur.com/WWOlm1x.png" tvg-country="CZ" tvg-language="English" group-title="Kids",Minimax CEE
 http://88.212.15.50/live/test_minimax/playlist.m3u8
+#EXTINF:-1 tvg-id="MnauTV.cz@SD" tvg-name="Mnau TV" tvg-logo="https://i.imgur.com/deVHJKS.png" tvg-country="CZ" tvg-language="English" group-title="Undefined",Mnau TV [1080p]
+https://5ca49f2417d90.streamlock.net/mnau/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="MusicBoxClassic.cz@SD" tvg-name="Music Box Classic" tvg-logo="https://musicboxclassic.com/music_box_classic_logo.png" tvg-country="CZ" tvg-language="English" group-title="Music",Music Box Classic
 http://88.212.15.50/live/mb_classic/index.m3u8
 #EXTINF:-1 tvg-id="MusicBoxDance.cz@SD" tvg-name="Music Box Dance" tvg-logo="https://musicboxdance.com/music_box_dance_logo.png" tvg-country="CZ" tvg-language="English" group-title="Music",Music Box Dance
@@ -60,11 +68,9 @@ https://dash4.antik.sk/live/test_ocko_star/playlist.m3u8
 https://vysilani.zaktv.cz/broadcast/hls/ptv/index.m3u8
 #EXTINF:-1 tvg-id="PrahaTV.cz" tvg-name="Praha TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/praha-tv-cz.png" tvg-country="CZ" tvg-language="English" group-title="Czech Republic",Praha TV [720p]
 https://1977134029.rsc.cdn77.org/1977134029/index.m3u8
-#EXTINF:-1 tvg-id="PrimaTV.it@SD" tvg-name="Prima" tvg-logo="https://i.imgur.com/HE9c8Sk.png" tvg-country="CZ" tvg-language="English" group-title="General",Prima [720p]
-https://5db313b643fd8.streamlock.net/PrimaTV/PrimaTV/playlist.m3u8
-#EXTINF:-1 tvg-id="Prima.ru@SD" tvg-name="Prima [Mirror 2]" tvg-logo="https://i.imgur.com/33XGMch.png" tvg-country="CZ" tvg-language="English" group-title="Undefined",Prima [Mirror 2]
+#EXTINF:-1 tvg-id="Prima.ru@SD" tvg-name="Prima" tvg-logo="https://i.imgur.com/33XGMch.png" tvg-country="CZ" tvg-language="English" group-title="Undefined",Prima
 https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Prima/hls/index.m3u8
-#EXTINF:-1 tvg-id="Prima.cz@SD" tvg-name="Prima [Mirror 3]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Prima_2013.png/960px-Prima_2013.png" tvg-country="CZ" tvg-language="English" group-title="Undefined",Prima [Mirror 3]
+#EXTINF:-1 tvg-id="Prima.cz@SD" tvg-name="Prima [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Prima_2013.png/960px-Prima_2013.png" tvg-country="CZ" tvg-language="English" group-title="Undefined",Prima [Mirror 2]
 http://88.212.15.50/live/prima_avc_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="PrimaCool.cz@SD" tvg-name="Prima Cool" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Prima_Cool_logo_zelen%C3%A9.png/960px-Prima_Cool_logo_zelen%C3%A9.png" tvg-country="CZ" tvg-language="English" group-title="Undefined",Prima Cool
 http://88.212.15.50/live/prima_cool_cz_avc/index.m3u8
@@ -76,18 +82,24 @@ http://88.212.15.50/live/test_prima_show_hevc_25p/playlist.m3u8
 http://88.212.15.50/live/test_prima_star_hevc_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="PrimaZoom.cz@SD" tvg-name="Prima Zoom" tvg-logo="https://i.imgur.com/uNJqZ6p.png" tvg-country="CZ" tvg-language="English" group-title="Undefined",Prima Zoom
 http://88.212.15.50/live/prima_zoom_avc_25p/playlist.m3u8
-#EXTINF:-1 tvg-id="RetroMusicTV.cz" tvg-name="Retro Music TV Ⓢ" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/retro-cz.png" tvg-country="CZ" tvg-language="English" group-title="Czech Republic",Retro Music TV Ⓢ [720p]
+#EXTINF:-1 tvg-id="RetroMusicTV.cz" tvg-name="Retro Music TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/retro-cz.png" tvg-country="CZ" tvg-language="English" group-title="Czech Republic",Retro Music TV [720p]
 https://stream.mediawork.cz/retrotv/smil:retrotv2.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="SlagerMuzika.cz@SD" tvg-name="Slager Muzika" tvg-logo="https://i.imgur.com/hKdXwrW.png" tvg-country="CZ" tvg-language="English" group-title="Music",Slager Muzika
-https://stream-23.mazana.tv/slagrmuzika.m3u8s
-#EXTINF:-1 tvg-id="SlagerOriginal.cz@SD" tvg-name="Slager Original" tvg-logo="https://i.imgur.com/0YjeWcq.png" tvg-country="CZ" tvg-language="English" group-title="Music",Slager Original
-https://stream-13.mazana.tv/slagroriginal.m3u8s
+#EXTINF:-1 tvg-id="RetroMusicTV.cz@SD" tvg-name="Retro Music TV [Mirror 2]" tvg-logo="https://i.imgur.com/pyOjdZs.png" tvg-country="CZ" tvg-language="English" group-title="Music",Retro Music TV [Mirror 2] [480p]
+https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
+#EXTINF:-1 tvg-id="Spektrum.hu" tvg-name="Spektrum" tvg-logo="https://media.port.hu/images/001/591/100x100/776.jpg" tvg-country="CZ" tvg-language="English" group-title="Hungary",Spektrum [1080p]
+http://141.94.193.53:80/Spektrum_HD/index.m3u8
 #EXTINF:-1 tvg-id="Spektrum.cz@SD" tvg-name="Spektrum [Mirror 2]" tvg-logo="https://i.imgur.com/F5Uosum.png" tvg-country="CZ" tvg-language="English" group-title="Documentary",Spektrum [Mirror 2]
 http://88.212.15.50/live/test_spektrum/playlist.m3u8
+#EXTINF:-1 tvg-id="SpektrumHome.hu" tvg-name="Spektrum Home" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2d/Spektrum-home.png" tvg-country="CZ" tvg-language="English" group-title="Hungary",Spektrum Home [1080p]
+http://141.94.193.53:80/Spektrum_Home_HD/index.m3u8
 #EXTINF:-1 tvg-id="SpektrumHome.cz@SD" tvg-name="Spektrum Home [Mirror 2]" tvg-logo="https://i.imgur.com/VaVi65F.png" tvg-country="CZ" tvg-language="English" group-title="Entertainment",Spektrum Home [Mirror 2]
 http://88.212.15.50/live/test_home_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="Sport1.hu" tvg-name="Sport1 HD" tvg-logo="https://www.tvmustra.hu/logok/csatikon/sport1.gif" tvg-country="CZ" tvg-language="English" group-title="Hungary",Sport1 HD [1080p]
+http://141.94.193.53:80/Sport_1_HD/index.m3u8
 #EXTINF:-1 tvg-id="Sport1.cz@HD" tvg-name="Sport1 HD [Mirror 2]" tvg-logo="https://i.imgur.com/X5X3tKC.png" tvg-country="CZ" tvg-language="English" group-title="Sports",Sport1 HD [Mirror 2]
 http://88.212.7.14/live/sport1_cz_avc_25p/playlist.m3u8
+#EXTINF:-1 tvg-id="Sport2.hu" tvg-name="Sport2 HD" tvg-logo="https://www.tvmustra.hu/logok/csatikon/sport2.gif" tvg-country="CZ" tvg-language="English" group-title="Hungary",Sport2 HD [1080p]
+http://141.94.193.53:80/Sport_2_HD/index.m3u8
 #EXTINF:-1 tvg-id="Sport2.cz@HD" tvg-name="Sport2 HD [Mirror 2]" tvg-logo="https://i.imgur.com/UxflVoU.png" tvg-country="CZ" tvg-language="English" group-title="Sports",Sport2 HD [Mirror 2]
 http://88.212.7.14/live/sport2_cz_avc_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="T2TV.ir@SD" tvg-name="T2 TV" tvg-logo="https://i.imgur.com/Wu8MBb7.png" tvg-country="CZ" tvg-language="English" group-title="Music",T2 TV
@@ -100,11 +112,9 @@ http://92.114.85.87:8010/play/a009/index.m3u8
 http://88.212.15.50/live/test_seznam_hevc_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="TVBrno1.cz@SD" tvg-name="TV Brno 1" tvg-logo="https://i.imgur.com/8Xm3WSn.png" tvg-country="CZ" tvg-language="English" group-title="General",TV Brno 1 [1080p]
 https://stream.polar.cz/tvbrno1/tvbrno1live-1/playlist.m3u8
-#EXTINF:-1 tvg-id="TVS.ve@SD" tvg-name="TVS" tvg-logo="https://i.imgur.com/J8ztiAN.png" tvg-country="CZ" tvg-language="English" group-title="General",TVS [1080p]
-https://vcp10.myplaytv.com/tvs/tvs/playlist.m3u8
-#EXTINF:-1 tvg-id="tvs.mirror.2" tvg-name="TVS [Mirror 2]" tvg-logo="" tvg-country="CZ" tvg-language="English" group-title="CZ",TVS [Mirror 2] [1080p]
-https://vcp10.myplaytv.com/tvs/tvs/playlist.m3u8#62ec9d79e8e05dee1a75123c8f5d86a0394860f266837f27f9eeea413ed56ca3
-#EXTINF:-1 tvg-id="TVS.do@SD" tvg-name="TVS [Mirror 3]" tvg-logo="https://i.imgur.com/a2YX1oj.jpg" tvg-country="CZ" tvg-language="English" group-title="Entertainment",TVS [Mirror 3]
+#EXTINF:-1 tvg-id="TVPaprika.hu" tvg-name="TV Paprika Ⓖ" tvg-logo="https://www.tvmustra.hu/logok/csatikon/tvpaprika.gif" tvg-country="CZ" tvg-language="English" group-title="Hungary",TV Paprika Ⓖ [1080p]
+http://141.94.193.53:80/TV_Paprika_HD/index.m3u8
+#EXTINF:-1 tvg-id="TVS.do@SD" tvg-name="TVS" tvg-logo="https://i.imgur.com/a2YX1oj.jpg" tvg-country="CZ" tvg-language="English" group-title="Entertainment",TVS
 https://imagenuniversaltv.net:3741/live/tvslive.m3u8
 #EXTINF:-1 tvg-id="UpNetwork.cz@SD" tvg-name="Up Network" tvg-logo="https://i.imgur.com/cwlHDjh.png" tvg-country="CZ" tvg-language="English" group-title="Undefined",Up Network
 https://dash.antik.sk/live/test_upnetwork/playlist.m3u8
