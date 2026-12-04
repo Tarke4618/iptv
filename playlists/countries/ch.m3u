@@ -1,13 +1,9 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="Live7TV.bg@SD" tvg-name="7.TV" tvg-logo="https://i.imgur.com/1VIWMNy.png" tvg-country="CH" tvg-language="English" group-title="Culture",7.TV [720p]
-https://cdn-eu-west-prod-ingest-infra-dacast-com.akamaized.net/df7ffb5d-c132-47c2-9bf4-3adaa96fdf5a/index.m3u8
-#EXTINF:-1 tvg-id="7TV.hu@SD" tvg-name="7.TV [Mirror 2]" tvg-logo="https://i.imgur.com/CnUhAlK.png" tvg-country="CH" tvg-language="English" group-title="General",7.TV [Mirror 2]
+#EXTINF:-1 tvg-id="7TV.hu@SD" tvg-name="7.TV" tvg-logo="https://i.imgur.com/CnUhAlK.png" tvg-country="CH" tvg-language="English" group-title="General",7.TV
 https://stream.y5.hu/stream/stream_bekescsaba/stream.m3u8
 #EXTINF:-1 tvg-id="CanalAlphaJura.ch@SD" tvg-name="Canal Alpha Jura" tvg-logo="https://i.imgur.com/eQ8xHK9.jpg" tvg-country="CH" tvg-language="English" group-title="Undefined",Canal Alpha Jura [1080p]
 https://canalalphaju.vedge.infomaniak.com/livecast/ik:canalalphaju/playlist.m3u8
-#EXTINF:-1 tvg-id="CanalAlphaNeuchatel.ch@SD" tvg-name="Canal Alpha Neuchatel" tvg-logo="https://i.imgur.com/eQ8xHK9.jpg" tvg-country="CH" tvg-language="English" group-title="Undefined",Canal Alpha Neuchatel [1080p]
-https://canalalpha.vedge.infomaniak.com/livecast/ik:canalalpha/playlist.m3u8
 #EXTINF:-1 tvg-id="Carac1.ch@SD" tvg-name="Carac 1" tvg-logo="https://i.imgur.com/TSc35U6.png" tvg-country="CH" tvg-language="English" group-title="Entertainment",Carac 1 [1080p]
 https://edge13.vedge.infomaniak.com/livecast/ik:event/manifest.m3u8
 #EXTINF:-1 tvg-id="Carac2.ch@SD" tvg-name="Carac 2" tvg-logo="https://i.imgur.com/hCoIPen.png" tvg-country="CH" tvg-language="English" group-title="Entertainment",Carac 2 [1080p]
@@ -24,6 +20,10 @@ https://bild-und-ton.stream/die-neue-zeit-tv-live/smil:dnz-de.smil/playlist.m3u8
 https://g5nl63z8lpq6-hls-live.5centscdn.com/tvistream/a5586d8ea3b7b021120a05c60dc59876.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="LaTele.pe@SD" tvg-name="La Tele" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/LaTele_Per%C3%BA_2018_Logo.png/960px-LaTele_Per%C3%BA_2018_Logo.png" tvg-country="CH" tvg-language="English" group-title="Entertainment",La Tele [1080p]
 http://190.93.224.42/LA-TELE/index.m3u8
+#EXTINF:-1 tvg-id="la.tele.mirror.2" tvg-name="La Tele [Mirror 2]" tvg-logo="" tvg-country="CH" tvg-language="English" group-title="CH",La Tele [Mirror 2] [1080p]
+http://190.93.224.42/LA-TELE/index.m3u8#42c62c74fcc6973c144f54fca4d2ab501b60e5ef03b0c310b23f2bf5240a5c83
+#EXTINF:-1 tvg-id="m6" tvg-name="M6" tvg-logo="" tvg-country="CH" tvg-language="English" group-title="Entertainment",M6 [1080p]
+http://99.27.51.147:8080/M6/index.m3u8#49ea463625661bd39686246a49933ae2cb8a89c0a90c0f185d3b1dbc8a53ae2c
 #EXTINF:-1 tvg-id="Meteonews.ch@SD" tvg-name="Meteonews" tvg-logo="https://i.imgur.com/YtYhbJD.png" tvg-country="CH" tvg-language="English" group-title="Weather",Meteonews
 https://streaming.meteonews.net/hls/stream.m3u8
 #EXTINF:-1 tvg-id="MyCinemaEurope.ch@SD" tvg-name="My Cinema Europe" tvg-logo="https://i.imgur.com/jz0d8tH.png" tvg-country="CH" tvg-language="English" group-title="Movies",My Cinema Europe [720p]
@@ -36,12 +36,14 @@ https://vstream-cdn.ch/hls/radio3i.m3u8
 https://vstream-cdn.ch/hls/radio3i.m3u8#15447a931d0f3576453825c48a29a8d6a0e1ad8e446a9bebf241460f88001a06
 #EXTINF:-1 tvg-id="RTS2.rs@SD" tvg-name="RTS 2" tvg-logo="https://i.imgur.com/jltAf5h.png" tvg-country="CH" tvg-language="English" group-title="Culture",RTS 2 [720p]
 https://webtvstream.bhtelecom.ba/rts2.m3u8
+#EXTINF:-1 tvg-id="RTVPendimi.ch@SD" tvg-name="RTV Pendimi" tvg-logo="https://i.ibb.co/tD48GMD/RTV-Pendimi.png" tvg-country="CH" tvg-language="English" group-title="Religious",RTV Pendimi
+https://www.rtvpendimi.com:19360/tvpendimi/tvpendimi.m3u8
 #EXTINF:-1 tvg-id="S1.ru@SD" tvg-name="S1" tvg-logo="https://i.imgur.com/chNBF5t.png" tvg-country="CH" tvg-language="English" group-title="Undefined",S1
 https://sitv.ru/hls/stv.m3u8
-#EXTINF:-1 tvg-id="SivanTV.ch@SD" tvg-name="Sivan" tvg-logo="https://i.ibb.co/b3HG9wm/Logo-site.png" tvg-country="CH" tvg-language="English" group-title="Religious",Sivan
-http://sivantv.livebox.co.in/sivantvhls/sivan.m3u8
-#EXTINF:-1 tvg-id="sivan.mirror.2" tvg-name="Sivan [Mirror 2]" tvg-logo="" tvg-country="CH" tvg-language="English" group-title="Religious",Sivan [Mirror 2]
+#EXTINF:-1 tvg-id="sivan" tvg-name="Sivan" tvg-logo="" tvg-country="CH" tvg-language="English" group-title="Religious",Sivan
 http://sivantv.livebox.co.in/sivantvhls/sivan.m3u8#dbae7e62d5789af69658f2724ad39a0be5ab32f0b9459cb81e3a15a56378e994
+#EXTINF:-1 tvg-id="tele1" tvg-name="Tele1" tvg-logo="" tvg-country="CH" tvg-language="English" group-title="CH",Tele1
+https://tele1-live.ercdn.net/tele1/tele1.m3u8#19669e417caa10a3e8c9e1e544e9606e045a17df3fa75e79447b283d9c2c5850
 #EXTINF:-1 tvg-id="TeleTicino.ch@SD" tvg-name="Teleticino" tvg-logo="https://i.imgur.com/u6dLKa9.png" tvg-country="CH" tvg-language="English" group-title="Undefined",Teleticino [720p]
 https://vstream-cdn.ch/hls/teleticino.m3u8
 #EXTINF:-1 tvg-id="teleticino.mirror.2" tvg-name="Teleticino [Mirror 2]" tvg-logo="" tvg-country="CH" tvg-language="English" group-title="CH",Teleticino [Mirror 2] [720p]

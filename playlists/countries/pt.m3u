@@ -1,5 +1,7 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
+#EXTINF:-1 tvg-id="ADBTV.pt@SD" tvg-name="ADB TV" tvg-logo="https://i.ibb.co/HGfTJwt/ADBTV.jpg" tvg-country="PT" tvg-language="English" group-title="Religious",ADB TV [1080p]
+https://live-tv.waytv.pt/adbtv/adbtv/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalParlamento.es@SD" tvg-name="Canalparlamento" tvg-logo="https://i.imgur.com/BUO0wH6.png" tvg-country="PT" tvg-language="English" group-title="Legislative",Canalparlamento
 https://congresodirecto.akamaized.net/hls/live/2037973/canalparlamento/master.m3u8
 #EXTINF:-1 tvg-id="canalparlamento.mirror.2" tvg-name="Canalparlamento [Mirror 2]" tvg-logo="" tvg-country="PT" tvg-language="English" group-title="PT",Canalparlamento [Mirror 2]
@@ -14,6 +16,8 @@ https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8
 http://195.23.211.179:1935/kmusic/smil:kmusic.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="KuriakosTV.pt@SD" tvg-name="Kuriakos TV" tvg-logo="https://i.imgur.com/xdAW0D5.png" tvg-country="PT" tvg-language="English" group-title="Religious",Kuriakos TV [1080p]
 https://w1.manasat.com/ktv/smil:ktv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ManaChurchOnline.pt@SD" tvg-name="Mana Church Online" tvg-logo="https://i.imgur.com/FRDJSim.png" tvg-country="PT" tvg-language="English" group-title="Religious",Mana Church Online [1080p]
+https://w2.manasat.com/church-online/smil:church-online.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ManaCirkevOnline.pt@SD" tvg-name="Mana Cirkev Online" tvg-logo="https://i.imgur.com/tYhXeRq.png" tvg-country="PT" tvg-language="English" group-title="Religious",Mana Cirkev Online [1080p]
 https://w2.manasat.com/cirkev-online/smil:cirkev-online.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ManaEgliseOnline.pt@SD" tvg-name="Mana Eglise Online" tvg-logo="https://i.imgur.com/xQYly8O.png" tvg-country="PT" tvg-language="English" group-title="Religious",Mana Eglise Online [1080p]
@@ -29,8 +33,6 @@ https://5ce9406b73c33.streamlock.net/ONFM/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="PortoCanal.pt@SD" tvg-name="Porto Canal" tvg-logo="https://i.imgur.com/DwziwMY.png" tvg-country="PT" tvg-language="English" group-title="General",Porto Canal [720p]
 https://pull-live-156-1.global.ssl.fastly.net/pc5865dc25400thmb-ea6bf03b14fa318f7133/smil:pc1-jhrgyuoqe5865db-68tkgb14fa318f7133f03.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="RFPtv.pt@SD" tvg-name="RFPtv" tvg-logo="https://i.imgur.com/I60nQuR.png" tvg-country="PT" tvg-language="English" group-title="Music",RFPtv [720p]
-https://video03.logicahost.com.br/rfptv/rfptv/playlist.m3u8#381f1408e978fbac9a2397c3dc086701f150b06574192b111ccbe2964e4549f8
-#EXTINF:-1 tvg-id="RFPtv.pt@SD" tvg-name="RFPtv [Mirror 2]" tvg-logo="https://i.imgur.com/I60nQuR.png" tvg-country="PT" tvg-language="English" group-title="Music",RFPtv [Mirror 2]
 https://video03.logicahost.com.br/rfptv/rfptv/playlist.m3u8
 #EXTINF:-1 tvg-id="RTPAcores.pt@HD" tvg-name="RTP Acores" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpacores_2026.png" tvg-country="PT" tvg-language="English" group-title="General",RTP Acores
 #EXTVLCOPT:http-user-agent=mozilla/5.0 (windows nt 10.0; win64; x64; rv:93.0) gecko/20100101 firefox/93.0
@@ -80,3 +82,5 @@ https://w1.manasat.com/tvmana-english/smil:tvmana-english.smil/playlist.m3u8
 https://w1.manasat.com/tvmana-espanol/smil:tvmana-espanol.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TVManaRusskiy.pt@SD" tvg-name="TV Mana Russkiy" tvg-logo="https://i.imgur.com/fACHqmY.png" tvg-country="PT" tvg-language="English" group-title="Religious",TV Mana Russkiy [1080p]
 https://w1.manasat.com/tvmana-leste/smil:tvmana-leste.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="WayTV.pt@SD" tvg-name="Way TV" tvg-logo="https://i.ibb.co/gdpvKpS/cropped-Asset-1.png" tvg-country="PT" tvg-language="English" group-title="Religious",Way TV [1080p]
+https://wayonecloud.b-cdn.net/waytv/waytv1/playlist.m3u8

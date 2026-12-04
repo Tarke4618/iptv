@@ -4,6 +4,8 @@
 http://92.114.85.87:8018/play/a00k/index.m3u8
 #EXTINF:-1 tvg-id="4FunKids.pl@SD" tvg-name="4 Fun Kids" tvg-logo="https://i.imgur.com/2JO5Y8c.png" tvg-country="PL" tvg-language="English" group-title="Kids",4 Fun Kids [1080p]
 https://stream.4fun.tv:8889/hls/4fk.m3u8
+#EXTINF:-1 tvg-id="4FunTV.pl@SD" tvg-name="4 Fun TV" tvg-logo="https://i.imgur.com/rI1wo2l.png" tvg-country="PL" tvg-language="English" group-title="Music",4 Fun TV [1080p]
+https://stream.4fun.tv:8888/hls/4f.m3u8
 #EXTINF:-1 tvg-id="ActiveFamily.pl@HD" tvg-name="Active Family HD" tvg-logo="https://i.imgur.com/I1wdWAo.png" tvg-country="PL" tvg-language="English" group-title="Family",Active Family HD
 http://92.114.85.87:8010/play/a00p/index.m3u8
 #EXTINF:-1 tvg-id="AmericanCrimeChannel.pl@Poland" tvg-name="American Crime Channel" tvg-logo="https://provider-static.plex.tv/epg/cms/production/5d4ac35c-dd3f-4f56-a272-41ebfe3477a9/american_crime_channel_dark_logo_-_Kam_JeyRDXV2.png" tvg-country="PL" tvg-language="English" group-title="Entertainment",American Crime Channel [720p]
@@ -40,6 +42,8 @@ http://185.227.34.179:8080/disco-polo-music/index.m3u8
 http://185.227.34.179:8080/disco-polo-music/index.m3u8#3d08244280a4dfcf73f10aee8ae25f3bd81cb5bd878840ef95cfcf09a6a0dadc
 #EXTINF:-1 tvg-id="DiscoPoloMusic.pl@SD" tvg-name="Disco Polo Music [Mirror 3]" tvg-logo="https://i.imgur.com/ZZbuTv7.png" tvg-country="PL" tvg-language="English" group-title="Music",Disco Polo Music [Mirror 3]
 http://92.114.85.87:8014/play/a007/index.m3u8
+#EXTINF:-1 tvg-id="dlaCiebietv.pl@SD" tvg-name="dlaCiebie.tv" tvg-logo="https://i.imgur.com/Tf32BJa.png" tvg-country="PL" tvg-language="English" group-title="General",dlaCiebie.tv [1080p]
+https://6034e09794f07.streamlock.net/tv/dlaCiebieTv/playlist.m3u8
 #EXTINF:-1 tvg-id="DrGMedicalExaminer.pl@HD" tvg-name="Dr G Medical Examiner" tvg-logo="" tvg-country="PL" tvg-language="English" group-title="General",Dr G Medical Examiner [720p]
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883008
 #EXTINF:-1 tvg-id="ElevenSports1.pl@SD" tvg-name="Eleven Sports 1" tvg-logo="https://i.imgur.com/AOu4FXH.png" tvg-country="PL" tvg-language="English" group-title="Sports",Eleven Sports 1
@@ -50,10 +54,10 @@ http://92.114.85.87:8016/play/a005/index.m3u8
 http://92.114.85.87:8018/play/a00h/index.m3u8
 #EXTINF:-1 tvg-id="EskaTVExtra.pl@SD" tvg-name="Eska TV Extra" tvg-logo="https://i.imgur.com/pZAFshQ.png" tvg-country="PL" tvg-language="English" group-title="Music",Eska TV Extra
 http://92.114.85.87:8016/play/a008/index.m3u8
-#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-60089d90f682a3002c348299" tvg-name="Euronews" tvg-logo="https://provider-static.plex.tv/epg/cms/production/4d63af64-c260-4f5f-aac1-240aeaa36e90/Plex-WURL_Euronews-Logos_EN_-_astrid_collomb.png" tvg-country="PL" tvg-language="English" group-title="NZ",Euronews [720p]
-https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-60089d90f682a3002c348299/?X-Plex-Token=b_rSQa_1-FMNiHu5s54V
-#EXTINF:-1 tvg-id="Euronews.pl@FAST" tvg-name="Euronews [Mirror 2]" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/bc84c3b7-6008-4ee3-8f6a-e4bb4365f082-width200-quality90.jpeg" tvg-country="PL" tvg-language="English" group-title="News",Euronews [Mirror 2] [720p]
+#EXTINF:-1 tvg-id="Euronews.pl@FAST" tvg-name="Euronews" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/bc84c3b7-6008-4ee3-8f6a-e4bb4365f082-width200-quality90.jpeg" tvg-country="PL" tvg-language="English" group-title="News",Euronews [720p]
 https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8
+#EXTINF:-1 tvg-id="euronews.mirror.2" tvg-name="Euronews [Mirror 2]" tvg-logo="" tvg-country="PL" tvg-language="English" group-title="PL",Euronews [Mirror 2] [720p]
+https://iptv.bitred.cl/euronews/index.m3u8#97776f66738aa540aa5ace861de8d1ea8fe43a41b0cca5f32039dbe41347d8ba
 #EXTINF:-1 tvg-id="EWTNPoland.pl@SD" tvg-name="EWTN Poland" tvg-logo="https://i.imgur.com/VtKYELf.png" tvg-country="PL" tvg-language="English" group-title="Religious",EWTN Poland [1080p]
 https://cdn3.wowza.com/1/ZHdrMWt1NjlDSzFu/bzdDVG10/hls/live/playlist.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusAction.pl@HD" tvg-name="FILMBOX+ Action" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Baction.png" tvg-country="PL" tvg-language="English" group-title="Movies",FILMBOX+ Action
@@ -70,8 +74,6 @@ https://dash3.antik.sk/live/test_filmbox_arthouse_atk_1200/playlist.m3u8
 http://92.114.85.87:8008/play/a00a/index.m3u8
 #EXTINF:-1 tvg-id="FokusTV.pl@SD" tvg-name="Fokus TV" tvg-logo="https://i.imgur.com/emWWd5k.png" tvg-country="PL" tvg-language="English" group-title="General",Fokus TV
 http://92.114.85.87:8018/play/a00i/index.m3u8
-#EXTINF:-1 tvg-id="Grjngo.pl@SD" tvg-name="Grjngo" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/22c730ab-2e9f-47dc-b35a-ad8c081fec40-width200-quality90.jpeg" tvg-country="PL" tvg-language="English" group-title="Undefined",Grjngo [720p]
-https://b6c7c7d1020a4588982ca7c2625f85d1.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/RakutenTV-eu_GrjngoWesterny/playlist.m3u8
 #EXTINF:-1 tvg-id="JazzTV.mk@SD" tvg-name="Jazz TV" tvg-logo="https://i.imgur.com/CbQlSFX.png" tvg-country="PL" tvg-language="English" group-title="Music",Jazz TV
 https://stream.nasatv.com.mk/jazztv/hls/jazztv_live.m3u8
 #EXTINF:-1 tvg-id="MoconomyEconomyFinanceInfotainment.us" tvg-name="Moconomy" tvg-logo="https://i.imgur.com/GvqbLZB.png" tvg-country="PL" tvg-language="English" group-title="Business",Moconomy [1080p]
@@ -98,18 +100,12 @@ http://92.114.85.87:8014/play/a00i/index.m3u8
 http://92.114.85.87:8014/play/a00a/index.m3u8
 #EXTINF:-1 tvg-id="PolsatViasatExplore.pl@SD" tvg-name="Polsat Viasat Explore" tvg-logo="https://i.imgur.com/gDlqO9h.png" tvg-country="PL" tvg-language="English" group-title="Documentary",Polsat Viasat Explore
 http://92.114.85.87:8014/play/a00g/index.m3u8
-#EXTINF:-1 tvg-id="PolsatViasatHistory.pl@SD" tvg-name="Polsat Viasat History Hd" tvg-logo="https://i.imgur.com/X16UGUf.png" tvg-country="PL" tvg-language="English" group-title="Documentary",Polsat Viasat History Hd [1080p]
-http://185.227.34.179:8080/polsat-viasat-history-hd/index.m3u8
-#EXTINF:-1 tvg-id="polsat.viasat.history.hd.mirror.2" tvg-name="Polsat Viasat History Hd [Mirror 2]" tvg-logo="" tvg-country="PL" tvg-language="English" group-title="Documentary",Polsat Viasat History Hd [Mirror 2] [1080p]
-http://185.227.34.179:8080/polsat-viasat-history-hd/index.m3u8#02ada39399c1b8f867d2426832d192d8631462d41520d10c597445e2591ce0c7
 #EXTINF:-1 tvg-id="PolsatViasatNature.pl@SD" tvg-name="Polsat Viasat Nature" tvg-logo="https://i.imgur.com/TUcM0oS.png" tvg-country="PL" tvg-language="English" group-title="Documentary",Polsat Viasat Nature
 http://92.114.85.87:8016/play/a004/index.m3u8
 #EXTINF:-1 tvg-id="Puls2.pl@SD" tvg-name="Puls 2" tvg-logo="https://i.imgur.com/EOnzPiZ.png" tvg-country="PL" tvg-language="English" group-title="Undefined",Puls 2 [1080p]
 https://edge01.cdn.emitel.pl/bpk-tv/Puls2_HD/hbbtv-hls/index.m3u8
 #EXTINF:-1 tvg-id="RADIOCLUBDJTV.pl@HD" tvg-name="RADIO CLUB DJ TV" tvg-logo="https://radioclubdj.pro/studio/logo.png" tvg-country="PL" tvg-language="English" group-title="Music",RADIO CLUB DJ TV
 https://radioclubdj.pro/stream/tv.m3u8
-#EXTINF:-1 tvg-id="RadiowaCzworka.pl@SD" tvg-name="Radiowa Czworka" tvg-logo="https://i.imgur.com/VAtxF7k.png" tvg-country="PL" tvg-language="English" group-title="Entertainment",Radiowa Czworka [1080p]
-https://stream14.polskieradio.pl/pr4_video/video_pr4.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Royalworld.pl@FAST" tvg-name="Royalworld" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/39438460-99ba-412e-ac19-9342249384af-width200-quality90.jpeg" tvg-country="PL" tvg-language="English" group-title="Undefined",Royalworld [720p]
 https://ac76260b1102416c93f3d20958bfeb4b.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-pl_Royalworld/playlist.m3u8
 #EXTINF:-1 tvg-id="StarsTV.pl@SD" tvg-name="Stars TV" tvg-logo="https://i.imgur.com/NdITPCk.png" tvg-country="PL" tvg-language="English" group-title="Undefined",Stars TV
@@ -166,8 +162,10 @@ https://dash4.antik.sk/live/test_tvp_info/playlist.m3u8
 http://92.114.85.87:8006/play/a007/index.m3u8
 #EXTINF:-1 tvg-id="TVPPolonia.pl" tvg-name="TVP Polonia Ⓢ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TVP_Polonia_Logo_2020.svg/960px-TVP_Polonia_Logo_2020.svg.png" tvg-country="PL" tvg-language="English" group-title="Poland",TVP Polonia Ⓢ
 https://dash2.antik.sk/live/test_tvp_polonia/playlist.m3u8
-#EXTINF:-1 tvg-id="TVPRozrywka.pl@SD" tvg-name="TVP Rozrywka" tvg-logo="https://i.imgur.com/05Vx5px.png" tvg-country="PL" tvg-language="English" group-title="Undefined",TVP Rozrywka [480p]
+#EXTINF:-1 tvg-id="TVPRozrywka.pl@SD" tvg-name="Tvp Rozrywka" tvg-logo="https://i.imgur.com/05Vx5px.png" tvg-country="PL" tvg-language="English" group-title="Undefined",Tvp Rozrywka [480p]
 http://185.227.34.179:8080/tvp-rozrywka/index.m3u8
+#EXTINF:-1 tvg-id="tvp.rozrywka.mirror.2" tvg-name="Tvp Rozrywka [Mirror 2]" tvg-logo="" tvg-country="PL" tvg-language="English" group-title="PL",Tvp Rozrywka [Mirror 2] [480p]
+http://185.227.34.179:8080/tvp-rozrywka/index.m3u8#3f98a9c8890632bcf514e3c5f981ed16f98cf2c9f036a6022427fd6e2c134684
 #EXTINF:-1 tvg-id="TVPSeriale.pl" tvg-name="TVP Seriale" tvg-logo="https://i.imgur.com/MuRtvXk.png" tvg-country="PL" tvg-language="English" group-title="Poland",TVP Seriale
 http://92.114.85.87:8019/play/a00a/index.m3u8
 #EXTINF:-1 tvg-id="TVPSport.pl@SD" tvg-name="TVP Sport" tvg-logo="https://i.imgur.com/JUZDOCO.png" tvg-country="PL" tvg-language="English" group-title="Sports",TVP Sport [720p]

@@ -1,7 +1,5 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="A2CNN.al@SD" tvg-name="A2 CNN" tvg-logo="https://i.imgur.com/TgO3Lzi.png" tvg-country="AL" tvg-language="English" group-title="News",A2 CNN [720p]
-https://livea2cnn.digicom.al/live/smil:a2cnnweb.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ADNTVPlus.fr@SD" tvg-name="ADN TV+" tvg-logo="https://i.imgur.com/HQZQyWt.png" tvg-country="AL" tvg-language="English" group-title="Animation",ADN TV+ [720p]
 https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8
 #EXTINF:-1 tvg-id="AlbKanaleMusicTV.al@HD" tvg-name="AlbKanale Music TV HD" tvg-logo="https://i.imgur.com/JdKxscs.png" tvg-country="AL" tvg-language="English" group-title="Music",AlbKanale Music TV HD [1080p]
@@ -18,11 +16,11 @@ https://5f11919dca3bd.streamlock.net/goldtv/goldtv/playlist.m3u8
 http://190.93.224.42/KANAL-D-DRAMA/index.m3u8
 #EXTINF:-1 tvg-id="kanal.d.drama.mirror.2" tvg-name="Kanal D Drama [Mirror 2]" tvg-logo="" tvg-country="AL" tvg-language="English" group-title="AL",Kanal D Drama [Mirror 2] [480p]
 http://190.93.224.42/KANAL-D-DRAMA/index.m3u8#ac086a61f3c20aac87641168b66b29aa6d62454d8321d1fe7e73bc2d685999da
-#EXTINF:-1 tvg-id="OraNews.al@SD" tvg-name="Ora News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Ora_News_%28Albania%29.svg/960px-Ora_News_%28Albania%29.svg.png" tvg-country="AL" tvg-language="English" group-title="News",Ora News
+#EXTINF:-1 tvg-id="OraNews.al@SD" tvg-name="Oranews" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Ora_News_%28Albania%29.svg/960px-Ora_News_%28Albania%29.svg.png" tvg-country="AL" tvg-language="English" group-title="News",Oranews
 https://live1.mediadesk.al/oranews.m3u8
-#EXTINF:-1 tvg-id="TVSyri.xk@SD" tvg-name="Syri" tvg-logo="https://i.imgur.com/ZQuFosn.png" tvg-country="AL" tvg-language="English" group-title="Undefined",Syri [720p]
-https://gjirafa-video-live.gjirafa.net/gjvideo-live/xej-xnb-ba0-kup/index.m3u8
-#EXTINF:-1 tvg-id="Syri.al@SD" tvg-name="Syri [Mirror 2]" tvg-logo="https://i.imgur.com/EEHyKdL.jpeg" tvg-country="AL" tvg-language="English" group-title="News",Syri [Mirror 2]
+#EXTINF:-1 tvg-id="oranews.mirror.2" tvg-name="Oranews [Mirror 2]" tvg-logo="" tvg-country="AL" tvg-language="English" group-title="AL",Oranews [Mirror 2]
+https://live1.mediadesk.al/oranews.m3u8#8e964aa39322e55baad1b9f51ae8d5741e18c47a0ffa290a32ccd355e0213cc1
+#EXTINF:-1 tvg-id="Syri.al@SD" tvg-name="Syri" tvg-logo="https://i.imgur.com/EEHyKdL.jpeg" tvg-country="AL" tvg-language="English" group-title="News",Syri
 https://stream.syritv.al/live/syritv/playlist.m3u8
 #EXTINF:-1 tvg-id="TopNews.th@SD" tvg-name="Top News" tvg-logo="https://i.imgur.com/tRFnV9M.png" tvg-country="AL" tvg-language="English" group-title="News",Top News
 https://live.topnews.co.th/hls/topnews_a_720.m3u8

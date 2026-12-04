@@ -12,6 +12,8 @@ https://cloud37.ecuatel.com/ciracutv/live/manifest.m3u8
 https://ecoteltv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8
 #EXTINF:-1 tvg-id="EducaTV.ec@SD" tvg-name="Educa TV" tvg-logo="https://i.imgur.com/nDRVsIc.png" tvg-country="EC" tvg-language="English" group-title="Education",Educa TV [720p]
 https://avm.ecuamedia.net/educatv/live/playlist.m3u8
+#EXTINF:-1 tvg-id="GaviotaTV.ec@SD" tvg-name="Gaviota TV" tvg-logo="https://i.imgur.com/1vlZA6O.png" tvg-country="EC" tvg-language="English" group-title="Entertainment",Gaviota TV
+https://gaviotatv.streamseguro.com:3195/live/gaviotatvlive.m3u8
 #EXTINF:-1 tvg-id="HechosEcuador.ec@SD" tvg-name="Hechos Ecuador" tvg-logo="https://i.imgur.com/koMQZNX.png" tvg-country="EC" tvg-language="English" group-title="General",Hechos Ecuador
 https://online.hechosecuador.com:5443/WebRTCApp/streams/hechosecuador.m3u8
 #EXTINF:-1 tvg-id="IeanJesusEcuador.ec@SD" tvg-name="IeanJesus Ecuador" tvg-logo="https://i.imgur.com/TyckDSV.png" tvg-country="EC" tvg-language="English" group-title="Religious",IeanJesus Ecuador [720p]
@@ -53,8 +55,6 @@ https://tv3ecuador.site/hls/stream/index.m3u8
 #EXTINF:-1 tvg-id="SonoOndaTV.ec@SD" tvg-name="Sono Onda TV" tvg-logo="https://i.imgur.com/HWHeqWY.png" tvg-country="EC" tvg-language="English" group-title="Undefined",Sono Onda TV [720p]
 https://live.obslivestream.com/sonoondatv/index.m3u8
 #EXTINF:-1 tvg-id="studio" tvg-name="Studio" tvg-logo="" tvg-country="EC" tvg-language="English" group-title="EC",Studio
-https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR#b5a7d7bfcbffde31eb7ad7587d61c01f9484fbc3b13f4ec1c9b8739c9dcd3b26
-#EXTINF:-1 tvg-id="studio.mirror.2" tvg-name="Studio [Mirror 2]" tvg-logo="" tvg-country="EC" tvg-language="English" group-title="EC",Studio [Mirror 2]
 https://bnr-cache-cdp.triple-it.nl/studio/index.m3u8#346d56cf89a064a4e447ae27fbb46b6860fd03e872bd5841c08cd74b51d701bc
 #EXTINF:-1 tvg-id="teleamazonas" tvg-name="Teleamazonas" tvg-logo="" tvg-country="EC" tvg-language="English" group-title="EC",Teleamazonas [1080p]
 http://45.224.97.181:9999/Teleamazonas/index.m3u8#40d9fc69f118d783776e9d5a80153155570efde92e2c4248a64caeccd83741ad
@@ -68,13 +68,9 @@ https://58d921499d3d3.streamlock.net/TeleRama/livestream/playlist.m3u8
 https://video.compuwebecuador.com:3067/live/tvcolorlive.m3u8
 #EXTINF:-1 tvg-id="TVUniversalEcuador.ec@SD" tvg-name="TV Universal Ecuador" tvg-logo="https://i.imgur.com/TIsk5zN.png" tvg-country="EC" tvg-language="English" group-title="Religious",TV Universal Ecuador [720p]
 https://cdn.mycloudstream.io/hls/live/broadcast/uwcedjt2/index.m3u8
-#EXTINF:-1 tvg-id="TvOro.ec@SD" tvg-name="TvOro" tvg-logo="https://i.imgur.com/9d02qUU.jpeg" tvg-country="EC" tvg-language="English" group-title="General",TvOro [720p]
-http://45.187.0.19:9090/tvusa/index.m3u8
 #EXTINF:-1 tvg-id="UNIANDESTV.ec@SD" tvg-name="UNIANDES TV" tvg-logo="https://i.imgur.com/1rluyB7.png" tvg-country="EC" tvg-language="English" group-title="Education",UNIANDES TV
 https://video.compuwebecuador.com:3323/live/uniandeslive.m3u8
 #EXTINF:-1 tvg-id="UniTV.ve@SD" tvg-name="UniTV" tvg-logo="https://i.imgur.com/KLGeznX.png" tvg-country="EC" tvg-language="English" group-title="General",UniTV [720p]
 https://vcp6.myplaytv.com/unitv/unitv/playlist.m3u8
-#EXTINF:-1 tvg-id="VosyTV.ec@SD" tvg-name="Vos y TV" tvg-logo="https://i.imgur.com/294FDCB.png" tvg-country="EC" tvg-language="English" group-title="Music",Vos y TV [720p]
-https://cloud37.ecuatel.com/vostv/live/manifest.m3u8
 #EXTINF:-1 tvg-id="WuanPlus.ec@SD" tvg-name="Wuan+" tvg-logo="https://i.imgur.com/pJNx1za.png" tvg-country="EC" tvg-language="English" group-title="General",Wuan+
 https://7.innovatestream.pe:19360/ecuadortest/ecuadortest.m3u8

@@ -1,9 +1,9 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="AndTV.in@International" tvg-name="&TV International" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SYMANDTV/images/LOGO_HD/LOGO_HD_image.png" tvg-country="RU" tvg-language="English" group-title="Movies",&TV International [1080p]
-https://3f56f997.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="360.ru@SD" tvg-name="360°" tvg-logo="https://i.imgur.com/VTJqdoX.png" tvg-country="RU" tvg-language="English" group-title="General",360° [1080p]
 https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8
+#EXTINF:-1 tvg-id="360News.ru@SD" tvg-name="360° News" tvg-logo="https://i.imgur.com/YXDeX8q.png" tvg-country="RU" tvg-language="English" group-title="News",360° News [1080p]
+https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8
 #EXTINF:-1 tvg-id="3ABNRussia.ru@SD" tvg-name="3ABN Russia" tvg-logo="https://i.imgur.com/4fhBbam.png" tvg-country="RU" tvg-language="English" group-title="Religious",3ABN Russia [720p]
 https://hls.tv.3angels.ru/stream.m3u8
 #EXTINF:-1 tvg-id="5minuttishiny.ru@SD" tvg-name="5 minut tishiny" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/5minut_live.jpg" tvg-country="RU" tvg-language="English" group-title="Series",5 minut tishiny [720p]
@@ -20,8 +20,6 @@ https://stream8.cinerama.uz/1414/tracks-v1a1/mono.m3u8
 https://streaming.astrakhan.ru/astrakhan24/playlist.m3u8
 #EXTINF:-1 tvg-id="AstrahanRuSport.ru@SD" tvg-name="Astrahan.Ru Sport" tvg-logo="https://i.imgur.com/BKaEtqL.png" tvg-country="RU" tvg-language="English" group-title="Sports",Astrahan.Ru Sport [1080p]
 https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
-#EXTINF:-1 tvg-id="AstrahanRuTV.ru@SD" tvg-name="Astrahan.Ru TV" tvg-logo="https://i.imgur.com/w4ys6zm.png" tvg-country="RU" tvg-language="English" group-title="Undefined",Astrahan.Ru TV [1080p]
-https://streaming.astrakhan.ru/astrakhanrulivehd/playlist.m3u8
 #EXTINF:-1 tvg-id="AutoPlus.ru@SD" tvg-name="Auto Plus" tvg-logo="https://i.imgur.com/sVc8cFt.png" tvg-country="RU" tvg-language="English" group-title="Auto",Auto Plus [1080p]
 https://stream8.cinerama.uz/1036/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="BabyTime.ru@SD" tvg-name="Baby Time" tvg-logo="https://i.imgur.com/lW3WIBD.png" tvg-country="RU" tvg-language="English" group-title="Kids;Music",Baby Time [480p]
@@ -36,44 +34,6 @@ https://belnovosti.cdn.easyhoster.ru:8443/stream.m3u8
 http://178.134.1.158:8081/BRIDGE/index.m3u8
 #EXTINF:-1 tvg-id="BRIDGERock.ru@SD" tvg-name="BRIDGE Rock" tvg-logo="https://i.imgur.com/MHuwct2.png" tvg-country="RU" tvg-language="English" group-title="Music",BRIDGE Rock [480p]
 http://178.134.1.158:8081/BRIDGEROCK/index.m3u8
-#EXTINF:-1 tvg-id="CityEdenAutoGid.ru@HD" tvg-name="City Eden AutoGid" tvg-logo="https://i.imgur.com/qpe8L27.png" tvg-country="RU" tvg-language="English" group-title="Auto",City Eden AutoGid
-https://cityeden.catcast.tv/content/47515/index.m3u8
-#EXTINF:-1 tvg-id="CityEdenBirmaPlay.ru@HD" tvg-name="City Eden Birma Play" tvg-logo="https://i.imgur.com/38Q5L5W.png" tvg-country="RU" tvg-language="English" group-title="Music",City Eden Birma Play
-https://cityeden.catcast.tv/content/34364/index.m3u8
-#EXTINF:-1 tvg-id="CityEdenClassicMusic.ru@HD" tvg-name="City Eden Classic Music" tvg-logo="https://i.imgur.com/l7BE8l6.png" tvg-country="RU" tvg-language="English" group-title="Music",City Eden Classic Music
-https://cityeden.catcast.tv/content/47400/index.m3u8
-#EXTINF:-1 tvg-id="CityEdenKinoAction.ru@HD" tvg-name="City Eden KinoAction" tvg-logo="https://i.imgur.com/uuzuvD0.png" tvg-country="RU" tvg-language="English" group-title="Movies",City Eden KinoAction
-https://cityeden.catcast.tv/content/41333/index.m3u8
-#EXTINF:-1 tvg-id="CityEdenKinoArt.ru@HD" tvg-name="City Eden KinoArt" tvg-logo="https://i.imgur.com/67CWCtz.png" tvg-country="RU" tvg-language="English" group-title="Movies",City Eden KinoArt
-https://cityeden.catcast.tv/content/38398/index.m3u8
-#EXTINF:-1 tvg-id="CityEdenKinoAsia.ru@HD" tvg-name="City Eden KinoAsia" tvg-logo="https://i.imgur.com/gaket4B.png" tvg-country="RU" tvg-language="English" group-title="Movies",City Eden KinoAsia
-https://cityeden.catcast.tv/content/34393/index.m3u8
-#EXTINF:-1 tvg-id="CityEdenKinoDetektiv.ru@HD" tvg-name="City Eden KinoDetektiv" tvg-logo="https://i.imgur.com/9rKHwBV.png" tvg-country="RU" tvg-language="English" group-title="Movies",City Eden KinoDetektiv
-https://cityeden.catcast.tv/content/41327/index.m3u8
-#EXTINF:-1 tvg-id="CityEdenKinoDok.ru@HD" tvg-name="City Eden KinoDok" tvg-logo="https://i.imgur.com/itRbMX3.png" tvg-country="RU" tvg-language="English" group-title="Documentary;Series",City Eden KinoDok
-https://cityeden.catcast.tv/content/38354/index.m3u8
-#EXTINF:-1 tvg-id="CityEdenKinoDrama.ru@HD" tvg-name="City Eden KinoDrama" tvg-logo="https://i.imgur.com/29ddffh.png" tvg-country="RU" tvg-language="English" group-title="Movies",City Eden KinoDrama
-https://cityeden.catcast.tv/content/45269/index.m3u8
-#EXTINF:-1 tvg-id="CityEdenKinoFantastika.ru@HD" tvg-name="City Eden KinoFantastika" tvg-logo="https://i.imgur.com/I64FeIO.png" tvg-country="RU" tvg-language="English" group-title="Movies",City Eden KinoFantastika
-https://cityeden.catcast.tv/content/45268/index.m3u8
-#EXTINF:-1 tvg-id="CityEdenKinoKlassika.ru@HD" tvg-name="City Eden KinoKlassika" tvg-logo="https://i.imgur.com/0qGCS1S.png" tvg-country="RU" tvg-language="English" group-title="Movies",City Eden KinoKlassika
-https://cityeden.catcast.tv/content/34185/index.m3u8
-#EXTINF:-1 tvg-id="CityEdenKinoKomediya.ru@HD" tvg-name="City Eden KinoKomediya" tvg-logo="https://i.imgur.com/Aga2XVA.png" tvg-country="RU" tvg-language="English" group-title="Movies",City Eden KinoKomediya
-https://cityeden.catcast.tv/content/41331/index.m3u8
-#EXTINF:-1 tvg-id="CityEdenKinoMistika.ru@HD" tvg-name="City Eden KinoMistika" tvg-logo="https://i.imgur.com/s1Pid0K.png" tvg-country="RU" tvg-language="English" group-title="Movies",City Eden KinoMistika
-https://cityeden.catcast.tv/content/40783/index.m3u8
-#EXTINF:-1 tvg-id="CityEdenMedZdrav.ru@HD" tvg-name="City Eden MedZdrav" tvg-logo="https://i.imgur.com/BM4E0Kr.png" tvg-country="RU" tvg-language="English" group-title="Lifestyle",City Eden MedZdrav
-https://cityeden.catcast.tv/content/47519/index.m3u8
-#EXTINF:-1 tvg-id="CityEdenPlay.ru@HD" tvg-name="City Eden Play" tvg-logo="https://i.imgur.com/ozEqob9.png" tvg-country="RU" tvg-language="English" group-title="Music",City Eden Play
-https://cityeden.catcast.tv/content/34100/index.m3u8
-#EXTINF:-1 tvg-id="CityEdenReceptyGurmana.ru@HD" tvg-name="City Eden Recepty Gurmana" tvg-logo="https://i.imgur.com/wR0pvRc.png" tvg-country="RU" tvg-language="English" group-title="Cooking",City Eden Recepty Gurmana
-https://cityeden.catcast.tv/content/47516/index.m3u8
-#EXTINF:-1 tvg-id="CityEdenSirtakiTV.ru@HD" tvg-name="City Eden Sirtaki TV" tvg-logo="https://i.imgur.com/V3MTfyc.png" tvg-country="RU" tvg-language="English" group-title="Music",City Eden Sirtaki TV
-https://cityeden.catcast.tv/content/46421/index.m3u8
-#EXTINF:-1 tvg-id="CityEdenTeleNovella.ru@HD" tvg-name="City Eden TeleNovella" tvg-logo="https://i.imgur.com/mT5liTh.png" tvg-country="RU" tvg-language="English" group-title="Series",City Eden TeleNovella
-https://cityeden.catcast.tv/content/46209/index.m3u8
-#EXTINF:-1 tvg-id="CityEdenTV.ru@HD" tvg-name="City Eden TV" tvg-logo="https://i.imgur.com/X9kACKi.png" tvg-country="RU" tvg-language="English" group-title="General;Religious",City Eden TV
-https://cityeden.catcast.tv/content/34246/index.m3u8
 #EXTINF:-1 tvg-id="Crimea24.ru@SD" tvg-name="Crimea 24" tvg-logo="https://i.imgur.com/k4C0uvp.png" tvg-country="RU" tvg-language="English" group-title="News",Crimea 24 [480p]
 https://streaming.televizor-24-tochka.ru/live/28.m3u8
 #EXTINF:-1 tvg-id="Dagestan.ru@SD" tvg-name="Dagestan" tvg-logo="https://i.imgur.com/jumkRvc.png" tvg-country="RU" tvg-language="English" group-title="Undefined",Dagestan [1080p]
@@ -82,8 +42,8 @@ https://dagestan.mediacdn.ru/cdn/dagestan/playlist.m3u8
 http://dancehits80.denvs.ru:8080/index.m3u8
 #EXTINF:-1 tvg-id="Detskiy.ru@SD" tvg-name="Detskiy" tvg-logo="https://mt.media/upload/iblock/c22/pndw8yi2jwgppdrjikm3eusqp8087kr3.png" tvg-country="RU" tvg-language="English" group-title="Kids",Detskiy [1080p]
 https://stream8.cinerama.uz/1033/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="Dikij.ru@SD" tvg-name="Dikij" tvg-logo="https://i.imgur.com/VDXDiPC.png" tvg-country="RU" tvg-language="English" group-title="Outdoor",Dikij [1080p]
-https://stream3.cinerama.uz/1230/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="doktor" tvg-name="Doktor" tvg-logo="" tvg-country="RU" tvg-language="English" group-title="Lifestyle",Doktor [480p]
+http://178.134.1.158:8081/doktor/index.m3u8#7ff27df9dc3e9ea357a2cdd6617282239592a86b5f55dfd3300ae1cbdda04f1a
 #EXTINF:-1 tvg-id="Domkino.ru@SD" tvg-name="Dom kino" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png/960px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png" tvg-country="RU" tvg-language="English" group-title="Movies",Dom kino [1080p]
 https://stream8.cinerama.uz/1054/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Domashniy.ru@SD" tvg-name="Domashniy" tvg-logo="https://i.imgur.com/WaLwOyt.jpeg" tvg-country="RU" tvg-language="English" group-title="Lifestyle",Domashniy [480p]
@@ -118,6 +78,8 @@ https://stream8.cinerama.uz/1445/tracks-v1a1/mono.m3u8
 https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/playlist.m3u8#a38bb167af5044b07aecffc136ecd1ead0327a829f6d23b0906597e58338ba64
 #EXTINF:-1 tvg-id="hd.mirror.2" tvg-name="HD [Mirror 2]" tvg-logo="" tvg-country="RU" tvg-language="English" group-title="News",HD [Mirror 2] [1080p]
 https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8#b5bcf91552bf31a965558079e3ce2a143a34791bee9a440f5285ceb4d0762962
+#EXTINF:-1 tvg-id="hd.mirror.3" tvg-name="HD [Mirror 3]" tvg-logo="" tvg-country="RU" tvg-language="English" group-title="RU",HD [Mirror 3]
+https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8#9ae44805ac5d9b3b3024c5121a79a4e7bf04acba2474f56af4d4e582d2e2a9b3
 #EXTINF:-1 tvg-id="IndiyskoyeKino.ru@SD" tvg-name="Indiyskoye Kino" tvg-logo="https://i.imgur.com/LL8GyCh.png" tvg-country="RU" tvg-language="English" group-title="Movies",Indiyskoye Kino [1080p]
 https://stream8.cinerama.uz/1060/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Ingushetia.ru@SD" tvg-name="Ingushetia" tvg-logo="https://i.imgur.com/Fw2Hkk4.png" tvg-country="RU" tvg-language="English" group-title="General",Ingushetia [1080p]
@@ -126,8 +88,6 @@ https://ingushetia.mediacdn.ru/cdn/ingushetia/playlist.m3u8
 https://stream8.cinerama.uz/1416/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="int" tvg-name="INT" tvg-logo="" tvg-country="RU" tvg-language="English" group-title="RU",INT [1080p]
 https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8#d7828d16a966fc1ad880e25d02bfb131107c4c8698166b57cdb2a63d4c55e1aa
-#EXTINF:-1 tvg-id="Istoki.ru@SD" tvg-name="Istoki" tvg-logo="https://istoki.tv/local/templates/istoki_new/img/logo.png" tvg-country="RU" tvg-language="English" group-title="General",Istoki [480p]
-https://istoki.tv/live/stream1/playlist.m3u8
 #EXTINF:-1 tvg-id="Kavkaz24.ru@SD" tvg-name="Kavkaz 24" tvg-logo="https://i.imgur.com/DyJw1Pi.png" tvg-country="RU" tvg-language="English" group-title="General",Kavkaz 24 [480p]
 https://live-gtrk.smotrim.ru/vgtrk/stavropol/kavkaz24-hd/index.m3u8
 #EXTINF:-1 tvg-id="Kino1.ru@International" tvg-name="Kino 1" tvg-logo="https://i.imgur.com/zsCPLs4.png" tvg-country="RU" tvg-language="English" group-title="Movies",Kino 1
@@ -148,20 +108,14 @@ https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8
 https://live-3.otcnet.ru/congresstv/index.m3u8
 #EXTINF:-1 tvg-id="KrikTV.ru@SD" tvg-name="Krik-TV" tvg-logo="https://i.imgur.com/rtuChZR.png" tvg-country="RU" tvg-language="English" group-title="News",Krik-TV [1080p]
 http://cdn-01.bonus-tv.ru/kriktv_edge/playlist.m3u8
-#EXTINF:-1 tvg-id="Kuban24.ru@SD" tvg-name="Kuban 24" tvg-logo="https://i.imgur.com/atzrXcz.png" tvg-country="RU" tvg-language="English" group-title="General",Kuban 24
+#EXTINF:-1 tvg-id="Kuban24.ru@SD" tvg-name="Kuban 24 SD" tvg-logo="https://i.imgur.com/atzrXcz.png" tvg-country="RU" tvg-language="English" group-title="General",Kuban 24 SD
 #EXTVLCOPT:http-user-agent=wink/1.40.1 (androidtv/9) hlswinkplayer
 #EXTKODIPROP:https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R04_KUBAN24/variant.m3u8=User-Agent=wink%2F1.40.1%20%28androidtv%2F9%29%20hlswinkplayer
 https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R04_KUBAN24/variant.m3u8
-#EXTINF:-1 tvg-id="Kuban24.ru@MaikopskoyeTelevidenie" tvg-name="Kuban 24 [Mirror 2]" tvg-logo="https://www.cableman.ru/sites/default/files/2022-03-23_02-09-35.png" tvg-country="RU" tvg-language="English" group-title="General",Kuban 24 [Mirror 2]
-http://dmi3y-tv.online/hls/zabava/region/MAYK/CH_MAYKOP.m3u8
 #EXTINF:-1 tvg-id="KulinarTV.ru@SD" tvg-name="Kulinar TV" tvg-logo="https://smotret.tv/images/kulinar-tv.webp" tvg-country="RU" tvg-language="English" group-title="Cooking",Kulinar TV
 https://api.alpaca.t62a.com/hls/9110/stream0.m3u8
-#EXTINF:-1 tvg-id="KurajTV.ru@SD" tvg-name="Kuraj-TV" tvg-logo="https://i.imgur.com/hZXBD9F.png" tvg-country="RU" tvg-language="English" group-title="General",Kuraj-TV [480p]
-https://bsttv.bonus-tv.ru/cdn/kurai/playlist.m3u8
 #EXTINF:-1 tvg-id="Magnat.ru@SD" tvg-name="Magnat" tvg-logo="https://i.imgur.com/r485aZL.png" tvg-country="RU" tvg-language="English" group-title="Shop",Magnat [1080p]
 https://s1.tv-nano.com/Magnat_HD_5119705/video.m3u8
-#EXTINF:-1 tvg-id="match" tvg-name="Match" tvg-logo="" tvg-country="RU" tvg-language="English" group-title="RU",Match [480p]
-http://45.132.87.69:8080/match/index.m3u8#1011cb116dfff4d90fa1d668feee29b73e94c72049617923559d8652c06151c0
 #EXTINF:-1 tvg-id="MatchPremier.ru@SD" tvg-name="Match! Premier" tvg-logo="https://i.imgur.com/GQPyHYK.png" tvg-country="RU" tvg-language="English" group-title="Sports",Match! Premier [480p]
 http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
 #EXTINF:-1 tvg-id="MatchUltra.ru@4K" tvg-name="Match! Ultra" tvg-logo="https://www.kartina.tv/media/news/images/News/SEO/kanal-match-ultra.jpg" tvg-country="RU" tvg-language="English" group-title="Sports",Match! Ultra [1080p]
@@ -194,7 +148,7 @@ https://kino-1.catcast.tv/content/37745/index.m3u8
 https://kino-1.catcast.tv/content/37739/index.m3u8
 #EXTINF:-1 tvg-id="MuzykaPervogo.ru@SD" tvg-name="Muzyka Pervogo" tvg-logo="https://i.imgur.com/U0vKj3P.png" tvg-country="RU" tvg-language="English" group-title="Music",Muzyka Pervogo [1080p]
 https://stream8.cinerama.uz/1201/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="MyTVChannel.cm@SD" tvg-name="My TV Channel" tvg-logo="https://i.imgur.com/vh2373L.png" tvg-country="RU" tvg-language="English" group-title="Undefined",My TV Channel [720p]
+#EXTINF:-1 tvg-id="MyTVChannel.cm@SD" tvg-name="My TV Channel" tvg-logo="https://i.imgur.com/vh2373L.png" tvg-country="RU" tvg-language="English" group-title="Undefined",My TV Channel [1080p]
 http://connectiktv.ddns.net:5000/mytvchannel/@mytvchannel/playlist.m3u8
 #EXTINF:-1 tvg-id="Nano.ru@HD" tvg-name="Nano Hd" tvg-logo="https://i.imgur.com/dYj3XDa.png" tvg-country="RU" tvg-language="English" group-title="Documentary",Nano Hd [1080p]
 http://185.23.80.23:8080/NANO_HD/index.m3u8
@@ -218,8 +172,6 @@ http://31.131.139.253:9002/novoros/index.m3u8
 #EXTVLCOPT:http-user-agent=wink/1.40.1 (androidtv/9) hlswinkplayer
 #EXTKODIPROP:https://s97982.cdn.ngenix.net/hls/CH_R79_OTT_DV_HVSK_NTK/variant.m3u8=User-Agent=wink%2F1.40.1%20%28androidtv%2F9%29%20hlswinkplayer
 https://s97982.cdn.ngenix.net/hls/CH_R79_OTT_DV_HVSK_NTK/variant.m3u8
-#EXTINF:-1 tvg-id="NTVSledstviyeveli.ru@SD" tvg-name="NTV Sledstviye veli" tvg-logo="https://image.tmdb.org/t/p/original/qGCnptpQ9slUAoZ7e5y1Dk4TtjJ.png" tvg-country="RU" tvg-language="English" group-title="Undefined",NTV Sledstviye veli [1080p]
-https://mhd116.iptv2022.com/x/t4hRFz1R89Q6kjp3CL3WVQ,1792610109/streaming/sledstvie_veli_hd/324/1/index.m3u8
 #EXTINF:-1 tvg-id="NTVVitrina.ru@SD" tvg-name="NTV Vitrina" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/NTV_logo_2003.svg/1280px-NTV_logo_2003.svg.png" tvg-country="RU" tvg-language="English" group-title="General",NTV Vitrina [720p]
 https://cdn.ntv.ru/vitrina/index.m3u8
 #EXTINF:-1 tvg-id="NTVHit.ru@SD" tvg-name="NTV-Hit" tvg-logo="https://i.imgur.com/FfKBvz5.png" tvg-country="RU" tvg-language="English" group-title="Series",NTV-Hit [480p]
@@ -246,22 +198,22 @@ https://cdn-dvr.ntv.ru/Perviy_otdel/index.m3u8
 https://streaming.televizor-24-tochka.ru/live/27.m3u8
 #EXTINF:-1 tvg-id="Pes.ru@SD" tvg-name="Pes" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/pes_llive.jpg" tvg-country="RU" tvg-language="English" group-title="Series",Pes [720p]
 https://cdn-dvr.ntv.ru/Pes/index.m3u8
-#EXTINF:-1 tvg-id="PlayTV.gr@SD" tvg-name="PLAY" tvg-logo="https://i.imgur.com/JWFOYuD.png" tvg-country="RU" tvg-language="English" group-title="Cooking",PLAY [1080p]
-https://freem3u.xyz/api/live/play.m3u8?vid=215#d01b99c6b67b4f59bf744da85d1836b726a937bbc9f9c4d331cbc54fcc3939ed
+#EXTINF:-1 tvg-id="PlayTV.gr@SD" tvg-name="PLAY" tvg-logo="https://i.imgur.com/JWFOYuD.png" tvg-country="RU" tvg-language="English" group-title="Entertainment",PLAY [1080p]
+https://freem3u.xyz/api/live/play.m3u8?vid=182#43614c98abee797c4c711ebb7373097df2fc533dcf9073be683d151d71f02635
 #EXTINF:-1 tvg-id="play.mirror.2" tvg-name="PLAY [Mirror 2]" tvg-logo="" tvg-country="RU" tvg-language="English" group-title="Entertainment",PLAY [Mirror 2] [1080p]
 https://freem3u.xyz/api/live/play.m3u8?vid=9901#b9f72d6ba674074c93cd135f1024da17b960618dfa655653740e818206c9d013
 #EXTINF:-1 tvg-id="play.mirror.3" tvg-name="PLAY [Mirror 3]" tvg-logo="" tvg-country="RU" tvg-language="English" group-title="RU",PLAY [Mirror 3] [1080p]
-https://freem3u.xyz/api/live/play.m3u8?vid=182#43614c98abee797c4c711ebb7373097df2fc533dcf9073be683d151d71f02635
+https://freem3u.xyz/api/live/play.m3u8?vid=177#bf570e850db4fa8dd47bbede38f8382960d7c811ce6992296f52b75aa3d2955a
 #EXTINF:-1 tvg-id="Priklyucheniya.ru@SD" tvg-name="Priklyucheniya" tvg-logo="https://i.imgur.com/qQ6pPPQ.png" tvg-country="RU" tvg-language="English" group-title="Undefined",Priklyucheniya [1080p]
 https://stream8.cinerama.uz/1420/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="ProBusiness.ru@SD" tvg-name="Pro Business" tvg-logo="https://i.imgur.com/1u8KvTD.png" tvg-country="RU" tvg-language="English" group-title="Business",Pro Business
 https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Prodvizhenie.ru@SD" tvg-name="Prodvizhenie" tvg-logo="https://i.imgur.com/KlsnfG9.png" tvg-country="RU" tvg-language="English" group-title="Undefined",Prodvizhenie [1080p]
 https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8
+#EXTINF:-1 tvg-id="Prosveshchenie.ru@SD" tvg-name="Prosveshchenie" tvg-logo="https://i.imgur.com/uppFhhq.png" tvg-country="RU" tvg-language="English" group-title="Undefined",Prosveshchenie [480p]
+http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8
 #EXTINF:-1 tvg-id="RadioRossii.ru@HD" tvg-name="Radio Rossii" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Radio_Rossii_logo.svg/1920px-Radio_Rossii_logo.svg.png" tvg-country="RU" tvg-language="English" group-title="General",Radio Rossii
 https://stream.smotrim.ru/hls2/radio_rus/playlist_4.m3u8
-#EXTINF:-1 tvg-id="RBKTV.ru@SD" tvg-name="RBK-TV" tvg-logo="https://i.imgur.com/CwhmJby.png" tvg-country="RU" tvg-language="English" group-title="Business",RBK-TV [1080p]
-http://online-video.rbc.ru/online2/rbctv.m3u8
 #EXTINF:-1 tvg-id="RedLine.ru@SD" tvg-name="Red Line" tvg-logo="https://i.imgur.com/TgZ8Uv1.png" tvg-country="RU" tvg-language="English" group-title="Undefined",Red Line [480p]
 http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
 #EXTINF:-1 tvg-id="RENTV.ru@SD" tvg-name="REN TV" tvg-logo="https://i.imgur.com/0Tu5lte.png" tvg-country="RU" tvg-language="English" group-title="General",REN TV [480p]
@@ -272,12 +224,10 @@ https://stream8.cinerama.uz/1047/tracks-v1a1/mono.m3u8
 https://stream8.cinerama.uz/1052/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="RTArabic.ru@SD" tvg-name="RT Arabic" tvg-logo="https://i.imgur.com/G8vGrn1.png" tvg-country="RU" tvg-language="English" group-title="News",RT Arabic [1080p]
 https://rt-arb.rttv.com/dvr/rtarab/playlist.m3u8
-#EXTINF:-1 tvg-id="rt.arabic.mirror.2" tvg-name="RT Arabic [Mirror 2]" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/1000124277-1773408400699.jpg" tvg-country="RU" tvg-language="English" group-title="News",RT Arabic [Mirror 2] [1080p]
+#EXTINF:-1 tvg-id="rt.arabic.mirror.2" tvg-name="RT Arabic [Mirror 2]" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/1000124277-1773408400699.webp" tvg-country="RU" tvg-language="English" group-title="News",RT Arabic [Mirror 2] [1080p]
 https://rt-arb.rttv.com/live/rtarab/playlist.m3u8
 #EXTINF:-1 tvg-id="RTBalkan.ru@SD" tvg-name="RT Balkan" tvg-logo="https://pbs.twimg.com/media/FiHmjBrWIBsN41d.jpg" tvg-country="RU" tvg-language="English" group-title="News",RT Balkan [1080p]
 https://rt-srb.rttv.com/dvr/rtbalkan/playlist.m3u8
-#EXTINF:-1 tvg-id="RTDocumentary.ru@English" tvg-name="RT Documentary" tvg-logo="https://i.imgur.com/aeu5zIC.png" tvg-country="RU" tvg-language="English" group-title="Documentary",RT Documentary [1080p]
-https://rt-rtd.rttv.com/dvr/rtdoc/playlist.m3u8
 #EXTINF:-1 tvg-id="RTRPlaneta.ru@CIS" tvg-name="RTR-Planeta" tvg-logo="https://i.imgur.com/0YEahxs.png" tvg-country="RU" tvg-language="English" group-title="General",RTR-Planeta [720p]
 https://stream.smotrim.ru/hls/planeta_rtr_sng/playlist.m3u8?entity=channel&id=512&sign=2abaa592de074d65809a10b6bacc4410
 #EXTINF:-1 tvg-id="RUTV.ru@SD" tvg-name="RU.TV" tvg-logo="https://i.imgur.com/Z7HUU7V.png" tvg-country="RU" tvg-language="English" group-title="Music",RU.TV [1080p]
@@ -364,10 +314,8 @@ https://streaming.televizor-24-tochka.ru/live/24.m3u8
 https://streaming.astrakhan.ru/telplushd/playlist.m3u8
 #EXTINF:-1 tvg-id="TheExplorers.ru@SD" tvg-name="The Explorers" tvg-logo="https://www.oreol.tv/img/news/Logo_The_Explorers_Bleu.png" tvg-country="RU" tvg-language="English" group-title="Documentary",The Explorers [1080p]
 https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8
-#EXTINF:-1 tvg-id="TNT.ru@SD" tvg-name="TNT" tvg-logo="https://i.imgur.com/T4A6rEI.png" tvg-country="RU" tvg-language="English" group-title="Entertainment",TNT [720p]
-https://static.lefigaro.fr/secom/tnt.m3u8#2c734508ae8533432c8e1922e64330d5083fef15aec797e49209c6df3b62b1e4
-#EXTINF:-1 tvg-id="TNT.ru@SD" tvg-name="TNT [Mirror 2]" tvg-logo="https://i.imgur.com/T4A6rEI.png" tvg-country="RU" tvg-language="English" group-title="Entertainment",TNT [Mirror 2] [480p]
-http://31.148.5.241/kanal_19/index.m3u8
+#EXTINF:-1 tvg-id="TNT.us@East" tvg-name="TNT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" tvg-country="RU" tvg-language="English" group-title="General",TNT [1080p]
+http://212.5.144.156/tnt/index.m3u8
 #EXTINF:-1 tvg-id="TNVPlanet.ru@SD" tvg-name="TNV-Planet" tvg-logo="https://i.imgur.com/ijA1zDw.png" tvg-country="RU" tvg-language="English" group-title="Undefined",TNV-Planet [1080p]
 https://stream8.cinerama.uz/1062/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="TNVTatarstan.ru@SD" tvg-name="TNV-Tatarstan" tvg-logo="https://i.imgur.com/58u9TQT.png" tvg-country="RU" tvg-language="English" group-title="Undefined",TNV-Tatarstan [720p]
@@ -378,9 +326,7 @@ http://194.143.148.28:8080/Mir24/index.m3u8
 https://bl.rutube.ru/livestream/91815da4edb167b5bd617bae490e57da/index.m3u8?e=2070278263&s=is_mLq_kjPYLsOJ4qj85tw&scheme=https
 #EXTINF:-1 tvg-id="Russia1.ru" tvg-name="TV 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Russia-1.svg/960px-Russia-1.svg.png" tvg-country="RU" tvg-language="English" group-title="Russia",TV 1 [1080p]
 https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="Belarus1.by" tvg-name="TV 1 [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Belarus_1_logo.svg/960px-Belarus_1_logo.svg.png" tvg-country="RU" tvg-language="English" group-title="Belarus",TV 1 [Mirror 2] [1080p]
-https://edge55.dc.beltelecom.by/ngtrk/smil:belarus1.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TV1.bg@SD" tvg-name="TV 1 [Mirror 3]" tvg-logo="https://i.imgur.com/YLDp5u3.png" tvg-country="RU" tvg-language="English" group-title="General",TV 1 [Mirror 3] [720p]
+#EXTINF:-1 tvg-id="TV1.bg@SD" tvg-name="TV 1 [Mirror 2]" tvg-logo="https://i.imgur.com/YLDp5u3.png" tvg-country="RU" tvg-language="English" group-title="General",TV 1 [Mirror 2] [720p]
 https://tv1.cloudcdn.bg/temp/livestream.m3u8
 #EXTINF:-1 tvg-id="TVBRICSRussian.ru@SD" tvg-name="TV BRICS Russian" tvg-logo="https://i.imgur.com/vLpm8tN.png" tvg-country="RU" tvg-language="English" group-title="General",TV BRICS Russian [1080p]
 http://185.23.80.23:8080/TVBRICS/index.m3u8

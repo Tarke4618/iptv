@@ -1,7 +1,5 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="beauties.hls" tvg-name="Beauties Hls" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Weather",Beauties Hls [1080p]
-https://directes-tv-int.3catdirectes.cat/live-content/beauties-hls/master.m3u8#1888bf20be0d3e67a18f11448caa6a421879d52866b4bb8f762bb89a2a20dc5e
 #EXTINF:-1 tvg-id="FoxWeather.us@SD" tvg-name="Fox Weather" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Fox_Weather_logo.svg/960px-Fox_Weather_logo.svg.png" tvg-country="US" tvg-language="English" group-title="Weather",Fox Weather [1080p]
 https://aka-live1050.delivery.roku.com/2ff50939-341e-4fa8-becf-718769322f14/t2-origin/out/v1/live.m3u8
 #EXTINF:-1 tvg-id="FoxWeather.us" tvg-name="Fox Weather [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Fox_Weather_logo.svg/500px-Fox_Weather_logo.svg.png" tvg-country="US" tvg-language="English" group-title="Weather",Fox Weather [Mirror 2] [720p]
@@ -9,30 +7,26 @@ https://247wlive.foxweather.com/stream/index.m3u8
 #EXTINF:-1 tvg-id="FoxWeather.us@WFLD" tvg-name="Fox Weather WFLD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Fox_Weather_logo.svg/960px-Fox_Weather_logo.svg.png" tvg-country="United States" tvg-language="English" group-title="Weather",Fox Weather WFLD [1080p]
 https://amg00488-foxdigital-amg00488c4-vizio-us-900.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="live.540p" tvg-name="Live 540p" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Weather",Live 540p
-https://skynewsau-live-premium.akamaized.net/hls/live/2105306/skynewsextra/live_540p.m3u8#3e4f86d4df08db21cd1416f65b55d432f05ab0c12d5a854d17144565e34897f6
-#EXTINF:-1 tvg-id="live.540p.mirror.2" tvg-name="Live 540p [Mirror 2]" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Weather",Live 540p [Mirror 2]
 https://skynewsau-live-premium.akamaized.net/hls/live/2105305/skynewsweather/live_540p.m3u8#f31e23d3dfe1c6ec5fb97cd5bb6ee4b5e1ca99eab372e9047f6a1885451b8872
 #EXTINF:-1 tvg-id="Meteonews.ch@SD" tvg-name="Meteonews" tvg-logo="https://i.imgur.com/YtYhbJD.png" tvg-country="CH" tvg-language="English" group-title="Weather",Meteonews
 https://streaming.meteonews.net/hls/stream.m3u8
 #EXTINF:-1 tvg-id="News24Weather.au@SD" tvg-name="News24 Weather" tvg-logo="https://i.imgur.com/HkBec1e.png" tvg-country="AU" tvg-language="English" group-title="Weather",News24 Weather
 https://skynewsau-live-premium.akamaized.net/hls/live/2105305/skynewsweather/live_540p.m3u8
+#EXTINF:-1 tvg-id="ngrp.weather.loop.stream.all" tvg-name="Ngrp:weather Loop.stream All" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Weather",Ngrp:weather Loop.stream All [720p]
+https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.stream_all/playlist.m3u8#d47223ac8c26f7b453271cbd491654816620184e91a8b7d601248328069db990
 #EXTINF:-1 tvg-id="SkyNewsWeather.uk@SD" tvg-name="Sky News Weather" tvg-logo="https://pbs.twimg.com/profile_images/1604994875459518464/lGt2wEqM_400x400.jpg" tvg-country="UK" tvg-language="English" group-title="Weather",Sky News Weather [720p]
 https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.stream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="t2.origin" tvg-name="T2 Origin" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Weather",T2 Origin [1080p]
-https://aka-live1050.delivery.roku.com/90ba101a-eef0-4c48-b464-b5ef935b5dcb/t2-origin/out/v1/live.m3u8#cf03ad16a2500ff0f2fd7266d07cd9a546dc982e9665710ae12dddbbd5c3d29c
-#EXTINF:-1 tvg-id="t2.origin.mirror.3" tvg-name="T2 Origin [Mirror 3]" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Weather",T2 Origin [Mirror 3] [1080p]
 https://aka-live1050.delivery.roku.com/2ff50939-341e-4fa8-becf-718769322f14/t2-origin/out/v1/live.m3u8#0738468469b5008126e96054856f2bf7fd7ea4c252325f776351633ccd379a0c
 #EXTINF:-1 tvg-id="theweatherchannel.720p" tvg-name="Theweatherchannel 720p" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Weather",Theweatherchannel 720p [720p]
 https://a-cdn.klowdtv.com/live2/theweatherchannel_720p/playlist.m3u8#804a0b5cd45be35184d3bfc1b899cb6b171a12113bc896e29119ce919147fece
 #EXTINF:-1 tvg-id="umfrdxrlblrwlwv1x1dlyxrozxjtchlfsext" tvg-name="Umfrdxrlblrwlwv1x1dlyxrozxjtchlfsext" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Weather",Umfrdxrlblrwlwv1x1dlyxrozxjtchlfsext [720p]
 https://beaece44.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1dlYXRoZXJTcHlfSExT/playlist.m3u8#922c77f3908595f241d19a20ea7f5f86cfe50eec7f808b8a1bddbe13397c3a44
-#EXTINF:-1 tvg-id="WeatherSpy.us@SD" tvg-name="Weather Spy" tvg-logo="https://i.imgur.com/yHUUIIz.png" tvg-country="IN" tvg-language="Hindi" group-title="Weather",Weather Spy [720p]
-https://d12gab6t5iutxf.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-id="WeatherSpy.mx@SD" tvg-name="Weather Spy [Mirror 2]" tvg-logo="https://i.imgur.com/KIEKOt1.png" tvg-country="IN" tvg-language="Hindi" group-title="Weather",Weather Spy [Mirror 2] [720p]
-https://jukin-weatherspy-2-mx.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="WeatherSpy.au@SD" tvg-name="Weather Spy [Mirror 3]" tvg-logo="https://i.imgur.com/GTxN2nH.png" tvg-country="IN" tvg-language="Hindi" group-title="Weather",Weather Spy [Mirror 3] [720p]
-https://jukin-weatherspy-2-au.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="WeatherNation.us@SD" tvg-name="WeatherNation" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/WeatherNation_Logo.svg/960px-WeatherNation_Logo.svg.png" tvg-country="US" tvg-language="English" group-title="Weather",WeatherNation [1080p]
 https://aka-live1050.delivery.roku.com/90ba101a-eef0-4c48-b464-b5ef935b5dcb/t2-origin/out/v1/live.m3u8
 #EXTINF:-1 tvg-id="weathernation.720p" tvg-name="Weathernation 720p" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Weather",Weathernation 720p [720p]
 https://a-cdn.klowdtv.com/live3/weathernation_720p/playlist.m3u8#ec13e5ab42c01b29faab7bd57b1c2a229bb78b98719462b62e95435afbfaa84f
+#EXTINF:-1 tvg-id="WeatherSpy.us@SD" tvg-name="WeatherSpy" tvg-logo="https://i.imgur.com/yHUUIIz.png" tvg-country="IN" tvg-language="Hindi" group-title="Weather",WeatherSpy [720p]
+https://d12gab6t5iutxf.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-id="WeatherSpy.au@SD" tvg-name="WeatherSpy [Mirror 3]" tvg-logo="https://i.imgur.com/GTxN2nH.png" tvg-country="IN" tvg-language="Hindi" group-title="Weather",WeatherSpy [Mirror 3] [720p]
+https://jukin-weatherspy-2-au.samsung.wurl.tv/playlist.m3u8

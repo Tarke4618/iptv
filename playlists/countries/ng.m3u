@@ -4,6 +4,8 @@
 #EXTVLCOPT:http-referrer=https://live.approvaltv.com/
 #EXTKODIPROP:https://live.approvaltv.com/approvaltv/index.m3u8=Referer=https%3A%2F%2Flive.approvaltv.com%2F
 https://live.approvaltv.com/approvaltv/index.m3u8
+#EXTINF:-1 tvg-id="atn" tvg-name="ATN" tvg-logo="" tvg-country="NG" tvg-language="English" group-title="NG",ATN [1080p]
+https://newsliveindia.com:4433/atn/index.m3u8#28da1b97a41b8af5531c73a0f9f2ebfef3b938727d2ef16e444388b3ef4df071
 #EXTINF:-1 tvg-id="CatholicTV.us@SD" tvg-name="Catholic TV" tvg-logo="https://i.imgur.com/EL0rWD3.png" tvg-country="NG" tvg-language="English" group-title="Religious",Catholic TV [1080p]
 https://catholictvhd-lh.akamaized.net/hls/live/2043390/CTVLiveHD/master.m3u8
 #EXTINF:-1 tvg-id="FortisTV.ng@SD" tvg-name="Fortis TV" tvg-logo="https://i.imgur.com/HoO9Urd.jpg" tvg-country="NG" tvg-language="English" group-title="General",Fortis TV
@@ -30,3 +32,5 @@ https://tc1-atunwadigital.streamguys1.com/silverbird/silverbirdtv/playlist.m3u8
 https://streams.playtv.com.ng/Tele-Regency_TRTV/index.m3u8
 #EXTINF:-1 tvg-id="WazobiaMaxTVNigeria.ng@SD" tvg-name="Wazobia Max TV Nigeria" tvg-logo="https://i.imgur.com/IeioxBp.png" tvg-country="NG" tvg-language="English" group-title="Undefined",Wazobia Max TV Nigeria
 https://wazobia.live:8333/channel/wmax.m3u8
+#EXTINF:-1 tvg-id="WazobiaMaxTVPortHarcourt.ng@SD" tvg-name="Wazobia Max TV Port-Harcourt" tvg-logo="https://rndcdn.dstv.com/dstvcms/2016/10/20/WazobiaMaz_new4-4logo_001_xlrg.png" tvg-country="NG" tvg-language="English" group-title="Undefined",Wazobia Max TV Port-Harcourt
+https://wazobia.live:8333/channel/wmaxph.m3u8
