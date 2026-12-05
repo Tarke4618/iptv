@@ -30,12 +30,16 @@ https://webtvstream.bhtelecom.ba/rts_svet.m3u8
 http://212.200.230.50:1935/RTV/rtv2/playlist.m3u8
 #EXTINF:-1 tvg-id="RTVNoviPazar.rs@SD" tvg-name="RTV Novi Pazar" tvg-logo="https://i.imgur.com/NpyRVyC.png" tvg-country="RS" tvg-language="English" group-title="General",RTV Novi Pazar
 https://tv.rtvnp.rs/stream.m3u8
+#EXTINF:-1 tvg-id="SandzakTV.rs@SD" tvg-name="Sandzak TV" tvg-logo="https://i.imgur.com/lm9Fgsp.png" tvg-country="RS" tvg-language="English" group-title="General",Sandzak TV
+https://streaming.iptv.nextfiber.rs/nxt004/master.m3u8
+#EXTINF:-1 tvg-id="SOSKanalPlus.rs@SD" tvg-name="SOS Kanal Plus" tvg-logo="https://i.imgur.com/9SD40uH.png" tvg-country="RS" tvg-language="English" group-title="Sports",SOS Kanal Plus [720p]
+https://edge-rs-04.maksnet.tv/soskanalplus/soskanalplus.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="STV.by@HD" tvg-name="STV HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%B1%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%A1%D0%A2%D0%92%C2%BB.svg/960px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%B1%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%A1%D0%A2%D0%92%C2%BB.svg.png" tvg-country="RS" tvg-language="English" group-title="General",STV HD [720p]
 https://ctv.dc.beltelecom.by/ctv/ctv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="stv.hd.mirror.2" tvg-name="STV HD [Mirror 2]" tvg-logo="" tvg-country="RS" tvg-language="English" group-title="RS",STV HD [Mirror 2]
 https://lstv.duckdns.org:449/hls/stv.m3u8#58afea7150e66ac7649b632daa4eefc4f4cc170a073a9f5cc8c07a9d6c1d4a9f
-#EXTINF:-1 tvg-id="STV.by@SD" tvg-name="STV HD [Mirror 3]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%B1%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%A1%D0%A2%D0%92%C2%BB.svg/960px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%B1%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%A1%D0%A2%D0%92%C2%BB.svg.png" tvg-country="RS" tvg-language="English" group-title="General",STV HD [Mirror 3]
-http://86.57.147.236/HLS/ctvby/playlist.m3u8
+#EXTINF:-1 tvg-id="STV.hr@SD" tvg-name="STV HD [Mirror 3]" tvg-logo="https://i.imgur.com/Z3yRl17.png" tvg-country="RS" tvg-language="English" group-title="General",STV HD [Mirror 3]
+http://89.201.163.244:8080/hls/hdmi.m3u8
 #EXTINF:-1 tvg-id="SuperTVSmederevo.rs@SD" tvg-name="Super TV Smederevo" tvg-logo="https://i.imgur.com/IPe4ZdL.png" tvg-country="RS" tvg-language="English" group-title="General",Super TV Smederevo [480p]
 https://183.giatvcdn.com/ssh101/ssh101/televizijasuper/playlist.m3u8
 #EXTINF:-1 tvg-id="TDIRadioTV.rs@SD" tvg-name="TDI Radio TV" tvg-logo="https://i.imgur.com/POdTmaD.png" tvg-country="RS" tvg-language="English" group-title="Music",TDI Radio TV [720p]
@@ -44,6 +48,8 @@ https://peer2.tdiradio.com/static/streaming-playlists/hls/8f5d84ce-e8ac-4109-997
 https://fr.crystalweb.net:1936/topchannel/topchannel/playlist.m3u8
 #EXTINF:-1 tvg-id="TopTV.pe@SD" tvg-name="Top TV [Mirror 2]" tvg-logo="https://i.imgur.com/tiNvihZ.png" tvg-country="RS" tvg-language="English" group-title="General",Top TV [Mirror 2]
 https://tvdatta.com:3084/live/toptvaguaytialive.m3u8
+#EXTINF:-1 tvg-id="TVHram.rs@SD" tvg-name="TV Hram" tvg-logo="https://i.imgur.com/XzAYOFK.png" tvg-country="RS" tvg-language="English" group-title="Religious",TV Hram
+https://vod1.laki.eu/live/hram/index.m3u8
 #EXTINF:-1 tvg-id="TVJefimija.rs@SD" tvg-name="TV Jefimija" tvg-logo="https://i.imgur.com/0psj3fj.png" tvg-country="RS" tvg-language="English" group-title="General",TV Jefimija [1080p]
 https://live.jefimija.eu/hls/stream.m3u8
 #EXTINF:-1 tvg-id="TVKragujevac.rs@SD" tvg-name="TV Kragujevac" tvg-logo="https://i.imgur.com/j0UMFNs.png" tvg-country="RS" tvg-language="English" group-title="General",TV Kragujevac [480p]
@@ -56,5 +62,3 @@ https://stream.pikanal.rs/pikanal/pgm.m3u8
 https://edge-rs-01.maksnet.tv/tvpirot/uzivo/playlist.m3u8
 #EXTINF:-1 tvg-id="TVSE.ro@SD" tvg-name="TV SE" tvg-logo="https://i.imgur.com/r4zKU1e.png" tvg-country="RS" tvg-language="English" group-title="Undefined",TV SE
 http://91.235.165.117:8001/play/a00p/index.m3u8
-#EXTINF:-1 tvg-id="ZICOTV.rs@SD" tvg-name="ZICO TV" tvg-logo="https://i.imgur.com/8wbTnNW.png" tvg-country="RS" tvg-language="English" group-title="Music",ZICO TV [720p]
-https://gjirafa-video-live.gjirafa.net/gjvideo-live/j3a-n14-2pf-g3s/index.m3u8

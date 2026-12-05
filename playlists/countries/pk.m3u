@@ -1,33 +1,33 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="aurLifeHD.pk@SD" tvg-name="aurLife HD" tvg-logo="https://i.imgur.com/GfWLn3O.jpg" tvg-country="PK" tvg-language="English" group-title="General",aurLife HD
-http://124.109.47.101/hls/stream1.m3u8
 #EXTINF:-1 tvg-id="DiscoverPakistan.pk@SD" tvg-name="Discover Pakistan" tvg-logo="https://i.imgur.com/IJH47fJ.png" tvg-country="PK" tvg-language="English" group-title="Travel",Discover Pakistan [1080p]
 https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8
 #EXTINF:-1 tvg-id="DunyaNews.pk@SD" tvg-name="Dunya News" tvg-logo="https://i.imgur.com/1PbtW0y.png" tvg-country="PK" tvg-language="English" group-title="News",Dunya News [720p]
 https://imob.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8
-#EXTINF:-1 tvg-id="FalakTV.pk@SD" tvg-name="Falak TV" tvg-logo="https://i.imgur.com/2TqlNsI.png" tvg-country="PK" tvg-language="English" group-title="Entertainment",Falak TV
-https://falak.rst.ae/index.m3u8
 #EXTINF:-1 tvg-id="FazalTV.pk@SD" tvg-name="Fazal TV" tvg-logo="https://i.imgur.com/c0fvKia.png" tvg-country="PK" tvg-language="English" group-title="Religious",Fazal TV [1080p]
 http://cdn9.live247stream.com/punjabitvcanada/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="GraceNetwork.pk@SD" tvg-name="Grace Network" tvg-logo="https://i.imgur.com/QSaZPJ4.png" tvg-country="PK" tvg-language="English" group-title="Religious",Grace Network [1080p]
 https://livecdn.live247stream.com/grace/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="HumTV.pk@HD" tvg-name="Hum TV" tvg-logo="https://i.ibb.co/Tx4GfKT5/Hum-TV-HD.png" tvg-country="PK" tvg-language="English" group-title="Entertainment",Hum TV [720p]
 https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/playlist_dvr.m3u8
-#EXTINF:-1 tvg-id="IsaacTV.pk@SD" tvg-name="Isaac TV" tvg-logo="https://i.imgur.com/RHDbsiO.png" tvg-country="PK" tvg-language="English" group-title="Religious",Isaac TV [720p]
+#EXTINF:-1 tvg-id="IsaacTV.pk@SD" tvg-name="Isaac" tvg-logo="https://i.imgur.com/RHDbsiO.png" tvg-country="PK" tvg-language="English" group-title="Religious",Isaac [720p]
 https://livecdn.live247stream.com/isaac/tv/playlist.m3u8
-#EXTINF:-1 tvg-id="JooMusic.pk@SD" tvg-name="JooMusic" tvg-logo="https://i.imgur.com/KHuKQQL.png" tvg-country="PK" tvg-language="English" group-title="Music",JooMusic [720p]
+#EXTINF:-1 tvg-id="isaac.mirror.2" tvg-name="Isaac [Mirror 2]" tvg-logo="" tvg-country="PK" tvg-language="English" group-title="PK",Isaac [Mirror 2] [720p]
+https://livecdn.live247stream.com/isaac/tv/playlist.m3u8#28d409651af5410ccfaab1cb652c477d2783bd37b0834ee4a19430ba9303b995
+#EXTINF:-1 tvg-id="JooMusic.pk@SD" tvg-name="Joomusic" tvg-logo="https://i.imgur.com/KHuKQQL.png" tvg-country="PK" tvg-language="English" group-title="Music",Joomusic [720p]
 https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8
-#EXTINF:-1 tvg-id="JoshuaTV.pk@SD" tvg-name="Joshua TV" tvg-logo="https://i.imgur.com/x9xPR2h.png" tvg-country="PK" tvg-language="English" group-title="Religious",Joshua TV [1080p]
+#EXTINF:-1 tvg-id="joomusic.mirror.2" tvg-name="Joomusic [Mirror 2]" tvg-logo="" tvg-country="PK" tvg-language="English" group-title="PK",Joomusic [Mirror 2] [720p]
+https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8#cdb11f35086ec7d68b0de4365d6546d2d7b12b8daa4aea93562556c85baabd4a
+#EXTINF:-1 tvg-id="JoshuaTV.pk@SD" tvg-name="Joshua" tvg-logo="https://i.imgur.com/x9xPR2h.png" tvg-country="PK" tvg-language="English" group-title="Religious",Joshua [1080p]
 https://livecdn.live247stream.com/joshua/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="joshua.mirror.2" tvg-name="Joshua [Mirror 2]" tvg-logo="" tvg-country="PK" tvg-language="English" group-title="PK",Joshua [Mirror 2] [1080p]
+https://livecdn.live247stream.com/joshua/tv/playlist.m3u8#97a559ef395e576e88098edca3c9af27ea98f797dde5f62379d6628173eb2985
+#EXTINF:-1 tvg-id="LahoreNews.pk@SD" tvg-name="Lahore News" tvg-logo="https://i.imgur.com/bQfQeEA.jpeg" tvg-country="PK" tvg-language="English" group-title="News",Lahore News [720p]
+https://vcdn.dunyanews.tv/lahorelive/ngrp:lnews_1_all/playlist.m3u8
 #EXTINF:-1 tvg-id="MNews.pk@SD" tvg-name="M News" tvg-logo="https://mnews.pk/wp-content/uploads/2025/10/mnews-logo-news.png" tvg-country="PK" tvg-language="English" group-title="News",M News [1080p]
 https://cdn.rabta.stream/M-News/index.m3u8
-#EXTINF:-1 tvg-id="m.news.mirror.2" tvg-name="M News [Mirror 2]" tvg-logo="" tvg-country="PK" tvg-language="English" group-title="PK",M News [Mirror 2] [1080p]
-https://cdn.rabta.stream/M-News/index.m3u8#1b11c5835f1d322cc36db7d55ed9da3c86428b6c9e72625fd0ee1f3f7fe8e097
 #EXTINF:-1 tvg-id="MSports.pk@SD" tvg-name="M Sports" tvg-logo="https://msports.pk/wp-content/uploads/2026/02/m-sports-300.png" tvg-country="PK" tvg-language="English" group-title="Sports",M Sports [1080p]
 https://cdn.rabta.stream/M-Sports/index.m3u8
-#EXTINF:-1 tvg-id="m.sports.mirror.2" tvg-name="M Sports [Mirror 2]" tvg-logo="" tvg-country="PK" tvg-language="English" group-title="Sports",M Sports [Mirror 2] [1080p]
-https://cdn.rabta.stream/M-Sports/index.m3u8#31ae77baed4cc773fe97bb8b5a1b4d8bef0e666468cf3536313ba3101e0764ce
 #EXTINF:-1 tvg-id="MadaniChannelUrdu.pk@SD" tvg-name="Madani Channel Urdu" tvg-logo="https://i.imgur.com/MitLeCJ.png" tvg-country="PK" tvg-language="English" group-title="Religious",Madani Channel Urdu [720p]
 https://streaming.madanichannel.tv/static/streaming-playlists/hls/b9790f10-cb0d-4e30-82bf-84a756234e58/master.m3u8
 #EXTINF:-1 tvg-id="PaighamTelevision.pk@SD" tvg-name="Paigham Television" tvg-logo="https://papaji.freetvindia.com/media/1655_FreeTV_Paigam.png" tvg-country="PK" tvg-language="English" group-title="Undefined",Paigham Television [720p]

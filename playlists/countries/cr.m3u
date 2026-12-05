@@ -2,26 +2,30 @@
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
 #EXTINF:-1 tvg-id="360RFTV.cr@SD" tvg-name="360 RFTV" tvg-logo="https://i.imgur.com/EBtgnxR.png" tvg-country="CR" tvg-language="English" group-title="General",360 RFTV
 https://acceso.mediosdecostarica.com:3638/live/360rftvcrlive.m3u8
-#EXTINF:-1 tvg-id="88Stereo.cr@SD" tvg-name="88stereo" tvg-logo="https://i.imgur.com/i3YwORV.png" tvg-country="CR" tvg-language="English" group-title="Music",88stereo [720p]
+#EXTINF:-1 tvg-id="88Stereo.cr@SD" tvg-name="88 Stereo" tvg-logo="https://i.imgur.com/i3YwORV.png" tvg-country="CR" tvg-language="English" group-title="Music",88 Stereo [720p]
 http://k3.usastreams.com/CableLatino/88stereo/playlist.m3u8
-#EXTINF:-1 tvg-id="88stereo.mirror.2" tvg-name="88stereo [Mirror 2]" tvg-logo="" tvg-country="CR" tvg-language="English" group-title="CR",88stereo [Mirror 2] [720p]
-http://k3.usastreams.com/CableLatino/88stereo/playlist.m3u8#2a89f2975b9ecdbb05a8b45baf2b5d5ef1a48a49c5cf4f5de6c306a96a32f396
 #EXTINF:-1 tvg-id="AgrotendenciaTV.cr@SD" tvg-name="Agrotendencia TV" tvg-logo="https://i.imgur.com/frd60hR.png" tvg-country="CR" tvg-language="English" group-title="Outdoor",Agrotendencia TV [1080p]
 https://5fc584f3f19c9.streamlock.net/agrotendencia/videoagrotendencia_hls1/playlist.m3u8
 #EXTINF:-1 tvg-id="AntenaSeisTV.cr@SD" tvg-name="Antena Seis TV" tvg-logo="https://i.imgur.com/9Nh2mo9.png" tvg-country="CR" tvg-language="English" group-title="General",Antena Seis TV [720p]
 https://video1.azulstream.com:8081/antenaseistv/index.m3u8
 #EXTINF:-1 tvg-id="BestClasicosTV.cr@SD" tvg-name="BestClasicosTV" tvg-logo="https://i.imgur.com/a/BRb8AVL.png" tvg-country="CR" tvg-language="English" group-title="Undefined",BestClasicosTV
 https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8
-#EXTINF:-1 tvg-id="Canal10.sv@SD" tvg-name="Canal 10" tvg-logo="https://i.imgur.com/y2ppMnY.png" tvg-country="CR" tvg-language="English" group-title="General",Canal 10 [1080p]
-https://5ca3e84a76d30.streamlock.net/tves/videotves/playlist.m3u8
-#EXTINF:-1 tvg-id="Canal10.ni@SD" tvg-name="Canal 10 [Mirror 2]" tvg-logo="https://i.imgur.com/ztp781b.png" tvg-country="CR" tvg-language="English" group-title="General",Canal 10 [Mirror 2] [480p]
+#EXTINF:-1 tvg-id="Canal10.ni@SD" tvg-name="Canal 10" tvg-logo="https://i.imgur.com/ztp781b.png" tvg-country="CR" tvg-language="English" group-title="General",Canal 10 [480p]
 https://ddycmnicl95kp.cloudfront.net/live/ja5k3h31wv9r/master.m3u8
-#EXTINF:-1 tvg-id="Canal11.cr@SD" tvg-name="Canal 11" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Repretel_11_logo.png/960px-Repretel_11_logo.png" tvg-country="CR" tvg-language="English" group-title="General",Canal 11
-http://45.5.117.188:8000/play/a02w/index.m3u8
 #EXTINF:-1 tvg-id="Canal4.cr@SD" tvg-name="Canal 4" tvg-logo="https://i.imgur.com/5arZEgO.png" tvg-country="CR" tvg-language="English" group-title="General",Canal 4
 http://45.186.106.207:8000/play/a09t/index.m3u8
-#EXTINF:-1 tvg-id="ColosalTV.cr@SD" tvg-name="Colosal TV" tvg-logo="https://i.imgur.com/0DZB3eB.png" tvg-country="CR" tvg-language="English" group-title="Entertainment",Colosal TV [1080p]
+#EXTINF:-1 tvg-id="Canal4.uy@SD" tvg-name="Canal 4 [Mirror 2]" tvg-logo="https://i.imgur.com/E4gotbu.png" tvg-country="CR" tvg-language="English" group-title="General",Canal 4 [Mirror 2]
+http://186.33.57.100:8000/play/a2s8/index.m3u8
+#EXTINF:-1 tvg-id="Canal11.cr@SD" tvg-name="Canal11" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Repretel_11_logo.png/960px-Repretel_11_logo.png" tvg-country="CR" tvg-language="English" group-title="General",Canal11
+https://stream.giostreaming.app/canal11/canal11.m3u8#553895535421bf15740171fc9997f6b471833d01f8eea345d824136bd9937e44
+#EXTINF:-1 tvg-id="Canal11.cr@SD" tvg-name="Canal11 [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Repretel_11_logo.png/960px-Repretel_11_logo.png" tvg-country="CR" tvg-language="English" group-title="General",Canal11 [Mirror 2]
+http://45.5.117.188:8000/play/a02w/index.m3u8
+#EXTINF:-1 tvg-id="ColosalTV.cr@SD" tvg-name="Colosal" tvg-logo="https://i.imgur.com/0DZB3eB.png" tvg-country="CR" tvg-language="English" group-title="Entertainment",Colosal [1080p]
 https://5eac7b031d945.streamlock.net/COLOSAL/COLOSAL/playlist.m3u8
+#EXTINF:-1 tvg-id="colosal.mirror.2" tvg-name="Colosal [Mirror 2]" tvg-logo="" tvg-country="CR" tvg-language="English" group-title="CR",Colosal [Mirror 2] [1080p]
+https://5eac7b031d945.streamlock.net/COLOSAL/COLOSAL/playlist.m3u8#a01260ee6be258e5e88d0d42da14c067bcbcce55ada1e33702b2d9a19115b383
+#EXTINF:-1 tvg-id="colosal.mirror.3" tvg-name="Colosal [Mirror 3]" tvg-logo="" tvg-country="CR" tvg-language="English" group-title="CR",Colosal [Mirror 3] [1080p]
+http://tv.ticosmedia.com:1935/COLOSAL/COLOSAL/playlist.m3u8#2d13074caa63464df1c17349eb630d47fabbe941e3ff1be0bec14d10e9147e6b
 #EXTINF:-1 tvg-id="CostaRicaChannel.cr@SD" tvg-name="Costa Rica Channel" tvg-logo="https://i.imgur.com/N4pFVVF.png" tvg-country="CR" tvg-language="English" group-title="Culture;Travel",Costa Rica Channel
 https://video0.rogohosting.com:19360/8006/8006.m3u8
 #EXTINF:-1 tvg-id="CotoBrusTV.cr@SD" tvg-name="Coto Brus TV" tvg-logo="https://i.ibb.co/vJZqrFY/a4ed367c69c23110d458a332af95be0be64566f288ccb5f261689344e6ba5e0d.png" tvg-country="CR" tvg-language="English" group-title="General",Coto Brus TV [1080p]
@@ -42,6 +46,8 @@ http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
 https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/playlist.m3u8
 #EXTINF:-1 tvg-id="extremakids.mirror.2" tvg-name="Extremakids [Mirror 2]" tvg-logo="" tvg-country="CR" tvg-language="English" group-title="Kids",Extremakids [Mirror 2] [1080p]
 https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/playlist.m3u8#7eceed8173d88a5cfdb7a2d48a9353b11d23b481bb9edfd36cfe24f1cf6c3e12
+#EXTINF:-1 tvg-id="GarabitoTV.cr@SD" tvg-name="Garabito TV" tvg-logo="https://i.imgur.com/sAYNKJ8.png" tvg-country="CR" tvg-language="English" group-title="General",Garabito TV [720p]
+https://59ef525c24caa.streamlock.net/garabitoTV/garabitotv/playlist.m3u8
 #EXTINF:-1 tvg-id="GuatusoTV.cr@SD" tvg-name="Guatuso TV" tvg-logo="https://www.grupodgrajal.com/images/logoguatusochannel.png" tvg-country="CR" tvg-language="English" group-title="General",Guatuso TV [720p]
 https://5cf4a2c2512a2.streamlock.net/8176/8176/playlist.m3u8
 #EXTINF:-1 tvg-id="HopeChannelPROYECTOJA.cr@SD" tvg-name="Hope Channel PROYECTO JA" tvg-logo="https://i.imgur.com/VDyf36C.png" tvg-country="CR" tvg-language="English" group-title="Family;Music;Religious",Hope Channel PROYECTO JA
@@ -58,17 +64,21 @@ http://k4.usastreams.com/limontv1/limontv1/playlist.m3u8
 https://tiquiciatv.com/hls/lstv.m3u8
 #EXTINF:-1 tvg-id="LuzNacienteTV.cr@SD" tvg-name="Luz Naciente TV" tvg-logo="https://i.imgur.com/GC2lubh.png" tvg-country="CR" tvg-language="English" group-title="Religious",Luz Naciente TV
 https://streeming.protoscr.com:3858/live/streeminglive.m3u8
+#EXTINF:-1 tvg-id="NicoyaTV.cr@SD" tvg-name="NicoyaTV" tvg-logo="https://i.imgur.com/Lj2jRn3.png" tvg-country="CR" tvg-language="English" group-title="General",NicoyaTV [720p]
+https://59ef525c24caa.streamlock.net/nicoyatv/nicoyatv/playlist.m3u8
 #EXTINF:-1 tvg-id="NorteInformativoTV.cr@SD" tvg-name="Norte Informativo TV" tvg-logo="https://i.ibb.co/2MNzXN7/Channels4-profile-9.jpg" tvg-country="CR" tvg-language="English" group-title="News",Norte Informativo TV
 https://videohd.live:19360/8076/8076.m3u8
 #EXTINF:-1 tvg-id="SarapiquiTV.cr@SD" tvg-name="Sarapiqui TV" tvg-logo="https://i.imgur.com/obTnd32.png" tvg-country="CR" tvg-language="English" group-title="General",Sarapiqui TV [720p]
 http://tiquiciatv.com:1935/stv/web/playlist.m3u8
+#EXTINF:-1 tvg-id="SOYPlanchaTV.cr@SD" tvg-name="SOY Plancha TV" tvg-logo="https://i.ibb.co/P4kpMgk/1689344714578.jpg" tvg-country="CR" tvg-language="English" group-title="Music",SOY Plancha TV [720p]
+https://59ef525c24caa.streamlock.net/vmtv/soyplancha/playlist.m3u8
+#EXTINF:-1 tvg-id="SuperCable.cr@SD" tvg-name="Super Cable" tvg-logo="https://i.imgur.com/KYtJp8F.png" tvg-country="CR" tvg-language="English" group-title="Entertainment",Super Cable
+http://191.102.39.254:5000/live/5up3r5/playlist.m3u8
 #EXTINF:-1 tvg-id="TDtv.cr@SD" tvg-name="TDtv" tvg-logo="https://i.imgur.com/OFSOvpd.jpg" tvg-country="CR" tvg-language="English" group-title="General",TDtv [1080p]
 https://cloudvideo.servers10.com:8081/8230/index.m3u8
 #EXTINF:-1 tvg-id="Telemas.hn@SD" tvg-name="TeleMas" tvg-logo="https://i.imgur.com/eORs1yt.jpg" tvg-country="CR" tvg-language="English" group-title="General",TeleMas [1080p]
 https://s.emisoras.tv:8081/telemas/index.m3u8
-#EXTINF:-1 tvg-id="telemas.mirror.2" tvg-name="TeleMas [Mirror 2]" tvg-logo="" tvg-country="CR" tvg-language="English" group-title="CR",TeleMas [Mirror 2] [1080p]
-https://s.emisoras.tv:8081/telemas/index.m3u8#b33a8418786dc5f8a1d9d302611572549317c9e89b817f279d327a549bb3c824
-#EXTINF:-1 tvg-id="TeleMas.cr@SD" tvg-name="TeleMas [Mirror 3]" tvg-logo="https://i.imgur.com/5Rc8mA5.png" tvg-country="CR" tvg-language="English" group-title="Entertainment",TeleMas [Mirror 3]
+#EXTINF:-1 tvg-id="TeleMas.cr@SD" tvg-name="TeleMas [Mirror 2]" tvg-logo="https://i.imgur.com/5Rc8mA5.png" tvg-country="CR" tvg-language="English" group-title="Entertainment",TeleMas [Mirror 2]
 https://acceso.mediosdecostarica.com:3192/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="TeleredTelevision.cr@SD" tvg-name="Telered Television" tvg-logo="https://i.imgur.com/cIvfnsa.jpg" tvg-country="CR" tvg-language="English" group-title="General",Telered Television [720p]
 #EXTVLCOPT:http-referrer=https://teleredtelevision.com/
@@ -76,8 +86,10 @@ https://acceso.mediosdecostarica.com:3192/hybrid/play.m3u8
 https://k20.usastreams.com:8081/telered/index.m3u8
 #EXTINF:-1 tvg-id="TeleSURCostaRica.cr@SD" tvg-name="TeleSUR Costa Rica" tvg-logo="https://i.imgur.com/KUpgeOf.png" tvg-country="CR" tvg-language="English" group-title="Undefined",TeleSUR Costa Rica
 https://s1.tvdatta.com:3582/live/telesurlive.m3u8
-#EXTINF:-1 tvg-id="TicaVision.cr@SD" tvg-name="TicaVision" tvg-logo="https://i.imgur.com/mev90pC.jpg" tvg-country="CR" tvg-language="English" group-title="General",TicaVision [1080p]
+#EXTINF:-1 tvg-id="TicaVision.cr@SD" tvg-name="Ticavision" tvg-logo="https://i.imgur.com/mev90pC.jpg" tvg-country="CR" tvg-language="English" group-title="General",Ticavision [1080p]
 https://5eac7b031d945.streamlock.net/TICAVISION/TICAVISION/playlist.m3u8
+#EXTINF:-1 tvg-id="ticavision.mirror.2" tvg-name="Ticavision [Mirror 2]" tvg-logo="" tvg-country="CR" tvg-language="English" group-title="CR",Ticavision [Mirror 2] [1080p]
+https://5eac7b031d945.streamlock.net/TICAVISION/TICAVISION/playlist.m3u8#8614a7685d6c57f505e57bedaab38219b48589748e82845f4eda6b0568e08ce9
 #EXTINF:-1 tvg-id="TVLegislativa.ec@SD" tvg-name="TV Legislativa" tvg-logo="https://i.imgur.com/3Y6Lp5l.png" tvg-country="CR" tvg-language="English" group-title="Legislative",TV Legislativa
 https://streamingav.asambleanacional.gob.ec/hls/stream.m3u8
 #EXTINF:-1 tvg-id="TVSurCanal14.cr@SD" tvg-name="TV Sur Canal 14" tvg-logo="https://i.imgur.com/OpHYYZA.png" tvg-country="CR" tvg-language="English" group-title="Undefined",TV Sur Canal 14 [1080p]
@@ -92,9 +104,15 @@ http://102.129.186.182:81/tv8/index.m3u8
 http://102.129.186.182:81/tv8/index.m3u8#3f732ea7e95863d701c9a26ba2300c30d2adbf5d2644edeb7fdde7ae82d93234
 #EXTINF:-1 tvg-id="TVN14.cr@SD" tvg-name="TVN 14" tvg-logo="https://i.imgur.com/1aNEo6U.png" tvg-country="CR" tvg-language="English" group-title="Undefined",TVN 14 [720p]
 http://tvn.obix.tv:1935/TVN/CH14.stream_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="videotour" tvg-name="Videotour" tvg-logo="" tvg-country="CR" tvg-language="English" group-title="CR",Videotour [720p]
-http://k4.usastreams.com/videotour/videotour/playlist.m3u8#57d3c8e414b294f35f2f3575520483001003cca38c5a065c1709f324f9fee49b
-#EXTINF:-1 tvg-id="VMLatino.cr@SD" tvg-name="VM Latino" tvg-logo="https://i.imgur.com/Dvo1b82.png" tvg-country="CR" tvg-language="English" group-title="Music",VM Latino
+#EXTINF:-1 tvg-id="UrbanoTV.cr@SD" tvg-name="Urbano TV" tvg-logo="https://i.imgur.com/KVVU9PI.png" tvg-country="CR" tvg-language="English" group-title="Music",Urbano TV [720p]
+https://59ef525c24caa.streamlock.net/tvurbano/tvurbano/playlist.m3u8
+#EXTINF:-1 tvg-id="VideoTourChannel.cr@SD" tvg-name="Video Tour Channel" tvg-logo="https://i.imgur.com/zEi8eMC.png" tvg-country="CR" tvg-language="English" group-title="Music",Video Tour Channel [720p]
+https://59ef525c24caa.streamlock.net/videotour/videotour/playlist.m3u8
+#EXTINF:-1 tvg-id="VintageMusic.cr@SD" tvg-name="Vintage Music" tvg-logo="https://i.imgur.com/KImqYnN.jpeg" tvg-country="CR" tvg-language="English" group-title="Music",Vintage Music [720p]
+https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8
+#EXTINF:-1 tvg-id="VMLatino.cr@SD" tvg-name="VM Latino" tvg-logo="https://i.imgur.com/Dvo1b82.png" tvg-country="CR" tvg-language="English" group-title="Music",VM Latino [720p]
+https://59ef525c24caa.streamlock.net/vmtv/vmlatino/playlist.m3u8#4c943e336363aa3827a01a77bf3b07ada86f0c1264691fd594a820fe3e347679
+#EXTINF:-1 tvg-id="VMLatino.cr@SD" tvg-name="VM Latino [Mirror 2]" tvg-logo="https://i.imgur.com/Dvo1b82.png" tvg-country="CR" tvg-language="English" group-title="Music",VM Latino [Mirror 2]
 http://45.163.139.42:8000/play/a03d/index.m3u8
 #EXTINF:-1 tvg-id="VoiceOverRadioTV.cr@SD" tvg-name="VoiceOver Radio TV" tvg-logo="https://i.imgur.com/HzGs1Eh.png" tvg-country="CR" tvg-language="English" group-title="Music",VoiceOver Radio TV [720p]
 https://cloudvideo.servers10.com:8081/8198/index.m3u8

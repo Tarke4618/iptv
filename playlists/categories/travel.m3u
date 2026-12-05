@@ -1,11 +1,17 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
 #EXTINF:-1 tvg-id="a00d" tvg-name="A00D" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Travel",A00D
-http://181.78.14.26:4000/play/a00d/index.m3u8#932fd425e00eecf26c0947b625b8497c79a0bdc8f54f950ca030cc301b6d824d
+http://158.172.217.18:8000/play/a00d/index.m3u8#c2334555b3827a304110062012ec005cdd4f517c2a49605017e5f63b703194e2
 #EXTINF:-1 tvg-id="a00d.mirror.2" tvg-name="A00D [Mirror 2]" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Travel",A00D [Mirror 2]
 http://92.114.85.87:8011/play/a00d/index.m3u8#81e2edb5e8327fcec626245fe349f1b39e54c8223b6ab6be0a075205dd3da576
+#EXTINF:-1 tvg-id="a06p" tvg-name="A06P" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Travel",A06P
+http://168.196.127.137:6001/play/a06p/index.m3u8#b6c8d7d5a04e60d20ef698bd251cb95446c50c6a0449a76b60d761dbe4f2c1d2
 #EXTINF:-1 tvg-id="a08c" tvg-name="A08C" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Travel",A08C
+http://181.78.211.244:8005/play/a08c/index.m3u8#28220990a1164de1176330de586473a0169898e2fdaa6b67c4648dba7cd60a02
+#EXTINF:-1 tvg-id="a08c.mirror.2" tvg-name="A08C [Mirror 2]" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Travel",A08C [Mirror 2]
 http://91.235.165.117:8001/play/a08c/index.m3u8#5be6d99f784d5e04610cd873b100f5a41883becb3737e6f45f2ddb4ed0b4be94
+#EXTINF:-1 tvg-id="ArubaTV.aw@SD" tvg-name="Aruba.TV" tvg-logo="https://i.imgur.com/9fWY09U.png" tvg-country="AW" tvg-language="English" group-title="Travel",Aruba.TV [1080p]
+https://cdn01.setar.aw/Canal49/canal49/playlist.m3u8
 #EXTINF:-1 tvg-id="BeachTVFloridaAlabama.us@SD" tvg-name="Beach TV Florida & Alabama" tvg-logo="https://i.imgur.com/weypM9C.png" tvg-country="US" tvg-language="English" group-title="Travel",Beach TV Florida & Alabama [720p]
 http://media4.tripsmarter.com:1935/LiveTV/DTVHD/playlist.m3u8
 #EXTINF:-1 tvg-id="BeachTVKeyWestFloridaKeys.us@SD" tvg-name="Beach TV Key West & Florida Keys" tvg-logo="https://i.imgur.com/XhDBdff.png" tvg-country="US" tvg-language="English" group-title="Travel",Beach TV Key West & Florida Keys [720p]
@@ -26,18 +32,28 @@ https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8
 https://5ed325193d4e1.streamlock.net:444/LiveTV/DTVHD/playlist.m3u8#852a17eabd0b94985158adc530e2d405e21d4b0c795e67f93d9bd1523804bd1b
 #EXTINF:-1 tvg-id="dtvhd.mirror.2" tvg-name="Dtvhd [Mirror 2]" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Travel",Dtvhd [Mirror 2] [720p]
 http://media4.tripsmarter.com:1935/LiveTV/DTVHD/playlist.m3u8#21074a5e56b59089631c554261a64a994a8b184ecbbb34898f20a7557ef5e2fc
+#EXTINF:-1 tvg-id="funroads.720p" tvg-name="Funroads 720p" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Travel",Funroads 720p [720p]
+https://a-cdn.klowdtv.com/live3/funroads_720p/playlist.m3u8#5fd27ae41fe15f7a7c3b731f95b8bd4536a644c2a8ac3ec9e0594cdb4fd2b4f3
+#EXTINF:-1 tvg-id="funroads.mirror.2" tvg-name="Funroads [Mirror 2]" tvg-logo="" tvg-country="US" tvg-language="English" group-title="Travel",Funroads [Mirror 2] [720p]
+http://104.143.4.5:2080/funroads.m3u8#a385208d896a3db14852ff328c63c11e78488f2097df65ca470afd01baed9838
 #EXTINF:-1 tvg-id="INTRAVEL.nl@Philippines" tvg-name="INTRAVEL" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Intravel.png" tvg-country="NL" tvg-language="English" group-title="Travel",INTRAVEL [1080p]
 https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Journy.us@SD" tvg-name="Journy" tvg-logo="https://i.imgur.com/1JNrLxq.png" tvg-country="US" tvg-language="English" group-title="Travel",Journy [720p]
+#EXTINF:-1 tvg-id="Journy.us@SD" tvg-name="Journy [Mirror 2]" tvg-logo="https://i.imgur.com/1JNrLxq.png" tvg-country="US" tvg-language="English" group-title="Travel",Journy [Mirror 2] [720p]
 https://d3s3a5c7f101eb.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="KNOVCD411.us@HD" tvg-name="KNOV-CD 41.1" tvg-logo="https://i.imgur.com/D7Lzqyl.png" tvg-country="US" tvg-language="English" group-title="Travel",KNOV-CD 41.1 [720p]
 http://media4.tripsmarter.com:1935/LiveTV/NOTVHD/playlist.m3u8
 #EXTINF:-1 tvg-id="ktvhd" tvg-name="Ktvhd" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Travel",Ktvhd [720p]
 https://5ed325193d4e1.streamlock.net:444/LiveTV/KTVHD/playlist.m3u8#c3e3d9d928c9a8b1d9c1e74b81e563a4cda41f439f49cbbce1121a3fadd6a85e
+#EXTINF:-1 tvg-id="mtvhd" tvg-name="Mtvhd" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Travel",Mtvhd [720p]
+https://5ed325193d4e1.streamlock.net:444/LiveTV/MTVHD/playlist.m3u8#7319d21bbc7d53b627ff6bc2a1a7475221e0a8408ba5fd6193538460c23e991d
+#EXTINF:-1 tvg-id="mtvhd.mirror.2" tvg-name="Mtvhd [Mirror 2]" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Travel",Mtvhd [Mirror 2] [720p]
+http://media4.tripsmarter.com:1935/LiveTV/MTVHD/playlist.m3u8#8780fa20cc964fdb0cdf469d36354259acccf2c1e638a1509c3a3555e1ddf1be
 #EXTINF:-1 tvg-id="MyDestinationTV.us@SD" tvg-name="MyDestination.TV" tvg-logo="https://i.imgur.com/VJndl0m.png" tvg-country="US" tvg-language="English" group-title="Travel",MyDestination.TV [720p]
 https://a-cdn.klowdtv.com/live2/mydestinationtv_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="mydestinationtv.720p" tvg-name="Mydestinationtv 720p" tvg-logo="" tvg-country="Russia" tvg-language="Russian" group-title="Travel",Mydestinationtv 720p [720p]
 https://a-cdn.klowdtv.com/live2/mydestinationtv_720p/playlist.m3u8#aee93537ab5a5aeec5026c271b1fb75200d0047362b92b9197f58a32edcd4733
+#EXTINF:-1 tvg-id="notvhd" tvg-name="Notvhd" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Travel",Notvhd [720p]
+http://media4.tripsmarter.com:1935/LiveTV/NOTVHD/playlist.m3u8#762c9cd4c28b082e101dffab7cbdac3b6c1dee115c7a14e194dcc150429fff76
 #EXTINF:-1 tvg-id="OEPMTV.do@SD" tvg-name="OEPM TV" tvg-logo="https://i.imgur.com/QghtwMB.jpeg" tvg-country="DO" tvg-language="English" group-title="Travel",OEPM TV
 https://cnn.hostlagarto.com/oepmtelevision/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="PalmBeachesTV.us@SD" tvg-name="Palm Beaches TV" tvg-logo="https://i.imgur.com/kBol4Pf.png" tvg-country="US" tvg-language="English" group-title="Travel",Palm Beaches TV [720p]
@@ -76,11 +92,7 @@ https://stmv3.voxtvhd.com.br/turismotraveltv/turismotraveltv/playlist.m3u8#080a3
 https://edge.enhdtv.com/tvoff/index.m3u8
 #EXTINF:-1 tvg-id="TVParanaTurismo.br@SD" tvg-name="TV Parana Turismo" tvg-logo="https://i.imgur.com/I6pKoBd.png" tvg-country="BR" tvg-language="English" group-title="Travel",TV Parana Turismo
 http://200.189.113.201/hls/tve.m3u8
-#EXTINF:-1 tvg-id="tvoff" tvg-name="Tvoff" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Travel",Tvoff [1080p]
-https://edge.enhdtv.com/tvoff/index.m3u8#744f1c224878d3344ecee5b0662c0726394ba2b0a0d8d475255e542ecce99fb7
+#EXTINF:-1 tvg-id="usa.destination.america" tvg-name="Usa Destination America" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Travel",Usa Destination America [1080p]
+http://23.237.104.106:8080/USA_DESTINATION_AMERICA/index.m3u8#f058c03e79bc72dab5c470a68019bd5d09b2d364538286a6bbf9c049d49b73e6
 #EXTINF:-1 tvg-id="Vkus.ru@SD" tvg-name="Vkus" tvg-logo="https://www.cableman.ru/sites/default/files/logo%20%287%29%20%281%29.png" tvg-country="RU" tvg-language="English" group-title="Travel",Vkus [480p]
 http://178.134.1.158:8081/vkus/index.m3u8
-#EXTINF:-1 tvg-id="web" tvg-name="WEB" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Travel",WEB [1080p]
-https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8#c87af3a707c0ebe221b7ee6a7a4dbf015502f0e7830d8c723b829b24e34b05a2
-#EXTINF:-1 tvg-id="yosoyturismotv" tvg-name="Yosoyturismotv" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Travel",Yosoyturismotv [720p]
-https://5790d294af2dc.streamlock.net/yosoyturismotv/live/playlist.m3u8#ea7cd1cf003e95261a70241f5256e3e3d01d8b2eef2b3da0d916b81f51f92ef0

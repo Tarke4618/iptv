@@ -2,19 +2,25 @@
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
 #EXTINF:-1 tvg-id="ACTV.us@SD" tvg-name="ACTV" tvg-logo="https://i.imgur.com/Z6lB0Ww.png" tvg-country="BE" tvg-language="English" group-title="Legislative",ACTV [720p]
 https://castus-vod-dev.s3.amazonaws.com/vod_clients/athens/live/ch2/video.m3u8
+#EXTINF:-1 tvg-id="ACTV.be@SD" tvg-name="ACTV [Mirror 2]" tvg-logo="https://files.catbox.moe/8v2y8m.png" tvg-country="BE" tvg-language="English" group-title="General",ACTV [Mirror 2] [480p]
+https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/4db788c7/index.m3u8
 #EXTINF:-1 tvg-id="BAMTV.be@SD" tvg-name="BAM-TV" tvg-logo="https://i.imgur.com/9UmR6cs.png" tvg-country="BE" tvg-language="English" group-title="Culture",BAM-TV [1080p]
 https://bamlive.tv/hls/bamtv.m3u8
 #EXTINF:-1 tvg-id="BX1.be" tvg-name="BX1" tvg-logo="https://i.imgur.com/YjKqWru.png" tvg-country="BE" tvg-language="English" group-title="Belgium",BX1 [720p]
 https://59959724487e3.streamlock.net/stream/live/playlist.m3u8
+#EXTINF:-1 tvg-id="BX1.be@SD" tvg-name="BX1 [Mirror 2]" tvg-logo="https://i.imgur.com/0OkSa6c.png" tvg-country="BE" tvg-language="English" group-title="Undefined",BX1 [Mirror 2] [480p]
+https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/7ec67c8d/index.m3u8
+#EXTINF:-1 tvg-id="CinePlusClassic.fr@SD" tvg-name="Cine+ Classic" tvg-logo="https://i.imgur.com/y2zeLS3.jpeg" tvg-country="BE" tvg-language="English" group-title="Movies",Cine+ Classic
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027
 #EXTINF:-1 tvg-id="FunVision.be@SD" tvg-name="Fun Vision" tvg-logo="https://i.imgur.com/AhkKr7Y.png" tvg-country="BE" tvg-language="English" group-title="Music",Fun Vision [1080p]
 https://funradiovisionhd.vedge.infomaniak.com/livecast/ik:funradiovisionhd/manifest.m3u8
 #EXTINF:-1 tvg-id="JapanimTV.be@SD" tvg-name="JapanimTV" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/6b97e19f-4243-4d48-b794-ff8cf54d795f-profile_image-300x300.png" tvg-country="BE" tvg-language="English" group-title="Animation;Kids",JapanimTV
 https://foxkidstv.be:3369/stream/play.m3u8
 #EXTINF:-1 tvg-id="Klara.be@SD" tvg-name="Klara" tvg-logo="https://i.ibb.co/YdDkSJW/VRT-Klara-2020-svg.png" tvg-country="BE" tvg-language="English" group-title="Music",Klara [720p]
 https://live.vrtcdn.be/groupb/live/9c429b62-e160-417a-b438-cdf985bcd352/live.isml/.m3u8
-#EXTINF:-1 tvg-id="LaUne.be@SD" tvg-name="La Une" tvg-logo="https://i.imgur.com/jMwZp7z.png" tvg-country="BE" tvg-language="English" group-title="Entertainment",La Une [720p]
+#EXTINF:-1 tvg-id="LaUne.be@SD" tvg-name="La Une" tvg-logo="https://i.imgur.com/jMwZp7z.png" tvg-country="BE" tvg-language="English" group-title="Entertainment",La Une [1080p]
 http://41.205.93.154/LA-UNE/index.m3u8
-#EXTINF:-1 tvg-id="la.une.mirror.2" tvg-name="La Une [Mirror 2]" tvg-logo="" tvg-country="BE" tvg-language="English" group-title="BE",La Une [Mirror 2] [720p]
+#EXTINF:-1 tvg-id="la.une.mirror.2" tvg-name="La Une [Mirror 2]" tvg-logo="" tvg-country="BE" tvg-language="English" group-title="BE",La Une [Mirror 2] [1080p]
 http://41.205.93.154/LA-UNE/index.m3u8#5f57b1bcda1dcc0aa5f81673ad4a40f96c9bdb64932c4d31027d6e04914b563c
 #EXTINF:-1 tvg-id="Notele.be@SD" tvg-name="Notele" tvg-logo="https://i.imgur.com/fGS55nR.png" tvg-country="BE" tvg-language="English" group-title="General",Notele [1080p]
 https://streaming01.divercom.be/notele_live/direct.stream/playlist.m3u8
@@ -24,17 +30,11 @@ https://stream.qmusic.nl/qmusic/videohls.m3u8
 https://live.vrtcdn.be/groupa/live/3c3a12b5-093d-4a19-ae1f-3e775433286e/live.isml/.m3u8
 #EXTINF:-1 tvg-id="Radio2.be@SD" tvg-name="Radio 2" tvg-logo="https://i.ibb.co/47mc8nJ/VRT-Radio-2-2022-svg.png" tvg-country="BE" tvg-language="English" group-title="General",Radio 2 [720p]
 https://live.vrtcdn.be/groupa/live/66a9668e-b37b-4de2-878e-0218563b2dd2/live.isml/.m3u8
-#EXTINF:-1 tvg-id="SterkTV.be@SD" tvg-name="Sterk Tv" tvg-logo="https://i.imgur.com/bIheNAI.png" tvg-country="BE" tvg-language="English" group-title="News",Sterk Tv [1080p]
+#EXTINF:-1 tvg-id="SterkTV.be@SD" tvg-name="Sterk TV" tvg-logo="https://i.imgur.com/bIheNAI.png" tvg-country="BE" tvg-language="English" group-title="News",Sterk TV [1080p]
 https://hlspackager.akamaized.net/live/DB/STERK_TV/HLS/STERK_TV.m3u8
-#EXTINF:-1 tvg-id="sterk.tv.mirror.2" tvg-name="Sterk Tv [Mirror 2]" tvg-logo="" tvg-country="BE" tvg-language="English" group-title="BE",Sterk Tv [Mirror 2] [1080p]
-https://hlspackager.akamaized.net/live/DB/STERK_TV/HLS/STERK_TV.m3u8#cea99d1f5608063b60a2091ffb450910dd9394fa28b69245946341cfa9f821e8
 #EXTINF:-1 tvg-id="StuBru.be@SD" tvg-name="StuBru" tvg-logo="https://i.ibb.co/y0TcsXw/512px-VRT-Stu-Bru-logo-svg.png" tvg-country="BE" tvg-language="English" group-title="Music",StuBru [1080p]
 https://live.vrtcdn.be/groupb/live/450aa9d1-7173-47f3-aaaa-9701426f8ddd/live.isml/.m3u8
 #EXTINF:-1 tvg-id="studio.100" tvg-name="Studio 100" tvg-logo="https://i.imgur.com/z84qFXd.png" tvg-country="BE" tvg-language="English" group-title="Italy",Studio 100 [1080p]
 https://cdn16.streamshow.it/cloud-studio100/studio100/playlist.m3u8
 #EXTINF:-1 tvg-id="Telesambre.be@SD" tvg-name="Telesambre" tvg-logo="https://i.imgur.com/TuIAkA3.png" tvg-country="BE" tvg-language="English" group-title="Undefined",Telesambre [480p]
 https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/2f00284b/index.m3u8
-#EXTINF:-1 tvg-id="Tipik.be@SD" tvg-name="Tipik" tvg-logo="https://i.imgur.com/LKLjnrp.png" tvg-country="BE" tvg-language="English" group-title="Undefined",Tipik [1080p]
-http://41.205.93.154/TIPIK/index.m3u8
-#EXTINF:-1 tvg-id="tipik.mirror.2" tvg-name="Tipik [Mirror 2]" tvg-logo="" tvg-country="BE" tvg-language="English" group-title="BE",Tipik [Mirror 2] [1080p]
-http://41.205.93.154/TIPIK/index.m3u8#31219bc070bdc99544071432c4a42778c6e1e2f1b355d43d362cb5efa2f7356b

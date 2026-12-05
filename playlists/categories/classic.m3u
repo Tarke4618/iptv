@@ -1,15 +1,15 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
+#EXTINF:-1 tvg-id="a01q" tvg-name="A01Q" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Classic",A01Q
+http://38.134.250.110:8000/play/a01q/index.m3u8#cf49036cccc00b58a5902ee05f6a12fe6662e0b486c86bff5ee1faf5bbaf1fc9
 #EXTINF:-1 tvg-id="a06y" tvg-name="A06Y" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Classic",A06Y
-http://168.196.127.137:6001/play/a06y/index.m3u8#3dadeb00d1786d3ff014de65156eb839cfb715d66e12dfcc870e9648991fab00
-#EXTINF:-1 tvg-id="a06y.mirror.2" tvg-name="A06Y [Mirror 2]" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Classic",A06Y [Mirror 2]
 http://181.78.211.244:8005/play/a06y/index.m3u8#1ca97157c938ec05bfc68f073eae05ff56eff6b62da501a3a98d71418245d70f
 #EXTINF:-1 tvg-id="a0rq" tvg-name="A0RQ" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Classic",A0RQ
 http://181.224.255.210:8001/play/a0rq/index.m3u8#c071c39dae5364fa48f4220df1c7a3bbf5e60aeb94d082cb80a009e9187b7395
-#EXTINF:-1 tvg-id="bitmovin.thikrayat" tvg-name="Bitmovin Thikrayat" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Classic",Bitmovin Thikrayat [1080p]
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thikrayat/8cfa8fe0c96275735745b89c683b27e3/index.m3u8#2c5d5eed95374a8d9d8bd9d172de75d7347fbb6d69a2e6d278a672e33e3d9f09
-#EXTINF:-1 tvg-id="bollywood.sd" tvg-name="Bollywood Sd" tvg-logo="" tvg-country="IL" tvg-language="English" group-title="Classic",Bollywood Sd
+#EXTINF:-1 tvg-id="bollywood.hd.mirror.2" tvg-name="Bollywood HD [Mirror 2]" tvg-logo="" tvg-country="IL" tvg-language="English" group-title="Classic",Bollywood HD [Mirror 2]
 https://hls02ns.antenaplay.ro/hls/bollywood-sd/index.m3u8#6873df5da26888c2556b501aad7cccf94df6319e661f686322fdf8fc765c534f
+#EXTINF:-1 tvg-id="ccma.channel2" tvg-name="Ccma Channel2" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Classic",Ccma Channel2 [1080p]
+https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8#855b18c7768e2992a4a4b174eea7e9f04072a6aa9ccd82a91013678620a4ab4b
 #EXTINF:-1 tvg-id="CCTVNostalgiaTheater.cn@HD" tvg-name="CCTV-Nostalgia Theater" tvg-logo="https://i.imgur.com/TVs9PBc.png" tvg-country="CN" tvg-language="English" group-title="Classic",CCTV-Nostalgia Theater
 http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="cineclasico" tvg-name="Cineclasico" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Classic",Cineclasico
@@ -18,6 +18,10 @@ https://stmv6.voxtvhd.com.br/cineclasico/cineclasico/playlist.m3u8#292a192bc25a3
 https://gsn-cinevault-westerns-2-us.roku.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ClassicTV.ir@SD" tvg-name="Classic TV" tvg-logo="" tvg-country="IR" tvg-language="English" group-title="Classic",Classic TV
 https://clshls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="ClassicTVDrama.us@SD" tvg-name="Classic TV Drama" tvg-logo="https://i.imgur.com/XHQxv0x.png" tvg-country="US" tvg-language="English" group-title="Classic",Classic TV Drama
+https://jmp2.uk/plu-5f15e3cccf49290007053c67.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSeriesRetro.us@LatAm" tvg-name="Pluto TV Series Retro" tvg-logo="https://images.pluto.tv/channels/5de802659167b10009e7deba/colorLogoPNG.png" tvg-country="US" tvg-language="English" group-title="Classic",Pluto TV Series Retro
+https://jmp2.uk/plu-5de802659167b10009e7deba.m3u8
 #EXTINF:-1 tvg-id="Retro.ru@SD" tvg-name="Retro" tvg-logo="https://xml-epgservice.cdnvideo.ru/EPGService/hs/xmldata/852f4b92-cae5-463e-aad6-cd8844c5a49/logo/69.png" tvg-country="RU" tvg-language="English" group-title="Classic",Retro [1080p]
 https://stream8.cinerama.uz/1047/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="TeleNostalgia.co@SD" tvg-name="TeleNostalgia" tvg-logo="https://i.imgur.com/WZeMZNy.png" tvg-country="CO" tvg-language="English" group-title="Classic",TeleNostalgia [720p]
@@ -32,7 +36,7 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thikrayat/8cfa8fe0c9627573574
 https://timelesstv1.b-cdn.net/hls/TimelessTV.m3u8#9a9a8019eb4b90cea849bd7b1ec10194419b70c2fe88d823f223cfea1af18c91
 #EXTINF:-1 tvg-id="TVSRetro.gt@SD" tvg-name="TVS Retro" tvg-logo="https://i.imgur.com/jdnHci0.png" tvg-country="GT" tvg-language="English" group-title="Classic",TVS Retro
 https://cdn.streamhispanatv.net:3531/live/tvsretrogtlive.m3u8
-#EXTINF:-1 tvg-id="tvsretrogtlive" tvg-name="Tvsretrogtlive" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Classic",Tvsretrogtlive
-https://cdn.streamhispanatv.net:3531/live/tvsretrogtlive.m3u8#d6b511091273f78866fb16670139ee12fff2d3c10563c223b9478aa253ab2560
 #EXTINF:-1 tvg-id="Westerns4U.us@SD" tvg-name="Westerns 4U" tvg-logo="" tvg-country="US" tvg-language="English" group-title="Classic",Westerns 4U
 http://181.224.255.210:8001/play/a0rq/index.m3u8
+#EXTINF:-1 tvg-id="zillarbarta" tvg-name="Zillarbarta" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Classic",Zillarbarta [720p]
+https://server.zillarbarta.com/zillarbarta/index.m3u8#c5ec5a376daa9d5dace943e6be49391c65d3129c7a4e6c37061dacf95dd3b95a

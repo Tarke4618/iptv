@@ -22,20 +22,16 @@ https://livestream.a3sv.ro/master.m3u8
 https://live77cdn2.antenaplay.ro/live2_sdi06/live2_sdi06.m3u8
 #EXTINF:-1 tvg-id="AntenaStars.ro@HD" tvg-name="Antena Stars HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/7e/A_Stars_2022.png/revision/latest/scale-to-width-down/300" tvg-country="RO" tvg-language="English" group-title="Entertainment",Antena Stars HD
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi10/live2_aws4_sdi10_5000k.m3u8
-#EXTINF:-1 tvg-id="AntenaMonden.ro@SD" tvg-name="Antenamonden" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/01/Antena_Monden_2022.png/revision/latest/scale-to-width-down/300" tvg-country="RO" tvg-language="English" group-title="Lifestyle",Antenamonden [480p]
+#EXTINF:-1 tvg-id="AntenaMonden.ro@SD" tvg-name="Antenamonden" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/01/Antena_Monden_2022.png/revision/latest/scale-to-width-down/300" tvg-country="RO" tvg-language="English" group-title="Lifestyle",Antenamonden
 https://stream1.antenaplay.ro/live/AntenaMonden/playlist.m3u8
-#EXTINF:-1 tvg-id="antenamonden.mirror.2" tvg-name="Antenamonden [Mirror 2]" tvg-logo="" tvg-country="RO" tvg-language="English" group-title="Lifestyle",Antenamonden [Mirror 2] [480p]
+#EXTINF:-1 tvg-id="antenamonden.mirror.2" tvg-name="Antenamonden [Mirror 2]" tvg-logo="" tvg-country="RO" tvg-language="English" group-title="Lifestyle",Antenamonden [Mirror 2]
 https://stream1.antenaplay.ro/live/AntenaMonden/playlist.m3u8#3ea3b8430bf864f6abd6c285963cde143fee02beef986fcb500ed96ae798f612
 #EXTINF:-1 tvg-id="AntenaPlayEvents.ro@SD" tvg-name="AntenaPlay Events" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/87/Antena_Play_symbol_white_2022.svg/revision/latest/scale-to-width-down/1000?cb=20251128201145" tvg-country="RO" tvg-language="English" group-title="Sports",AntenaPlay Events
 https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03_3000k.m3u8
+#EXTINF:-1 tvg-id="AntenaSport.ro@SD" tvg-name="AntenaSport" tvg-logo="https://cdn.as.ro/wp-content/themes/antenasport/images/icons-as/as.svg" tvg-country="RO" tvg-language="English" group-title="Sports",AntenaSport
+https://stream1.antenaplay.ro/as/AS.ro/chunklist.m3u8
 #EXTINF:-1 tvg-id="ArgesTV.ro@SD" tvg-name="Arges TV" tvg-logo="https://i.imgur.com/qufz6nk.png" tvg-country="RO" tvg-language="English" group-title="General",Arges TV
 https://btutzctahuf0wjoq.cdn.streamingserver.io/hls/yjvam8hlp2g3u08z02tv0yz66rq3cy.m3u8
-#EXTINF:-1 tvg-id="TVAS.ro@SD" tvg-name="AS TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/06/TV_AS.png/revision/latest/scale-to-width-down/1000?cb=20241117150631" tvg-country="RO" tvg-language="English" group-title="Music",AS TV
-https://hls01ns.antenaplay.ro/hls/tv-as-sd/index.m3u8
-#EXTINF:-1 tvg-id="TVAS.rs@SD" tvg-name="AS TV [Mirror 2]" tvg-logo="https://i.imgur.com/LIUtEgD.png" tvg-country="RO" tvg-language="English" group-title="General",AS TV [Mirror 2]
-https://stream.toobimedia.org/public/assabac.m3u8
-#EXTINF:-1 tvg-id="ASTV.ro@SD" tvg-name="AS TV [Mirror 3]" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1d/AS_TV_2025.png/revision/latest?cb=20250412121320" tvg-country="RO" tvg-language="English" group-title="General",AS TV [Mirror 3]
-https://s2.netstreaming.eu/astv.m3u8
 #EXTINF:-1 tvg-id="AtomicAcademyTV.ro@SD" tvg-name="Atomic Academy TV" tvg-logo="https://i.imgur.com/ZbrDIbZ.png" tvg-country="RO" tvg-language="English" group-title="Music",Atomic Academy TV
 https://atomic.streamnet.ro/academia.m3u8
 #EXTINF:-1 tvg-id="AtomicTV.ro@SD" tvg-name="Atomic TV" tvg-logo="https://i.imgur.com/O4uI0Uy.png" tvg-country="RO" tvg-language="English" group-title="Music",Atomic TV
@@ -60,12 +56,12 @@ https://hls02ns.antenaplay.ro/hls/cinemaraton-plus-hd/index.m3u8
 https://hls01ns.antenaplay.ro/hls/cinewow-sd/index.m3u8
 #EXTINF:-1 tvg-id="ColumnaTV.ro@SD" tvg-name="Columna TV" tvg-logo="https://i.imgur.com/C5dIgsc.png" tvg-country="RO" tvg-language="English" group-title="General",Columna TV [720p]
 https://cdn.streamnet.pro/columnatv/live/playlist.m3u8
-#EXTINF:-1 tvg-id="ComedyPlay.ro@SD" tvg-name="Comedyplay" tvg-logo="https://i.imgur.com/6kAeVOk.png" tvg-country="RO" tvg-language="English" group-title="Comedy",Comedyplay
+#EXTINF:-1 tvg-id="ComedyPlay.ro@SD" tvg-name="Comedyplay" tvg-logo="https://i.imgur.com/6kAeVOk.png" tvg-country="RO" tvg-language="English" group-title="Comedy",Comedyplay [480p]
+https://stream1.antenaplay.ro/live/ComedyPlay/playlist.m3u8#bd672bc1101aacd715e4d0356e3e4d6023568ac5dccb4c7681bb1a9be2b54f20
+#EXTINF:-1 tvg-id="ComedyPlay.ro@SD" tvg-name="Comedyplay [Mirror 2]" tvg-logo="https://i.imgur.com/6kAeVOk.png" tvg-country="RO" tvg-language="English" group-title="Comedy",Comedyplay [Mirror 2]
 https://stream1.antenaplay.ro/live/ComedyPlay/chunklist.m3u8
-#EXTINF:-1 tvg-id="comedyplay.mirror.2" tvg-name="Comedyplay [Mirror 2]" tvg-logo="" tvg-country="RO" tvg-language="English" group-title="Comedy",Comedyplay [Mirror 2]
+#EXTINF:-1 tvg-id="comedyplay.mirror.3" tvg-name="Comedyplay [Mirror 3]" tvg-logo="" tvg-country="RO" tvg-language="English" group-title="Comedy",Comedyplay [Mirror 3]
 https://stream1.antenaplay.ro/live/ComedyPlay/chunklist.m3u8#c432734bc0bd1ab556215deb10c0031019529c1d8f5393f19d7a907f3980f810
-#EXTINF:-1 tvg-id="CredoTV.ro@SD" tvg-name="Credo TV" tvg-logo="https://i.imgur.com/RD4TgcM.png" tvg-country="RO" tvg-language="English" group-title="Religious",Credo TV [720p]
-https://651c69fa2ff4e.streamlock.net/ctv/_definst_/livecredo/playlist.m3u8
 #EXTINF:-1 tvg-id="DeParintiro.ro@SD" tvg-name="DeParinti.ro" tvg-logo="https://assets.antenaplay.ro/2023/11/21/EO57SfnF8caVPEaQFs4Z.png" tvg-country="RO" tvg-language="English" group-title="Education;Kids",DeParinti.ro
 https://live77cdn2.antenaplay.ro/live2_fast/ch4/stream.m3u8
 #EXTINF:-1 tvg-id="Digi24.ro@SD" tvg-name="Digi 24" tvg-logo="https://i.imgur.com/qmRnD0M.png" tvg-country="RO" tvg-language="English" group-title="News",Digi 24 [720p]
@@ -92,6 +88,8 @@ http://91.235.165.117:8001/play/a01e/index.m3u8
 https://s2.netstreaming.eu/hd365.m3u8
 #EXTINF:-1 tvg-id="HoraTV.ro@SD" tvg-name="Hora TV" tvg-logo="https://i.imgur.com/YwNxANn.png" tvg-country="RO" tvg-language="English" group-title="Culture",Hora TV
 http://91.235.165.117:8001/play/a02f/index.m3u8
+#EXTINF:-1 tvg-id="Hunedoara1.ro@SD" tvg-name="Hunedoara 1" tvg-logo="https://i.imgur.com/9bz15ad.png" tvg-country="RO" tvg-language="English" group-title="General",Hunedoara 1
+https://netstreaming.eu/hd1.m3u8
 #EXTINF:-1 tvg-id="ImpactTV2.ro@HD" tvg-name="Impact TV 2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwL2-8r1l1NDdmA6jkZYvHxPFrsIA7a8m-XdSpwC6Z&s=10" tvg-country="RO" tvg-language="English" group-title="Music",Impact TV 2
 https://online.tvimpact.live/hls/impact_tv2.m3u8
 #EXTINF:-1 tvg-id="ImpactTVDance.ro@SD" tvg-name="Impact TV Dance" tvg-logo="https://ritsatv.ru/files/poster/medium/900491.webp" tvg-country="RO" tvg-language="English" group-title="Music",Impact TV Dance
@@ -120,6 +118,8 @@ https://live77cdn2.antenaplay.ro/live2_fast/ch2/stream.m3u8
 https://jobtvserver.eu/hls/stream.m3u8
 #EXTINF:-1 tvg-id="KanalD.ro@SD" tvg-name="Kanal D" tvg-logo="https://i.imgur.com/15ILp0P.png" tvg-country="RO" tvg-language="English" group-title="General",Kanal D [720p]
 https://stream1.kanald.ro/iphone/knd-live.m3u8
+#EXTINF:-1 tvg-id="KanalD2.ro@SD" tvg-name="Kanal D2" tvg-logo="https://i.imgur.com/0SMSIm9.png" tvg-country="RO" tvg-language="English" group-title="Undefined",Kanal D2
+https://stream2.kanald.ro/iphone/knd2-live.m3u8
 #EXTINF:-1 tvg-id="KapitalTV.ro@SD" tvg-name="Kapital TV" tvg-logo="https://i.imgur.com/Q1PYwkZ.png" tvg-country="RO" tvg-language="English" group-title="General",Kapital TV
 https://hls02ns.antenaplay.ro/hls/kapital-tv-sd/index.m3u8
 #EXTINF:-1 tvg-id="M9TVRomania.ro@SD" tvg-name="M9TV Romania" tvg-logo="https://i.imgur.com/hRBNoVD.png" tvg-country="RO" tvg-language="English" group-title="General",M9TV Romania
@@ -134,6 +134,8 @@ https://www.livemetropolatv.ro/MetropolaTV/Metro/playlist.m3u8
 https://stream1.antenaplay.ro/live/MireasaExtra/playlist.m3u8
 #EXTINF:-1 tvg-id="MireasaPlus.ro@SD" tvg-name="Mireasa [Mirror 2]" tvg-logo="https://i.imgur.com/URwmGuY.png" tvg-country="RO" tvg-language="English" group-title="Entertainment",Mireasa [Mirror 2] [480p]
 https://live77cdn2.antenaplay.ro/live2_mireasadoi/live2_mireasadoi.m3u8
+#EXTINF:-1 tvg-id="MISATV.ro@SD" tvg-name="MISA TV" tvg-logo="https://i.imgur.com/2RxQNm6.png" tvg-country="RO" tvg-language="English" group-title="Religious",MISA TV [720p]
+https://vidl.misatv.ro:5050/MSTV/romanian_720p_baseline/playlist.m3u8
 #EXTINF:-1 tvg-id="MoozDance.ro@HD" tvg-name="Mooz Dance HD" tvg-logo="https://i.imgur.com/aX70RD2.png" tvg-country="RO" tvg-language="English" group-title="Music",Mooz Dance HD
 http://91.235.165.117:8001/play/a07s/index.m3u8
 #EXTINF:-1 tvg-id="MoozHits.ro@SD" tvg-name="Mooz Hits" tvg-logo="https://i.imgur.com/GwATd3Y.png" tvg-country="RO" tvg-language="English" group-title="Music",Mooz Hits
@@ -226,6 +228,12 @@ http://91.235.165.117:8001/play/a08c/index.m3u8
 https://hls01ns.antenaplay.ro/hls/trinitas-tv-sd/index.m3u8
 #EXTINF:-1 tvg-id="TTV.pl@SD" tvg-name="TTV" tvg-logo="https://i.imgur.com/MrWB4Gc.png" tvg-country="RO" tvg-language="English" group-title="Undefined",TTV [720p]
 http://91.226.96.110:5555/TTV/index.m3u8
+#EXTINF:-1 tvg-id="TVAS.ro@SD" tvg-name="TV AS" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/06/TV_AS.png/revision/latest/scale-to-width-down/1000?cb=20241117150631" tvg-country="RO" tvg-language="English" group-title="Music",TV AS
+https://hls01ns.antenaplay.ro/hls/tv-as-sd/index.m3u8
+#EXTINF:-1 tvg-id="ASTV.ro@SD" tvg-name="TV AS [Mirror 2]" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1d/AS_TV_2025.png/revision/latest?cb=20250412121320" tvg-country="RO" tvg-language="English" group-title="General",TV AS [Mirror 2]
+https://s2.netstreaming.eu/astv.m3u8
+#EXTINF:-1 tvg-id="TVAS.rs@SD" tvg-name="TV AS [Mirror 3]" tvg-logo="https://i.imgur.com/LIUtEgD.png" tvg-country="RO" tvg-language="English" group-title="General",TV AS [Mirror 3]
+https://stream.toobimedia.org/public/assabac.m3u8
 #EXTINF:-1 tvg-id="TVPlusSuceava.ro@SD" tvg-name="TVPlus Suceava" tvg-logo="https://i.imgur.com/f4fzoLe.png" tvg-country="RO" tvg-language="English" group-title="Undefined",TVPlus Suceava
 http://85.186.22.140/testing/pl5/playlist/ram/playlist.m3u8
 #EXTINF:-1 tvg-id="TVR1.ro@SD" tvg-name="TVR 1" tvg-logo="https://i.imgur.com/CcUX1gB.png" tvg-country="RO" tvg-language="English" group-title="General",TVR 1 [1080p]
@@ -238,8 +246,6 @@ https://tvr-3.lg.mncdn.com/tvr3/smil:tvr3.smil/playlist.m3u8
 https://tvr-cluj.lg.mncdn.com/tvrcluj/smil:tvrcluj.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TVRCraiova.ro@SD" tvg-name="TVR Craiova" tvg-logo="https://i.imgur.com/vxWbQiy.png" tvg-country="RO" tvg-language="English" group-title="General",TVR Craiova [1080p]
 https://tvr-craiova.lg.mncdn.com/tvrcraiova/smil:tvrcraiova.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TVRCultural.ro@SD" tvg-name="TVR Cultural" tvg-logo="https://i.imgur.com/U9i70C9.png" tvg-country="RO" tvg-language="English" group-title="Culture",TVR Cultural [1080p]
-https://tvr-cultural.lg.mncdn.com/tvrcultural/smil:tvrcultural.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TVRFolclor.ro@SD" tvg-name="TVR Folclor" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TVR_Folclor_Logo_2023.svg/960px-TVR_Folclor_Logo_2023.svg.png" tvg-country="RO" tvg-language="English" group-title="General;Music",TVR Folclor [1080p]
 https://tvr-folclor.lg.mncdn.com/tvrfolclor/smil:tvrfolclor.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TVRIasi.ro@SD" tvg-name="TVR Iasi" tvg-logo="https://i.imgur.com/Kxkihds.png" tvg-country="RO" tvg-language="English" group-title="General",TVR Iasi [1080p]

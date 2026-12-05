@@ -17,7 +17,9 @@ http://31.148.5.241/kanal_5/index.m3u8
 http://89.218.30.37/ktklive/live.hq/playlist.m3u8
 #EXTINF:-1 tvg-id="NickelodeonCIS.kz@SD" tvg-name="Nickelodeon CIS" tvg-logo="https://i.imgur.com/E84jnP8.png" tvg-country="KZ" tvg-language="English" group-title="Kids",Nickelodeon CIS [1080p]
 https://stream8.cinerama.uz/1500/playlist.m3u8
-#EXTINF:-1 tvg-id="NTKTV.ua" tvg-name="NTK TV" tvg-logo="https://www.ntktv.ua/bitrix/templates/ntk_copy/images/logo.png" tvg-country="KZ" tvg-language="English" group-title="Ukraine",NTK TV
+#EXTINF:-1 tvg-id="NTKTV.ua@SD" tvg-name="NTK TV" tvg-logo="https://www.ntktv.ua/bitrix/templates/ntk_copy/images/logo.png" tvg-country="KZ" tvg-language="English" group-title="General",NTK TV
+https://stream.ntktv.ua/s/ntk/ntk.m3u8
+#EXTINF:-1 tvg-id="NTKTV.ua" tvg-name="NTK TV [Mirror 2]" tvg-logo="https://www.ntktv.ua/bitrix/templates/ntk_copy/images/logo.png" tvg-country="KZ" tvg-language="English" group-title="Ukraine",NTK TV [Mirror 2]
 http://stream.ntktv.ua/s/ntk/ntk.m3u8
 #EXTINF:-1 tvg-id="QazaqstanInternational.kz" tvg-name="Qazaqstan" tvg-logo="" tvg-country="KZ" tvg-language="English" group-title="Kazakhstan",Qazaqstan [1080p]
 https://qazaqstantv-stream.qazcdn.com/international/international/playlist.m3u8
