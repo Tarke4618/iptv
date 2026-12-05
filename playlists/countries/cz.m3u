@@ -18,7 +18,7 @@ http://88.212.15.50/live/test_ct2_25p/playlist.m3u8
 http://88.212.15.50/live/test_ct24_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="CurrentTimeTV.cz@SD" tvg-name="Current Time TV" tvg-logo="https://i.imgur.com/hKo8ApU.png" tvg-country="CZ" tvg-language="English" group-title="News",Current Time TV [1080p]
 https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8
-#EXTINF:-1 tvg-id="ElektrikaTV.cz@SD" tvg-name="Elektrika TV" tvg-logo="https://i.imgur.com/OLd5od5.png" tvg-country="CZ" tvg-language="English" group-title="Undefined",Elektrika TV
+#EXTINF:-1 tvg-id="ElektrikaTV.cz@SD" tvg-name="Elektrika TV" tvg-logo="https://i.imgur.com/OLd5od5.png" tvg-country="CZ" tvg-language="English" group-title="Undefined",Elektrika TV [1080p]
 https://rtmp.elektrika.cz/live/myStream.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="Film+.hu" tvg-name="Film+" tvg-logo="https://www.tvmustra.hu/logok/csatikon/filmplussz.gif" tvg-country="CZ" tvg-language="English" group-title="Hungary",Film+ [1080p]
 http://141.94.193.53:80/Film+_HD/index.m3u8
@@ -58,6 +58,8 @@ https://ocko-live.ssl.cdn.cra.cz/channels/ocko/playlist.m3u8#b0e4789cd2b146e8b17
 https://dash2.antik.sk/live/test_ocko_black/playlist.m3u8
 #EXTINF:-1 tvg-id="OckoExpres.cz@SD" tvg-name="Ocko Expres" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/%C3%93%C4%8Dko_Expres_logo.png/960px-%C3%93%C4%8Dko_Expres_logo.png" tvg-country="CZ" tvg-language="English" group-title="Music",Ocko Expres [480p]
 https://ocko-live.ssl.cdn.cra.cz/channels/ocko_expres/playlist.m3u8
+#EXTINF:-1 tvg-id="ocko.expres.mirror.2" tvg-name="Ocko Expres [Mirror 2]" tvg-logo="" tvg-country="CZ" tvg-language="English" group-title="Music",Ocko Expres [Mirror 2] [480p]
+https://ocko-live.ssl.cdn.cra.cz/channels/ocko_expres/playlist.m3u8#e17fc20f00617c8b1315d7f8dc4b78506e3062fb63826b18fe5cf3348a4853e5
 #EXTINF:-1 tvg-id="OckoGold.cz@SD" tvg-name="Ocko Gold" tvg-logo="https://i.imgur.com/nrWNyLc.jpg" tvg-country="CZ" tvg-language="English" group-title="Music",Ocko Gold [480p]
 https://ocko-live.ssl.cdn.cra.cz/channels/ocko_gold/playlist.m3u8
 #EXTINF:-1 tvg-id="ocko.gold.mirror.2" tvg-name="Ocko Gold [Mirror 2]" tvg-logo="" tvg-country="CZ" tvg-language="English" group-title="Music",Ocko Gold [Mirror 2] [480p]
@@ -66,6 +68,8 @@ https://ocko-live.ssl.cdn.cra.cz/channels/ocko_gold/playlist.m3u8#ad95bb90a98dc1
 https://dash4.antik.sk/live/test_ocko_star/playlist.m3u8
 #EXTINF:-1 tvg-id="PlzenTV.cz@SD" tvg-name="Plzen TV" tvg-logo="https://i.imgur.com/TxLKSqL.png" tvg-country="CZ" tvg-language="English" group-title="General",Plzen TV
 https://vysilani.zaktv.cz/broadcast/hls/ptv/index.m3u8
+#EXTINF:-1 tvg-id="PrahaTV.cz" tvg-name="Praha TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/praha-tv-cz.png" tvg-country="CZ" tvg-language="English" group-title="Czech Republic",Praha TV [720p]
+https://1977134029.rsc.cdn77.org/1977134029/index.m3u8
 #EXTINF:-1 tvg-id="PrimaTV.it@SD" tvg-name="Prima" tvg-logo="https://i.imgur.com/HE9c8Sk.png" tvg-country="CZ" tvg-language="English" group-title="General",Prima [720p]
 https://5db313b643fd8.streamlock.net/PrimaTV/PrimaTV/playlist.m3u8
 #EXTINF:-1 tvg-id="Prima.ru@SD" tvg-name="Prima [Mirror 2]" tvg-logo="https://i.imgur.com/33XGMch.png" tvg-country="CZ" tvg-language="English" group-title="Undefined",Prima [Mirror 2]

@@ -1,7 +1,5 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="BestofDanceTV.ee@SD" tvg-name="Best of Dance TV" tvg-logo="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/dt-logo-ARVwXaV7R0NW1kmXYBxN0OA78sD706.png" tvg-country="EE" tvg-language="English" group-title="Music",Best of Dance TV [1080p]
-https://m1b2.worldcast.tv/dancetelevisionone/dancetelevisionone.m3u8
 #EXTINF:-1 tvg-id="CTVDlaCiebieTV.ee@SD" tvg-name="CTV Dla Ciebie TV" tvg-logo="https://ukrtvr.org/images/%D0%A1%D1%83%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B5/CTV%20-%20Dla%20Ciebie%20TV.png" tvg-country="EE" tvg-language="English" group-title="Series",CTV Dla Ciebie TV
 http://90.183.52.46:4000/play/a065/index.m3u8
 #EXTINF:-1 tvg-id="DanceTVAlgorhythm.ee@SD" tvg-name="DanceTV Algorhythm" tvg-logo="" tvg-country="EE" tvg-language="English" group-title="Music",DanceTV Algorhythm [1080p]
@@ -12,20 +10,20 @@ https://m1b2.worldcast.tv/dancetelevisiontwo/dancetelevisiontwo.m3u8
 https://m2b2.worldcast.tv:7443/dancetelevisionfive/dancetelevisionfive.m3u8
 #EXTINF:-1 tvg-id="DanceTVTechnoWarehouse.ee@SD" tvg-name="DanceTV Techno Warehouse" tvg-logo="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/tw-logo-dqofMpknglzhuurr3HkwtzR7cqGZHj.png" tvg-country="EE" tvg-language="English" group-title="Music",DanceTV Techno Warehouse [1080p]
 https://m2b2.worldcast.tv:7443/dancetelevisionthree/dancetelevisionthree.m3u8
-#EXTINF:-1 tvg-id="ETV2.ee@SD" tvg-name="ETV2" tvg-logo="https://i.imgur.com/fUjGHDa.png" tvg-country="EE" tvg-language="English" group-title="Culture;Kids",ETV2
+#EXTINF:-1 tvg-id="ETV2.ee@SD" tvg-name="ETV 2" tvg-logo="https://i.imgur.com/fUjGHDa.png" tvg-country="EE" tvg-language="English" group-title="Culture;Kids",ETV 2
 https://sb.err.ee/live/etv2.m3u8
-#EXTINF:-1 tvg-id="etv2.mirror.2" tvg-name="ETV2 [Mirror 2]" tvg-logo="" tvg-country="EE" tvg-language="English" group-title="Kids",ETV2 [Mirror 2]
-https://sb.err.ee/live/etv2.m3u8#c8cba9a3a0d69563ab28f79848f21aaec7adbd86950bcf8b33fe45a7de75b95f
-#EXTINF:-1 tvg-id="ETV2.ee" tvg-name="ETV2 [Mirror 3]" tvg-logo="https://i.imgur.com/fUjGHDa.png" tvg-country="EE" tvg-language="English" group-title="Estonia",ETV2 [Mirror 3]
+#EXTINF:-1 tvg-id="ETV2.ee" tvg-name="ETV 2 [Mirror 2]" tvg-logo="https://i.imgur.com/fUjGHDa.png" tvg-country="EE" tvg-language="English" group-title="Estonia",ETV 2 [Mirror 2]
 http://sb.err.ee/live/etv2.m3u8
 #EXTINF:-1 tvg-id="Riigikogu.ee@SD" tvg-name="Riigikogu" tvg-logo="https://i.imgur.com/dJRGDt2.png" tvg-country="EE" tvg-language="English" group-title="Undefined",Riigikogu [720p]
 https://router.euddn.net/862366dd346d6b6392d5231546f3d179/smil:rk_live_1.smil/playlist.m3u8?c=8005
-#EXTINF:-1 tvg-id="TaevasTV7.fi" tvg-name="Taevas TV7" tvg-logo="https://i.imgur.com/usXedIj.png" tvg-country="EE" tvg-language="English" group-title="Estonia",Taevas TV7 [1080p]
-https://vod.tv7.fi/tv7-ee/_definst_/smil:tv7-ee.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TaevasTV7.fi@SD" tvg-name="Taevas TV7 [Mirror 2]" tvg-logo="https://i.imgur.com/usXedIj.png" tvg-country="EE" tvg-language="English" group-title="Religious",Taevas TV7 [Mirror 2] [1080p]
+#EXTINF:-1 tvg-id="TaevasTV7.fi@SD" tvg-name="Taevas TV7" tvg-logo="https://i.imgur.com/usXedIj.png" tvg-country="EE" tvg-language="English" group-title="Religious",Taevas TV7 [1080p]
 https://vod.tv7.fi/tv7-ee/smil:tv7-ee.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TaevasTV7.fi" tvg-name="Taevas TV7 [Mirror 2]" tvg-logo="https://i.imgur.com/usXedIj.png" tvg-country="EE" tvg-language="English" group-title="Estonia",Taevas TV7 [Mirror 2] [1080p]
+https://vod.tv7.fi/tv7-ee/_definst_/smil:tv7-ee.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TBNBaltia.ee@SD" tvg-name="TBN Baltia" tvg-logo="https://i.imgur.com/rKBaK56.png" tvg-country="EE" tvg-language="English" group-title="Religious",TBN Baltia [1080p]
 http://dc.tbnbaltia.eu:8088/dvr/rewind-21600.m3u8
+#EXTINF:-1 tvg-id="VantageBase.ee@SD" tvg-name="Vantage Base" tvg-logo="https://vantagetv.eu/vantage_base.png" tvg-country="EE" tvg-language="English" group-title="Music",Vantage Base [720p]
+https://hls.lulzy.eu/vbase_1080/index.m3u8
 #EXTINF:-1 tvg-id="VantageRock.ee@HD" tvg-name="Vantage Rock" tvg-logo="https://vantagetv.ee/vantage_rock.png" tvg-country="EE" tvg-language="English" group-title="Music",Vantage Rock [720p]
 https://hls.vantagetv.ee/vrock_stream/index.m3u8
 #EXTINF:-1 tvg-id="VantageXmas.ee@SD" tvg-name="Vantage Xmas" tvg-logo="https://vantagetv.eu/vantage_christmas.png" tvg-country="EE" tvg-language="English" group-title="Music",Vantage Xmas [720p]

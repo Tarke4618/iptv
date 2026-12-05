@@ -1,54 +1,38 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="ABPSanjha.in" tvg-name="ABP Sanjha" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/ABP_Sanjha_logo.svg/500px-ABP_Sanjha_logo.svg.png" tvg-country="India" tvg-language="Punjabi" group-title="News",ABP Sanjha [720p]
-https://mumt04.tangotv.in/m18aqlK4ABPSANJHA/index.m3u8
-#EXTINF:-1 tvg-id="AmritGurbani.in" tvg-name="Amrit Gurbani [Mirror 2]" tvg-logo="https://papaji.freetvindia.com/media/Amritgurbani.png" tvg-country="India" tvg-language="Punjabi" group-title="Religious",Amrit Gurbani [Mirror 2] [720p]
-https://mumt04.tangotv.in/m18aqlK4AMRITGURBANI/index.m3u8
 #EXTINF:-1 tvg-id="ChardiklaGurbaaniTV.in" tvg-name="Chardikla Gurbaani TV [Mirror 2]" tvg-logo="https://i.imgur.com/NXD8CPq.png" tvg-country="India" tvg-language="Punjabi" group-title="News",Chardikla Gurbaani TV [Mirror 2] [1080p]
 https://chardiklagurbani.akamaized.net/chardiklagurbanitv/master.m3u8
-#EXTINF:-1 tvg-id="DesiChannel.in" tvg-name="Desi Channel" tvg-logo="https://desichannel.in/wp-content/uploads/2025/01/desi-channel.png" tvg-country="India" tvg-language="Punjabi" group-title="Entertainment",Desi Channel [1080p]
-https://livestream.unlimitedcdn.com/agm-dc/desi-channel/index.m3u8
+#EXTINF:-1 tvg-id="GTCPunjabi.in" tvg-name="GTC Punjabi [Mirror 3]" tvg-logo="https://media.thegtcnetwork.com/uploads/gtc-pujabin-s.jpg" tvg-country="India" tvg-language="Punjabi" group-title="Entertainment",GTC Punjabi [Mirror 3] [1080p]
+https://gtc-yupp.vgcdn.net/vglive-sk-254807/index.m3u8
+#EXTINF:-1 tvg-id="GTCPunjabi.in@US" tvg-name="GTC Punjabi US" tvg-logo="https://media.thegtcnetwork.com/uploads/gtc-pujabin-s.jpg" tvg-country="United States" tvg-language="Punjabi" group-title="Entertainment",GTC Punjabi US [1080p]
+https://neotv.ottlive.co.in/gtcpunjabiusa/index.m3u8
 #EXTINF:-1 tvg-id="GTCNews.in" tvg-name="Gtcnews" tvg-logo="https://www.thegtcnetwork.com/gtc-news.png" tvg-country="India" tvg-language="Punjabi" group-title="News",Gtcnews [1080p]
 https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/921cca59-daee-4f89-8c38-7ffe8de44f4c/index.m3u8
-#EXTINF:-1 tvg-id="GTCPunjabi.in" tvg-name="Gtcpunjabi [Mirror 2]" tvg-logo="https://media.thegtcnetwork.com/uploads/gtc-pujabin-s.jpg" tvg-country="India" tvg-language="Punjabi" group-title="Entertainment",Gtcpunjabi [Mirror 2] [1080p]
-https://gtc.ottlive.co.in/gtcpunjabi/index.m3u8
 #EXTINF:-1 tvg-id="gtcpunjabiuk.mirror.2" tvg-name="Gtcpunjabiuk [Mirror 2]" tvg-logo="" tvg-country="United Kingdom" tvg-language="Punjabi" group-title="United Kingdom",Gtcpunjabiuk [Mirror 2] [480p]
 https://neotv.ottlive.co.in/gtcpunjabiuk/index.m3u8#92387f82c8ac35c094373009b98f5752d4dbd006bd7a26d4a13a9f1a61b5651e
 #EXTINF:-1 tvg-id="gtcpunjabiusa" tvg-name="Gtcpunjabiusa" tvg-logo="" tvg-country="United States" tvg-language="Punjabi" group-title="United States",Gtcpunjabiusa [1080p]
 https://neotv.ottlive.co.in/gtcpunjabiusa/index.m3u8#0df2e6df376b9a436925b7d912ae2cdf57a8baa991503e0b5228f18caf03f084
-#EXTINF:-1 tvg-id="GulistanNews.in" tvg-name="Gulistan News" tvg-logo="https://dtil.tmsimg.com/assets/s143097_ld_h15_aa.png?lock=720x540" tvg-country="India" tvg-language="Punjabi" group-title="News",Gulistan News [480p]
-#EXTVLCOPT:http-user-agent=mozilla/5.0 (windows nt 10.0; win64; x64) applewebkit/537.36 (khtml, like gecko) chrome/147.0.0.0 safari/537.36
-#EXTKODIPROP:https://fta.ektv.in/live/427/master.m3u8=User-Agent=mozilla%2F5.0%20%28windows%20nt%2010.0%3B%20win64%3B%20x64%29%20applewebkit%2F537.36%20%28khtml%2C%20like%20gecko%29%20chrome%2F147.0.0.0%20safari%2F537.36
-https://fta.ektv.in/live/427/master.m3u8
-#EXTINF:-1 tvg-id="LivingIndiaNews.in" tvg-name="Living India News [Mirror 2]" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Living-India-News-transparent.png" tvg-country="India" tvg-language="Punjabi" group-title="News",Living India News [Mirror 2] [1080p]
+#EXTINF:-1 tvg-id="LivingIndiaNews.in" tvg-name="Living India News" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Living-India-News-transparent.png" tvg-country="India" tvg-language="Punjabi" group-title="News",Living India News [1080p]
 https://livingindiaottlive.akamaized.net/livingindia/index.m3u8
-#EXTINF:-1 tvg-id="MahaPunjabi.in" tvg-name="Maha Punjabi [Mirror 2]" tvg-logo="https://i.imgur.com/AWUcSb8.png" tvg-country="India" tvg-language="Punjabi" group-title="Entertainment",Maha Punjabi [Mirror 2] [480p]
-#EXTVLCOPT:http-user-agent=mozilla/5.0 (windows nt 10.0; win64; x64) applewebkit/537.36 (khtml, like gecko) chrome/147.0.0.0 safari/537.36
-#EXTKODIPROP:https://fta.ektv.in/live/640/master.m3u8=User-Agent=mozilla%2F5.0%20%28windows%20nt%2010.0%3B%20win64%3B%20x64%29%20applewebkit%2F537.36%20%28khtml%2C%20like%20gecko%29%20chrome%2F147.0.0.0%20safari%2F537.36
-https://fta.ektv.in/live/640/master.m3u8
 #EXTINF:-1 tvg-id="ManoranjanMovies.in" tvg-name="Manoranjan Movies" tvg-logo="https://dtil.tmsimg.com/assets/s143303_ld_h15_aa.png?lock=720x540" tvg-country="India" tvg-language="Punjabi" group-title="Movies",Manoranjan Movies [720p]
 https://mumt04.tangotv.in/m18aqlK4MANORANJANMOVIES/index.m3u8
 #EXTINF:-1 tvg-id="Mh1News.in" tvg-name="Mh 1 News" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/MH%20One%20News.png" tvg-country="India" tvg-language="Punjabi" group-title="News",Mh 1 News [720p]
 https://streams.tangotv.in/MHONENEWS/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="MHOne.in" tvg-name="MH One" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/mh1_Music.png" tvg-country="India" tvg-language="Punjabi" group-title="General",MH One [720p]
 https://samitaorigin.tangotv.in/MHONE/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="MoviePunjab.in" tvg-name="Movie Punjab" tvg-logo="https://papaji.freetvindia.com/media/900_FreeTV_Movie_punjab.png" tvg-country="India" tvg-language="Punjabi" group-title="Movies",Movie Punjab [720p]
-https://samitaorigin.tangotv.in/MOVIEPUNJAB/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="NamdhariTV.in" tvg-name="Namdhari TV [Mirror 2]" tvg-logo="https://i.imgur.com/NalsXTo.png" tvg-country="India" tvg-language="Punjabi" group-title="Religious",Namdhari TV [Mirror 2]
 https://namdhari.tv/live/sbs1.m3u8
-#EXTINF:-1 tvg-id="Pitaara.in" tvg-name="Pitaara" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Pitaara-Logo_2000_X_1125_Transpharent.png" tvg-country="India" tvg-language="Punjabi" group-title="Movies",Pitaara [1080p]
-https://vg-pitaaratvlive.akamaized.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/vglive-sk-583798/playlist.m3u8
-#EXTINF:-1 tvg-id="PTCChakde.in" tvg-name="PTC Chakde [Mirror 2]" tvg-logo="https://dtil.tmsimg.com/assets/s143681_ld_h15_aa.png?lock=720x540" tvg-country="India" tvg-language="Punjabi" group-title="Music",PTC Chakde [Mirror 2] [480p]
-#EXTVLCOPT:http-user-agent=mozilla/5.0 (windows nt 10.0; win64; x64) applewebkit/537.36 (khtml, like gecko) chrome/147.0.0.0 safari/537.36
-#EXTKODIPROP:https://fta.ektv.in/live/180/master.m3u8=User-Agent=mozilla%2F5.0%20%28windows%20nt%2010.0%3B%20win64%3B%20x64%29%20applewebkit%2F537.36%20%28khtml%2C%20like%20gecko%29%20chrome%2F147.0.0.0%20safari%2F537.36
-https://fta.ektv.in/live/180/master.m3u8
 #EXTINF:-1 tvg-id="PTCNews.in" tvg-name="PTC News" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/PTC%20News.png" tvg-country="India" tvg-language="Punjabi" group-title="News",PTC News [720p]
-https://streams.tangotv.in/PTCNEWS/ORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="PunjabiHits.in" tvg-name="Punjabihits" tvg-logo="https://dtil.tmsimg.com/assets/s143691_ld_h15_aa.png?lock=720x540" tvg-country="India" tvg-language="Punjabi" group-title="Music",Punjabihits [1080p]
-https://livingindia.ottlive.co.in/punjabihits/index.m3u8
+https://mumt06.tangotv.in/qYyB8fXVPTCNEWS/index.m3u8
+#EXTINF:-1 tvg-id="PunjabiShorts.in" tvg-name="Punjabi Shorts" tvg-logo="https://www.thegtcnetwork.com/punjabi-shorts.jpg" tvg-country="India" tvg-language="Punjabi" group-title="Movies",Punjabi Shorts [1080p]
+https://punjabishorts.akamaized.net/punjabshort/index.m3u8
 #EXTINF:-1 tvg-id="punjabitvcanada" tvg-name="Punjabitvcanada" tvg-logo="" tvg-country="India" tvg-language="Punjabi" group-title="India",Punjabitvcanada [1080p]
 http://cdn9.live247stream.com/punjabitvcanada/tv/playlist.m3u8#b55651e699afc245f51aa7d794862b4fdfdd01b5ffe230a51daaceb610449e2d
-#EXTINF:-1 tvg-id="pure.pink.punjabi" tvg-name="Pure Pink Punjabi" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/pure-pink-1777672998614.webp" tvg-country="India" tvg-language="Punjabi" group-title="Entertainment",Pure Pink Punjabi [1080p]
-https://knocktv1.wiseplayout.com/PurePink/master.m3u8
 #EXTINF:-1 tvg-id="RozanaSpokesman.in" tvg-name="Rozana Spokesman [Mirror 2]" tvg-logo="https://www.rozanaspokesman.in/images/logospokesman.png" tvg-country="India" tvg-language="Punjabi" group-title="News",Rozana Spokesman [Mirror 2] [1080p]
-https://stream.ottlive.co.in/spokesman/index.m3u8
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3db47599-d666-4cfd-93a1-f424aa0f444f/index.m3u8
+#EXTINF:-1 tvg-id="SanjhaTV.in" tvg-name="Sanjha TV [Mirror 2]" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/fb64ab576dd7ed93942eaf11c3282afc.jpg" tvg-country="India" tvg-language="Punjabi" group-title="News",Sanjha TV [Mirror 2] [1080p]
+https://sanjhatv.kableone.com/sanjhatv/master.m3u8
+#EXTINF:-1 tvg-id="TabbarHits.in" tvg-name="Tabbar Hits" tvg-logo="https://dtil.tmsimg.com/assets/s143292_ld_h15_aa.png?lock=720x540" tvg-country="India" tvg-language="Punjabi" group-title="Music",Tabbar Hits [1080p]
+https://server.thelegitpro.in/tabbarhits/tabbarhits/index.m3u8
+#EXTINF:-1 tvg-id="WorldPunjabiTV.in" tvg-name="World Punjabi TV" tvg-logo="https://papaji.freetvindia.com/media/World_Punjabi_TV.png" tvg-country="India" tvg-language="Punjabi" group-title="News",World Punjabi TV [1080p]
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/1cd73d38-bbd2-4d81-9ba7-58293f2e65a8/index.m3u8

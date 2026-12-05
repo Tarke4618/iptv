@@ -1,43 +1,29 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="aceh" tvg-name="ACEH" tvg-logo="" tvg-country="ID" tvg-language="English" group-title="ID",ACEH [1080p]
-https://ott-balancer.tvri.go.id/live/eds/Aceh/hls/Aceh.m3u8#31ddc34e03072bffe2259d522f4f32b7585ebc202b9cd539cc1279004b5c3e9c
 #EXTINF:-1 tvg-id="AhsanTV.id@SD" tvg-name="Ahsan TV" tvg-logo="https://i.imgur.com/dZdUbYd.png" tvg-country="ID" tvg-language="English" group-title="Religious",Ahsan TV [720p]
 https://5bf7b725107e5.streamlock.net/ahsantv/ahsantv/playlist.m3u8
 #EXTINF:-1 tvg-id="AlWafaTarim.id@SD" tvg-name="Al Wafa Tarim" tvg-logo="https://i.ibb.co/3yfMjmf/logo-3.png" tvg-country="ID" tvg-language="English" group-title="Religious",Al Wafa Tarim
 https://ammedia.siar.us/ammedia/live/playlist.m3u8
-#EXTINF:-1 tvg-id="ammedia" tvg-name="Ammedia" tvg-logo="" tvg-country="ID" tvg-language="English" group-title="ID",Ammedia
-https://ammedia.siar.us/ammedia/live/playlist.m3u8#0f8cf45668a66cd21855a6ac5fae397ef8a7745cf7e2b79c2cc23ce15df02a2f
 #EXTINF:-1 tvg-id="AstroBlitarTV.id@SD" tvg-name="Astro Blitar TV" tvg-logo="https://i.imgur.com/rORKbGw.png" tvg-country="ID" tvg-language="English" group-title="General",Astro Blitar TV
 #EXTVLCOPT:http-referrer=https://abtelevisi.com/
 #EXTKODIPROP:https://5bf7b725107e5.streamlock.net/abtv/abtv/playlist.m3u8=Referer=https%3A%2F%2Fabtelevisi.com%2F
 https://5bf7b725107e5.streamlock.net/abtv/abtv/playlist.m3u8
-#EXTINF:-1 tvg-id="bali" tvg-name="BALI" tvg-logo="" tvg-country="ID" tvg-language="English" group-title="ID",BALI [1080p]
-https://ott-balancer.tvri.go.id/live/eds/Bali/hls/Bali.m3u8#1e7093cde503b5fc3924a3b755cab7cc996b899ed21a1d6d5ac54ad80790ad0e
 #EXTINF:-1 tvg-id="BalikpapanTV.id@SD" tvg-name="Balikpapan TV" tvg-logo="https://i.imgur.com/P3whqna.png" tvg-country="ID" tvg-language="English" group-title="General",Balikpapan TV [1080p]
 http://122.248.43.242:1935/BALIKPAPANTV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="BandungTV.id@SD" tvg-name="Bandung TV" tvg-logo="https://i.postimg.cc/JzqSzcj9/200px-Logo-bdg-tv-2016.png" tvg-country="ID" tvg-language="English" group-title="General",Bandung TV
 http://202.150.153.254:65500/bandungtvWEBSITE.m3u8
-#EXTINF:-1 tvg-id="BanjarTV.id@SD" tvg-name="Banjar TV" tvg-logo="https://i.imgur.com/TA76a10.png" tvg-country="ID" tvg-language="English" group-title="Undefined",Banjar TV
-https://banjartv.siar.us/banjartv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="BantenTV.id@SD" tvg-name="Banten TV" tvg-logo="https://i.imgur.com/tbtF40p.png" tvg-country="ID" tvg-language="English" group-title="Undefined",Banten TV [720p]
 https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8
-#EXTINF:-1 tvg-id="BatamTV.id@SD" tvg-name="Batam TV" tvg-logo="https://i.imgur.com/lo7YXnW.png" tvg-country="ID" tvg-language="English" group-title="General",Batam TV [720p]
-http://122.248.43.242:1935/BATAMTV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="BMSTV.id@SD" tvg-name="BMS TV" tvg-logo="https://i.imgur.com/snMxng5.png" tvg-country="ID" tvg-language="English" group-title="Undefined",BMS TV [720p]
 https://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8
 #EXTINF:-1 tvg-id="BRTV.id@SD" tvg-name="BRTV" tvg-logo="https://upload.wikimedia.org/wikipedia/id/1/1f/Logo_BRTV.png" tvg-country="ID" tvg-language="English" group-title="Undefined",BRTV [720p]
 https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8
 #EXTINF:-1 tvg-id="brtv.mirror.2" tvg-name="BRTV [Mirror 2]" tvg-logo="" tvg-country="ID" tvg-language="English" group-title="ID",BRTV [Mirror 2] [720p]
 https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8#e8c7a23cbf0cdead2cacf9529b4c6389153881474b0e8b4b0fb8d582ab1d583d
-#EXTINF:-1 tvg-id="BTV.id@SD" tvg-name="BTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/BTV_%28Indonesia%29_logo_%282025%29.svg/960px-BTV_%28Indonesia%29_logo_%282025%29.svg.png" tvg-country="ID" tvg-language="English" group-title="News",BTV [1080p]
+#EXTINF:-1 tvg-id="BTV.id@SD" tvg-name="bTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/BTV_%28Indonesia%29_logo_%282025%29.svg/960px-BTV_%28Indonesia%29_logo_%282025%29.svg.png" tvg-country="ID" tvg-language="English" group-title="News",bTV [1080p]
 https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8
-#EXTINF:-1 tvg-id="bTV.bg@SD" tvg-name="BTV [Mirror 2]" tvg-logo="https://i.imgur.com/l47z7gw.png" tvg-country="ID" tvg-language="English" group-title="General",BTV [Mirror 2] [480p]
+#EXTINF:-1 tvg-id="bTV.bg@SD" tvg-name="bTV [Mirror 2]" tvg-logo="https://i.imgur.com/l47z7gw.png" tvg-country="ID" tvg-language="English" group-title="General",bTV [Mirror 2] [480p]
 http://85.11.189.178:8080/bTV/index.m3u8
-#EXTINF:-1 tvg-id="BTV.ug@SD" tvg-name="BTV [Mirror 3]" tvg-logo="https://i.imgur.com/rcHZ1al.png" tvg-country="ID" tvg-language="English" group-title="Entertainment",BTV [Mirror 3]
-https://streamfi-alphadgtl1.zettawiseroutes.com:8181/hls/stream.m3u8
-#EXTINF:-1 tvg-id="BungoTV.id@SD" tvg-name="Bungo TV" tvg-logo="https://i.imgur.com/OrCrtDA.png" tvg-country="ID" tvg-language="English" group-title="General",Bungo TV [720p]
-https://5bf7b725107e5.streamlock.net/bungotv/bungotv/playlist.m3u8
 #EXTINF:-1 tvg-id="CarubanTV.id@HD" tvg-name="Caruban TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3a/CarubanTV%28Low-res%29.png" tvg-country="ID" tvg-language="English" group-title="Undefined",Caruban TV
 #EXTVLCOPT:http-referrer=https://stream.carubantv.id
 #EXTKODIPROP:https://stream.carubantv.id/hls/0/stream.m3u8=Referer=https%3A%2F%2Fstream.carubantv.id
@@ -48,16 +34,10 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h221/02.m3u8
 https://dhohotv.siar.us/dhohotv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="DMITV.id@SD" tvg-name="DMI TV" tvg-logo="https://static.promediateknologi.id/promedia/network/1167/desktop/images/logo.png" tvg-country="ID" tvg-language="English" group-title="Religious",DMI TV
 https://tvstreamcast.com/tawaftv.m3u8
-#EXTINF:-1 tvg-id="DutaTV.id@SD" tvg-name="Duta TV" tvg-logo="https://i.imgur.com/B4JW54M.png" tvg-country="ID" tvg-language="English" group-title="General",Duta TV
-https://dutatv.siar.us/dutatv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="EfarinaTV.id@SD" tvg-name="Efarina TV" tvg-logo="https://i.imgur.com/iYTimXh.png" tvg-country="ID" tvg-language="English" group-title="General",Efarina TV
 #EXTVLCOPT:http-referrer=https://live.efarinatv.net/
 #EXTKODIPROP:https://live.efarinatv.com/hls/bgtaufikganteng.m3u8=Referer=https%3A%2F%2Flive.efarinatv.net%2F
 https://live.efarinatv.com/hls/bgtaufikganteng.m3u8
-#EXTINF:-1 tvg-id="FajarTV.id@SD" tvg-name="Fajar TV" tvg-logo="https://i.imgur.com/mkuXxRK.png" tvg-country="ID" tvg-language="English" group-title="Religious",Fajar TV [720p]
-http://122.248.43.242:1935/FAJARTV/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="FicomChannel.id@SD" tvg-name="Ficom Channel" tvg-logo="https://i.imgur.com/KMEf0Cc.png" tvg-country="ID" tvg-language="English" group-title="Entertainment",Ficom Channel
-https://v3.siar.us/ficomchannel/live/playlist.m3u8
 #EXTINF:-1 tvg-id="GarudaTV.id@SD" tvg-name="Garuda TV" tvg-logo="https://i.imgur.com/sXsAcZ3.png" tvg-country="ID" tvg-language="English" group-title="General",Garuda TV [1080p]
 https://hgmtv.com:19360/garudatvlivestreaming/garudatvlivestreaming.m3u8
 #EXTINF:-1 tvg-id="GMSTV.sn@SD" tvg-name="GMS TV" tvg-logo="https://i.imgur.com/Ue02CIH.png" tvg-country="ID" tvg-language="English" group-title="General",GMS TV [1080p]
@@ -66,22 +46,16 @@ https://acasmedia6.acangroup.org/gmstv/gmstv_output/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://iamchannel.org/
 #EXTKODIPROP:https://61146e7ab7a66.streamlock.net:8089/tes/1/chunklist.m3u8=Referer=https%3A%2F%2Fiamchannel.org%2F
 https://61146e7ab7a66.streamlock.net:8089/tes/1/chunklist.m3u8
-#EXTINF:-1 tvg-id="IndonesianaTV.id@SD" tvg-name="Indonesiana" tvg-logo="https://i.imgur.com/192wiS1.png" tvg-country="ID" tvg-language="English" group-title="Entertainment",Indonesiana
+#EXTINF:-1 tvg-id="IndonesianaTV.id@SD" tvg-name="Indonesiana.TV" tvg-logo="https://i.imgur.com/192wiS1.png" tvg-country="ID" tvg-language="English" group-title="Entertainment",Indonesiana.TV
 #EXTVLCOPT:http-referrer=https://indonesiana.tv/
 #EXTKODIPROP:https://tvstreamcast.com/indonesiana.m3u8=Referer=https%3A%2F%2Findonesiana.tv%2F
 https://tvstreamcast.com/indonesiana.m3u8
-#EXTINF:-1 tvg-id="indonesiana.mirror.2" tvg-name="Indonesiana [Mirror 2]" tvg-logo="" tvg-country="ID" tvg-language="English" group-title="Entertainment",Indonesiana [Mirror 2]
-https://tvstreamcast.com/indonesiana.m3u8#7ac8846fda19c94f97cace96ab5ee61135cd3fb958850282308d730a6b918456
-#EXTINF:-1 tvg-id="JambiTV.id@SD" tvg-name="Jambi" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/15/Jambi_TV.png" tvg-country="ID" tvg-language="English" group-title="General",Jambi [1080p]
-https://ott-balancer.tvri.go.id/live/eds/Jambi/hls/Jambi.m3u8#f370ad40b9e73522fce2bcf3cbc30fb7c8019b0a10588034113e060a3d4acfbe
-#EXTINF:-1 tvg-id="JambiTV.id@SD" tvg-name="Jambi [Mirror 2]" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/15/Jambi_TV.png" tvg-country="ID" tvg-language="English" group-title="General",Jambi [Mirror 2]
+#EXTINF:-1 tvg-id="JambiTV.id@SD" tvg-name="Jambi TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/15/Jambi_TV.png" tvg-country="ID" tvg-language="English" group-title="General",Jambi TV
 https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8
 #EXTINF:-1 tvg-id="JekTV.id@SD" tvg-name="Jek TV" tvg-logo="https://i.imgur.com/wh75d1f.png" tvg-country="ID" tvg-language="English" group-title="General",Jek TV [720p]
 #EXTVLCOPT:http-referrer=http://jektv.co.id/livestreaming/
 #EXTKODIPROP:http://27.124.81.245:1935/jektv/myStream/playlist.m3u8=Referer=http%3A%2F%2Fjektv.co.id%2Flivestreaming%2F
 http://27.124.81.245:1935/jektv/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="JogjaTV.id@SD" tvg-name="Jogja TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/40/Jogjatvnew.png" tvg-country="ID" tvg-language="English" group-title="General",Jogja TV
-https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8
 #EXTINF:-1 tvg-id="KawanuaTV.id@SD" tvg-name="Kawanua TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5f/Logo_kawanua_tv.png" tvg-country="ID" tvg-language="English" group-title="General",Kawanua TV [720p]
 http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="KilisuciTV.id@SD" tvg-name="Kilisuci TV" tvg-logo="https://upload.wikimedia.org/wikipedia/id/e/e4/Kilisuci_TV_NEW_LOGO_2016.png" tvg-country="ID" tvg-language="English" group-title="General",Kilisuci TV
@@ -92,24 +66,24 @@ https://5bf7b725107e5.streamlock.net/kstv/kstv/playlist.m3u8#dc0388233aa47f2fab8
 https://lingkartv.my.id/hls/lingkartv.m3u8
 #EXTINF:-1 tvg-id="MadaniTV.id@SD" tvg-name="Madani TV" tvg-logo="https://i.imgur.com/8aonQ0v.png" tvg-country="ID" tvg-language="English" group-title="Religious",Madani TV
 https://stream.asianastream.com/madani/madanitv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="MaduTV.id@SD" tvg-name="Madu TV" tvg-logo="https://i.imgur.com/cKpgbgW.png" tvg-country="ID" tvg-language="English" group-title="General",Madu TV
-#EXTVLCOPT:http-referrer=https://madu.tv/live-streaming/
-#EXTKODIPROP:https://re1.siar.us/madutv/hd720/playlist.m3u8=Referer=https%3A%2F%2Fmadu.tv%2Flive-streaming%2F
-https://re1.siar.us/madutv/hd720/playlist.m3u8
-#EXTINF:-1 tvg-id="MagnaChannel.id@SD" tvg-name="Magna Channel" tvg-logo="https://i.imgur.com/tfJo0SO.png" tvg-country="ID" tvg-language="English" group-title="General",Magna Channel [1080p]
-http://202.150.172.59/MagnaChannel/index.m3u8
 #EXTINF:-1 tvg-id="MGSTV.id@SD" tvg-name="Mgstv" tvg-logo="https://i.imgur.com/MYU7dsZ.png" tvg-country="ID" tvg-language="English" group-title="General",Mgstv
 #EXTVLCOPT:http-referrer=https://mgstv.co.id/live-streaming/
 #EXTKODIPROP:https://mgstv.siar.us/live/mgstv.m3u8=Referer=https%3A%2F%2Fmgstv.co.id%2Flive-streaming%2F
 https://mgstv.siar.us/live/mgstv.m3u8
 #EXTINF:-1 tvg-id="mgstv.mirror.2" tvg-name="Mgstv [Mirror 2]" tvg-logo="" tvg-country="ID" tvg-language="English" group-title="ID",Mgstv [Mirror 2]
 https://mgstv.siar.us/live/mgstv.m3u8#53b725f0bceb385af34721efcbdf6ba9190322df6a0de631bf4560b21ec16a25
+#EXTINF:-1 tvg-id="mnctv" tvg-name="Mnctv" tvg-logo="" tvg-country="ID" tvg-language="English" group-title="News",Mnctv [720p]
+https://cdn4.skygo.mn/live/disk1/MNCTV/HLSv3-FTA/MNCTV.m3u8#ff3a7cbc016bd4e5127f25314d918de33ea815041e7191bdf56f5158980479ef
 #EXTINF:-1 tvg-id="Moji.id@SD" tvg-name="Moji" tvg-logo="https://i.imgur.com/mM9zapJ.png" tvg-country="ID" tvg-language="English" group-title="General",Moji
 https://op-flashcon-digdayahd-1.dens.tv/h/h207/01.m3u8
 #EXTINF:-1 tvg-id="NusantaraTV.id@SD" tvg-name="Nusantara TV" tvg-logo="https://i.imgur.com/viun5hj.png" tvg-country="ID" tvg-language="English" group-title="General",Nusantara TV
 https://nusantaratv.siar.us/nusantaratv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="PONTV.id@SD" tvg-name="PONTV" tvg-logo="https://i.imgur.com/P5erWzm.png" tvg-country="ID" tvg-language="English" group-title="Undefined",PONTV [720p]
 http://122.248.43.242:1935/PONTV/_definst_/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="RadarLampungTV.id@SD" tvg-name="Radar Lampung TV" tvg-logo="https://upload.wikimedia.org/wikipedia/id/4/42/Logo_RadarTV_Lampung.png" tvg-country="ID" tvg-language="English" group-title="Undefined",Radar Lampung TV
+#EXTVLCOPT:http-referrer=https://radartvnews.com/live-streaming/
+#EXTKODIPROP:https://www.streaming.radartv.co.id/hls/test.m3u8=Referer=https%3A%2F%2Fradartvnews.com%2Flive-streaming%2F
+https://www.streaming.radartv.co.id/hls/test.m3u8
 #EXTINF:-1 tvg-id="RCTV.us@SD" tvg-name="RCTV" tvg-logo="https://i.imgur.com/DWwequ0.png" tvg-country="ID" tvg-language="English" group-title="Undefined",RCTV [1080p]
 https://livestream.telvue.com/riflecmttv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="RCTV.id@SD" tvg-name="RCTV [Mirror 2]" tvg-logo="https://i.imgur.com/CyIlt0y.png" tvg-country="ID" tvg-language="English" group-title="Undefined",RCTV [Mirror 2]
@@ -118,9 +92,7 @@ https://livestream.telvue.com/riflecmttv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/p
 https://v10.siar.us/rctv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="rctv.mirror.3" tvg-name="RCTV [Mirror 3]" tvg-logo="" tvg-country="ID" tvg-language="English" group-title="ID",RCTV [Mirror 3]
 https://v10.siar.us/rctv/live/playlist.m3u8#fa32a1e892ddf16183d3b983d608d54a29ff28d514dcbeb258e10dc9aa8ef758
-#EXTINF:-1 tvg-id="RiauTV.id@SD" tvg-name="RIAU" tvg-logo="https://i.imgur.com/1g8FtJi.png" tvg-country="ID" tvg-language="English" group-title="Undefined",RIAU [1080p]
-https://ott-balancer.tvri.go.id/live/eds/Riau/hls/Riau.m3u8#d6e050994aacb0e4ed60d44890a0cac3c9373af2116507e1d5dade6877009a69
-#EXTINF:-1 tvg-id="RiauTV.id@SD" tvg-name="RIAU [Mirror 2]" tvg-logo="https://i.imgur.com/1g8FtJi.png" tvg-country="ID" tvg-language="English" group-title="Undefined",RIAU [Mirror 2] [1080p]
+#EXTINF:-1 tvg-id="RiauTV.id@SD" tvg-name="Riau TV" tvg-logo="https://i.imgur.com/1g8FtJi.png" tvg-country="ID" tvg-language="English" group-title="Undefined",Riau TV [1080p]
 http://122.248.43.242:1935/RIAUTV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="RinjaniTV.id@SD" tvg-name="Rinjani TV" tvg-logo="https://lombokindustries.com/assunnah/zone/img/rinjanitv.png" tvg-country="ID" tvg-language="English" group-title="Education",Rinjani TV
 https://rinjanitv.cloud/hls/tvkabel.m3u8
@@ -128,16 +100,10 @@ https://rinjanitv.cloud/hls/tvkabel.m3u8
 https://rodjatv.com/rodjatv/live.m3u8
 #EXTINF:-1 tvg-id="SaliraTV.id@SD" tvg-name="Salira TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6b/Logo_Salira_TV.png" tvg-country="ID" tvg-language="English" group-title="Culture;Lifestyle",Salira TV
 https://live.salira.tv/p/3870/hybrid/play.m3u8
-#EXTINF:-1 tvg-id="SampitTV.id@SD" tvg-name="Sampit TV" tvg-logo="https://i.imgur.com/8cFJa8G.png" tvg-country="ID" tvg-language="English" group-title="General",Sampit TV
-https://sampit-tv.siar.us/live/sampit-tv.m3u8
 #EXTINF:-1 tvg-id="SangajiTV.id@SD" tvg-name="Sangaji TV" tvg-logo="https://i.imgur.com/4rTNT8F.png" tvg-country="ID" tvg-language="English" group-title="Undefined",Sangaji TV
 #EXTVLCOPT:http-referrer=https://sangajitv.co.id/
 #EXTKODIPROP:https://cdn.adyadigitalteknologi.com:8090/vod/relay.m3u8=Referer=https%3A%2F%2Fsangajitv.co.id%2F
 https://cdn.adyadigitalteknologi.com:8090/vod/relay.m3u8
-#EXTINF:-1 tvg-id="SelaparangTV.id@SD" tvg-name="Selaparang TV" tvg-logo="https://upload.wikimedia.org/wikipedia/id/c/ce/Logo_Selaparang_TV.png" tvg-country="ID" tvg-language="English" group-title="Undefined",Selaparang TV
-#EXTVLCOPT:http-referrer=selaparangtv.net
-#EXTKODIPROP:https://selaparangtv.siar.us/live/selaparangtv.m3u8=Referer=selaparangtv.net
-https://selaparangtv.siar.us/live/selaparangtv.m3u8
 #EXTINF:-1 tvg-id="SMTV.id@SD" tvg-name="SMTV" tvg-logo="https://upload.wikimedia.org/wikipedia/id/6/6e/Logo_SMTV_Sumedang.png" tvg-country="ID" tvg-language="English" group-title="Undefined",SMTV
 #EXTVLCOPT:http-referrer=https://smtv.digital/
 #EXTKODIPROP:https://e.siar.us/live/smtv.m3u8=Referer=https%3A%2F%2Fsmtv.digital%2F
@@ -146,10 +112,6 @@ https://e.siar.us/live/smtv.m3u8
 https://cf-lbs.suprememastertv.com/origin/1080p/playlist.m3u8
 #EXTINF:-1 tvg-id="smtv.mirror.3" tvg-name="SMTV [Mirror 3]" tvg-logo="" tvg-country="ID" tvg-language="English" group-title="ID",SMTV [Mirror 3]
 https://e.siar.us/live/smtv.m3u8#887c511d8feab594c253f5cc42549091d1ddc34a8afc32ef9a7127f985b7206f
-#EXTINF:-1 tvg-id="SriwijayaTV.id@SD" tvg-name="Sriwijaya TV" tvg-logo="https://upload.wikimedia.org/wikipedia/id/7/75/SriwijayaTV_2014.png" tvg-country="ID" tvg-language="English" group-title="Undefined",Sriwijaya TV
-#EXTVLCOPT:http-referrer=sriwijayatv.tv
-#EXTKODIPROP:https://sriwijayatv.siar.us/live/sriwijayatv.m3u8=Referer=sriwijayatv.tv
-https://sriwijayatv.siar.us/live/sriwijayatv.m3u8
 #EXTINF:-1 tvg-id="StaraTV.id@SumedangMajalengka" tvg-name="Stara TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/91/Stara_TV_Sumedang_fix.png" tvg-country="ID" tvg-language="English" group-title="Undefined",Stara TV
 #EXTVLCOPT:http-referrer=https://stream.staratv.id/
 #EXTKODIPROP:https://stream.staratv.id/hls/0/stream.m3u8=Referer=https%3A%2F%2Fstream.staratv.id%2F
@@ -158,29 +120,17 @@ https://stream.staratv.id/hls/0/stream.m3u8
 #EXTVLCOPT:http-referrer=https://www.suarasurabaya.net/
 #EXTKODIPROP:https://ssfm.siar.us/ssfm/live/playlist.m3u8=Referer=https%3A%2F%2Fwww.suarasurabaya.net%2F
 https://ssfm.siar.us/ssfm/live/playlist.m3u8
-#EXTINF:-1 tvg-id="sultra" tvg-name="Sultra" tvg-logo="" tvg-country="ID" tvg-language="English" group-title="ID",Sultra [1080p]
-https://ott-balancer.tvri.go.id/live/eds/Sultra/hls/Sultra.m3u8#0bbd53b650d72f5e1edd036a90ab9ab5f03a28f64dd63e9d85dc70b6e02bbf94
-#EXTINF:-1 tvg-id="TATV.id@SD" tvg-name="TATV" tvg-logo="https://i.imgur.com/1f0EC7t.png" tvg-country="ID" tvg-language="English" group-title="Undefined",TATV
-https://v2.siar.us/tatv/live.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="TransTV.id@HD" tvg-name="Trans TV HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/6/62/Trans_TV_2013.svg/960px-Trans_TV_2013.svg.png" tvg-country="ID" tvg-language="English" group-title="General",Trans TV HD [720p]
 https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Trans7.id@HD" tvg-name="Trans7 HD" tvg-logo="https://i.imgur.com/fAbGImS.png" tvg-country="ID" tvg-language="English" group-title="General",Trans7 HD [720p]
 https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TV9Nusantara.id@SD" tvg-name="TV 9 Nusantara" tvg-logo="https://upload.wikimedia.org/wikipedia/id/e/ed/TV9_Nusantara.png" tvg-country="ID" tvg-language="English" group-title="Undefined",TV 9 Nusantara [720p]
 https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8
-#EXTINF:-1 tvg-id="TVMu.id@SD" tvg-name="TV Mu" tvg-logo="https://upload.wikimedia.org/wikipedia/id/d/d0/TvMu.png" tvg-country="ID" tvg-language="English" group-title="Undefined",TV Mu
-https://e.siar.us/live/tvmu.m3u8
 #EXTINF:-1 tvg-id="TVTabalong.id@SD" tvg-name="TV Tabalong" tvg-logo="https://i.imgur.com/2YhDH98.png" tvg-country="ID" tvg-language="English" group-title="Undefined",TV Tabalong [720p]
 https://5bf7b725107e5.streamlock.net/tvtabalong/tvtabalong/playlist.m3u8
 #EXTINF:-1 tvg-id="TVPlusPet.br@SD" tvg-name="TV+Pet" tvg-logo="https://www.tvmaispet.com.br/images/tvpet-logo.png" tvg-country="ID" tvg-language="English" group-title="Entertainment",TV+Pet
 https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8
-#EXTINF:-1 tvg-id="TVRIWorld.id@SD" tvg-name="Tvriworld" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/TVRIWorld.png/960px-TVRIWorld.png" tvg-country="ID" tvg-language="English" group-title="Undefined",Tvriworld [1080p]
+#EXTINF:-1 tvg-id="TVRIWorld.id@SD" tvg-name="TVRI World" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/TVRIWorld.png/960px-TVRIWorld.png" tvg-country="ID" tvg-language="English" group-title="Undefined",TVRI World [1080p]
 https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8
-#EXTINF:-1 tvg-id="tvriworld.mirror.2" tvg-name="Tvriworld [Mirror 2]" tvg-logo="" tvg-country="ID" tvg-language="English" group-title="ID",Tvriworld [Mirror 2] [1080p]
-https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8#d234ad66295fe424c98c1e44dbd66dc5d885841e0b592e8a01ef7d6e26a816c8
-#EXTINF:-1 tvg-id="USMTV.id@SD" tvg-name="USM TV" tvg-logo="https://usmtv.id/wp-content/uploads/2024/01/logo-large-1.png" tvg-country="ID" tvg-language="English" group-title="Undefined",USM TV
-#EXTVLCOPT:http-referrer=https://usmtv.id/live-tv/
-#EXTKODIPROP:https://play.fsa-stream.my.id/hls/siaran.m3u8=Referer=https%3A%2F%2Fusmtv.id%2Flive-tv%2F
-https://play.fsa-stream.my.id/hls/siaran.m3u8
 #EXTINF:-1 tvg-id="YOYInternational.id@HD" tvg-name="YOY International" tvg-logo="https://hosting.renderforestsites.com/35126779/1657983/media/3ed50b4273b16759c16450206bec0196.png" tvg-country="ID" tvg-language="English" group-title="General",YOY International
 https://gist.githubusercontent.com/iptvonlinetv/8a6b2f12e5e968537378f1245cea02c9/raw/78bf84476f8e24cc8ea9d5ac24855078c61b18db/udp305.575.530:3030.m3u8

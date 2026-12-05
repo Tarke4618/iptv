@@ -1,10 +1,142 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="always.funny" tvg-name="Always Funny" tvg-logo="https://images.vizio.com/v4/btv/1/1736243149/1/267/150/0.jpg" tvg-country="United States" tvg-language="English" group-title="COMEDY",Always Funny [720p]
-https://linear-12.frequency.stream/dist/tcltv/12/hls/master/playlist.m3u8?ads.dnt=DNT&ads.ic=IC&ads.duration=DURATION&ads.app_bundle=APP_BUNDLE&ads.app_name=APP_NAME&ads.app_store_url=APP_STORE_URL&ads.device_id=DID&ads.device_make=DEVICE_MAKE&ads.device_model=DEVICE_MODEL&ads.brand_name=BRAND_NAME&ads.ifa_type=IFA_TYPE&ads.gdpr_consent=GDPR_CONSENT&ads.gdpr=GDPR&ads.us_privacy=US_PRIVACY&ads.coppa=COPPA&ads.lmt=LMT&ads.gpp_sid=GPP_SID&ads.gpp=GPP&ads.csid=CSID
-#EXTINF:-1 tvg-id="always.funny.mirror.2" tvg-name="Always Funny [Mirror 2]" tvg-logo="https://images.vizio.com/v4/btv/1/1736243149/1/267/150/0.jpg" tvg-country="United States" tvg-language="English" group-title="COMEDY",Always Funny [Mirror 2] [720p]
-https://linear-12.frequency.stream/dist/vizio/12/hls/master/playlist.m3u8?ads.did=%7bADID%7d&ads.us_privacy=%7bUSPRIVACY%7d&ads.lmt=%7bLMT%7d&ads.ifa_type=%7bIFATYPE%7d&vizdartoken=eyJhdWQiOiIxNDkiLCJ3ZnBjaWQiOjMyOTAyMjQ3NTV9
-#EXTINF:-1 tvg-id="america.s.funniest.home.videos" tvg-name="America's Funniest Home Videos" tvg-logo="https://images.vizio.com/v4/btv/1/1736241733/1/267/150/0.jpg" tvg-country="United States" tvg-language="English" group-title="COMEDY",America's Funniest Home Videos [1080p]
-https://linear-1208.frequency.stream/dist/vizio/1208/hls/master/playlist.m3u8?ads.did=%7bADID%7d&ads.us_privacy=%7bUSPRIVACY%7d&ads.lmt=%7bLMT%7d&ads.ifa_type=%7bIFATYPE%7d&vizdartoken=eyJhdWQiOiIxNDkiLCJ3ZnBjaWQiOjQ2Nzk0MzUxNzZ9
-#EXTINF:-1 tvg-id="comedy.dynamics.mirror.2" tvg-name="Comedy Dynamics [Mirror 2]" tvg-logo="https://images.vizio.com/v4/btv/1/1646848029/1/267/150/0.jpg" tvg-country="United States" tvg-language="English" group-title="COMEDY",Comedy Dynamics [Mirror 2] [1080p]
-https://linear-903.frequency.stream/dist/vizio/903/hls/master/playlist.m3u8?ads.did=%7bADID%7d&ads.us_privacy=%7bUSPRIVACY%7d&ads.lmt=%7bLMT%7d&ads.ifa_type=%7bIFATYPE%7d&vizdartoken=eyJhdWQiOiIxNDkiLCJ3ZnBjaWQiOjQ0MjgzNDYxNzJ9
+#EXTINF:-1 tvg-id="13Humor.cl@SD" tvg-name="13 Humor" tvg-logo="https://i.imgur.com/KvMuTzN.png" tvg-country="United States" tvg-language="English" group-title="Comedy",13 Humor [1080p]
+https://origin.dpsgo.com/ssai/event/cKWySXKgSK-SzlJmESkOWw/master.m3u8
+#EXTINF:-1 tvg-id="30ARidiculousTV.us@SD" tvg-name="30A Ridiculous TV" tvg-logo="https://30a.media/wp-content/uploads/2023/08/pzaz-30atv-2-230x366-ridiculous.jpg" tvg-country="US" tvg-language="English" group-title="Comedy",30A Ridiculous TV
+https://30a-tv.com/feeds/720p/63.m3u8
+#EXTINF:-1 tvg-id="5fuwdmxz" tvg-name="5fuwdmxz" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Comedy",5fuwdmxz
+https://tvsen3.aynaott.com/5fUWDMxZ/index.m3u8#08acd2c3ca02310b8ffe77d62af7c5fbe8f2d064d97396bc13d263b7d7f86037
+#EXTINF:-1 tvg-id="a046" tvg-name="A046" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Comedy",A046
+http://90.183.52.46:4000/play/a046/index.m3u8#32261b1d23634de48c6f162e1dd8c2d14297f05356623121f12365d164686dcf
+#EXTINF:-1 tvg-id="BETThrowbacks.us@SD" tvg-name="BET Throwbacks" tvg-logo="https://images.pluto.tv/channels/61326275b3c86a00078e4833/colorLogoPNG_1759340015358.png" tvg-country="US" tvg-language="English" group-title="Comedy",BET Throwbacks
+https://jmp2.uk/plu-61326275b3c86a00078e4833.m3u8
+#EXTINF:-1 tvg-id="CarolineintheCity.se@DK" tvg-name="Caroline in the City DK" tvg-logo="https://images.pluto.tv/channels/66a7aa44cd0d31000843942b/colorLogoPNG.png" tvg-country="United States" tvg-language="English" group-title="Comedy",Caroline in the City DK
+https://jmp2.uk/plu-66a7aa44cd0d31000843942b.m3u8
+#EXTINF:-1 tvg-id="ckwysxkgsk.szljmeskoww" tvg-name="Ckwysxkgsk Szljmeskoww" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Comedy",Ckwysxkgsk Szljmeskoww [1080p]
+https://origin.dpsgo.com/ssai/event/cKWySXKgSK-SzlJmESkOWw/master.m3u8#f947c91b6ea09bb68c024552f95d49c9f5ec3397ef1e51da1fa49af4fc0c4a41
+#EXTINF:-1 tvg-id="ClassicTVComedy.us@SD" tvg-name="Classic TV Comedy" tvg-logo="https://i.imgur.com/wg5I5Fb.png" tvg-country="US" tvg-language="English" group-title="Comedy",Classic TV Comedy
+https://jmp2.uk/plu-5f15e32b297f96000768f928.m3u8
+#EXTINF:-1 tvg-id="ComediaalobestiadePlutoTV.de@ES" tvg-name="Comedia a lo bestia de Pluto TV" tvg-logo="https://images.pluto.tv/channels/68de3db35fc0afe85de0b843/colorLogoPNG_1759402494389.png" tvg-country="DE" tvg-language="English" group-title="Comedy",Comedia a lo bestia de Pluto TV
+https://jmp2.uk/plu-68de3db35fc0afe85de0b843.m3u8
+#EXTINF:-1 tvg-id="ComedyTV.us@SD" tvg-name="Comedy" tvg-logo="https://i.imgur.com/KLfXnba.png" tvg-country="IL" tvg-language="English" group-title="Comedy",Comedy [720p]
+https://a-cdn.klowdtv.com/live2/comedytv_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="comedy.mirror.2" tvg-name="Comedy [Mirror 2]" tvg-logo="" tvg-country="IL" tvg-language="English" group-title="Comedy",Comedy [Mirror 2] [720p]
+http://team-tv.co:81/comedy/index.m3u8#a7d2a6f95c13f4431fb99c618854163e70156f4d38225ab19d6680589c360b5e
+#EXTINF:-1 tvg-id="ComedyCentral.us@East" tvg-name="Comedy Central" tvg-logo="https://images.pluto.tv/channels/64f8a408bd341e000818fcda/colorLogoPNG.png" tvg-country="AT" tvg-language="English" group-title="Comedy",Comedy Central [1080p]
+https://cdnbarinas.tvzamora.com/comedy_central/index.m3u8#0cf99946c8d31971e9916c788debcb18cbc1965aec1594035737acb8f4419d31
+#EXTINF:-1 tvg-id="ComedyCentral.us@East" tvg-name="Comedy Central [Mirror 2]" tvg-logo="https://images.pluto.tv/channels/64f8a408bd341e000818fcda/colorLogoPNG.png" tvg-country="AT" tvg-language="English" group-title="Comedy",Comedy Central [Mirror 2] [1080p]
+http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8
+#EXTINF:-1 tvg-id="comedy.central.mirror.3" tvg-name="Comedy Central [Mirror 3]" tvg-logo="" tvg-country="AT" tvg-language="English" group-title="Comedy",Comedy Central [Mirror 3] [1080p]
+http://190.93.224.42/COMEDY-CENTRAL/index.m3u8#d55adb50ac7298bc0fe5567929d4faabe21aae4dcdcb1566f1bb68ca1f48151b
+#EXTINF:-1 tvg-id="ComedyCentralBrasil.br@SD" tvg-name="Comedy Central Brasil" tvg-logo="https://comcastadvertising.com/wp-content/uploads/2021/10/Comedy-Central-White.png" tvg-country="BR" tvg-language="English" group-title="Comedy",Comedy Central Brasil
+https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8
+#EXTINF:-1 tvg-id="ComedyCentral.us@CA" tvg-name="Comedy Central CA" tvg-logo="https://images.pluto.tv/channels/64f8a408bd341e000818fcda/colorLogoPNG.png" tvg-country="United States" tvg-language="English" group-title="Comedy",Comedy Central CA
+https://jmp2.uk/plu-64f8a408bd341e000818fcda.m3u8
+#EXTINF:-1 tvg-id="ComedyCentralLatinAmerica.us@Panregional" tvg-name="Comedy Central Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" tvg-country="US" tvg-language="English" group-title="Comedy",Comedy Central Latin America [1080p]
+http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
+#EXTINF:-1 tvg-id="ComedyDynamics.us@SD" tvg-name="Comedy Dynamics" tvg-logo="https://i.imgur.com/1lEvUOa.png" tvg-country="US" tvg-language="English" group-title="Comedy",Comedy Dynamics [1080p]
+https://d3a5mry3t5fzw9.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-id="comedycentralhd" tvg-name="Comedycentralhd" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Comedy",Comedycentralhd [1080p]
+http://15.204.246.24:8080/ComedyCentralHD/index.m3u8#d822304b74ef75e17ae784fb14c6e2d5d80bc91e66a7a3a4ce0fc461d026d556
+#EXTINF:-1 tvg-id="ComedyPlay.ro@SD" tvg-name="Comedyplay" tvg-logo="https://i.imgur.com/6kAeVOk.png" tvg-country="RO" tvg-language="English" group-title="Comedy",Comedyplay
+https://stream1.antenaplay.ro/live/ComedyPlay/chunklist.m3u8
+#EXTINF:-1 tvg-id="comedyplay.mirror.2" tvg-name="Comedyplay [Mirror 2]" tvg-logo="" tvg-country="RO" tvg-language="English" group-title="Comedy",Comedyplay [Mirror 2]
+https://stream1.antenaplay.ro/live/ComedyPlay/chunklist.m3u8#c432734bc0bd1ab556215deb10c0031019529c1d8f5393f19d7a907f3980f810
+#EXTINF:-1 tvg-id="comedytv.720p" tvg-name="Comedytv 720p" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Comedy",Comedytv 720p [720p]
+https://a-cdn.klowdtv.com/live2/comedytv_720p/playlist.m3u8#c67a37f4b42c64de6e5a57eb0215554a8067cb0c4babd3368aa765af4578380d
+#EXTINF:-1 tvg-id="CA1400005SO" tvg-name="CTV Laughs" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400005SO_20261125T214737SQUARE.png" tvg-country="United States" tvg-language="English" group-title="Comedy",CTV Laughs [1080p]
+https://jmp2.uk/stvp-CA1400005SO
+#EXTINF:-1 tvg-id="Daria.us@LatAm" tvg-name="Daria" tvg-logo="https://images.pluto.tv/channels/62d0895ebe7a970008785244/colorLogoPNG.png" tvg-country="US" tvg-language="English" group-title="Comedy",Daria
+https://jmp2.uk/plu-62d0895ebe7a970008785244.m3u8
+#EXTINF:-1 tvg-id="DistritoComedia.mx@SD" tvg-name="Distrito Comedia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/DistritoComediaLOGO2018.png/960px-DistritoComediaLOGO2018.png" tvg-country="MX" tvg-language="English" group-title="Comedy",Distrito Comedia [1080p]
+http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8
+#EXTINF:-1 tvg-id="DryBarComedyPlus.us@SD" tvg-name="Drybar Comedy [Mirror 2]" tvg-logo="https://i.imgur.com/3N2C60N.png" tvg-country="US" tvg-language="English" group-title="Comedy",Drybar Comedy [Mirror 2] [720p]
+https://drybar-drybarcomedy-1-au.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="d0c6ac240cb8529992ee3340e5b7f102" tvg-name="Ebony" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/d0c6ac240cb8529992ee3340e5b7f102/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1774038479615_EbonyTV_HUDLogo_260x147_HexEFEFEF.png" tvg-country="United States" tvg-language="English" group-title="Comedy",Ebony [1080p]
+https://jmp2.uk/rok-d0c6ac240cb8529992ee3340e5b7f102.m3u8
+#EXTINF:-1 tvg-id="ETVComedy.in" tvg-name="ETV Comedy" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4900003U3_20251106T195117SQUARE.png" tvg-country="India" tvg-language="Telugu" group-title="Comedy",ETV Comedy [1080p]
+https://cc-wie8j8y69d2uy.akamaized.net/WWBI/Amagi/ETV_Comedy_IN/playlist.m3u8
+#EXTINF:-1 tvg-id="ETVComedy.in@HD" tvg-name="ETV Comedy [Mirror 2]" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETV_Comedy.png" tvg-country="IN" tvg-language="Hindi" group-title="Comedy",ETV Comedy [Mirror 2] [1080p]
+https://cc-wie8j8y69d2uy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wie8j8y69d2uy/WWBI/Amagi/ETV_Comedy_IN/playlist.m3u8
+#EXTINF:-1 tvg-id="etv.comedy.in" tvg-name="Etv Comedy In" tvg-logo="" tvg-country="India" tvg-language="Telugu" group-title="Comedy",Etv Comedy In [1080p]
+https://cc-wie8j8y69d2uy.akamaized.net/WWBI/Amagi/ETV_Comedy_IN/playlist.m3u8#ab3ba0578ac4bdb00f85d6e9aa66e2e9a31775513a803ceac21ed83c168408aa
+#EXTINF:-1 tvg-id="etv.comedy.in.mirror.2" tvg-name="Etv Comedy In [Mirror 2]" tvg-logo="" tvg-country="India" tvg-language="Telugu" group-title="Comedy",Etv Comedy In [Mirror 2] [1080p]
+https://cc-wie8j8y69d2uy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wie8j8y69d2uy/WWBI/Amagi/ETV_Comedy_IN/playlist.m3u8#0f7e18f027c720ac67e51130322aa9b2063945b7210bedd8c572f6aad933e7cb
+#EXTINF:-1 tvg-id="FailArmy.us@US" tvg-name="FailArmy" tvg-logo="https://i.imgur.com/VIpQJxL.png" tvg-country="US" tvg-language="English" group-title="Comedy",FailArmy [720p]
+https://failarmy-international-au.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="FailArmy.us@Italy" tvg-name="FailArmy Italy" tvg-logo="https://i.imgur.com/VIpQJxL.png" tvg-country="United States" tvg-language="English" group-title="Comedy",FailArmy Italy [720p]
+https://failarmy-international-it.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="FailArmy.us@Poland" tvg-name="FailArmy Poland" tvg-logo="https://i.imgur.com/VIpQJxL.png" tvg-country="United States" tvg-language="English" group-title="Comedy",FailArmy Poland [720p]
+https://bd93cfed.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZhaWxBcm15X0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="FailArmy.us@UK" tvg-name="FailArmy UK" tvg-logo="https://i.imgur.com/VIpQJxL.png" tvg-country="United Kingdom" tvg-language="English" group-title="Comedy",FailArmy UK [720p]
+https://failarmy-international-gb.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="5f6683cf9d615b5cb8b8545307bb86fb" tvg-name="Fluffy TV" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/5f6683cf9d615b5cb8b8545307bb86fb/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1781534217853_Roku_4_efefef_260x147.png" tvg-country="United States" tvg-language="English" group-title="Comedy",Fluffy TV [1080p]
+https://jmp2.uk/rok-5f6683cf9d615b5cb8b8545307bb86fb.m3u8
+#EXTINF:-1 tvg-id="36d277b3bb5b51890d55fa2c72ccf324" tvg-name="Ghosts" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/36d277b3bb5b51890d55fa2c72ccf324/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1790883740495_ghosts_logo_hud.png" tvg-country="United States" tvg-language="English" group-title="Comedy",Ghosts [1080p]
+https://jmp2.uk/rok-36d277b3bb5b51890d55fa2c72ccf324.m3u8
+#EXTINF:-1 tvg-id="giatv.211227" tvg-name="Giatv 211227" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Comedy",Giatv 211227 [720p]
+https://183.giatvcdn.com/giatvplayout7/giatv-211227/playlist.m3u8#00420ddecca8677a1b8556e8927c7ec9d49b494f2d750d259cdaf883f3d4a505
+#EXTINF:-1 tvg-id="HAHATV.sk@SD" tvg-name="HAHA TV" tvg-logo="" tvg-country="RS" tvg-language="English" group-title="Comedy",HAHA TV
+https://dash3.antik.sk/live/test_haha_tv/playlist.m3u8
+#EXTINF:-1 tvg-id="hbopop" tvg-name="Hbopop" tvg-logo="" tvg-country="BR" tvg-language="English" group-title="Comedy",Hbopop [1080p]
+https://cdnbarinas.tvzamora.com/hbopop/index.m3u8#1ac72ef63e9ceee16566a1c07805ccb79df779edf76f5a06342751e24ec7c408
+#EXTINF:-1 tvg-id="hbopophd" tvg-name="Hbopophd" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Comedy",Hbopophd [1080p]
+http://15.204.246.24:8080/HBOPOPHD/index.m3u8#836f62eecef4dd740ce1381f1bf70ec8dd91a2e2eeb5d4003009872c29aaa9e5
+#EXTINF:-1 tvg-id="InPuiiMei.ro@SD" tvg-name="In Puii Mei" tvg-logo="https://assets.antenaplay.ro/2026/05/07/aUyRzOHx0tkHM6SXjA9K.png" tvg-country="RO" tvg-language="English" group-title="Comedy",In Puii Mei
+https://live77cdn2.antenaplay.ro/live2_fast/ch7/stream.m3u8
+#EXTINF:-1 tvg-id="iRoast.ro@SD" tvg-name="iRoast" tvg-logo="https://assets.antenaplay.ro/2026/05/07/1CKR5EoJo1qeSZCe9lkT.png" tvg-country="RO" tvg-language="English" group-title="Comedy",iRoast
+https://live77cdn2.antenaplay.ro/live2_fast/ch3/stream.m3u8
+#EXTINF:-1 tvg-id="iUmor.ro@SD" tvg-name="iUmor" tvg-logo="https://assets.antenaplay.ro/2026/05/07/pB32HtJzC1i0xlH75Rb0.png" tvg-country="RO" tvg-language="English" group-title="Comedy",iUmor
+https://live77cdn2.antenaplay.ro/live2_fast/ch2/stream.m3u8
+#EXTINF:-1 tvg-id="KeyPeele.se@NO" tvg-name="Key & Peele NO" tvg-logo="https://images.pluto.tv/channels/65cba715dc10a40008034917/colorLogoPNG.png" tvg-country="United States" tvg-language="English" group-title="Comedy",Key & Peele NO
+https://jmp2.uk/plu-65cba7573ba51e00084d76e1.m3u8
+#EXTINF:-1 tvg-id="LaffMore.us@HD" tvg-name="LAFF More" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXPeIq2FZZ0c0_tnS3yGsucfl43JFJS2VQ9w&s.png" tvg-country="US" tvg-language="English" group-title="Comedy",LAFF More [1080p]
+https://amg01438-amg01438c45-vizio-us-9921.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TV2Comedy.hu@SD" tvg-name="like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Comedy"" tvg-logo="https://i.imgur.com/B02hbcV.png" tvg-country="United States" tvg-language="English" group-title="Comedy",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Comedy"
+#EXTVLCOPT:http-user-agent=mozilla/5.0 (windows nt 10.0; win64; x64) applewebkit/537.36 (khtml, like gecko) chrome/130.0.0.0 safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/tv2_comedy/index.m3u8=User-Agent=mozilla%2F5.0%20%28windows%20nt%2010.0%3B%20win64%3B%20x64%29%20applewebkit%2F537.36%20%28khtml%2C%20like%20gecko%29%20chrome%2F130.0.0.0%20safari%2F537.36
+http://88.212.7.14/live/tv2_comedy/index.m3u8
+#EXTINF:-1 tvg-id="HBOPopLatinAmerica.us@SD" tvg-name="like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="Comedy"" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/HBO_Pop.svg/960px-HBO_Pop.svg.png" tvg-country="United States" tvg-language="English" group-title="Comedy",like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="Comedy" [1080p]
+#EXTVLCOPT:http-user-agent=mozilla/5.0 (linux; android 16; pixel 10) applewebkit/537.36 (khtml, like gecko) chrome/158.0.0.0 mobile safari/537.36
+#EXTKODIPROP:https://cdnbarinas.tvzamora.com/hbopop/index.m3u8=User-Agent=mozilla%2F5.0%20%28linux%3B%20android%2016%3B%20pixel%2010%29%20applewebkit%2F537.36%20%28khtml%2C%20like%20gecko%29%20chrome%2F158.0.0.0%20mobile%20safari%2F537.36
+https://cdnbarinas.tvzamora.com/hbopop/index.m3u8
+#EXTINF:-1 tvg-id="MoreTVSitcoms.us@SD" tvg-name="More TV Sitcoms" tvg-logo="https://i.imgur.com/4mbhOEo.png" tvg-country="US" tvg-language="English" group-title="Comedy",More TV Sitcoms
+https://jmp2.uk/plu-6132619f9ddaa50007e7dd86.m3u8
+#EXTINF:-1 tvg-id="MysteryScienceTheater3000.us@SD" tvg-name="Mystery Science Theater 3000" tvg-logo="https://i.imgur.com/8KWjY4o.png" tvg-country="US" tvg-language="English" group-title="Comedy",Mystery Science Theater 3000 [1080p]
+https://d1c73nj8qxp55a.cloudfront.net/Mystery_Science_Theater_3000.m3u8
+#EXTINF:-1 tvg-id="NBCComedyVault.us@SD" tvg-name="NBC Comedy Vault" tvg-logo="https://i.imgur.com/nydZWwg.png" tvg-country="US" tvg-language="English" group-title="Comedy",NBC Comedy Vault [1080p]
+https://xumo-xumoent-vc-105-z0vpm.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-id="PersianaComedy.fr@SD" tvg-name="Persiana Comedy" tvg-logo="https://i.imgur.com/DBZ3Pi5.png" tvg-country="FR" tvg-language="English" group-title="Comedy",Persiana Comedy
+https://comedyhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="PlutoTVScherzierisate.de@IT" tvg-name="Pluto TV Scherzi e risate" tvg-logo="https://images.pluto.tv/channels/609404b0a8ec810007d8de9d/colorLogoPNG.png" tvg-country="DE" tvg-language="English" group-title="Comedy",Pluto TV Scherzi e risate
+https://jmp2.uk/plu-609404b0a8ec810007d8de9d.m3u8
+#EXTINF:-1 tvg-id="RiffTrax.us@US" tvg-name="RiffTrax" tvg-logo="https://i.imgur.com/hM4yKMn.png" tvg-country="US" tvg-language="English" group-title="Comedy",RiffTrax [720p]
+https://wurlrifftrax.global.transmit.live/hls/68222b9cbe836edbe6f39e74/playlist.m3u8
+#EXTINF:-1 tvg-id="USAJ3504706A" tvg-name="RiffTrax [Mirror 2]" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ3504706A_20260609T214530SQUARE.png" tvg-country="United States" tvg-language="English" group-title="Comedy",RiffTrax [Mirror 2] [720p]
+https://jmp2.uk/stvp-USAJ3504706A
+#EXTINF:-1 tvg-id="SirippoliTV.in@SD" tvg-name="Sirippoli TV" tvg-logo="https://dtil.tmsimg.com/assets/s143791_ld_h9_aa.png?lock=720x540" tvg-country="IN" tvg-language="Hindi" group-title="Comedy",Sirippoli TV
+https://segment.yuppcdn.net/240122/siripoli/playlist.m3u8
+#EXTINF:-1 tvg-id="SNLVault.us@SD" tvg-name="SNL Vault" tvg-logo="https://provider-static.plex.tv/epg/cms/production/712dae9e-9111-4bbc-8ea4-242e891ab5b3/snl-vault-fclogo-72-dpi-1500-x-1000-3-2-channel-logo-dark-plex-1.png" tvg-country="US" tvg-language="English" group-title="Comedy",SNL Vault [1080p]
+https://d4whmvwm0rdvi.cloudfront.net/10007/99993017/hls/master.m3u8?ads.xumo_channelId=99993017
+#EXTINF:-1 tvg-id="StarzComedy.us@East" tvg-name="Starz Comedy" tvg-logo="https://i.imgur.com/JpKvjZe.png" tvg-country="US" tvg-language="English" group-title="Comedy",Starz Comedy [1080p]
+http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8
+#EXTINF:-1 tvg-id="televisa.proveedor.distrito.comedia" tvg-name="Televisa Proveedor Distrito Comedia" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Comedy",Televisa Proveedor Distrito Comedia [1080p]
+http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8#a6d846ed79fda383b1dbfec2e72ad23cca717fbee2e65a58c8bf67fb2522fafd
+#EXTINF:-1 tvg-id="test.haha.tv" tvg-name="Test Haha Tv" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Comedy",Test Haha Tv
+https://dash3.antik.sk/live/test_haha_tv/playlist.m3u8#a67448952e64dc49d98c472e745116186de8e10c0add7a19c20f45a5ac8c753a
+#EXTINF:-1 tvg-id="bdb3cb29453a137748dfaeadae2f9d2b" tvg-name="TV Amor" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/bdb3cb29453a137748dfaeadae2f9d2b/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1765320641655_jira-generated-image-static-b6689660-306d-406e-adcb-d123fd2f979c.png" tvg-country="United States" tvg-language="English" group-title="Comedy",TV Amor [1080p]
+https://jmp2.uk/rok-bdb3cb29453a137748dfaeadae2f9d2b.m3u8
+#EXTINF:-1 tvg-id="TVLandSitcoms.us@SD" tvg-name="TV Land Sitcoms" tvg-logo="https://i.imgur.com/phHHs7l.png" tvg-country="US" tvg-language="English" group-title="Comedy",TV Land Sitcoms
+https://jmp2.uk/plu-5c2d64ffbdf11b71587184b8.m3u8
+#EXTINF:-1 tvg-id="tvoetv.humor" tvg-name="Tvoetv Humor" tvg-logo="" tvg-country="India" tvg-language="Telugu" group-title="Comedy",Tvoetv Humor [1080p]
+http://tvoetv.space:8080/tvoetv_humor/index.m3u8#156218eca034df76c558d76696762df77ab88f09dfb56779f930bc4e70bc7d1d
+#EXTINF:-1 tvg-id="TvoyeTVYumor.ru@SD" tvg-name="Tvoye TV Yumor" tvg-logo="https://smotret.tv/images/tvoe-tv-yumor.webp" tvg-country="RU" tvg-language="English" group-title="Comedy",Tvoye TV Yumor [1080p]
+http://tvoetv.space:8080/tvoetv_humor/index.m3u8
+#EXTINF:-1 tvg-id="uc6a8nsf" tvg-name="Uc6a8nsf" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Comedy",Uc6a8nsf
+https://tvsen3.aynaott.com/UC6a8nsf/index.m3u8#69b293a5a4b8ab29331f30362f434931fd9f709df7c7ecec03ce7a122a724124
+#EXTINF:-1 tvg-id="usa.starz.comedy" tvg-name="Usa Starz Comedy" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Comedy",Usa Starz Comedy [1080p]
+http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8#e15dc29b6cd3d4e9bdc7fc8b68997a2af1477e52b3fe1e526db68a689be23676
+#EXTINF:-1 tvg-id="Vayasemanita.us@Spain" tvg-name="Vaya semanita" tvg-logo="https://i.imgur.com/0bCLNUG.png" tvg-country="US" tvg-language="English" group-title="Comedy",Vaya semanita
+https://jmp2.uk/plu-5f28009b150b2500077766b8.m3u8
+#EXTINF:-1 tvg-id="vglive.sk.217489" tvg-name="Vglive Sk 217489" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Comedy",Vglive Sk 217489 [720p]
+https://pitaara-lg.vgcdn.net/v1/vglive-sk-217489/playlist.m3u8#89bf1400dc80f8951d812c23d477091a82c5cfe58201907291061cd9d4e07096

@@ -6,14 +6,6 @@ http://93.86.254.37:52935/live/web/playlist.m3u8
 https://edge-rs-06.maksnet.tv/blictv-secure/smil:blictv-secure.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="HAHATV.sk@SD" tvg-name="HAHA TV" tvg-logo="" tvg-country="RS" tvg-language="English" group-title="Comedy",HAHA TV
 https://dash3.antik.sk/live/test_haha_tv/playlist.m3u8
-#EXTINF:-1 tvg-id="HappyChannel.ro@HD" tvg-name="Happy Channel HD" tvg-logo="https://i.imgur.com/kpFaiku.png" tvg-country="RS" tvg-language="English" group-title="Entertainment",Happy Channel HD
-https://live77cdn2.antenaplay.ro/live2_aws4_sdi12/live2_aws4_sdi12_5000k.m3u8
-#EXTINF:-1 tvg-id="InformerTV.rs@SD" tvg-name="Informer TV" tvg-logo="https://i.imgur.com/9wdEHRf.png" tvg-country="RS" tvg-language="English" group-title="News",Informer TV [720p]
-#EXTVLCOPT:http-referrer=https://informer.rs/
-#EXTKODIPROP:https://edge-rs-01.maksnet.tv/informertv-secure/web/playlist.m3u8=Referer=https%3A%2F%2Finformer.rs%2F
-https://edge-rs-01.maksnet.tv/informertv-secure/web/playlist.m3u8
-#EXTINF:-1 tvg-id="KurirTV.rs@SD" tvg-name="Kurir TV" tvg-logo="https://i.imgur.com/HBPnUD5.png" tvg-country="RS" tvg-language="English" group-title="News",Kurir TV
-https://static.am.mediaoutcast.com/storage/nQJnjJkO/nQJnjJkO/stream/O68x4o8g/720p/720p.m3u8
 #EXTINF:-1 tvg-id="NovosadskaTV.rs@SD" tvg-name="Novosadska TV" tvg-logo="https://i.imgur.com/s0SCAeV.png" tvg-country="RS" tvg-language="English" group-title="General",Novosadska TV
 https://live.novosadska.tv/hls/mystream.m3u8
 #EXTINF:-1 tvg-id="PannonTV.rs@SD" tvg-name="Pannon TV" tvg-logo="https://i.imgur.com/xQa2idL.png" tvg-country="RS" tvg-language="English" group-title="General",Pannon TV
@@ -40,7 +32,7 @@ https://ctv.dc.beltelecom.by/ctv/ctv.stream/playlist.m3u8
 https://lstv.duckdns.org:449/hls/stv.m3u8#58afea7150e66ac7649b632daa4eefc4f4cc170a073a9f5cc8c07a9d6c1d4a9f
 #EXTINF:-1 tvg-id="STV.hr@SD" tvg-name="STV HD [Mirror 3]" tvg-logo="https://i.imgur.com/Z3yRl17.png" tvg-country="RS" tvg-language="English" group-title="General",STV HD [Mirror 3]
 http://89.201.163.244:8080/hls/hdmi.m3u8
-#EXTINF:-1 tvg-id="SuperTVSmederevo.rs@SD" tvg-name="Super TV Smederevo" tvg-logo="https://i.imgur.com/IPe4ZdL.png" tvg-country="RS" tvg-language="English" group-title="General",Super TV Smederevo [480p]
+#EXTINF:-1 tvg-id="SuperTVSmederevo.rs@SD" tvg-name="Super TV Smederevo" tvg-logo="https://i.imgur.com/IPe4ZdL.png" tvg-country="RS" tvg-language="English" group-title="General",Super TV Smederevo
 https://183.giatvcdn.com/ssh101/ssh101/televizijasuper/playlist.m3u8
 #EXTINF:-1 tvg-id="TDIRadioTV.rs@SD" tvg-name="TDI Radio TV" tvg-logo="https://i.imgur.com/POdTmaD.png" tvg-country="RS" tvg-language="English" group-title="Music",TDI Radio TV [720p]
 https://peer2.tdiradio.com/static/streaming-playlists/hls/8f5d84ce-e8ac-4109-9975-9665f5605557/master.m3u8
@@ -54,11 +46,9 @@ https://vod1.laki.eu/live/hram/index.m3u8
 https://live.jefimija.eu/hls/stream.m3u8
 #EXTINF:-1 tvg-id="TVKragujevac.rs@SD" tvg-name="TV Kragujevac" tvg-logo="https://i.imgur.com/j0UMFNs.png" tvg-country="RS" tvg-language="English" group-title="General",TV Kragujevac [480p]
 https://edge-rs-03.maksnet.tv/rtvkg/uzivo/playlist.m3u8
-#EXTINF:-1 tvg-id="TVPanon.rs@SD" tvg-name="TV Panon" tvg-logo="https://i.imgur.com/9ZKA4Gx.png" tvg-country="RS" tvg-language="English" group-title="General",TV Panon
-https://stream2.nmih.hu:4102/live.m3u8
-#EXTINF:-1 tvg-id="TVPiKanal.rs@SD" tvg-name="TV Pi Kanal" tvg-logo="https://i.imgur.com/8ugnFa3.png" tvg-country="RS" tvg-language="English" group-title="General",TV Pi Kanal
-https://stream.pikanal.rs/pikanal/pgm.m3u8
 #EXTINF:-1 tvg-id="TVPirot.rs@SD" tvg-name="TV Pirot" tvg-logo="https://i.imgur.com/o5y1ok6.png" tvg-country="RS" tvg-language="English" group-title="General",TV Pirot [480p]
 https://edge-rs-01.maksnet.tv/tvpirot/uzivo/playlist.m3u8
 #EXTINF:-1 tvg-id="TVSE.ro@SD" tvg-name="TV SE" tvg-logo="https://i.imgur.com/r4zKU1e.png" tvg-country="RS" tvg-language="English" group-title="Undefined",TV SE
 http://91.235.165.117:8001/play/a00p/index.m3u8
+#EXTINF:-1 tvg-id="ZICOTV.rs@SD" tvg-name="ZICO TV" tvg-logo="https://i.imgur.com/8wbTnNW.png" tvg-country="RS" tvg-language="English" group-title="Music",ZICO TV [720p]
+https://gjirafa-video-live.gjirafa.net/gjvideo-live/j3a-n14-2pf-g3s/index.m3u8

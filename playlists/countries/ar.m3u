@@ -1,11 +1,15 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
+#EXTINF:-1 tvg-id="247CanaldeNoticias.ar@SD" tvg-name="24/7 Canal de Noticias" tvg-logo="https://i.imgur.com/4hDCB1M.png" tvg-country="AR" tvg-language="English" group-title="News",24/7 Canal de Noticias [720p]
+https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8
 #EXTINF:-1 tvg-id="ABTVBariloche.ar@SD" tvg-name="Abtvbariloche" tvg-logo="https://i.imgur.com/l4TSfDr.png" tvg-country="AR" tvg-language="English" group-title="General",Abtvbariloche
 https://videostream.shockmedia.com.ar/hls/abtvbariloche/abtvbariloche.m3u8
 #EXTINF:-1 tvg-id="abtvbariloche.mirror.2" tvg-name="Abtvbariloche [Mirror 2]" tvg-logo="" tvg-country="AR" tvg-language="English" group-title="AR",Abtvbariloche [Mirror 2]
 https://videostream.shockmedia.com.ar/hls/abtvbariloche/abtvbariloche.m3u8#cc9c9ba0139c1e8f3d165b565feccd61d33fca5b22595c836275087e0e6b5f2f
 #EXTINF:-1 tvg-id="AlternaTV.ar@SD" tvg-name="AlternaTV" tvg-logo="https://tv.alterna.ar/alternatv.png" tvg-country="AR" tvg-language="English" group-title="Culture;Documentary;Entertainment;General;Movies;Music",AlternaTV
 https://tv.alterna.ar/web/live.m3u8
+#EXTINF:-1 tvg-id="america.tv" tvg-name="America Tv" tvg-logo="" tvg-country="AR" tvg-language="English" group-title="AR",America Tv [1080p]
+http://190.93.224.42/AMERICA-TV/index.m3u8#280a8ead6e83e929092e78d31c727c02d7df41225f412dc60fda07988b59e87b
 #EXTINF:-1 tvg-id="ArgentinisimaSatelital.ar@SD" tvg-name="Argentinisima Satelital" tvg-logo="https://i.imgur.com/xFgJawa.png" tvg-country="AR" tvg-language="English" group-title="General",Argentinisima Satelital
 https://stream1.sersat.com/hls/argentinisima.m3u8
 #EXTINF:-1 tvg-id="AzaharesRadiovisualMultimedia.ar@SD" tvg-name="Azahares Radiovisual Multimedia" tvg-logo="https://i.imgur.com/g1BFoSs.png" tvg-country="AR" tvg-language="English" group-title="Music",Azahares Radiovisual Multimedia [720p]
@@ -18,18 +22,18 @@ https://videostream.shockmedia.com.ar:19360/beatsradio/beatsradio.m3u8#8383028a0
 https://vivo.solumedia.com:19360/bvnet/bvnet.m3u8
 #EXTINF:-1 tvg-id="CableImagenArmstrong.ar@SD" tvg-name="Cable Imagen Armstrong" tvg-logo="https://i.imgur.com/U9NuJQC.png" tvg-country="AR" tvg-language="English" group-title="Undefined",Cable Imagen Armstrong [720p]
 https://stream.arcast.com.ar/casse/casse/playlist.m3u8
-#EXTINF:-1 tvg-id="Cadena103TV.ar@SD" tvg-name="Cadena103.TV" tvg-logo="https://i.imgur.com/vBsry35.png" tvg-country="AR" tvg-language="English" group-title="Undefined",Cadena103.TV [720p]
+#EXTINF:-1 tvg-id="Cadena103TV.ar@SD" tvg-name="Cadena103" tvg-logo="https://i.imgur.com/vBsry35.png" tvg-country="AR" tvg-language="English" group-title="Undefined",Cadena103 [720p]
 https://streamlov.alsolnet.com/cadena103/live/playlist.m3u8
-#EXTINF:-1 tvg-id="Canal1.cr@SD" tvg-name="Canal 1" tvg-logo="https://i.ibb.co/KhNS8Dy/cropped-logoo-1.png" tvg-country="AR" tvg-language="English" group-title="General",Canal 1 [720p]
-https://5d0d1d7a6be9e.streamlock.net/sicom/canal1/playlist.m3u8#36f9516739b1b7e208b6caee5daf965d572ec20d8131bf1284d99f32efea762f
-#EXTINF:-1 tvg-id="Canal1.cr@SD" tvg-name="Canal 1 [Mirror 2]" tvg-logo="https://i.ibb.co/KhNS8Dy/cropped-logoo-1.png" tvg-country="AR" tvg-language="English" group-title="General",Canal 1 [Mirror 2]
+#EXTINF:-1 tvg-id="cadena103.mirror.2" tvg-name="Cadena103 [Mirror 2]" tvg-logo="" tvg-country="AR" tvg-language="English" group-title="AR",Cadena103 [Mirror 2] [720p]
+https://streamlov.alsolnet.com/cadena103/live/playlist.m3u8#c0364b90cb34d4c28419a554c27ebf91145626e8c8db6cd0681f299ea3cb834a
+#EXTINF:-1 tvg-id="Canal1.cr@SD" tvg-name="Canal 1" tvg-logo="https://i.ibb.co/KhNS8Dy/cropped-logoo-1.png" tvg-country="AR" tvg-language="English" group-title="General",Canal 1
 https://vid.canal1cr.com:3424/multi_live/play_720.m3u8
+#EXTINF:-1 tvg-id="Canal1.co@SD" tvg-name="Canal 1 [Mirror 2]" tvg-logo="https://i.imgur.com/YFywPLC.png" tvg-country="AR" tvg-language="English" group-title="General",Canal 1 [Mirror 2]
+http://190.109.2.92:8000/play/a010/index.m3u8
 #EXTINF:-1 tvg-id="Canal10Goya.ar@SD" tvg-name="Canal 10 Goya" tvg-logo="https://i.ibb.co/cySdXxP/unnamed-5.png" tvg-country="AR" tvg-language="English" group-title="General",Canal 10 Goya
 https://tv.streamcasthd.com:3637/live/canal10goyalive.m3u8
 #EXTINF:-1 tvg-id="Canal11delaCosta.ar@SD" tvg-name="Canal 11 de la Costa" tvg-logo="https://i.imgur.com/yYExcq1.jpg" tvg-country="AR" tvg-language="English" group-title="Undefined",Canal 11 de la Costa
 https://vivo.solumedia.com:19360/dadaproductora/dadaproductora.m3u8
-#EXTINF:-1 tvg-id="Canal11Machagai.ar@SD" tvg-name="Canal 11 Machagai" tvg-logo="https://i.imgur.com/1pXrcdO.jpg" tvg-country="AR" tvg-language="English" group-title="Undefined",Canal 11 Machagai
-https://srv2.zcast.com.br/machagay/machagay/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal13.cl@SD" tvg-name="Canal 13" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Canal_13_2025.svg/960px-Canal_13_2025.svg.png" tvg-country="AR" tvg-language="English" group-title="General",Canal 13 [1080p]
 http://15.204.246.24:8080/Canal13HD/index.m3u8
 #EXTINF:-1 tvg-id="Canal13.gt@SD" tvg-name="Canal 13 [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f2/Canal_13_Guatemala_Logo.svg" tvg-country="AR" tvg-language="English" group-title="General",Canal 13 [Mirror 2]
@@ -50,14 +54,10 @@ https://5fe2654d6127d.streamlock.net/telemetrika3/_definst_/videotelemetrika3/pl
 https://stream.arcast.com.ar/c3lapampa/ngrp:c3lapampa_all/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal3LasHeras.ar@SD" tvg-name="Canal 3 Las Heras" tvg-logo="https://i.imgur.com/bd2afET.png" tvg-country="AR" tvg-language="English" group-title="Undefined",Canal 3 Las Heras [720p]
 https://stream.arcast.com.ar/canal3/canal3/playlist.m3u8
-#EXTINF:-1 tvg-id="Canal3Pinamar.ar@SD" tvg-name="Canal 3 Pinamar" tvg-logo="https://i.imgur.com/IABFaH1.png" tvg-country="AR" tvg-language="English" group-title="Undefined",Canal 3 Pinamar
-http://intelincloud01.com.ar/hls/cn3/index.m3u8
-#EXTINF:-1 tvg-id="Canal3Tacural.ar@SD" tvg-name="Canal 3 Tacural" tvg-logo="https://i.imgur.com/RKvSa52.jpeg" tvg-country="AR" tvg-language="English" group-title="General",Canal 3 Tacural
-http://vivo.canal3tacural.com.ar:8081/hls/stream.m3u8
-#EXTINF:-1 tvg-id="Canal4Esquel.ar@SD" tvg-name="Canal 4 Esquel" tvg-logo="https://i.imgur.com/6kbOr16.png" tvg-country="AR" tvg-language="English" group-title="Undefined",Canal 4 Esquel [720p]
-https://stream.arcast.com.ar/canal4esquel/canal4esquel/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal4Jujuy.ar@SD" tvg-name="Canal 4 Jujuy" tvg-logo="https://i.imgur.com/qB6I274.png" tvg-country="AR" tvg-language="English" group-title="Undefined",Canal 4 Jujuy [1080p]
 https://5cd577a3dd8ec.streamlock.net/CANAL4/smil:CANAL4.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal4SanJuan.ar@SD" tvg-name="Canal 4 San Juan" tvg-logo="https://i.imgur.com/MsCnwRA.png" tvg-country="AR" tvg-language="English" group-title="Undefined",Canal 4 San Juan [720p]
+https://streamlov.alsolnet.com/canal4sanjuan/live/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal5DelPueblo.ar@SD" tvg-name="Canal 5 Del Pueblo" tvg-logo="https://i.ibb.co/XzcYYMc/Canal-5-alcorta-ver.jpg" tvg-country="AR" tvg-language="English" group-title="General",Canal 5 Del Pueblo
 https://stmv4.voxtvhd.com.br/canal5pueblo/canal5pueblo/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal5SantaFe.ar@SD" tvg-name="Canal 5 Santa Fe" tvg-logo="https://i.imgur.com/WX0esjQ.png" tvg-country="AR" tvg-language="English" group-title="Undefined",Canal 5 Santa Fe [720p]
@@ -68,6 +68,8 @@ https://online.coopmorteros.coop/canal50/vivo.m3u8
 https://stream.arcast.live/canal7jujuy/ngrp:canal7jujuy_all/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal7Neuquen.ar@SD" tvg-name="Canal 7 Neuquen" tvg-logo="https://i.ibb.co/BrvQsWm/C7neuquenlogo2023.png" tvg-country="AR" tvg-language="English" group-title="General",Canal 7 Neuquen [720p]
 https://stream.arcast.com.ar/c7nq/ngrp:c7nq_all/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal7Salta.ar@SD" tvg-name="Canal 7 Salta" tvg-logo="https://i.imgur.com/CudG6sl.png" tvg-country="AR" tvg-language="English" group-title="Undefined",Canal 7 Salta
+https://vivo.solumedia.com:19360/cooperativa/cooperativa.m3u8
 #EXTINF:-1 tvg-id="Canal79LaCosta.ar@SD" tvg-name="Canal 79 La Costa" tvg-logo="https://i.imgur.com/HYuSqJy.png" tvg-country="AR" tvg-language="English" group-title="Undefined",Canal 79 La Costa
 https://streamconex.com:19360/lacosta/lacosta.m3u8
 #EXTINF:-1 tvg-id="Canal79MardelPlata.ar@SD" tvg-name="Canal 79 Mar del Plata" tvg-logo="https://i.imgur.com/I93ypGY.png" tvg-country="AR" tvg-language="English" group-title="Undefined",Canal 79 Mar del Plata
@@ -80,14 +82,14 @@ https://streamconex.com:19360/santaclara-1/santaclara-1.m3u8
 https://streamconex.com:19360/villamaza/villamaza.m3u8
 #EXTINF:-1 tvg-id="Canal8MardelPlata.ar@SD" tvg-name="Canal 8 Mar del Plata" tvg-logo="https://i.imgur.com/G7TaQ1L.png" tvg-country="AR" tvg-language="English" group-title="Undefined",Canal 8 Mar del Plata [1080p]
 https://canal8mdq.unpocodeawita.workers.dev
-#EXTINF:-1 tvg-id="Canal9Link.ar@SD" tvg-name="Canal 9 Link" tvg-logo="https://audios.radiosnet.com.ar/imgwikidat/img_cuerpo/canal+9+buenos+aires9.jpg" tvg-country="AR" tvg-language="English" group-title="Entertainment",Canal 9 Link [720p]
-https://617c5175c970b.streamlock.net:4444/9linklivert/smil:9linkmultibr.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Canal9Resistencia.ar@SD" tvg-name="Canal 9 Resistencia" tvg-logo="https://i.imgur.com/xqgRFpC.png" tvg-country="AR" tvg-language="English" group-title="General",Canal 9 Resistencia [720p]
-http://coninfo.net:1935/9linklivert/smil:9linkmultibr.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal99Miramar.ar@SD" tvg-name="Canal 99 Miramar" tvg-logo="https://i.imgur.com/PblsZxz.jpeg" tvg-country="AR" tvg-language="English" group-title="General",Canal 99 Miramar
 https://vivo.solumedia.com:19360/cardinal/cardinal.m3u8
 #EXTINF:-1 tvg-id="CanalOrbe21.ar@SD" tvg-name="Canal Orbe 21" tvg-logo="https://i.imgur.com/USD6Wn8.png" tvg-country="AR" tvg-language="English" group-title="Religious",Canal Orbe 21 [1080p]
 https://stream.arcast.net:4443/canal21/ngrp:canal21_all/playlist.m3u8
+#EXTINF:-1 tvg-id="CanalProvincial.ar@SD" tvg-name="Canal Provincial" tvg-logo="https://i.imgur.com/bXHHtcb.png" tvg-country="AR" tvg-language="English" group-title="General",Canal Provincial
+https://streaming.telered.com.ar/provincial/streaming/mystream.m3u8
+#EXTINF:-1 tvg-id="canal.rural" tvg-name="Canal Rural" tvg-logo="" tvg-country="AR" tvg-language="English" group-title="AR",Canal Rural [480p]
+http://186.219.52.187/canal_rural/index.m3u8#6b47b7c81c217fb99243b0e19591783710abcc9b3245ca8fdac3284666d2867e
 #EXTINF:-1 tvg-id="CanalSantaMaria.ar@SD" tvg-name="Canal Santa Maria" tvg-logo="https://www.canalsantamaria.com.ar/images/santamaria_logo.jpg" tvg-country="AR" tvg-language="English" group-title="Religious",Canal Santa Maria
 https://streaming.telered.com.ar/santa-maria/streaming/mystream.m3u8
 #EXTINF:-1 tvg-id="CanalShowsport.ar@SD" tvg-name="Canal Showsport" tvg-logo="https://i.imgur.com/0L9tW3Z.png" tvg-country="AR" tvg-language="English" group-title="Sports",Canal Showsport
@@ -98,10 +100,10 @@ https://tdcserver.com:19360/tdconlione-2/tdconlione-2.m3u8
 https://videostream.shockmedia.com.ar/hls/canaluniversidadmdp/canaluniversidadmdp.m3u8
 #EXTINF:-1 tvg-id="CanalPlus.fr@SD" tvg-name="Canal+" tvg-logo="https://i.imgur.com/5HcyMnW.png" tvg-country="AR" tvg-language="English" group-title="Entertainment",Canal+
 https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/4177424223ffc540a587de
-#EXTINF:-1 tvg-id="Canal7Salta.ar@SD" tvg-name="Canal7salta" tvg-logo="https://i.imgur.com/CudG6sl.png" tvg-country="AR" tvg-language="English" group-title="Undefined",Canal7salta
-https://vivo.solumedia.com:19360/cooperativa/cooperativa.m3u8
-#EXTINF:-1 tvg-id="canal7salta.mirror.2" tvg-name="Canal7salta [Mirror 2]" tvg-logo="" tvg-country="AR" tvg-language="English" group-title="AR",Canal7salta [Mirror 2]
-https://vivo.solumedia.com:19360/canal7salta/canal7salta.m3u8#6aea95d42d7f6956ef2b02772327dfa88d37242aff783406c004b354128fe93d
+#EXTINF:-1 tvg-id="Canal4Esquel.ar@SD" tvg-name="Canal4esquel" tvg-logo="https://i.imgur.com/6kbOr16.png" tvg-country="AR" tvg-language="English" group-title="Undefined",Canal4esquel [720p]
+https://stream.arcast.com.ar/canal4esquel/canal4esquel/playlist.m3u8
+#EXTINF:-1 tvg-id="canal4esquel.mirror.2" tvg-name="Canal4esquel [Mirror 2]" tvg-logo="" tvg-country="AR" tvg-language="English" group-title="AR",Canal4esquel [Mirror 2] [720p]
+https://stream.arcast.com.ar/canal4esquel/canal4esquel/playlist.m3u8#efa447bcd8c8a237707a10c3ef02fdaf5ceae7844952028e6c0125eae67da02e
 #EXTINF:-1 tvg-id="CatamarcaTV.ar@SD" tvg-name="Catamarca TV" tvg-logo="https://i.imgur.com/CEuPoqG.png" tvg-country="AR" tvg-language="English" group-title="Culture;News",Catamarca TV [720p]
 https://stream.arcast.com.ar/canal7catamarca/ngrp:canal7catamarca_all/playlist.m3u8?DVR=
 #EXTINF:-1 tvg-id="CeltaTV.ar@SD" tvg-name="Celta" tvg-logo="https://i.imgur.com/rwoIF4w.png" tvg-country="AR" tvg-language="English" group-title="Undefined",Celta
@@ -112,18 +114,14 @@ https://vivo.solumedia.com:19360/celta/celta.m3u8#c16df5e787100d244f0b6e633dcb52
 https://media.cdnvid.com/public/1tgsjc7hs1kv.m3u8
 #EXTINF:-1 tvg-id="ChamameTV.ar@SD" tvg-name="Chamame TV" tvg-logo="https://i.imgur.com/JigzJck.png" tvg-country="AR" tvg-language="English" group-title="Music",Chamame TV
 https://srv4.zcast.com.br/chamametv/chamametv/playlist.m3u8
-#EXTINF:-1 tvg-id="CiudadTVResistencia.ar@SD" tvg-name="Ciudad TV Resistencia" tvg-logo="https://i.imgur.com/oL8SMTL.png" tvg-country="AR" tvg-language="English" group-title="General",Ciudad TV Resistencia [1080p]
-https://617c5175c970b.streamlock.net:4444/chacodxdtv/livenew/playlist.m3u8
 #EXTINF:-1 tvg-id="CorreaRadiovision.ar@SD" tvg-name="Correa Radiovision" tvg-logo="https://i.imgur.com/bNCGzjf.jpeg" tvg-country="AR" tvg-language="English" group-title="General",Correa Radiovision [720p]
 https://stream.arcast.net:4443/correadigital/canal12/playlist.m3u8
-#EXTINF:-1 tvg-id="CorrientesTV.ar@SD" tvg-name="Corrientes TV" tvg-logo="https://i.imgur.com/7PBkvRp.png" tvg-country="AR" tvg-language="English" group-title="General",Corrientes TV
-https://617c5175c970b.streamlock.net:4444/13max2/live13maxtv2026/playlist.m3u8
-#EXTINF:-1 tvg-id="TVCosmos.pe@SD" tvg-name="Cosmos TV" tvg-logo="https://i.imgur.com/nr4ctt4.png" tvg-country="AR" tvg-language="English" group-title="General",Cosmos TV
-https://videoserver.tmcreativos.com:19360/tvcosmos/tvcosmos.m3u8
-#EXTINF:-1 tvg-id="CosmosTv.ar@HD" tvg-name="Cosmos TV [Mirror 2]" tvg-logo="https://i0.wp.com/fmcosmos.com/wp-content/uploads/2021/11/COSMOS-TV.png" tvg-country="AR" tvg-language="English" group-title="Movies;News",Cosmos TV [Mirror 2]
-https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8
-#EXTINF:-1 tvg-id="CosmosTV.py@SD" tvg-name="Cosmos TV [Mirror 3]" tvg-logo="https://i.imgur.com/dAMyExY.jpg" tvg-country="AR" tvg-language="English" group-title="Science",Cosmos TV [Mirror 3]
+#EXTINF:-1 tvg-id="CosmosTV.py@SD" tvg-name="Cosmos" tvg-logo="https://i.imgur.com/dAMyExY.jpg" tvg-country="AR" tvg-language="English" group-title="Science",Cosmos
 https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8
+#EXTINF:-1 tvg-id="CosmosTv.ar@HD" tvg-name="Cosmos [Mirror 2]" tvg-logo="https://i0.wp.com/fmcosmos.com/wp-content/uploads/2021/11/COSMOS-TV.png" tvg-country="AR" tvg-language="English" group-title="Movies;News",Cosmos [Mirror 2]
+https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8
+#EXTINF:-1 tvg-id="CosmosTv.ar@SD" tvg-name="Cosmos [Mirror 3]" tvg-logo="https://i0.wp.com/fmcosmos.com/wp-content/uploads/2021/11/COSMOS-TV.png" tvg-country="AR" tvg-language="English" group-title="Movies;News",Cosmos [Mirror 3]
+https://canaletaplus.com:3922/live/cosmoslive.m3u8
 #EXTINF:-1 tvg-id="CumbiaMix.ar@HD" tvg-name="Cumbiamix" tvg-logo="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/6901dfd41a05195b77301d7b/b306e57e4_Logo-TV-C.png" tvg-country="AR" tvg-language="English" group-title="Music",Cumbiamix [720p]
 https://cloud.tvomix.com/CUMBIAMIX/index.m3u8
 #EXTINF:-1 tvg-id="cumbiamix.mirror.2" tvg-name="Cumbiamix [Mirror 2]" tvg-logo="" tvg-country="AR" tvg-language="English" group-title="Music",Cumbiamix [Mirror 2] [720p]
@@ -150,36 +148,24 @@ http://15.204.246.24:8080/ElGourmetHD/index.m3u8
 http://190.93.224.42/EL-GOURMET/index.m3u8#98559c3b1a30deb6cb8f5336dccace49a9226d849744bde9e72921102088419f
 #EXTINF:-1 tvg-id="europaeuropa.hd" tvg-name="Europaeuropa Hd" tvg-logo="" tvg-country="AR" tvg-language="English" group-title="AR",Europaeuropa Hd [1080p]
 https://iptv.bitred.cl/EUROPAEUROPA_HD/index.m3u8#d158735bd708abfeac352a24bc129acb0bf6493e18b4a1272d1ea02ae00ac14d
-#EXTINF:-1 tvg-id="extra" tvg-name="Extra" tvg-logo="https://i.imgur.com/KCBurST.png" tvg-country="AR" tvg-language="English" group-title="Italy",Extra [1080p]
-https://media.rtvnoord.nl/live/rtvnoord/extra/index.m3u8#41997f5d128678ccf5b27dc8b5f85b670f4790556c19ac270a035f754b6ebfdc
-#EXTINF:-1 tvg-id="extra.mirror.2" tvg-name="Extra [Mirror 2]" tvg-logo="https://i.imgur.com/KCBurST.png" tvg-country="AR" tvg-language="English" group-title="Italy",Extra [Mirror 2]
+#EXTINF:-1 tvg-id="extra.tv" tvg-name="Extra Tv" tvg-logo="https://i.imgur.com/KCBurST.png" tvg-country="AR" tvg-language="English" group-title="Italy",Extra Tv
 https://rst2.saiuzwebnetwork.it:8081/extratvlive/index.m3u8
 #EXTINF:-1 tvg-id="GarageTVLatinAmerica.ar@SD" tvg-name="Garage TV Latin America" tvg-logo="https://i.imgur.com/FqFxog1.png" tvg-country="AR" tvg-language="English" group-title="Auto",Garage TV Latin America
 https://stream1.sersat.com/hls/garagetv.m3u8
 #EXTINF:-1 tvg-id="ItelTVCanal2.ar@SD" tvg-name="Itel TV Canal 2" tvg-logo="https://i.imgur.com/OxmpRDx.png" tvg-country="AR" tvg-language="English" group-title="General",Itel TV Canal 2
 https://proxystream.iteltv.com.ar/output/iteltv/playlist.m3u8
-#EXTINF:-1 tvg-id="KpopMix.ar@SD" tvg-name="Kpopmix" tvg-logo="https://tvomix.com/Logos/Kpopmix.png" tvg-country="AR" tvg-language="English" group-title="Undefined",Kpopmix [720p]
+#EXTINF:-1 tvg-id="KpopMix.ar@SD" tvg-name="Kpop Mix" tvg-logo="https://tvomix.com/Logos/Kpopmix.png" tvg-country="AR" tvg-language="English" group-title="Undefined",Kpop Mix [720p]
 https://cloud.tvomix.com/KPOPMIX/index.m3u8
-#EXTINF:-1 tvg-id="kpopmix.mirror.2" tvg-name="Kpopmix [Mirror 2]" tvg-logo="" tvg-country="AR" tvg-language="English" group-title="AR",Kpopmix [Mirror 2] [720p]
-https://cloud.tvomix.com/KPOPMIX/index.m3u8#dce1454903beed4f2e131304e8f65388c5fabd0be270745fc6b38b5966d25da4
 #EXTINF:-1 tvg-id="LitusTV.ar@SD" tvg-name="Litus TV" tvg-logo="https://i.imgur.com/QIGSf4L.png" tvg-country="AR" tvg-language="English" group-title="General",Litus TV [1080p]
 https://edge.enhdtv.com/litustv/index.m3u8
 #EXTINF:-1 tvg-id="MasFM.ar@SD" tvg-name="Masfm" tvg-logo="https://i.imgur.com/TJ4gWQM.png" tvg-country="AR" tvg-language="English" group-title="Music",Masfm
 https://vivo.solumedia.com:19360/masfm/masfm.m3u8
 #EXTINF:-1 tvg-id="masfm.mirror.2" tvg-name="Masfm [Mirror 2]" tvg-logo="" tvg-country="AR" tvg-language="English" group-title="AR",Masfm [Mirror 2]
 https://vivo.solumedia.com:19360/masfm/masfm.m3u8#8058e0987a5779fb33218520205015b332f415dd1365e1653847fe7b28d3c239
-#EXTINF:-1 tvg-id="masmusica" tvg-name="Masmusica" tvg-logo="" tvg-country="AR" tvg-language="English" group-title="AR",Masmusica
-https://video.ejeserver.com/live/masmusica.m3u8#0f4cfd46697b5c4ebaca3518295ab200c53b993c06a307ab5d547c6ca1106d20
-#EXTINF:-1 tvg-id="masmusica.mirror.2" tvg-name="Masmusica [Mirror 2]" tvg-logo="" tvg-country="AR" tvg-language="English" group-title="AR",Masmusica [Mirror 2]
-https://movil.ejeserver.com/live/masmusica.m3u8#e5f80191f24d8898773b0892d5ae333fe92b20ba73cd2753107a03c53f99b143
-#EXTINF:-1 tvg-id="MercurioNoticias.ar@SD" tvg-name="Mercurio Noticias" tvg-logo="https://i.imgur.com/sfd87LX.png" tvg-country="AR" tvg-language="English" group-title="News",Mercurio Noticias
-https://videostream.shockmedia.com.ar/hls/mercuriotv/mercuriotv.m3u8
 #EXTINF:-1 tvg-id="MultivisionFederal.ar@SD" tvg-name="Multivision Federal" tvg-logo="https://i.imgur.com/jX0lqy3.png" tvg-country="AR" tvg-language="English" group-title="News",Multivision Federal
 https://videostream.shockmedia.com.ar/hls/multivisionfederal/multivisionfederal.m3u8
 #EXTINF:-1 tvg-id="NeoTV.ar@SD" tvg-name="Neo TV" tvg-logo="https://i.imgur.com/Xtu85tb.png" tvg-country="AR" tvg-language="English" group-title="General",Neo TV
 https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
-#EXTINF:-1 tvg-id="NGFederal.ar@SD" tvg-name="NG Federal" tvg-logo="https://i.imgur.com/lJCIqYn.png" tvg-country="AR" tvg-language="English" group-title="General",NG Federal [720p]
-http://www.coninfo.net:1935/tvlink/live/playlist.m3u8
 #EXTINF:-1 tvg-id="PlimPlim.ar@SD" tvg-name="Plim Plim" tvg-logo="https://i.imgur.com/MYc8srh.png" tvg-country="AR" tvg-language="English" group-title="Animation;Kids",Plim Plim
 http://45.70.168.162:1503/play/a02a/index.m3u8
 #EXTINF:-1 tvg-id="PowerMaxRadioTV.ar@SD" tvg-name="Power Max Radio TV" tvg-logo="https://i.ibb.co/qgZLYDj/channels4-profile-6.jpg" tvg-country="AR" tvg-language="English" group-title="Entertainment",Power Max Radio TV
@@ -204,16 +190,16 @@ https://media.neuquen.gov.ar/rtn/television/media.m3u8
 https://player.videohost.click/senillosatv/senillosatv/playlist.m3u8
 #EXTINF:-1 tvg-id="SicardiTV.ar@SD" tvg-name="Sicardi TV" tvg-logo="https://i.imgur.com/W2EUIL2.png" tvg-country="AR" tvg-language="English" group-title="Undefined",Sicardi TV
 https://vivo.solumedia.com:19360/sicarditv/sicarditv.m3u8
+#EXTINF:-1 tvg-id="SionTV.ar@SD" tvg-name="Sion TV" tvg-logo="https://i.imgur.com/qeroYLq.png" tvg-country="AR" tvg-language="English" group-title="Religious",Sion TV
+https://tv.streamcasthd.com:3536/live/siontvlive.m3u8
 #EXTINF:-1 tvg-id="SoliveTV.ar@SD" tvg-name="Solive TV" tvg-logo="https://i.imgur.com/dyUxugT.png" tvg-country="AR" tvg-language="English" group-title="Undefined",Solive TV
 https://stmv6.voxtvhd.com.br/solivetv/solivetv/playlist.m3u8
-#EXTINF:-1 tvg-id="69b3db5d61e8e298254c7108" tvg-name="Space [Mirror 2]" tvg-logo="https://images.pluto.tv/channels/69b3db5d61e8e298254c7108/colorLogoPNG_1775061733929.png" tvg-country="AR" tvg-language="English" group-title="Spain",Space [Mirror 2]
-https://jmp2.uk/plu-69b3db5d61e8e298254c7108.m3u8
-#EXTINF:-1 tvg-id="Space.ar@Panregional" tvg-name="Space [Mirror 3]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png" tvg-country="AR" tvg-language="English" group-title="Undefined",Space [Mirror 3]
+#EXTINF:-1 tvg-id="69b16dc543d0f313203b714c" tvg-name="Space" tvg-logo="https://images.pluto.tv/channels/69b16dc543d0f313203b714c/colorLogoPNG_1775118508668.png" tvg-country="AR" tvg-language="English" group-title="Denmark",Space
+https://jmp2.uk/plu-69b16dc543d0f313203b714c.m3u8
+#EXTINF:-1 tvg-id="Space.ar@Panregional" tvg-name="Space [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png" tvg-country="AR" tvg-language="English" group-title="Undefined",Space [Mirror 2]
 http://45.171.64.30:6060/play/a04n/index.m3u8
 #EXTINF:-1 tvg-id="T5Satelital.ar@SD" tvg-name="T5 Satelital" tvg-logo="https://i.imgur.com/ZcD0rUP.png" tvg-country="AR" tvg-language="English" group-title="Undefined",T5 Satelital
 https://stream.t5satelital.blog/hls/t5satelitalweb.m3u8
-#EXTINF:-1 tvg-id="telemax" tvg-name="Telemax" tvg-logo="" tvg-country="AR" tvg-language="English" group-title="AR",Telemax [1080p]
-https://s5.mexside.net:1936/telemax/telemax/playlist.m3u8#99dbd1642a7f2b34b7a05f51eb27fe523904b26382dc5d703f6c6a98b3990509
 #EXTINF:-1 tvg-id="TelpinTVCanal2HD.ar@SD" tvg-name="Telpin TV Canal 2 HD" tvg-logo="https://i.imgur.com/qcVSZvo.png" tvg-country="AR" tvg-language="English" group-title="Undefined",Telpin TV Canal 2 HD [720p]
 https://mistserver.telpin.com.ar:8443/hls/telpinlive/index.m3u8
 #EXTINF:-1 tvg-id="TIVTelevision.ar@SD" tvg-name="TIV Television" tvg-logo="https://i.imgur.com/gsgXGEj.png" tvg-country="AR" tvg-language="English" group-title="Undefined",TIV Television
@@ -228,18 +214,18 @@ http://45.170.130.224:8000/play/a020/index.m3u8
 https://cdn.mycloudstream.io/hls/live/broadcast/pgv5kerk/index.m3u8
 #EXTINF:-1 tvg-id="Uniteve.ar@SD" tvg-name="Uniteve" tvg-logo="https://pbs.twimg.com/profile_images/720276300888453120/a_SDOmBc_400x400.jpg" tvg-country="AR" tvg-language="English" group-title="Undefined",Uniteve
 https://vivo.solumedia.com:19360/uniteve/uniteve.m3u8
-#EXTINF:-1 tvg-id="uniteve.mirror.2" tvg-name="Uniteve [Mirror 2]" tvg-logo="" tvg-country="AR" tvg-language="English" group-title="AR",Uniteve [Mirror 2]
-https://vivo.solumedia.com:19360/uniteve/uniteve.m3u8#83524b3b8b671c7c68f21b3b88de8c1b8528cfe14990ddab406553e1a4ff822d
-#EXTINF:-1 tvg-id="UrbanMix.ar@SD" tvg-name="Urbanmix" tvg-logo="https://tvomix.com/Logos/Urbanmix.png" tvg-country="AR" tvg-language="English" group-title="Undefined",Urbanmix [720p]
+#EXTINF:-1 tvg-id="UrbanMix.ar@SD" tvg-name="Urban Mix" tvg-logo="https://tvomix.com/Logos/Urbanmix.png" tvg-country="AR" tvg-language="English" group-title="Undefined",Urban Mix [720p]
 https://cloud.tvomix.com/URBANMIX/index.m3u8
-#EXTINF:-1 tvg-id="urbanmix.mirror.2" tvg-name="Urbanmix [Mirror 2]" tvg-logo="" tvg-country="AR" tvg-language="English" group-title="AR",Urbanmix [Mirror 2] [720p]
-https://cloud.tvomix.com/URBANMIX/index.m3u8#4e063a652235c5bc2ba993c7e3f4e8bb92d0fb3200b0a5f853a392f7612ddf93
 #EXTINF:-1 tvg-id="VillaManteroTV.ar@SD" tvg-name="Villa Mantero TV" tvg-logo="https://i.imgur.com/mmEenTm.png" tvg-country="AR" tvg-language="English" group-title="Undefined",Villa Mantero TV
 https://micanal.ovh/livestreams/515.AUTOOAAZ721F.m3u8
 #EXTINF:-1 tvg-id="XtremaAccion.ar@SD" tvg-name="Xtrema Accion" tvg-logo="https://i.imgur.com/z5NwizH.png" tvg-country="AR" tvg-language="English" group-title="Movies",Xtrema Accion
 #EXTVLCOPT:http-referrer=https://xtrematv.com/?p=1434
 #EXTKODIPROP:https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8=Referer=https%3A%2F%2Fxtrematv.com%2F%3Fp%3D1434
 https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8
+#EXTINF:-1 tvg-id="XtremaCartoons.ar@SD" tvg-name="Xtrema Cartoons" tvg-logo="https://i.imgur.com/X2d8y4e.png" tvg-country="AR" tvg-language="English" group-title="Animation;Kids",Xtrema Cartoons
+#EXTVLCOPT:http-referrer=https://xtrematv.com/?p=1390
+#EXTKODIPROP:https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8=Referer=https%3A%2F%2Fxtrematv.com%2F%3Fp%3D1390
+https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
 #EXTINF:-1 tvg-id="XtremaCineClasico.ar@SD" tvg-name="Xtrema Cine Clasico" tvg-logo="https://i.imgur.com/j91M4Yf.png" tvg-country="AR" tvg-language="English" group-title="Classic;Movies",Xtrema Cine Clasico
 #EXTVLCOPT:http-referrer=https://xtrematv.com/?p=1460
 #EXTKODIPROP:https://stmv6.voxtvhd.com.br/cineclasico/cineclasico/playlist.m3u8=Referer=https%3A%2F%2Fxtrematv.com%2F%3Fp%3D1460
@@ -248,9 +234,3 @@ https://stmv6.voxtvhd.com.br/cineclasico/cineclasico/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://xtrematv.com/?p=1456
 #EXTKODIPROP:https://stmv6.voxtvhd.com.br/cineterror/cineterror/playlist.m3u8=Referer=https%3A%2F%2Fxtrematv.com%2F%3Fp%3D1456
 https://stmv6.voxtvhd.com.br/cineterror/cineterror/playlist.m3u8
-#EXTINF:-1 tvg-id="XtremaCartoons.ar@SD" tvg-name="Xtremacartoons" tvg-logo="https://i.imgur.com/X2d8y4e.png" tvg-country="AR" tvg-language="English" group-title="Animation;Kids",Xtremacartoons
-#EXTVLCOPT:http-referrer=https://xtrematv.com/?p=1390
-#EXTKODIPROP:https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8=Referer=https%3A%2F%2Fxtrematv.com%2F%3Fp%3D1390
-https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
-#EXTINF:-1 tvg-id="xtremacartoons.mirror.2" tvg-name="Xtremacartoons [Mirror 2]" tvg-logo="" tvg-country="AR" tvg-language="English" group-title="Kids",Xtremacartoons [Mirror 2]
-https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8#a77637b3ea8c26653f494c24728ceadbb95a8deb0e75abc56b0ad71361052f33
