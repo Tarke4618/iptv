@@ -23,6 +23,19 @@
     "https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
   ],
+  "playlist_directories": [
+    {
+      "name": "APSATTV",
+      "url": "https://www.apsattv.com/streams.html",
+      "always_keep": true,
+      "is_fast": true
+    },
+    {
+      "name": "Free-TV",
+      "url": "https://api.github.com/repos/Free-TV/IPTV/contents/playlists",
+      "always_keep": true
+    }
+  ],
   "external_m3u_sources": [
     {
       "name": "iptv-org Global Master",
@@ -34,13 +47,9 @@
       "default_language": ""
     },
     {
-      "name": "iptv-org Global (No Adult)",
-      "url": "https://iptv-org.github.io/iptv/index.nsfw.m3u",
-      "telugu_only": false,
-      "always_keep": true,
-      "is_fast": false,
-      "default_country": "",
-      "default_language": ""
+      "name": "Kodinerds TV",
+      "url": "https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/iptv/kodi/kodi_tv.m3u",
+      "always_keep": true
     },
     {
       "name": "Free-TV Verified Global HD",
@@ -52,13 +61,9 @@
       "default_language": ""
     },
     {
-      "name": "Free-TV Verified Global SD",
-      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist_sd.m3u8",
-      "telugu_only": false,
-      "always_keep": false,
-      "is_fast": false,
-      "default_country": "",
-      "default_language": ""
+      "name": "TDTChannels Television",
+      "url": "https://www.tdtchannels.com/lists/tv.m3u8",
+      "always_keep": true
     },
     {
       "name": "iptv-org India",
@@ -80,7 +85,7 @@
     },
     {
       "name": "iptv-org United Kingdom",
-      "url": "https://iptv-org.github.io/iptv/countries/gb.m3u",
+      "url": "https://iptv-org.github.io/iptv/countries/uk.m3u",
       "telugu_only": false,
       "always_keep": true,
       "is_fast": false,
@@ -1150,8 +1155,8 @@
       "default_language": ""
     },
     {
-      "name": "iptv-org Sci-Fi",
-      "url": "https://iptv-org.github.io/iptv/categories/sci-fi.m3u",
+      "name": "iptv-org Science",
+      "url": "https://iptv-org.github.io/iptv/categories/science.m3u",
       "telugu_only": false,
       "always_keep": true,
       "is_fast": false,
@@ -1160,7 +1165,7 @@
     },
     {
       "name": "iptv-org Sport",
-      "url": "https://iptv-org.github.io/iptv/categories/sport.m3u",
+      "url": "https://iptv-org.github.io/iptv/categories/sports.m3u",
       "telugu_only": false,
       "always_keep": true,
       "is_fast": false,
@@ -1259,7 +1264,7 @@
     },
     {
       "name": "Samsung TV Plus Brazil",
-      "url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_br.m3u",
+      "url": "https://www.apsattv.com/ssungbra.m3u",
       "telugu_only": false,
       "always_keep": true,
       "is_fast": true,
@@ -1268,7 +1273,7 @@
     },
     {
       "name": "Samsung TV Plus Mexico",
-      "url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_mx.m3u",
+      "url": "https://www.apsattv.com/ssungmex.m3u",
       "telugu_only": false,
       "always_keep": true,
       "is_fast": true,
@@ -1312,13 +1317,10 @@
       "default_language": "English"
     },
     {
-      "name": "Stirr TV All",
-      "url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/stirr_all.m3u",
-      "telugu_only": false,
+      "name": "Samsung TV Plus All Regions",
+      "url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_all.m3u",
       "always_keep": true,
-      "is_fast": true,
-      "default_country": "United States",
-      "default_language": "English"
+      "is_fast": true
     },
     {
       "name": "Matt Huisman Kodi All",
@@ -1330,49 +1332,52 @@
       "default_language": ""
     },
     {
-      "name": "Matt Huisman Pluto TV",
-      "url": "https://i.mjh.nz/PlutoTV/all.m3u8",
-      "telugu_only": false,
+      "name": "Matt Huisman Freeview NZ",
+      "url": "https://i.mjh.nz/nz/raw-tv.m3u8",
       "always_keep": true,
-      "is_fast": true,
-      "default_country": "",
-      "default_language": ""
+      "default_country": "New Zealand"
     },
     {
-      "name": "Matt Huisman Samsung TV Plus",
-      "url": "https://i.mjh.nz/SamsungTVPlus/all.m3u8",
-      "telugu_only": false,
+      "name": "Matt Huisman Sydney",
+      "url": "https://i.mjh.nz/au/Sydney/raw-tv.m3u8",
       "always_keep": true,
-      "is_fast": true,
-      "default_country": "",
-      "default_language": ""
+      "default_country": "Australia"
     },
     {
-      "name": "Matt Huisman Plex",
-      "url": "https://i.mjh.nz/Plex/all.m3u8",
-      "telugu_only": false,
+      "name": "Matt Huisman Brisbane",
+      "url": "https://i.mjh.nz/au/Brisbane/raw-tv.m3u8",
       "always_keep": true,
-      "is_fast": true,
-      "default_country": "",
-      "default_language": ""
+      "default_country": "Australia"
     },
     {
-      "name": "Matt Huisman Roku",
-      "url": "https://i.mjh.nz/Roku/all.m3u8",
-      "telugu_only": false,
+      "name": "Matt Huisman Melbourne",
+      "url": "https://i.mjh.nz/au/Melbourne/raw-tv.m3u8",
       "always_keep": true,
-      "is_fast": true,
-      "default_country": "",
-      "default_language": ""
+      "default_country": "Australia"
     },
     {
-      "name": "Matt Huisman PBS",
-      "url": "https://i.mjh.nz/PBS/all.m3u8",
-      "telugu_only": false,
+      "name": "Matt Huisman Perth",
+      "url": "https://i.mjh.nz/au/Perth/raw-tv.m3u8",
       "always_keep": true,
-      "is_fast": true,
-      "default_country": "United States",
-      "default_language": "English"
+      "default_country": "Australia"
+    },
+    {
+      "name": "Matt Huisman Adelaide",
+      "url": "https://i.mjh.nz/au/Adelaide/raw-tv.m3u8",
+      "always_keep": true,
+      "default_country": "Australia"
+    },
+    {
+      "name": "Matt Huisman Hobart",
+      "url": "https://i.mjh.nz/au/Hobart/raw-tv.m3u8",
+      "always_keep": true,
+      "default_country": "Australia"
+    },
+    {
+      "name": "Matt Huisman Darwin",
+      "url": "https://i.mjh.nz/au/Darwin/raw-tv.m3u8",
+      "always_keep": true,
+      "default_country": "Australia"
     },
     {
       "name": "dearbulut Verified Telugu",
@@ -1402,12 +1407,12 @@
       "default_language": ""
     },
     {
-      "name": "APSATTV DistroTV India",
+      "name": "APSATTV DistroTV",
       "url": "https://www.apsattv.com/distro.m3u",
       "telugu_only": false,
       "always_keep": true,
       "is_fast": true,
-      "default_country": "India",
+      "default_country": "",
       "default_language": ""
     },
     {
@@ -1447,13 +1452,13 @@
       "default_language": "English"
     },
     {
-      "name": "APSATTV Whale TV US",
+      "name": "APSATTV Whale TV All Regions",
       "url": "https://www.apsattv.com/whaletvplus_all.m3u",
       "telugu_only": false,
       "always_keep": true,
       "is_fast": true,
-      "default_country": "United States",
-      "default_language": "English"
+      "default_country": "",
+      "default_language": ""
     },
     {
       "name": "APSATTV VIDAA US",
@@ -1511,7 +1516,7 @@
     },
     {
       "name": "Xumo TV All",
-      "url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/xumo_all.m3u",
+      "url": "https://www.apsattv.com/xumo.m3u",
       "telugu_only": false,
       "always_keep": true,
       "is_fast": true,
@@ -1519,8 +1524,8 @@
       "default_language": "English"
     },
     {
-      "name": "Vizio WatchFree+ US",
-      "url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/vizio_watchfree_us.m3u",
+      "name": "APSATTV Local Now US",
+      "url": "https://www.apsattv.com/localnow.m3u",
       "telugu_only": false,
       "always_keep": true,
       "is_fast": true,
@@ -1528,62 +1533,62 @@
       "default_language": "English"
     },
     {
-      "name": "LG Channels All",
-      "url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/lg_all.m3u",
-      "telugu_only": false,
+      "name": "APSATTV LG Channels US",
+      "url": "https://www.apsattv.com/uslg.m3u",
       "always_keep": true,
       "is_fast": true,
-      "default_country": "",
-      "default_language": ""
+      "default_country": "United States"
     },
     {
-      "name": "Redbox Free Live TV",
-      "url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/redbox_all.m3u",
-      "telugu_only": false,
+      "name": "Movie Ark Brazil",
+      "url": "https://www.apsattv.com/moviearkbr.m3u",
       "always_keep": true,
       "is_fast": true,
-      "default_country": "United States",
+      "default_country": "Brazil",
+      "default_language": "Portuguese"
+    },
+    {
+      "name": "Rakuten TV UK",
+      "url": "https://www.apsattv.com/rakuten_uk.m3u",
+      "always_keep": true,
+      "is_fast": true,
+      "default_country": "United Kingdom",
       "default_language": "English"
     },
     {
-      "name": "Freevee All",
-      "url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/freevee_all.m3u",
-      "telugu_only": false,
+      "name": "FAST TV Japan",
+      "url": "https://raw.githubusercontent.com/amazeyourself/m3u/main/fastvjp.m3u",
       "always_keep": true,
       "is_fast": true,
-      "default_country": "United States",
-      "default_language": "English"
+      "default_country": "Japan",
+      "default_language": "Japanese"
     },
     {
-      "name": "DistroTV All",
-      "url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/distrotv_all.m3u",
-      "telugu_only": false,
+      "name": "Ekamra OTT India",
+      "url": "https://raw.githubusercontent.com/amazeyourself/m3u/main/ekamraott.m3u",
       "always_keep": true,
-      "is_fast": true,
-      "default_country": "",
-      "default_language": ""
+      "default_country": "India"
     },
     {
-      "name": "M3U4U Global",
-      "url": "https://raw.githubusercontent.com/m3u4u/iptv/main/playlist.m3u",
-      "telugu_only": false,
+      "name": "IPTV Italia",
+      "url": "https://raw.githubusercontent.com/Tundrak/IPTV-Italia/main/iptvitaplus.m3u",
       "always_keep": true,
-      "is_fast": true,
-      "default_country": "",
-      "default_language": ""
+      "default_country": "Italy",
+      "default_language": "Italian"
     },
     {
-      "name": "IPTV-Merge Global",
-      "url": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/m3u/iptv-merge.m3u",
-      "telugu_only": false,
-      "always_keep": true,
-      "is_fast": true,
-      "default_country": "",
-      "default_language": ""
+      "name": "Crisbez Free TV",
+      "url": "https://raw.githubusercontent.com/crisbez/iptvlist/master/ZZ_PLAYLIST_ALL_TV.m3u",
+      "always_keep": true
+    },
+    {
+      "name": "FreeCastHub Public IPTV",
+      "url": "https://raw.githubusercontent.com/freecasthub/public-iptv/main/playlist.m3u",
+      "always_keep": true
     },
     {
       "name": "Free-TV India HD",
-      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/country/in.m3u",
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_india.m3u8",
       "telugu_only": false,
       "always_keep": true,
       "is_fast": false,
@@ -1592,7 +1597,7 @@
     },
     {
       "name": "Free-TV UK HD",
-      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/country/gb.m3u",
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_uk.m3u8",
       "telugu_only": false,
       "always_keep": true,
       "is_fast": false,
@@ -1601,7 +1606,7 @@
     },
     {
       "name": "Free-TV Germany HD",
-      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/country/de.m3u",
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_germany.m3u8",
       "telugu_only": false,
       "always_keep": true,
       "is_fast": false,
@@ -1610,7 +1615,7 @@
     },
     {
       "name": "Free-TV France HD",
-      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/country/fr.m3u",
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_france.m3u8",
       "telugu_only": false,
       "always_keep": true,
       "is_fast": false,
@@ -1619,7 +1624,7 @@
     },
     {
       "name": "Free-TV Spain HD",
-      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/country/es.m3u",
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_spain.m3u8",
       "telugu_only": false,
       "always_keep": true,
       "is_fast": false,
@@ -1628,7 +1633,7 @@
     },
     {
       "name": "Free-TV Italy HD",
-      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/country/it.m3u",
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_italy.m3u8",
       "telugu_only": false,
       "always_keep": true,
       "is_fast": false,
@@ -1637,7 +1642,7 @@
     },
     {
       "name": "Free-TV Brazil HD",
-      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/country/br.m3u",
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_brazil.m3u8",
       "telugu_only": false,
       "always_keep": true,
       "is_fast": false,
@@ -1646,7 +1651,7 @@
     },
     {
       "name": "Free-TV Canada HD",
-      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/country/ca.m3u",
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_canada.m3u8",
       "telugu_only": false,
       "always_keep": true,
       "is_fast": false,
@@ -1655,7 +1660,7 @@
     },
     {
       "name": "Free-TV Australia HD",
-      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/country/au.m3u",
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_australia.m3u8",
       "telugu_only": false,
       "always_keep": true,
       "is_fast": false,
@@ -1663,166 +1668,49 @@
       "default_language": "English"
     },
     {
-      "name": "Free-TV Sports",
-      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/category/sport.m3u",
-      "telugu_only": false,
+      "name": "Free-TV English News",
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_zz_news_en.m3u8",
       "always_keep": true,
-      "is_fast": false,
-      "default_country": "",
-      "default_language": ""
+      "default_language": "English"
     },
     {
-      "name": "Free-TV News",
-      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/category/news.m3u",
-      "telugu_only": false,
+      "name": "Free-TV Arabic News",
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_zz_news_ar.m3u8",
       "always_keep": true,
-      "is_fast": false,
-      "default_country": "",
-      "default_language": ""
+      "default_language": "Arabic"
     },
     {
-      "name": "Free-TV Movies",
-      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/category/movies.m3u",
-      "telugu_only": false,
+      "name": "Free-TV Spanish News",
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_zz_news_es.m3u8",
       "always_keep": true,
-      "is_fast": false,
-      "default_country": "",
-      "default_language": ""
+      "default_language": "Spanish"
     },
     {
-      "name": "Free-TV Music",
-      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/category/music.m3u",
-      "telugu_only": false,
-      "always_keep": true,
-      "is_fast": false,
-      "default_country": "",
-      "default_language": ""
+      "name": "FreeCastHub Public News",
+      "url": "https://raw.githubusercontent.com/freecasthub/public-iptv/main/news.m3u",
+      "always_keep": true
     },
     {
-      "name": "Free-TV Kids",
-      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/category/kids.m3u",
-      "telugu_only": false,
-      "always_keep": true,
-      "is_fast": false,
-      "default_country": "",
-      "default_language": ""
+      "name": "iptv-org Public TV",
+      "url": "https://iptv-org.github.io/iptv/categories/public.m3u",
+      "always_keep": true
     },
     {
-      "name": "Free-TV Documentary",
-      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/category/documentary.m3u",
-      "telugu_only": false,
-      "always_keep": true,
-      "is_fast": false,
-      "default_country": "",
-      "default_language": ""
+      "name": "iptv-org Legislative TV",
+      "url": "https://iptv-org.github.io/iptv/categories/legislative.m3u",
+      "always_keep": true
     },
     {
-      "name": "Free-TV Entertainment",
-      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/category/entertainment.m3u",
-      "telugu_only": false,
+      "name": "iptv-org Assamese",
+      "url": "https://iptv-org.github.io/iptv/languages/asm.m3u",
       "always_keep": true,
-      "is_fast": false,
-      "default_country": "",
-      "default_language": ""
+      "default_language": "Assamese"
     },
     {
-      "name": "Free-TV Music",
-      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/category/music.m3u",
-      "telugu_only": false,
+      "name": "iptv-org Odia",
+      "url": "https://iptv-org.github.io/iptv/languages/ory.m3u",
       "always_keep": true,
-      "is_fast": false,
-      "default_country": "",
-      "default_language": ""
-    },
-    {
-      "name": "Free-TV Lifestyle",
-      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/category/lifestyle.m3u",
-      "telugu_only": false,
-      "always_keep": true,
-      "is_fast": false,
-      "default_country": "",
-      "default_language": ""
-    },
-    {
-      "name": "Free-TV Animation",
-      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/category/animation.m3u",
-      "telugu_only": false,
-      "always_keep": true,
-      "is_fast": false,
-      "default_country": "",
-      "default_language": ""
-    },
-    {
-      "name": "Free-TV Religious",
-      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/category/religious.m3u",
-      "telugu_only": false,
-      "always_keep": true,
-      "is_fast": false,
-      "default_country": "",
-      "default_language": ""
-    },
-    {
-      "name": "M3U4U Sports",
-      "url": "https://raw.githubusercontent.com/m3u4u/iptv/main/category/sport.m3u",
-      "telugu_only": false,
-      "always_keep": true,
-      "is_fast": true,
-      "default_country": "",
-      "default_language": ""
-    },
-    {
-      "name": "M3U4U News",
-      "url": "https://raw.githubusercontent.com/m3u4u/iptv/main/category/news.m3u",
-      "telugu_only": false,
-      "always_keep": true,
-      "is_fast": true,
-      "default_country": "",
-      "default_language": ""
-    },
-    {
-      "name": "M3U4U Movies",
-      "url": "https://raw.githubusercontent.com/m3u4u/iptv/main/category/movies.m3u",
-      "telugu_only": false,
-      "always_keep": true,
-      "is_fast": true,
-      "default_country": "",
-      "default_language": ""
-    },
-    {
-      "name": "M3U4U Kids",
-      "url": "https://raw.githubusercontent.com/m3u4u/iptv/main/category/kids.m3u",
-      "telugu_only": false,
-      "always_keep": true,
-      "is_fast": true,
-      "default_country": "",
-      "default_language": ""
-    },
-    {
-      "name": "M3U4U Documentaries",
-      "url": "https://raw.githubusercontent.com/m3u4u/iptv/main/category/documentary.m3u",
-      "telugu_only": false,
-      "always_keep": true,
-      "is_fast": true,
-      "default_country": "",
-      "default_language": ""
-    },
-    {
-      "name": "M3U4U Music",
-      "url": "https://raw.githubusercontent.com/m3u4u/iptv/main/category/music.m3u",
-      "telugu_only": false,
-      "always_keep": true,
-      "is_fast": true,
-      "default_country": "",
-      "default_language": ""
-    },
-    {
-      "name": "M3U4U Entertainment",
-      "url": "https://raw.githubusercontent.com/m3u4u/iptv/main/category/entertainment.m3u",
-      "telugu_only": false,
-      "always_keep": true,
-      "is_fast": true,
-      "default_country": "",
-      "default_language": ""
+      "default_language": "Odia"
     }
   ],
   "countries": ["in", "us", "gb", "ca", "au", "de", "fr", "es", "it", "jp", "kr", "cn", "br", "mx", "ru", "sa", "ae", "sg", "my", "th", "vn", "id", "ph", "pk", "bd", "lk", "np", "nl", "be", "ch", "at", "pl", "tr", "il", "za", "eg", "ng", "ke", "ma", "ar", "cl", "co", "pe", "ve", "uy", "cr", "pa", "do", "pr", "cu", "jm", "tt", "bb", "bs", "kn", "lc", "vc", "gd", "ag", "dm", "ht", "ni", "hn", "sv", "gt", "bz", "gy", "sr", "gf", "fk", "ai", "vg", "ky", "tc", "ms", "pm", "bl", "mf", "sx", "bq", "cw", "aw", "an"],

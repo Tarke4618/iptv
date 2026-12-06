@@ -15,6 +15,8 @@ pub struct Config {
     pub only_matching_external_languages: bool,
     pub epg_urls: Vec<String>,
     pub external_m3u_sources: Vec<ExternalSource>,
+    #[serde(default)]
+    pub playlist_directories: Vec<ExternalSource>,
     pub countries: Vec<String>,
     pub languages: Vec<String>,
     pub categories: Vec<String>,
@@ -22,7 +24,7 @@ pub struct Config {
     pub custom_searches: Vec<String>,
 }
 
-#[derive(Debug, Clone, Deserialize, Serialize)]
+#[derive(Debug, Clone, Default, Deserialize, Serialize)]
 pub struct ExternalSource {
     pub name: String,
     pub url: String,

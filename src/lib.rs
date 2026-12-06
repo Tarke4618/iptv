@@ -97,48 +97,19 @@ pub async fn build_playlist(
     info!("EJA.tv: {} streams", eja_channels.len());
 
     // Step 2: Parse external M3U sources
-    let mut external_channels = Vec::new();
-    let mut source_stats = HashMap::new();
-
-    for source in &config.external_m3u_sources {
-        let channels = m3u_parser.parse_source(source, &lang_classifier).await?;
-        let count = channels.len();
-        source_stats.insert(
-            source.name.clone(),
-            SourceStat {
-                source: source.name.clone(),
-                alive: 0,
-                imported: count,
-            },
-        );
-        info!("  [{}] -> {} candidates", source.name, count);
-        external_channels.extend(channels);
-    }
-
-    // Step 3: Merge channels
-    info!("Merging channels...");
-    let mut all_channels: HashMap<String, Channel> = HashMap::new();
-
-    for ch in eja_channels {
-        all_channels.insert(ch.stream_url.clone(), ch);
-    }
-
-    for ch in external_channels {
-        all_channels
-            .entry(ch.stream_url.clone())
-            .and_modify(|existing| existing.merge(&ch))
-            .or_insert(ch);
-    }
+    let (all_channels, inventory) = m3u_parser
+        .collect_sources(&lang_classifier, eja_channels)
+        .await;
 
     // Filter by health cache and geo-blocked
     let mut filtered_channels = Vec::new();
     let mut skipped_cached = 0;
-    for ch in all_channels.values() {
+    for ch in all_channels {
         if health_cache.should_skip(&ch.stream_url) && !geo_manager.is_geo_blocked(&ch.stream_url) {
             skipped_cached += 1;
             continue;
         }
-        filtered_channels.push(ch.clone());
+        filtered_channels.push(ch);
     }
     info!(
         "Filtered {} channels ({} skipped from health cache)",
@@ -160,12 +131,7 @@ pub async fn build_playlist(
         verified_channels.len()
     );
 
-    // Update stats
-    for ch in &verified_channels {
-        if let Some(stat) = source_stats.get_mut(&ch.source_name) {
-            stat.alive += 1;
-        }
-    }
+    let source_stats = inventory.stats(&verified_channels, verify_streams);
 
     // Save health cache
     health_cache.save().await?;

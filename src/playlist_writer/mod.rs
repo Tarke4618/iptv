@@ -398,6 +398,8 @@ impl PlaylistWriter {
             index["sources"][name] = json!({
                 "alive": stat.alive,
                 "imported": stat.imported,
+                "url": stat.url,
+                "verified_percent": stat.verified_percent,
             });
         }
 
@@ -477,12 +479,26 @@ impl PlaylistWriter {
         ));
 
         readme.push_str("\n## Source Statistics\n\n");
-        readme.push_str("| Source | Alive / Imported |\n");
-        readme.push_str("| :--- | :---: |\n");
-        for (name, stat) in source_stats {
+        readme.push_str("Verified yield is the percentage of a source's distinct stream URLs verified during this refresh. Sources can share URLs.\n\n");
+        readme.push_str("| Source | Verified / Imported | Verified yield |\n");
+        readme.push_str("| :--- | :---: | :---: |\n");
+        let mut ranked: Vec<_> = source_stats.values().collect();
+        ranked.sort_by_key(|s| {
+            (
+                std::cmp::Reverse(s.verified_percent),
+                std::cmp::Reverse(s.alive),
+                &s.source,
+            )
+        });
+        for stat in ranked {
             readme.push_str(&format!(
-                "| {} | {} / {} |\n",
-                name, stat.alive, stat.imported
+                "| [{}]({}) | {} / {} | {} |\n",
+                stat.source,
+                stat.url,
+                stat.alive,
+                stat.imported,
+                stat.verified_percent
+                    .map_or_else(|| "—".into(), |n| format!("{n}%"))
             ));
         }
 

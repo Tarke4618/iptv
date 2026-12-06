@@ -1,6 +1,11 @@
-use anyhow::Result;
-use reqwest::Client;
+mod discovery;
+
+pub use discovery::SourceInventory;
+
+use anyhow::{Result, ensure};
+use reqwest::{Client, Response, Url};
 use std::collections::HashMap;
+use std::sync::LazyLock;
 use tracing::{info, warn};
 
 use crate::config::{Config, ExternalSource};
@@ -8,6 +13,18 @@ use crate::language_classifier::LanguageClassifier;
 use crate::models::Channel;
 
 const DEFAULT_UA: &str = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
+
+pub(crate) async fn read_text(mut response: Response, limit: usize) -> Result<String> {
+    let mut bytes = Vec::new();
+    while let Some(chunk) = response.chunk().await? {
+        ensure!(
+            chunk.len() <= limit - bytes.len(),
+            "source exceeds {limit} bytes"
+        );
+        bytes.extend_from_slice(&chunk);
+    }
+    Ok(String::from_utf8_lossy(&bytes).into_owned())
+}
 
 pub struct M3UParser {
     config: Config,
@@ -40,8 +57,17 @@ impl M3UParser {
             return Ok(Vec::new());
         }
 
-        let body = resp.text().await?;
-        let mut channels = self.parse_m3u_text(&body, source, lang_classifier)?;
+        let base = resp.url().clone();
+        let body = read_text(resp, 32 * 1024 * 1024).await?;
+        let mut channels = parse_m3u_text(&body, &base, source, self.config.skip_raw_ip_streams)?;
+        for ch in &mut channels {
+            let (language, country) =
+                lang_classifier.classify(&ch.name, &ch.language, &ch.category, &ch.country);
+            ch.language = language;
+            if ch.country.is_empty() {
+                ch.country = country;
+            }
+        }
 
         // Apply language filtering if configured
         if self.config.only_matching_external_languages
@@ -64,162 +90,188 @@ impl M3UParser {
         info!("Parsed {} channels from {}", channels.len(), source.name);
         Ok(channels)
     }
+}
 
-    fn parse_m3u_text(
-        &self,
-        text: &str,
-        source: &ExternalSource,
-        lang_classifier: &LanguageClassifier,
-    ) -> Result<Vec<Channel>> {
-        let mut channels = Vec::new();
-        let mut current: Option<Channel> = None;
-        let mut current_headers = HashMap::new();
+pub(crate) fn parse_m3u_text(
+    text: &str,
+    base: &Url,
+    source: &ExternalSource,
+    skip_raw_ip: bool,
+) -> Result<Vec<Channel>> {
+    let text = text.trim_start_matches('\u{feff}').trim_start();
+    ensure!(
+        text.starts_with('#')
+            && !text
+                .lines()
+                .any(|line| line.starts_with("#EXT-X-TARGETDURATION:")
+                    || line.starts_with("#EXT-X-STREAM-INF:")),
+        "expected an M3U channel list, not a webpage or HLS playback manifest"
+    );
+    let mut channels = Vec::new();
+    let mut current: Option<Channel> = None;
+    let mut current_headers = HashMap::new();
 
-        let re_extinf_id = regex::Regex::new(r#"(?i)tvg-id="([^"]*)""#).unwrap();
-        let re_extinf_logo = regex::Regex::new(r#"(?i)tvg-logo="([^"]*)""#).unwrap();
-        let re_extinf_lang = regex::Regex::new(r#"(?i)tvg-language="([^"]*)""#).unwrap();
-        let re_extinf_cntry = regex::Regex::new(r#"(?i)tvg-country="([^"]*)""#).unwrap();
-        let re_extinf_grp = regex::Regex::new(r#"(?i)group-title="([^"]*)""#).unwrap();
-        let re_extinf_ua = regex::Regex::new(r#"(?i)user-agent="([^"]*)""#).unwrap();
-        let re_extinf_ref = regex::Regex::new(r#"(?i)referer="([^"]*)""#).unwrap();
-        let re_bracket = regex::Regex::new(r"\[[^\]]*\]|\([^\)]*\)").unwrap();
+    let re_extinf_id = regex::Regex::new(r#"(?i)tvg-id="([^"]*)""#).unwrap();
+    let re_extinf_name = regex::Regex::new(r#"(?i)tvg-name="([^"]*)""#).unwrap();
+    let re_extinf_logo = regex::Regex::new(r#"(?i)tvg-logo="([^"]*)""#).unwrap();
+    let re_extinf_lang = regex::Regex::new(r#"(?i)tvg-language="([^"]*)""#).unwrap();
+    let re_extinf_cntry = regex::Regex::new(r#"(?i)tvg-country="([^"]*)""#).unwrap();
+    let re_extinf_grp = regex::Regex::new(r#"(?i)group-title="([^"]*)""#).unwrap();
+    let re_extinf_ua = regex::Regex::new(r#"(?i)user-agent="([^"]*)""#).unwrap();
+    let re_extinf_ref = regex::Regex::new(r#"(?i)referer="([^"]*)""#).unwrap();
+    let re_bracket = regex::Regex::new(r"\[[^\]]*\]|\([^\)]*\)").unwrap();
 
-        for line in text.lines() {
-            let line = line.trim();
-            if line.is_empty() {
-                continue;
-            }
-
-            if line.starts_with("#EXTINF:") {
-                current_headers.clear();
-
-                let tvg_id = re_extinf_id
-                    .captures(line)
-                    .and_then(|c| c.get(1))
-                    .map(|m| m.as_str().trim().to_string())
-                    .unwrap_or_default();
-                let logo = re_extinf_logo
-                    .captures(line)
-                    .and_then(|c| c.get(1))
-                    .map(|m| m.as_str().trim().to_string())
-                    .unwrap_or_default();
-                let language = re_extinf_lang
-                    .captures(line)
-                    .and_then(|c| c.get(1))
-                    .map(|m| m.as_str().trim().to_string())
-                    .unwrap_or_else(|| source.default_language.clone());
-                let country = re_extinf_cntry
-                    .captures(line)
-                    .and_then(|c| c.get(1))
-                    .map(|m| m.as_str().trim().to_string())
-                    .unwrap_or_else(|| source.default_country.clone());
-                let group = re_extinf_grp
-                    .captures(line)
-                    .and_then(|c| c.get(1))
-                    .map(|m| m.as_str().trim().to_string())
-                    .unwrap_or_default();
-
-                if let Some(m) = re_extinf_ua.captures(line).and_then(|c| c.get(1)) {
-                    current_headers.insert("User-Agent".to_string(), m.as_str().trim().to_string());
-                }
-                if let Some(m) = re_extinf_ref.captures(line).and_then(|c| c.get(1)) {
-                    current_headers.insert("Referer".to_string(), m.as_str().trim().to_string());
-                }
-
-                // Extract title after comma
-                let title = line.split(',').nth(1).unwrap_or("").trim();
-                let clean_title = clean_text(&re_bracket.replace_all(title, ""));
-
-                current = Some(Channel {
-                    stream_url: String::new(),
-                    name: clean_title,
-                    tvg_id,
-                    logo,
-                    country,
-                    language,
-                    category: group,
-                    extra_headers: current_headers.clone(),
-                    source_name: source.name.clone(),
-                    is_external: true,
-                    is_fast: source.is_fast,
-                    explicit_telugu: source.telugu_only,
-                    height: 0,
-                    quality_tag: String::new(),
-                    latency_ms: 0,
-                    watch_url: String::new(),
-                    is_master_m3u8: true,
-                    audio_tracks: Vec::new(),
-                    logo_url: None,
-                    group: None,
-                    is_drm: None,
-                    channel_number: None,
-                    epg_id: None,
-                    categories: None,
-                    quality: None,
-                    last_updated: None,
-                    verified_at: None,
-                    verification_error: None,
-                });
-            } else if line.starts_with("#EXTVLCOPT:") && current.is_some() {
-                let opt = line.strip_prefix("#EXTVLCOPT:").unwrap().trim();
-                let low_opt = opt.to_lowercase();
-                if let Some(val) = low_opt.strip_prefix("http-user-agent=") {
-                    current_headers.insert("User-Agent".to_string(), val.trim().to_string());
-                } else if let Some(val) = low_opt
-                    .strip_prefix("http-referrer=")
-                    .or_else(|| low_opt.strip_prefix("http-referer="))
-                {
-                    current_headers.insert("Referer".to_string(), val.trim().to_string());
-                }
-            } else if line.starts_with("#EXTHTTP:") && current.is_some() {
-                let json_str = line.strip_prefix("#EXTHTTP:").unwrap().trim();
-                if let Ok(map) = serde_json::from_str::<HashMap<String, String>>(json_str) {
-                    for (k, v) in map {
-                        match k.to_lowercase().as_str() {
-                            "user-agent" => current_headers.insert("User-Agent".to_string(), v),
-                            "referer" | "referrer" => {
-                                current_headers.insert("Referer".to_string(), v)
-                            }
-                            _ => None,
-                        };
-                    }
-                }
-            } else if !line.starts_with('#') && current.is_some() {
-                // This is a stream URL
-                let (clean_url, pipe_headers) = split_pipe_headers(line);
-                let mut merged_headers = current_headers.clone();
-                for (k, v) in pipe_headers {
-                    merged_headers.insert(k, v);
-                }
-
-                if is_usable_hls_url(&clean_url, self.config.skip_raw_ip_streams) {
-                    let mut ch = current.take().unwrap();
-                    ch.stream_url = clean_url;
-                    ch.extra_headers = merged_headers;
-
-                    // Apply language classification (always use normalized results)
-                    let (detected_lang, detected_country) =
-                        lang_classifier.classify(&ch.name, &ch.language, &ch.category, &ch.country);
-                    ch.language = detected_lang;
-                    ch.country = detected_country;
-
-                    // Validate name
-                    if !valid_name(&ch.name) {
-                        ch.name = humanize_url(&ch.stream_url);
-                    }
-
-                    if valid_name(&ch.name) {
-                        channels.push(ch);
-                    }
-                }
-
-                current = None;
-                current_headers.clear();
-            }
+    for line in text.lines() {
+        let line = line.trim();
+        if line.is_empty() {
+            continue;
         }
 
-        Ok(channels)
+        if line.starts_with("#EXTINF:") {
+            current_headers.clear();
+
+            let tvg_id = re_extinf_id
+                .captures(line)
+                .and_then(|c| c.get(1))
+                .map(|m| m.as_str().trim().to_string())
+                .unwrap_or_default();
+            let logo = re_extinf_logo
+                .captures(line)
+                .and_then(|c| c.get(1))
+                .map(|m| m.as_str().trim().to_string())
+                .unwrap_or_default();
+            let language = re_extinf_lang
+                .captures(line)
+                .and_then(|c| c.get(1))
+                .map(|m| m.as_str().trim().to_string())
+                .filter(|s| !s.is_empty())
+                .unwrap_or_else(|| source.default_language.clone());
+            let country = re_extinf_cntry
+                .captures(line)
+                .and_then(|c| c.get(1))
+                .map(|m| m.as_str().trim().to_string())
+                .filter(|s| !s.is_empty())
+                .unwrap_or_else(|| source.default_country.clone());
+            let group = re_extinf_grp
+                .captures(line)
+                .and_then(|c| c.get(1))
+                .map(|m| m.as_str().trim().to_string())
+                .unwrap_or_default();
+
+            if let Some(m) = re_extinf_ua.captures(line).and_then(|c| c.get(1)) {
+                current_headers.insert("User-Agent".to_string(), m.as_str().trim().to_string());
+            }
+            if let Some(m) = re_extinf_ref.captures(line).and_then(|c| c.get(1)) {
+                current_headers.insert("Referer".to_string(), m.as_str().trim().to_string());
+            }
+
+            // The first comma outside a quoted attribute separates the title.
+            let mut quoted = false;
+            let title = line
+                .split_once(|c| {
+                    if c == '"' {
+                        quoted = !quoted;
+                    }
+                    c == ',' && !quoted
+                })
+                .map_or("", |(_, title)| title.trim());
+            let mut clean_title = clean_text(&re_bracket.replace_all(title, ""));
+            if !valid_name(&clean_title)
+                && let Some(name) = re_extinf_name.captures(line).and_then(|caps| caps.get(1))
+            {
+                clean_title = clean_text(name.as_str());
+            }
+
+            current = Some(Channel {
+                stream_url: String::new(),
+                name: clean_title,
+                tvg_id,
+                logo,
+                country,
+                language,
+                category: group,
+                extra_headers: current_headers.clone(),
+                source_name: source.name.clone(),
+                is_external: true,
+                is_fast: source.is_fast,
+                explicit_telugu: source.telugu_only,
+                height: 0,
+                quality_tag: String::new(),
+                latency_ms: 0,
+                watch_url: String::new(),
+                is_master_m3u8: true,
+                audio_tracks: Vec::new(),
+                logo_url: None,
+                group: None,
+                is_drm: None,
+                channel_number: None,
+                epg_id: None,
+                categories: None,
+                quality: None,
+                last_updated: None,
+                verified_at: None,
+                verification_error: None,
+            });
+        } else if let Some(opt) = line.strip_prefix("#EXTVLCOPT:") {
+            if let Some((key, value)) = opt.split_once('=') {
+                match key.trim().to_ascii_lowercase().as_str() {
+                    "http-user-agent" => {
+                        current_headers.insert("User-Agent".into(), value.trim().into());
+                    }
+                    "http-referrer" | "http-referer" => {
+                        current_headers.insert("Referer".into(), value.trim().into());
+                    }
+                    _ => {}
+                }
+            }
+        } else if let Some(group) = line.strip_prefix("#EXTGRP:")
+            && let Some(ch) = current.as_mut()
+            && ch.category.is_empty()
+        {
+            ch.category = group.trim().to_string();
+        } else if line.starts_with("#EXTHTTP:") && current.is_some() {
+            let json_str = line.strip_prefix("#EXTHTTP:").unwrap().trim();
+            if let Ok(map) = serde_json::from_str::<HashMap<String, String>>(json_str) {
+                for (k, v) in map {
+                    match k.to_lowercase().as_str() {
+                        "user-agent" => current_headers.insert("User-Agent".to_string(), v),
+                        "referer" | "referrer" => current_headers.insert("Referer".to_string(), v),
+                        _ => None,
+                    };
+                }
+            }
+        } else if !line.starts_with('#') && current.is_some() {
+            // This is a stream URL
+            let (clean_url, pipe_headers) = split_pipe_headers(line);
+            let mut merged_headers = current_headers.clone();
+            for (k, v) in pipe_headers {
+                merged_headers.insert(k, v);
+            }
+
+            if !clean_url.is_empty()
+                && let Ok(url) = base.join(&clean_url)
+                && is_usable_hls_url(url.as_str(), skip_raw_ip)
+            {
+                let mut ch = current.take().unwrap();
+                ch.stream_url = url.into();
+                ch.extra_headers = merged_headers;
+
+                // Validate name
+                if !valid_name(&ch.name) {
+                    ch.name = humanize_url(&ch.stream_url);
+                }
+
+                if valid_name(&ch.name) {
+                    channels.push(ch);
+                }
+            }
+
+            current = None;
+            current_headers.clear();
+        }
     }
+
+    Ok(channels)
 }
 
 fn split_pipe_headers(raw: &str) -> (String, HashMap<String, String>) {
@@ -278,8 +330,10 @@ fn is_usable_hls_url(url: &str, skip_raw_ip: bool) -> bool {
         }
     }
     if skip_raw_ip {
-        let re_ip = regex::Regex::new(r"(?i)^https?://\d{1,3}(?:\.\d{1,3}){3}(?::\d+)?/").unwrap();
-        if re_ip.is_match(url) {
+        static IP: LazyLock<regex::Regex> = LazyLock::new(|| {
+            regex::Regex::new(r"(?i)^https?://\d{1,3}(?:\.\d{1,3}){3}(?::\d+)?/").unwrap()
+        });
+        if IP.is_match(url) {
             return false;
         }
     }
@@ -304,10 +358,12 @@ fn valid_name(name: &str) -> bool {
     if low.chars().all(|c| c.is_ascii_digit()) {
         return false;
     }
-    let re_hex = regex::Regex::new(r"^[a-f0-9]{12,}$").unwrap();
-    let re_generic =
-        regex::Regex::new(r"^(channel|stream|live|index|master|playlist|tracks)\s*\d*$").unwrap();
-    !re_hex.is_match(low) && !re_generic.is_match(low)
+    static HEX: LazyLock<regex::Regex> =
+        LazyLock::new(|| regex::Regex::new(r"^[a-f0-9]{12,}$").unwrap());
+    static GENERIC: LazyLock<regex::Regex> = LazyLock::new(|| {
+        regex::Regex::new(r"^(channel|stream|live|index|master|playlist|tracks)\s*\d*$").unwrap()
+    });
+    !HEX.is_match(low) && !GENERIC.is_match(low)
 }
 
 fn humanize_url(url: &str) -> String {
@@ -389,10 +445,40 @@ fn title_case(s: &str) -> String {
 }
 
 fn clean_text(text: &str) -> String {
-    let re_html = regex::Regex::new(r"<[^>]*>").unwrap();
-    let re_multi = regex::Regex::new(r"\s+").unwrap();
+    static HTML: LazyLock<regex::Regex> = LazyLock::new(|| regex::Regex::new(r"<[^>]*>").unwrap());
+    static SPACE: LazyLock<regex::Regex> = LazyLock::new(|| regex::Regex::new(r"\s+").unwrap());
 
-    let mut t = re_html.replace_all(text, " ").to_string();
-    t = re_multi.replace_all(&t, " ").to_string();
-    t.trim().to_string()
+    let t = HTML.replace_all(text, " ");
+    SPACE.replace_all(&t, " ").trim().to_string()
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn reads_quoted_metadata_relative_streams_and_case_sensitive_headers() {
+        let base = Url::parse("https://example.org/lists/current.m3u").unwrap();
+        let source = ExternalSource {
+            default_country: "India".into(),
+            ..Default::default()
+        };
+        let m3u = "\u{feff}#EXTM3U\n#EXTINF:-1 tvg-id=\"news,local\" tvg-country=\"\",Local News, East\n\
+            #EXTGRP:News\n#EXTVLCOPT:HTTP-REFERRER=https://Example.org/Watch/ABC\n\
+            ../stream.m3u8?key=AbC|User-Agent=My%20Player\n\
+            #EXTINF:-1,Plugin Channel\nplugin://player/watch\n";
+        let channels = parse_m3u_text(m3u, &base, &source, false).unwrap();
+        assert_eq!(channels.len(), 1);
+        let ch = &channels[0];
+        assert_eq!(ch.name, "Local News, East");
+        assert_eq!(ch.tvg_id, "news,local");
+        assert_eq!(ch.country, "India");
+        assert_eq!(ch.category, "News");
+        assert_eq!(ch.stream_url, "https://example.org/stream.m3u8?key=AbC");
+        assert_eq!(ch.extra_headers["Referer"], "https://Example.org/Watch/ABC");
+        assert_eq!(ch.extra_headers["User-Agent"], "My Player");
+        let hls = "#EXTM3U\n#EXT-X-TARGETDURATION:6\n#EXTINF:6,\nsegment.ts";
+        assert!(parse_m3u_text(hls, &base, &source, false).is_err());
+        assert!(parse_m3u_text("<html>Not a list</html>", &base, &source, false).is_err());
+    }
 }

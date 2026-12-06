@@ -124,56 +124,31 @@ async fn main() -> Result<()> {
     // STEP 2: Parse external M3U sources
     // =====================================================================
     info!(
-        "Step 2/6: Parsing {} external M3U sources...",
-        config.external_m3u_sources.len()
+        "Step 2/6: Importing {} configured feeds and discovering feeds in {} directories...",
+        config.external_m3u_sources.len(),
+        config.playlist_directories.len()
     );
-    let mut external_channels = Vec::new();
-    let mut source_stats = HashMap::new();
-
-    for source in &config.external_m3u_sources {
-        let channels = m3u_parser.parse_source(source, &lang_classifier).await?;
-        let count = channels.len();
-        source_stats.insert(
-            source.name.clone(),
-            SourceStat {
-                source: source.name.clone(),
-                alive: 0, // Will be updated after verification
-                imported: count,
-            },
-        );
-        info!("  [{}] -> {} candidates", source.name, count);
-        external_channels.extend(channels);
-    }
+    let (all_channels, inventory) = m3u_parser
+        .collect_sources(&lang_classifier, eja_channels)
+        .await;
 
     // =====================================================================
     // STEP 3: Merge all channels, apply health cache filtering
     // =====================================================================
-    info!("Step 3/6: Merging channels and applying health cache...");
-
-    let mut all_channels: HashMap<String, Channel> = HashMap::new();
-
-    // Add EJA.tv channels
-    for ch in eja_channels {
-        all_channels.insert(ch.stream_url.clone(), ch);
-    }
-
-    // Add external channels (merge with existing)
-    for ch in external_channels {
-        all_channels
-            .entry(ch.stream_url.clone())
-            .and_modify(|existing| existing.merge(&ch))
-            .or_insert(ch);
-    }
+    info!(
+        "Step 3/6: Applying health cache to {} distinct stream URLs...",
+        all_channels.len()
+    );
 
     // Filter out dead-cached URLs (but preserve geo-blocked 403/451)
     let mut filtered_channels = Vec::new();
     let mut skipped_cached = 0;
-    for ch in all_channels.values() {
+    for ch in all_channels {
         if health_cache.should_skip(&ch.stream_url) && !geo_manager.is_geo_blocked(&ch.stream_url) {
             skipped_cached += 1;
             continue;
         }
-        filtered_channels.push(ch.clone());
+        filtered_channels.push(ch);
     }
     info!(
         "  Filtered {} channels ({} skipped from health cache)",
@@ -196,12 +171,7 @@ async fn main() -> Result<()> {
         verified_channels.len()
     );
 
-    // Update source stats with alive counts
-    for ch in &verified_channels {
-        if let Some(stat) = source_stats.get_mut(&ch.source_name) {
-            stat.alive += 1;
-        }
-    }
+    let source_stats = inventory.stats(&verified_channels, true);
 
     // Save health cache
     health_cache.save().await?;

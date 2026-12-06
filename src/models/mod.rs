@@ -172,8 +172,13 @@ pub struct CatalogEntry {
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct SourceStat {
     pub source: String,
+    #[serde(default)]
+    pub url: String,
     pub alive: usize,
     pub imported: usize,
+    /// Percent of distinct URLs from this feed verified during this refresh.
+    #[serde(default)]
+    pub verified_percent: Option<u8>,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
