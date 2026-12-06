@@ -2,11 +2,17 @@
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
 #EXTINF:-1 tvg-id="A2iMusic.sn@SD" tvg-name="A2i Music" tvg-logo="https://i.imgur.com/Fykhzxh.jpg" tvg-country="SN" tvg-language="English" group-title="Music",A2i Music [720p]
 https://stream.sen-gt.com/A2iMusic/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="A2i Music" tvg-name="A2i Music [Mirror 2]" tvg-logo="https://i.imgur.com/tH7EZL4.jpg" tvg-country="SN" tvg-language="English" group-title="FRANCE",A2i Music [Mirror 2]
+https://stream.sen-gt.com/A2iMusic/myStream/chunklist_w652109108.m3u8
 #EXTINF:-1 tvg-id="A2iReligion.sn@SD" tvg-name="A2i Religion" tvg-logo="https://i.imgur.com/54WrwyN.jpg" tvg-country="SN" tvg-language="English" group-title="Religious",A2i Religion [1080p]
 https://stream.sen-gt.com/A2iReligion/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="A2i Religion" tvg-name="A2i Religion [Mirror 2]" tvg-logo="https://i.imgur.com/tH7EZL4.jpg" tvg-country="SN" tvg-language="English" group-title="FRANCE",A2i Religion [Mirror 2]
 https://stream.sen-gt.com/A2iReligion/myStream/chunklist_w672043691.m3u8
+#EXTINF:-1 tvg-id="Diaspora24.sn@SD" tvg-name="Diaspora 24" tvg-logo="https://i.imgur.com/4devfx1.png" tvg-country="SN" tvg-language="English" group-title="Undefined",Diaspora 24
+https://vdo3.pro-fhi.net:3218/stream/play.m3u8
 #EXTINF:-1 tvg-id="LougaTV.sn@SD" tvg-name="Louga TV" tvg-logo="https://i.ibb.co/xXZ5kFy/unnamed.jpg" tvg-country="SN" tvg-language="English" group-title="General",Louga TV [480p]
 https://stream.sen-gt.com/Mbacke/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="SenewebTV.sn@SD" tvg-name="Seneweb TV" tvg-logo="https://i.imgur.com/i9P2qjs.png" tvg-country="SN" tvg-language="English" group-title="General",Seneweb TV
+https://vdo2.pro-fhi.net:3297/stream/play.m3u8
 #EXTINF:-1 tvg-id="SenJeunesTV.sn@SD" tvg-name="SenJeunes TV" tvg-logo="https://i.imgur.com/MeCSPsI.jpg" tvg-country="SN" tvg-language="English" group-title="General",SenJeunes TV [720p]
 https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8

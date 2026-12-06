@@ -4,12 +4,20 @@
 https://livestream.telvue.com/accvision2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="ACTV.us@SD" tvg-name="ACTV" tvg-logo="https://i.imgur.com/Z6lB0Ww.png" tvg-country="BE" tvg-language="English" group-title="Legislative",ACTV [720p]
 https://castus-vod-dev.s3.amazonaws.com/vod_clients/athens/live/ch2/video.m3u8
+#EXTINF:-1 tvg-id="ARTV.pt@SD" tvg-name="ARTV" tvg-logo="https://i.imgur.com/y00t9hr.png" tvg-country="CU" tvg-language="English" group-title="Legislative",ARTV [720p]
+https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/playlist.m3u8
+#EXTINF:-1 tvg-id="ATXN1.us@SD" tvg-name="ATXN1" tvg-logo="https://i.imgur.com/tSMtDlz.png" tvg-country="US" tvg-language="English" group-title="Legislative",ATXN1 [1080p]
+https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(616d6f49-eaec-6f7e-7186-2bbaf66c69c0)/index.m3u8
 #EXTINF:-1 tvg-id="BATVGovernmentChannel.us@SD" tvg-name="BATV Government Channel" tvg-logo="https://i.imgur.com/4MdSstx.png" tvg-country="US" tvg-language="English" group-title="Legislative",BATV Government Channel [1080p]
 https://livestream.telvue.com/billerica3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="BrevardGovernmentAccessTV.us@SD" tvg-name="Brevard Government Access TV" tvg-logo="https://i.imgur.com/eUTDIQ2.png" tvg-country="US" tvg-language="English" group-title="Legislative",Brevard Government Access TV [720p]
 https://cdn3.wowza.com/5/cXdyRHF0Z3kxN0k2/brevardfl/G2111_002/playlist.m3u8
+#EXTINF:-1 tvg-id="CameradeiDeputati.it@SD" tvg-name="Camera dei Deputati" tvg-logo="https://i.imgur.com/hv4zi9N.png" tvg-country="IT" tvg-language="English" group-title="Legislative",Camera dei Deputati
+https://video-ar.radioradicale.it/diretta/camera2/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalCongreso.co@SD" tvg-name="Canal Congreso" tvg-logo="https://i.imgur.com/erJDwtY.jpeg" tvg-country="CO" tvg-language="English" group-title="Legislative",Canal Congreso [480p]
 http://138.121.15.230:9002/CANAL-CONGRESO/index.m3u8
+#EXTINF:-1 tvg-id="CanaldelCongreso451.mx@SD" tvg-name="Canal del Congreso 45.1" tvg-logo="https://i.imgur.com/xAC6gQO.png" tvg-country="MX" tvg-language="English" group-title="Legislative",Canal del Congreso 45.1
+https://ccstreaming.packet.mx/WebRTCAppEE/streams/45.1_kd5oiNTTWO0gEOFc431277834.m3u8
 #EXTINF:-1 tvg-id="CanalParlamento.es@SD" tvg-name="Canal Parlamento" tvg-logo="https://i.imgur.com/BUO0wH6.png" tvg-country="PT" tvg-language="English" group-title="Legislative",Canal Parlamento
 https://congresodirecto.akamaized.net/hls/live/2037973/canalparlamento/master.m3u8
 #EXTINF:-1 tvg-id="CanalParlamentodelCongresodeJalisco.mx@SD" tvg-name="Canal Parlamento del Congreso de Jalisco" tvg-logo="https://i.imgur.com/fLpkHfZ.png" tvg-country="MX" tvg-language="English" group-title="Legislative",Canal Parlamento del Congreso de Jalisco [720p]
@@ -28,6 +36,8 @@ https://cdn3.wowza.com/5/bGZUOHp2TnhudnM2/santamonica/G0039_002/playlist.m3u8
 https://cdn3.wowza.com/5/dk84U1p2UUdoMGxT/sandiego/G1826_005/playlist.m3u8
 #EXTINF:-1 tvg-id="CMAPChannel17.us@SD" tvg-name="CMAP Channel 17" tvg-logo="https://i.imgur.com/wlYUEYc.png" tvg-country="US" tvg-language="English" group-title="Legislative",CMAP Channel 17 [720p]
 https://livestream.telvue.com/cmap1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="CTNCourtFeed.us@SD" tvg-name="CT-N Court Feed" tvg-logo="https://i.imgur.com/pb0TFQt.jpeg" tvg-country="US" tvg-language="English" group-title="Legislative",CT-N Court Feed
+http://video.ct-n.com/live/ctnSupreme/playlist_DVR.m3u8
 #EXTINF:-1 tvg-id="CTNLiveStream2.us@SD" tvg-name="CT-N Live Stream 2" tvg-logo="https://i.imgur.com/pb0TFQt.jpeg" tvg-country="US" tvg-language="English" group-title="Legislative",CT-N Live Stream 2 [720p]
 http://video.ct-n.com/live/web2stream/playlist.m3u8
 #EXTINF:-1 tvg-id="CTNTVConneticut.us@SD" tvg-name="CT-N TV Conneticut" tvg-logo="https://i.imgur.com/pb0TFQt.jpg" tvg-country="US" tvg-language="English" group-title="Legislative",CT-N TV Conneticut [720p]
@@ -42,12 +52,10 @@ https://cdn3.wowza.com/5/bGZUOHp2TnhudnM2/denver/G0080_002/playlist.m3u8
 https://livestream.telvue.com/derrynh1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="DumaTV.ru@SD" tvg-name="Duma TV" tvg-logo="https://i.imgur.com/JvlO3PU.png" tvg-country="RU" tvg-language="English" group-title="Legislative",Duma TV [720p]
 http://185.23.80.23:8080/DumaTV/index.m3u8
-#EXTINF:-1 tvg-id="FGTV.us@SD" tvg-name="FGTV [Mirror 2]" tvg-logo="https://i.imgur.com/RXFmzVY.png" tvg-country="KR" tvg-language="English" group-title="Legislative",FGTV [Mirror 2]
-https://securestream11.champds.com/LIVE/FultonCoGALIVE/FultonCoGALIVE.m3u8
+#EXTINF:-1 tvg-id="FernandinaBeachChannel.us@SD" tvg-name="Fernandina Beach Channel" tvg-logo="https://i.imgur.com/9UfyekJ.png" tvg-country="US" tvg-language="English" group-title="Legislative",Fernandina Beach Channel [720p]
+https://edge-f.swagit.com/live/fernandinabeachfl/live-1-a/playlist.m3u8
 #EXTINF:-1 tvg-id="Channel10.us@SD" tvg-name="G0930 002" tvg-logo="https://spcity.org/ImageRepository/Document?documentID=4246" tvg-country="United States" tvg-language="English" group-title="Legislative",G0930 002 [720p]
 https://cdn3.wowza.com/5/cFh0V0QwUVc4SDl2/santa-paula/G0930_002/playlist.m3u8
-#EXTINF:-1 tvg-id="GillettePublicAccessTelevisionChannel192.us@SD" tvg-name="Gillette Public Access Television Channel 192" tvg-logo="https://yt3.googleusercontent.com/ytc/AGIKgqMoPQ32FU8R2lR71LXhYrC3tCHfjJEXcm6E9PEO=s176-c-k-c0x00ffffff-no-rj" tvg-country="US" tvg-language="English" group-title="Legislative",Gillette Public Access Television Channel 192
-https://securestream11.champds.com/LIVE/GilletteWYLIVE2/GilletteWYLIVE2.m3u8
 #EXTINF:-1 tvg-id="Glendale11AZ.us@SD" tvg-name="Glendale 11 AZ" tvg-logo="https://i.imgur.com/jehiyV7.png" tvg-country="US" tvg-language="English" group-title="Legislative",Glendale 11 AZ [1080p]
 https://edge-f.swagit.com/live/glendaleaz/live-1-a-1/playlist.m3u8
 #EXTINF:-1 tvg-id="GovernmentTV16.us@SD" tvg-name="Government TV 16" tvg-logo="https://i.imgur.com/iv9Vfcb.png" tvg-country="US" tvg-language="English" group-title="Legislative",Government TV 16 [720p]
@@ -56,6 +64,8 @@ https://livestream.telvue.com/nashuanh3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/pla
 https://lin12.isilive.ca/live/greensboro/GTN/index.m3u8
 #EXTINF:-1 tvg-id="HillsboroughTV.us@SD" tvg-name="Hillsborough TV" tvg-logo="https://i.imgur.com/fUne7FX.png" tvg-country="US" tvg-language="English" group-title="Legislative",Hillsborough TV
 https://cdn3.wowza.com/5/M0lyamVmM2JWcjhQ/hillsboroughcounty/G2155_002/playlist.m3u8
+#EXTINF:-1 tvg-id="HluttawSD.mm@SD" tvg-name="Hluttaw S & D" tvg-logo="https://i.imgur.com/Gffq8ks.png" tvg-country="MM" tvg-language="English" group-title="Legislative",Hluttaw S & D [1080p]
+https://mrtvott.com/cache/MRTV-HLUTTAW/master.m3u8
 #EXTINF:-1 tvg-id="HTV1HoustonTelevision.us@SD" tvg-name="HTV 1 Houston Television" tvg-logo="https://i.imgur.com/zvj1boM.jpg" tvg-country="US" tvg-language="English" group-title="Legislative",HTV 1 Houston Television [720p]
 https://stream.swagit.com/live-edge/houstontx/smil:hd-16x9-2-a/playlist.m3u8
 #EXTINF:-1 tvg-id="HTV2HoustonTelevision.us@SD" tvg-name="HTV 2 Houston Television" tvg-logo="https://i.imgur.com/zvj1boM.jpg" tvg-country="US" tvg-language="English" group-title="Legislative",HTV 2 Houston Television [720p]
@@ -64,8 +74,6 @@ https://stream.swagit.com/live-edge/houstontx/smil:hd-16x9-2-b/playlist.m3u8
 https://5fc584f3f19c9.streamlock.net/icrtvcolima/smil:icrtvcolima.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="JusticiaTV.pe@SD" tvg-name="Justicia TV" tvg-logo="https://i.imgur.com/VOjLXJd.png" tvg-country="CD" tvg-language="English" group-title="Legislative",Justicia TV [1080p]
 http://190.93.224.42/JUSTICIA-TV/index.m3u8
-#EXTINF:-1 tvg-id="JusticiaTV.mx@SD" tvg-name="Justicia TV [Mirror 2]" tvg-logo="https://i.imgur.com/zyAS1hk.png" tvg-country="CD" tvg-language="English" group-title="Legislative",Justicia TV [Mirror 2] [720p]
-https://live-scjn.ovp-vivaro.digital/ovp-origin/638a22b47746d/playlist.m3u8
 #EXTINF:-1 tvg-id="KernCountyTV.us@SD" tvg-name="Kern County TV" tvg-logo="https://i.imgur.com/AJcuBCF.png" tvg-country="US" tvg-language="English" group-title="Legislative",Kern County TV [720p]
 https://cdn3.wowza.com/5/dk84U1p2UUdoMGxT/kern/G0169_003/playlist.m3u8
 #EXTINF:-1 tvg-id="LakeHavasuCity4.us@SD" tvg-name="Lake Havasu City 4" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lQ_vy6By43AoSdSQbFUzQePU0NWWIM-uzsAqnbbQXAql4=s512" tvg-country="US" tvg-language="English" group-title="Legislative",Lake Havasu City 4
@@ -90,6 +98,8 @@ https://cdn3.wowza.com/5/cXdyRHF0Z3kxN0k2/citynmb/G2044_002/playlist.m3u8
 https://cdn3.wowza.com/5/V2Y2VmhqMEFDTUkx/olelo/G0125_009/playlist.m3u8
 #EXTINF:-1 tvg-id="Olelo54.us@SD" tvg-name="Olelo 54" tvg-logo="https://i.imgur.com/8BG31QL.png" tvg-country="US" tvg-language="English" group-title="Legislative",Olelo 54 [720p]
 https://cdn3.wowza.com/5/V2Y2VmhqMEFDTUkx/olelo/G0125_012/playlist.m3u8
+#EXTINF:-1 tvg-id="OntarioParliamentaryNetwork.ca@SD" tvg-name="Ontario Parliamentary Network" tvg-logo="https://i.imgur.com/xKXs6ER.png" tvg-country="CA" tvg-language="English" group-title="Legislative",Ontario Parliamentary Network [720p]
+https://origin-http-delivery.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8
 #EXTINF:-1 tvg-id="OrangeGovernmentAccessTV.us@SD" tvg-name="Orange Government Access TV" tvg-logo="https://i.imgur.com/hyPTfxA.png" tvg-country="US" tvg-language="English" group-title="Legislative",Orange Government Access TV [1080p]
 https://livestream.telvue.com/ogat1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="Parlamentsfernsehen1.de@SD" tvg-name="Parlamentsfernsehen 1" tvg-logo="https://i.imgur.com/mksEgwx.png" tvg-country="DE" tvg-language="English" group-title="Legislative",Parlamentsfernsehen 1
@@ -108,7 +118,9 @@ https://cachestar.privesc.eu/liniar/moldova/playlist.m3u8
 https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/psl/G0262_003/playlist.m3u8
 #EXTINF:-1 tvg-id="SansadTV2.in@SD" tvg-name="Sansad TV 2" tvg-logo="https://dtil.tmsimg.com/assets/s143761_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Hindi" group-title="Legislative",Sansad TV 2 [480p]
 https://cdn.pishow.tv/ott/live/39/master.m3u8
-#EXTINF:-1 tvg-id="SenatoTV.it@SD" tvg-name="Senato TV [Mirror 2]" tvg-logo="https://i.imgur.com/h4NyN5d.png" tvg-country="IT" tvg-language="English" group-title="Legislative",Senato TV [Mirror 2]
+#EXTINF:-1 tvg-id="SenadoTV.py@SD" tvg-name="Senado TV [Mirror 3]" tvg-logo="https://i.imgur.com/LzgODUS.png" tvg-country="PY" tvg-language="English" group-title="Legislative",Senado TV [Mirror 3]
+https://vid.hls.protv.ro/liveibu6/liveibu6_highw/index.m3u8?1
+#EXTINF:-1 tvg-id="SenatoTV.it@SD" tvg-name="Senato TV" tvg-logo="https://i.imgur.com/h4NyN5d.png" tvg-country="IT" tvg-language="English" group-title="Legislative",Senato TV
 https://senato-live.morescreens.com/SENATO_1_001/playlist.m3u8
 #EXTINF:-1 tvg-id="SFGovTV.us@SD" tvg-name="SFGovTV" tvg-logo="https://i.imgur.com/uYXuwmV.png" tvg-country="US" tvg-language="English" group-title="Legislative",SFGovTV [1080p]
 https://cdn3.wowza.com/5/ZFdxUW9BQWt2UWRL/sanfrancisco/G0051_048/playlist.m3u8
@@ -126,7 +138,7 @@ http://45.170.130.224:8000/play/a03x/index.m3u8?hls
 https://cdnapi.kaltura.com/p/2158211/sp/327418300/playManifest/entryId/1_24gfa7qq/protocol/https/format/applehttp/a.m3u8
 #EXTINF:-1 tvg-id="TVNRSR.sk@SD" tvg-name="TV NRSR" tvg-logo="https://i.imgur.com/hsJsu3I.png" tvg-country="SK" tvg-language="English" group-title="Legislative",TV NRSR [720p]
 https://n11.stv.livebox.sk/stv-tv/stv4.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="TV4.us@SD" tvg-name="TV4" tvg-logo="https://i.imgur.com/CRvQ6sF.png" tvg-country="DZ" tvg-language="English" group-title="Legislative",TV4
+#EXTINF:-1 tvg-id="TV4.us@SD" tvg-name="TV4 [Mirror 2]" tvg-logo="https://i.imgur.com/CRvQ6sF.png" tvg-country="DZ" tvg-language="English" group-title="Legislative",TV4 [Mirror 2]
 https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/bullheadcity/G0860_002/playlist.m3u8
 #EXTINF:-1 tvg-id="TVSAGovernmentChannel.us@SD" tvg-name="TVSA Government Channel" tvg-logo="https://i.imgur.com/3Om5TUc.png" tvg-country="US" tvg-language="English" group-title="Legislative",TVSA Government Channel [720p]
 https://edge-f.swagit.com/live/sanantoniotx/live-1-a/playlist.m3u8

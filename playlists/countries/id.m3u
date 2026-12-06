@@ -24,12 +24,20 @@ https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/ma
 http://85.11.189.178:8080/bTV/index.m3u8
 #EXTINF:-1 tvg-id="BTV.ug@SD" tvg-name="BTV [Mirror 3]" tvg-logo="https://i.imgur.com/rcHZ1al.png" tvg-country="ID" tvg-language="English" group-title="Entertainment",BTV [Mirror 3]
 https://streamfi-alphadgtl1.zettawiseroutes.com:8181/hls/stream.m3u8
-#EXTINF:-1 tvg-id="BungoTV.id@SD" tvg-name="Bungo TV" tvg-logo="https://i.imgur.com/OrCrtDA.png" tvg-country="ID" tvg-language="English" group-title="General",Bungo TV [720p]
-https://5bf7b725107e5.streamlock.net/bungotv/bungotv/playlist.m3u8
+#EXTINF:-1 tvg-id="CarubanTV.id@HD" tvg-name="Caruban TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3a/CarubanTV%28Low-res%29.png" tvg-country="ID" tvg-language="English" group-title="Undefined",Caruban TV
+#EXTVLCOPT:http-referrer=https://stream.carubantv.id
+#EXTKODIPROP:https://stream.carubantv.id/hls/0/stream.m3u8=Referer=https%3A%2F%2Fstream.carubantv.id
+https://stream.carubantv.id/hls/0/stream.m3u8
+#EXTINF:-1 tvg-id="CNBCIndonesia.id@SD" tvg-name="CNBC Indonesia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/CNBC_Indonesia_2025.svg/960px-CNBC_Indonesia_2025.svg.png" tvg-country="ID" tvg-language="English" group-title="Business",CNBC Indonesia
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTKODIPROP:https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F156.0.0.0%20Safari%2F537.36
+https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng.m3u8
 #EXTINF:-1 tvg-id="CNNIndonesia.id@SD" tvg-name="CNN Indonesia" tvg-logo="https://i.imgur.com/l0JyOrm.png" tvg-country="ID" tvg-language="English" group-title="News",CNN Indonesia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTKODIPROP:https://video.detik.com/livecnn/smil:cnntv/chunklist_w268557525_b384000_sleng.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F156.0.0.0%20Safari%2F537.36
 https://video.detik.com/livecnn/smil:cnntv/chunklist_w268557525_b384000_sleng.m3u8
+#EXTINF:-1 tvg-id="DensFoodChannel.id@SD" tvg-name="Dens Food Channel" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501416_tvchannels_v1.jpg" tvg-country="ID" tvg-language="English" group-title="Cooking",Dens Food Channel
+https://op-flashcon-digdayahd-1.dens.tv/h/h221/02.m3u8
 #EXTINF:-1 tvg-id="DhohoTV.id@SD" tvg-name="Dhoho TV" tvg-logo="https://i.imgur.com/4Khyyfh.png" tvg-country="ID" tvg-language="English" group-title="General",Dhoho TV
 https://dhohotv.siar.us/dhohotv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="DMITV.id@SD" tvg-name="DMI TV" tvg-logo="https://static.promediateknologi.id/promedia/network/1167/desktop/images/logo.png" tvg-country="ID" tvg-language="English" group-title="Religious",DMI TV
@@ -38,18 +46,28 @@ https://tvstreamcast.com/tawaftv.m3u8
 https://dutatv.siar.us/dutatv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="GMSTV.sn@SD" tvg-name="GMS TV" tvg-logo="https://i.imgur.com/Ue02CIH.png" tvg-country="ID" tvg-language="English" group-title="General",GMS TV [1080p]
 https://acasmedia6.acangroup.org/gmstv/gmstv_output/playlist.m3u8
-#EXTINF:-1 tvg-id="JekTV.id@SD" tvg-name="Jek TV" tvg-logo="https://i.imgur.com/wh75d1f.png" tvg-country="ID" tvg-language="English" group-title="General",Jek TV [720p]
-#EXTVLCOPT:http-referrer=http://jektv.co.id/livestreaming/
-#EXTKODIPROP:http://27.124.81.245:1935/jektv/myStream/playlist.m3u8=Referer=http%3A%2F%2Fjektv.co.id%2Flivestreaming%2F
-http://27.124.81.245:1935/jektv/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="IAmChannel.id@SD" tvg-name="I Am Channel" tvg-logo="https://i.imgur.com/Gg6OcGT.png" tvg-country="ID" tvg-language="English" group-title="Religious",I Am Channel
+#EXTVLCOPT:http-referrer=https://iamchannel.org/
+#EXTKODIPROP:https://61146e7ab7a66.streamlock.net:8089/tes/1/chunklist.m3u8=Referer=https%3A%2F%2Fiamchannel.org%2F
+https://61146e7ab7a66.streamlock.net:8089/tes/1/chunklist.m3u8
+#EXTINF:-1 tvg-id="IndonesianaTV.id@SD" tvg-name="Indonesiana.TV" tvg-logo="https://i.imgur.com/192wiS1.png" tvg-country="ID" tvg-language="English" group-title="Entertainment",Indonesiana.TV
+#EXTVLCOPT:http-referrer=https://indonesiana.tv/
+#EXTKODIPROP:https://tvstreamcast.com/indonesiana.m3u8=Referer=https%3A%2F%2Findonesiana.tv%2F
+https://tvstreamcast.com/indonesiana.m3u8
+#EXTINF:-1 tvg-id="JambiTV.id@SD" tvg-name="Jambi TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/15/Jambi_TV.png" tvg-country="ID" tvg-language="English" group-title="General",Jambi TV
+https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8
 #EXTINF:-1 tvg-id="KawanuaTV.id@SD" tvg-name="Kawanua TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5f/Logo_kawanua_tv.png" tvg-country="ID" tvg-language="English" group-title="General",Kawanua TV [720p]
 http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="KilisuciTV.id@SD" tvg-name="Kilisuci TV" tvg-logo="https://upload.wikimedia.org/wikipedia/id/e/e4/Kilisuci_TV_NEW_LOGO_2016.png" tvg-country="ID" tvg-language="English" group-title="General",Kilisuci TV
 https://5bf7b725107e5.streamlock.net/kstv/kstv/playlist.m3u8
+#EXTINF:-1 tvg-id="MadaniTV.id@SD" tvg-name="Madani TV" tvg-logo="https://i.imgur.com/8aonQ0v.png" tvg-country="ID" tvg-language="English" group-title="Religious",Madani TV
+https://stream.asianastream.com/madani/madanitv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="MaduTV.id@SD" tvg-name="Madu TV" tvg-logo="https://i.imgur.com/cKpgbgW.png" tvg-country="ID" tvg-language="English" group-title="General",Madu TV
 #EXTVLCOPT:http-referrer=https://madu.tv/live-streaming/
 #EXTKODIPROP:https://re1.siar.us/madutv/hd720/playlist.m3u8=Referer=https%3A%2F%2Fmadu.tv%2Flive-streaming%2F
 https://re1.siar.us/madutv/hd720/playlist.m3u8
+#EXTINF:-1 tvg-id="MagnaChannel.id@SD" tvg-name="Magna Channel" tvg-logo="https://i.imgur.com/tfJo0SO.png" tvg-country="ID" tvg-language="English" group-title="General",Magna Channel [1080p]
+http://202.150.172.59/MagnaChannel/index.m3u8
 #EXTINF:-1 tvg-id="MGSTV.id@SD" tvg-name="MGSTV" tvg-logo="https://i.imgur.com/MYU7dsZ.png" tvg-country="ID" tvg-language="English" group-title="General",MGSTV
 #EXTVLCOPT:http-referrer=https://mgstv.co.id/live-streaming/
 #EXTKODIPROP:https://mgstv.siar.us/live/mgstv.m3u8=Referer=https%3A%2F%2Fmgstv.co.id%2Flive-streaming%2F
@@ -66,12 +84,22 @@ https://livestream.telvue.com/riflecmttv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/p
 https://v10.siar.us/rctv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="RinjaniTV.id@SD" tvg-name="Rinjani TV" tvg-logo="https://lombokindustries.com/assunnah/zone/img/rinjanitv.png" tvg-country="ID" tvg-language="English" group-title="Education",Rinjani TV
 https://rinjanitv.cloud/hls/tvkabel.m3u8
+#EXTINF:-1 tvg-id="RodjaTV.id@SD" tvg-name="Rodja TV" tvg-logo="https://i.imgur.com/XwCeHlC.png" tvg-country="ID" tvg-language="English" group-title="Undefined",Rodja TV [720p]
+https://rodjatv.com/rodjatv/live.m3u8
 #EXTINF:-1 tvg-id="SaliraTV.id@SD" tvg-name="Salira TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6b/Logo_Salira_TV.png" tvg-country="ID" tvg-language="English" group-title="Culture;Lifestyle",Salira TV
 https://live.salira.tv/p/3870/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="SMTV.id@SD" tvg-name="SMTV" tvg-logo="https://upload.wikimedia.org/wikipedia/id/6/6e/Logo_SMTV_Sumedang.png" tvg-country="ID" tvg-language="English" group-title="Undefined",SMTV
 #EXTVLCOPT:http-referrer=https://smtv.digital/
 #EXTKODIPROP:https://e.siar.us/live/smtv.m3u8=Referer=https%3A%2F%2Fsmtv.digital%2F
 https://e.siar.us/live/smtv.m3u8
+#EXTINF:-1 tvg-id="StaraTV.id@SumedangMajalengka" tvg-name="Stara TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/91/Stara_TV_Sumedang_fix.png" tvg-country="ID" tvg-language="English" group-title="Undefined",Stara TV
+#EXTVLCOPT:http-referrer=https://stream.staratv.id/
+#EXTKODIPROP:https://stream.staratv.id/hls/0/stream.m3u8=Referer=https%3A%2F%2Fstream.staratv.id%2F
+https://stream.staratv.id/hls/0/stream.m3u8
+#EXTINF:-1 tvg-id="SuaraSurabayaVisualRadio.id@Surabaya" tvg-name="Suara Surabaya Visual Radio" tvg-logo="https://upload.wikimedia.org/wikipedia/id/f/f8/Suara_Surabaya.svg" tvg-country="ID" tvg-language="English" group-title="Interactive;News",Suara Surabaya Visual Radio
+#EXTVLCOPT:http-referrer=https://www.suarasurabaya.net/
+#EXTKODIPROP:https://ssfm.siar.us/ssfm/live/playlist.m3u8=Referer=https%3A%2F%2Fwww.suarasurabaya.net%2F
+https://ssfm.siar.us/ssfm/live/playlist.m3u8
 #EXTINF:-1 tvg-id="TransTV.id@HD" tvg-name="Trans TV HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/6/62/Trans_TV_2013.svg/960px-Trans_TV_2013.svg.png" tvg-country="ID" tvg-language="English" group-title="General",Trans TV HD [720p]
 https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Trans7.id@HD" tvg-name="Trans7 HD" tvg-logo="https://i.imgur.com/fAbGImS.png" tvg-country="ID" tvg-language="English" group-title="General",Trans7 HD [720p]
@@ -82,6 +110,8 @@ https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8
 https://5bf7b725107e5.streamlock.net/tvtabalong/tvtabalong/playlist.m3u8
 #EXTINF:-1 tvg-id="TVPlusPet.br@SD" tvg-name="TV+Pet" tvg-logo="https://www.tvmaispet.com.br/images/tvpet-logo.png" tvg-country="ID" tvg-language="English" group-title="Entertainment",TV+Pet
 https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8
+#EXTINF:-1 tvg-id="TVRI.id@HD" tvg-name="TVRI HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png" tvg-country="ID" tvg-language="English" group-title="General",TVRI HD [1080p]
+http://202.150.172.59/TVRI/index.m3u8
 #EXTINF:-1 tvg-id="tvri.sport" tvg-name="TVRI Sport" tvg-logo="https://i.postimg.cc/PrqBt2h1/tvrisport.png" tvg-country="ID" tvg-language="English" group-title="Sports",TVRI Sport [1080p]
 https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8
 #EXTINF:-1 tvg-id="TVRIWorld.id@SD" tvg-name="TVRI World" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/TVRIWorld.png/960px-TVRIWorld.png" tvg-country="ID" tvg-language="English" group-title="Undefined",TVRI World [1080p]
@@ -90,3 +120,5 @@ https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8
 #EXTVLCOPT:http-referrer=https://usmtv.id/live-tv/
 #EXTKODIPROP:https://play.fsa-stream.my.id/hls/siaran.m3u8=Referer=https%3A%2F%2Fusmtv.id%2Flive-tv%2F
 https://play.fsa-stream.my.id/hls/siaran.m3u8
+#EXTINF:-1 tvg-id="YOYInternational.id@HD" tvg-name="YOY International" tvg-logo="https://hosting.renderforestsites.com/35126779/1657983/media/3ed50b4273b16759c16450206bec0196.png" tvg-country="ID" tvg-language="English" group-title="General",YOY International
+https://gist.githubusercontent.com/iptvonlinetv/8a6b2f12e5e968537378f1245cea02c9/raw/78bf84476f8e24cc8ea9d5ac24855078c61b18db/udp305.575.530:3030.m3u8
