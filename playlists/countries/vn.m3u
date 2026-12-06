@@ -1,7 +1,5 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="AnGiangTV1.vn@SD" tvg-name="An Giang TV 1" tvg-logo="https://i.imgur.com/mgp6RAU.png" tvg-country="VN" tvg-language="English" group-title="General",An Giang TV 1
-https://luuchieu.truyenhinhso.vn/media/live/EC0F7C1B237EB60327827853/index.m3u8
 #EXTINF:-1 tvg-id="AnNinhTV.vn@HD" tvg-name="An Ninh TV HD" tvg-logo="https://static.wikia.nocookie.net/logos/images/1/1a/ANTV_2023.png/revision/latest/scale-to-width-down/512?path-prefix=vi" tvg-country="VN" tvg-language="English" group-title="Undefined",An Ninh TV HD [1080p]
 https://freem3u.xyz/api/live/play.m3u8?vid=20
 #EXTINF:-1 tvg-id="CaMauTV.vn@SD" tvg-name="Ca Mau TV" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Logo%20kh%C3%A1c/CTV%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20C%C3%A0%20Mau%20HD/CTV%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20C%C3%A0%20Mau.png" tvg-country="VN" tvg-language="English" group-title="Undefined",Ca Mau TV
@@ -10,6 +8,8 @@ https://tv.ctvcamau.vn/live/tv/tv.m3u8
 https://live.canthotv.vn/live/tv/chunklist.m3u8
 #EXTINF:-1 tvg-id="CanThoTV2.vn@SD" tvg-name="Can Tho TV 2" tvg-logo="https://i.ibb.co/JjVvkMsf/cantho2-2025.png" tvg-country="VN" tvg-language="English" group-title="Education;Science",Can Tho TV 2
 https://live.canthotv.vn/cs2/live.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="CanThoTV3.vn@SD" tvg-name="Can Tho TV 3" tvg-logo="https://i.ibb.co/d4G2PD9s/cantho3-2025.png" tvg-country="VN" tvg-language="English" group-title="Undefined",Can Tho TV 3
+https://live.canthotv.vn/cs3/tv/chunklist.m3u8
 #EXTINF:-1 tvg-id="CaoBangTV.vn@SD" tvg-name="Cao Bang TV" tvg-logo="https://i.imgur.com/dGonewm.png" tvg-country="VN" tvg-language="English" group-title="General",Cao Bang TV [720p]
 https://stream.thingnet.vn/live/smil:CRTV.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="DaNangTV1.vn@SD" tvg-name="Da Nang TV 1" tvg-logo="https://i.imgur.com/EOMuO1z.png" tvg-country="VN" tvg-language="English" group-title="General",Da Nang TV 1
@@ -26,12 +26,12 @@ https://freem3u.xyz/api/live/play.m3u8?vid=255
 http://tldigital-17th06day-tl9648290.duckdns.org/tv.m3u8
 #EXTINF:-1 tvg-id="HaGiangTV.vn@SD" tvg-name="Ha Giang TV" tvg-logo="https://i.imgur.com/zXqjjUf.png" tvg-country="VN" tvg-language="English" group-title="General",Ha Giang TV
 https://vtvgolive-ott4.vtvdigital.vn/live/hagiangtv/chunklist_2.m3u8
-#EXTINF:-1 tvg-id="HGTV.hu@SD" tvg-name="HGTV" tvg-logo="https://i.imgur.com/KMcR9z9.png" tvg-country="VN" tvg-language="English" group-title="Lifestyle",HGTV [1080p]
-https://cdnbarinas.tvzamora.com/hgtv/index.m3u8#d63b674077f028c8fd698e2a9cf2604f288200f3b976ff32b98c0d979de5852b
-#EXTINF:-1 tvg-id="hgtv.mirror.2" tvg-name="HGTV [Mirror 2]" tvg-logo="" tvg-country="VN" tvg-language="English" group-title="Lifestyle",HGTV [Mirror 2] [480p]
+#EXTINF:-1 tvg-id="HGTV.hu@SD" tvg-name="HGTV" tvg-logo="https://i.imgur.com/KMcR9z9.png" tvg-country="VN" tvg-language="English" group-title="Lifestyle",HGTV [480p]
 https://streaming.onnethn.com/HGTV/index.m3u8#09759df469de222bddd35e6fba548262c9a4f7c74d9c2ee5978cee0b541d51aa
-#EXTINF:-1 tvg-id="HGTV.hu@SD" tvg-name="HGTV [Mirror 3]" tvg-logo="https://i.imgur.com/KMcR9z9.png" tvg-country="VN" tvg-language="English" group-title="Lifestyle",HGTV [Mirror 3]
+#EXTINF:-1 tvg-id="HGTV.hu@SD" tvg-name="HGTV [Mirror 2]" tvg-logo="https://i.imgur.com/KMcR9z9.png" tvg-country="VN" tvg-language="English" group-title="Lifestyle",HGTV [Mirror 2]
 http://88.212.7.14/live/hgtv_hun/index.m3u8
+#EXTINF:-1 tvg-id="HGTV.cz@SD" tvg-name="HGTV [Mirror 3]" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8e/HGTV_2015_Purple.svg/revision/latest?cb=20170704124303" tvg-country="VN" tvg-language="English" group-title="Undefined",HGTV [Mirror 3]
+http://88.212.15.50/live/test_hgtv_hevc_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="HTV1.vn@SD" tvg-name="HTV1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/HTV1.png/960px-HTV1.png" tvg-country="VN" tvg-language="English" group-title="General",HTV1 [1080p]
 https://freem3u.xyz/api/live/play.m3u8?vid=190
 #EXTINF:-1 tvg-id="HTV2.vn@HD" tvg-name="HTV2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d2/HTV2_-_Vie_Channel.png" tvg-country="VN" tvg-language="English" group-title="Entertainment;General",HTV2 [1080p]
@@ -46,8 +46,6 @@ https://freem3u.xyz/api/live/play.m3u8?vid=151
 https://freem3u.xyz/api/live/play.m3u8?vid=194
 #EXTINF:-1 tvg-id="LangSonTV.vn@SD" tvg-name="Lang Son TV" tvg-logo="https://i.imgur.com/Sj7EjYT.png" tvg-country="VN" tvg-language="English" group-title="General",Lang Son TV [1080p]
 https://stream.langsontv.vn/live/285c78da0c246524c90917842f8de03bd21/playlist.m3u8
-#EXTINF:-1 tvg-id="NgheAnTV.vn@SD" tvg-name="Nghe An TV" tvg-logo="https://i.imgur.com/d9YEEwC.png" tvg-country="VN" tvg-language="English" group-title="General",Nghe An TV
-https://67tz1gnwrvxic.cmccdn.net/hls/NGHEANTV/03.m3u8
 #EXTINF:-1 tvg-id="ONBiBi.vn@SD" tvg-name="ON BiBi" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab8%20-%20ON%20BiBi.png" tvg-country="VN" tvg-language="English" group-title="Kids",ON BiBi [1080p]
 https://freem3u.xyz/api/live/play.m3u8?vid=178
 #EXTINF:-1 tvg-id="ONCine.vn@SD" tvg-name="ON Cine" tvg-logo="https://i.ibb.co/Jw0J5fnW/IMG-2509.png" tvg-country="VN" tvg-language="English" group-title="Series",ON Cine [1080p]
@@ -74,8 +72,6 @@ https://vmttv.dpdns.org/tv360?id=187
 https://freem3u.xyz/api/live/play.m3u8?vid=177
 #EXTINF:-1 tvg-id="ONVieGiaiTri.vn@HD" tvg-name="ON Vie Giai Tri" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab1%20-%20ON%20Vie%20GI%E1%BA%A2I%20TR%C3%8D.png" tvg-country="VN" tvg-language="English" group-title="Entertainment",ON Vie Giai Tri [1080p]
 https://freem3u.xyz/api/live/play.m3u8?vid=180
-#EXTINF:-1 tvg-id="qpvn" tvg-name="QPVN" tvg-logo="" tvg-country="VN" tvg-language="English" group-title="VN",QPVN [1080p]
-https://qpvn.vn/live/qpvn/master.m3u8#d5fd19d896b0469eae826feb651422d6f1ffb285386006ffc2809af87b53894b
 #EXTINF:-1 tvg-id="QuangNamTV.vn@SD" tvg-name="Quang Nam TV" tvg-logo="https://i.imgur.com/uWiOoVg.png" tvg-country="VN" tvg-language="English" group-title="Undefined",Quang Nam TV [1080p]
 https://freem3u.xyz/api/live/play.m3u8?vid=80
 #EXTINF:-1 tvg-id="SCTV11.vn@SD" tvg-name="Sctv11" tvg-logo="https://i.imgur.com/ZmFfy9o.png" tvg-country="VN" tvg-language="English" group-title="Undefined",Sctv11 [720p]
@@ -142,8 +138,6 @@ https://streaming.thainguyentv.vn/hls/livestream.m3u8
 https://618b88f69e53b.streamlock.net/THDT2/thdttv2/chunklist.m3u8
 #EXTINF:-1 tvg-id="UniquelyThai.vn@SD" tvg-name="Uniquely Thai" tvg-logo="https://i.imgur.com/cTSDB8O.png" tvg-country="VN" tvg-language="English" group-title="Shop",Uniquely Thai [720p]
 https://livefta.malimarcdn.com/ftaedge00/uniquely.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="VietnamToday.vn@HD" tvg-name="Vietnam Today" tvg-logo="https://i.imgur.com/xW9rY7s.png" tvg-country="VN" tvg-language="English" group-title="Undefined",Vietnam Today [1080p]
-https://amagi-live.ondemandkorea.com/amgplt0456.m3u8
 #EXTINF:-1 tvg-id="VinhLongTV5.vn@SD" tvg-name="Vinh Long TV 5" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Truy%E1%BB%81n%20h%C3%ACnh%20V%C4%A9nh%20Long%205%20HD.png" tvg-country="VN" tvg-language="English" group-title="Culture;Entertainment;Music;News",Vinh Long TV 5 [1080p]
 https://freem3u.xyz/api/live/play.m3u8?vid=91
 #EXTINF:-1 tvg-id="VTV2.vn@HD" tvg-name="VTV2 HD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/VTV2_logo_07-09-2026.png/960px-VTV2_logo_07-09-2026.png" tvg-country="VN" tvg-language="English" group-title="Undefined",VTV2 HD [480p]
@@ -152,6 +146,8 @@ http://125hvt.ddns.net:21585/vtv2/playlist.m3u8
 http://125hvt.ddns.net:21585/vtv2/playlist.m3u8#b52c6830699e6776c8cd3f6e189713d16c426241d7b9b6e612e5f09eb4893d94
 #EXTINF:-1 tvg-id="VTV3.vn@SD" tvg-name="VTV3" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/VTV3_logo_07-09-2026.png/960px-VTV3_logo_07-09-2026.png" tvg-country="VN" tvg-language="English" group-title="Undefined",VTV3 [480p]
 http://125hvt.ddns.net:21585/vtv3/playlist.m3u8
+#EXTINF:-1 tvg-id="vtv3.mirror.2" tvg-name="VTV3 [Mirror 2]" tvg-logo="" tvg-country="VN" tvg-language="English" group-title="VN",VTV3 [Mirror 2] [480p]
+http://125hvt.ddns.net:21585/vtv3/playlist.m3u8#62c60dee113176b1ae94d058d7a6a1683f30efc47ef986b45ed82cb4b23cc6ca
 #EXTINF:-1 tvg-id="vtv4" tvg-name="VTV4" tvg-logo="" tvg-country="VN" tvg-language="English" group-title="VN",VTV4 [720p]
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv4/master.m3u8#969bed5beaf8471867985c6b5b9501a5e3c2dc9824201a90b231323ac8e0a184
 #EXTINF:-1 tvg-id="vtv7" tvg-name="VTV7" tvg-logo="" tvg-country="VN" tvg-language="English" group-title="VN",VTV7 [720p]

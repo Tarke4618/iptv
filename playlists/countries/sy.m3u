@@ -1,7 +1,5 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="AlYaumTV.ae@SD" tvg-name="Al Yaum TV" tvg-logo="https://i.imgur.com/rBixF3P.png" tvg-country="SY" tvg-language="English" group-title="News",Al Yaum TV [1080p]
-https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8
 #EXTINF:-1 tvg-id="AlSouriyaTV.sy@HD" tvg-name="Al-Souriya TV" tvg-logo="https://i.imgur.com/8FILgXT.jpeg" tvg-country="SY" tvg-language="English" group-title="Family",Al-Souriya TV [1080p]
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8
 #EXTINF:-1 tvg-id="AlalamNewsChannelSyria.sy@SD" tvg-name="Alalam News Channel Syria" tvg-logo="https://i.imgur.com/WQKYPKD.png" tvg-country="SY" tvg-language="English" group-title="News",Alalam News Channel Syria [480p]
@@ -10,10 +8,16 @@ http://live2.alalam.ir/alalam.m3u8
 http://185.9.2.18/chid_423/index.m3u8
 #EXTINF:-1 tvg-id="Althania.sy@SD" tvg-name="Althania" tvg-logo="https://www.althania.tv/themes/custom/althania/assets/images/stv-logo.svg" tvg-country="SY" tvg-language="English" group-title="General",Althania [1080p]
 https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AlYaumTV.ae@SD" tvg-name="Alyaum Tv" tvg-logo="https://i.imgur.com/rBixF3P.png" tvg-country="SY" tvg-language="English" group-title="News",Alyaum Tv [1080p]
+https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8
+#EXTINF:-1 tvg-id="alyaum.tv.mirror.2" tvg-name="Alyaum Tv [Mirror 2]" tvg-logo="" tvg-country="SY" tvg-language="English" group-title="SY",Alyaum Tv [Mirror 2] [1080p]
+https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8#1c885224faea422b81aab23210665ebe797245283bf49210b7c278c063121af9
 #EXTINF:-1 tvg-id="HalabTodayTV.sy@SD" tvg-name="Halab Today TV" tvg-logo="https://pbs.twimg.com/profile_images/1779495135841075200/aPINrLwe_400x400.png" tvg-country="SY" tvg-language="English" group-title="News",Halab Today TV [1080p]
 https://halabtoday-live.lg.mncdn.com/halabtoday/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="RojavaTV.sy@SD" tvg-name="Rojava TV" tvg-logo="https://i.imgur.com/42noysO.png" tvg-country="SY" tvg-language="English" group-title="General",Rojava TV [1080p]
+#EXTINF:-1 tvg-id="RojavaTV.sy@SD" tvg-name="Rojava Hd" tvg-logo="https://i.imgur.com/42noysO.png" tvg-country="SY" tvg-language="English" group-title="General",Rojava Hd [1080p]
 https://hlspackager.akamaized.net/live/DB/ROJAVA_HD/HLS/ROJAVA_HD.m3u8
+#EXTINF:-1 tvg-id="rojava.hd.mirror.2" tvg-name="Rojava Hd [Mirror 2]" tvg-logo="" tvg-country="SY" tvg-language="English" group-title="SY",Rojava Hd [Mirror 2] [1080p]
+https://hlspackager.akamaized.net/live/DB/ROJAVA_HD/HLS/ROJAVA_HD.m3u8#e38e2246bfb3d3920dea4aaf689a4e1fd888e4c1806c5d89d12c9fc82e624c4a
 #EXTINF:-1 tvg-id="RonahiTV.sy@SD" tvg-name="Ronahi TV" tvg-logo="https://i.imgur.com/JSvJpD8.png" tvg-country="SY" tvg-language="English" group-title="Undefined",Ronahi TV [1080p]
 https://hlspackager.akamaized.net/live/DB/RONAHI_TV/HLS/RONAHI_TV.m3u8
 #EXTINF:-1 tvg-id="SyriaTV.sy@SD" tvg-name="Syria TV" tvg-logo="https://i.imgur.com/FjuVuXF.jpeg" tvg-country="SY" tvg-language="English" group-title="News",Syria TV [1080p]

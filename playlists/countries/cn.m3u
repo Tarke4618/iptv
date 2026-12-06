@@ -1,7 +1,5 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="cctv" tvg-name="CCTV" tvg-logo="" tvg-country="CN" tvg-language="English" group-title="CN",CCTV [480p]
-https://cdnbarinas.tvzamora.com/cctv/index.m3u8#8e3ab53d5adee6d6e83d9f9f8c408cd84e37c9e414e84860a4c9f3abfd262461
 #EXTINF:-1 tvg-id="CCTV1.cn@SD" tvg-name="CCTV-1" tvg-logo="https://i.imgur.com/TpA3cUl.png" tvg-country="CN" tvg-language="English" group-title="General",CCTV-1
 http://74.91.26.218:82/live/cctv1hd.m3u8
 #EXTINF:-1 tvg-id="CCTV10.cn@SD" tvg-name="CCTV-10" tvg-logo="https://i.imgur.com/sSSO7UD.png" tvg-country="CN" tvg-language="English" group-title="Education",CCTV-10 [720p]
@@ -26,10 +24,10 @@ https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
 http://74.91.26.218:82/live/cctv2hd.m3u8
 #EXTINF:-1 tvg-id="CCTV3.cn@SD" tvg-name="CCTV-3" tvg-logo="https://i.imgur.com/iFlkIuw.png" tvg-country="CN" tvg-language="English" group-title="Entertainment",CCTV-3
 http://74.91.26.218:82/live/cctv3hd.m3u8
-#EXTINF:-1 tvg-id="CCTV4America.cn@SD" tvg-name="CCTV-4 America" tvg-logo="https://i.imgur.com/gBbLyqh.png" tvg-country="CN" tvg-language="English" group-title="General",CCTV-4 America [480p]
-https://cdnbarinas.tvzamora.com/cctv/index.m3u8
 #EXTINF:-1 tvg-id="CCTV4Asia.cn@SD" tvg-name="CCTV-4 Asia" tvg-logo="https://i.imgur.com/tWt4Wou.png" tvg-country="CN" tvg-language="English" group-title="General",CCTV-4 Asia
 http://74.91.26.218:82/live/cctv4hd.m3u8
+#EXTINF:-1 tvg-id="CCTV4Europe.cn" tvg-name="CCTV-4 中文国际（欧）" tvg-logo="https://i.imgur.com/kx8metk.png" tvg-country="CN" tvg-language="English" group-title="China",CCTV-4 中文国际（欧）
+https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="CCTV6.cn@HD" tvg-name="CCTV-6 HD" tvg-logo="https://i.imgur.com/rFiaef7.png" tvg-country="CN" tvg-language="English" group-title="Movies",CCTV-6 HD
 http://69.30.245.50/live/cctv6.m3u8
 #EXTINF:-1 tvg-id="CCTV7.cn@SD" tvg-name="CCTV-7" tvg-logo="https://i.imgur.com/CKcPMQC.png" tvg-country="CN" tvg-language="English" group-title="Education",CCTV-7
@@ -64,10 +62,6 @@ http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub
 http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CCTVWorldGeography.cn@SD" tvg-name="CCTV-World Geography SD" tvg-logo="https://i.imgur.com/V2ncOXi.png" tvg-country="CN" tvg-language="English" group-title="Education",CCTV-World Geography SD
 http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CCTV4Europe.cn" tvg-name="Cctv4" tvg-logo="https://i.imgur.com/kx8metk.png" tvg-country="CN" tvg-language="English" group-title="China",Cctv4
-https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="cctv4.mirror.2" tvg-name="Cctv4 [Mirror 2]" tvg-logo="" tvg-country="CN" tvg-language="English" group-title="CN",Cctv4 [Mirror 2]
-https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8#4f7a756c09477061775163742c944575b4a1f851e55e7d169252601ccfeffe6c
 #EXTINF:-1 tvg-id="CGTN.cn@SD" tvg-name="CGTN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CGTN.svg/960px-CGTN.svg.png" tvg-country="CN" tvg-language="English" group-title="News",CGTN [1080p]
 https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
 #EXTINF:-1 tvg-id="cgtn.mirror.2" tvg-name="CGTN [Mirror 2]" tvg-logo="" tvg-country="CN" tvg-language="English" group-title="CN",CGTN [Mirror 2] [480p]
@@ -76,12 +70,16 @@ https://cdnbarinas.tvzamora.com/cgtn/index.m3u8#f4a9f22f6814b20bd990238b70f10320
 https://h5cul1yar48um3t.wcetv.com/hls/cgtn.m3u8#e394d3735e505d4705a2b55e9e3d9ee5064508664af7240bbe0af705db09d0a1
 #EXTINF:-1 tvg-id="CGTNArabic.cn@SD" tvg-name="CGTN Arabic" tvg-logo="https://i.imgur.com/AkFFrS7.png" tvg-country="CN" tvg-language="English" group-title="News",CGTN Arabic
 https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
-#EXTINF:-1 tvg-id="cgtn.documentary" tvg-name="Cgtn Documentary" tvg-logo="" tvg-country="CN" tvg-language="English" group-title="Documentary",Cgtn Documentary [1080p]
+#EXTINF:-1 tvg-id="CGTNDocumentary.cn@SD" tvg-name="Cgtn Documentary" tvg-logo="https://i.imgur.com/JHv0WxM.png" tvg-country="CN" tvg-language="English" group-title="Documentary",Cgtn Documentary [1080p]
+https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
+#EXTINF:-1 tvg-id="cgtn.documentary.mirror.2" tvg-name="Cgtn Documentary [Mirror 2]" tvg-logo="" tvg-country="CN" tvg-language="English" group-title="Documentary",Cgtn Documentary [Mirror 2] [1080p]
 https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8#829555d86adb1ac415d4ff37b5a78251f8f2f0ea6e79dbd4f3af0569aa3a7d30
 #EXTINF:-1 tvg-id="CGTNFrench.cn@SD" tvg-name="CGTN French" tvg-logo="https://i.imgur.com/BwhledK.png" tvg-country="CN" tvg-language="English" group-title="News",CGTN French
 https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8
 #EXTINF:-1 tvg-id="CGTNRussian.cn@SD" tvg-name="CGTN Russian" tvg-logo="https://i.imgur.com/nDWkCmL.png" tvg-country="CN" tvg-language="English" group-title="News",CGTN Russian
 https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
+#EXTINF:-1 tvg-id="CGTNSpanish.cn@SD" tvg-name="CGTN Spanish" tvg-logo="https://i.imgur.com/Poz3xfi.png" tvg-country="CN" tvg-language="English" group-title="News",CGTN Spanish
+https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
 #EXTINF:-1 tvg-id="ChaozhouPublicChannel.cn@SD" tvg-name="Chaozhou Public Channel" tvg-logo="https://i.imgur.com/8YIrgB7.png" tvg-country="CN" tvg-language="English" group-title="General",Chaozhou Public Channel
 http://113.64.146.48:1688/hls/4/index.m3u8
 #EXTINF:-1 tvg-id="ChuxiongNewsChannel.cn@SD" tvg-name="Chuxiong News Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/chuxiongtv.jpg" tvg-country="CN" tvg-language="English" group-title="News",Chuxiong News Channel
@@ -102,9 +100,7 @@ https://cdn-live.dltv.ac.th/dltv06.m3u8
 https://cdn-live.dltv.ac.th/dltv07.m3u8
 #EXTINF:-1 tvg-id="FTV.uz@SD" tvg-name="FTV" tvg-logo="https://i.imgur.com/7lpISyN.jpg" tvg-country="CN" tvg-language="English" group-title="Music",FTV [1080p]
 https://stream8.cinerama.uz/1018/playlist.m3u8
-#EXTINF:-1 tvg-id="ftv.mirror.2" tvg-name="FTV [Mirror 2]" tvg-logo="" tvg-country="CN" tvg-language="English" group-title="CN",FTV [Mirror 2] [1080p]
-https://live.kwikmotion.com/futurelive/ftv.smil/playlist.m3u8#97b6fa4056f90da40f7c3199ef2825769106a6ce014950a5529e8cf3e1532a4e
-#EXTINF:-1 tvg-id="FTV.bo@SD" tvg-name="FTV [Mirror 3]" tvg-logo="https://i.imgur.com/YOr1Oac.png" tvg-country="CN" tvg-language="English" group-title="Sports",FTV [Mirror 3] [720p]
+#EXTINF:-1 tvg-id="FTV.bo@SD" tvg-name="FTV [Mirror 2]" tvg-logo="https://i.imgur.com/YOr1Oac.png" tvg-country="CN" tvg-language="English" group-title="Sports",FTV [Mirror 2] [720p]
 https://master.tucableip.com/ftvhd/index.m3u8
 #EXTINF:-1 tvg-id="GamePlus.ca@SD" tvg-name="Game+" tvg-logo="https://i.imgur.com/Lj69WbR.png" tvg-country="CN" tvg-language="English" group-title="Sports",Game+ [720p]
 https://a-cdn.klowdtv.com/live2/fntsy_720p/playlist.m3u8
@@ -132,8 +128,8 @@ https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
 https://live-evg8.tv360.bitel.com.pe/bitel/nexSRT_TRA/playlist.m3u8
 #EXTINF:-1 tvg-id="MaxTV.ch@SD" tvg-name="Max TV [Mirror 2]" tvg-logo="https://i.imgur.com/13PjEk8.png" tvg-country="CN" tvg-language="English" group-title="General",Max TV [Mirror 2] [720p]
 https://cdn.katapy.io/cache/stream/katapytv/dieu/playlist.m3u8
-#EXTINF:-1 tvg-id="qtv1" tvg-name="QTV1" tvg-logo="" tvg-country="CN" tvg-language="English" group-title="CN",QTV1 [1080p]
-https://live.kwikmotion.com/qtv1live/qtv1.smil/playlist.m3u8#0955e906e6499c78fe2e12a851b8b4adf7a4f63f72fca407c29c094595e2b873
+#EXTINF:-1 tvg-id="QTV5.cn@SD" tvg-name="QTV-5" tvg-logo="https://www.tvchinese.net/uploads/tv/qdtv5.jpg" tvg-country="CN" tvg-language="English" group-title="General",QTV-5
+http://video10.qtv.com.cn/drm/qtv5at/manifest.m3u8
 #EXTINF:-1 tvg-id="TeaTV.vn@SD" tvg-name="Tea TV" tvg-logo="https://i.imgur.com/WorbnyD.jpg" tvg-country="CN" tvg-language="English" group-title="Shop",Tea TV [720p]
 https://livefta.malimarcdn.com/ftaedge00/teatv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="TVBRICSChinese.cn@SD" tvg-name="TV BRICS Chinese" tvg-logo="https://i.imgur.com/896132Z.png" tvg-country="CN" tvg-language="English" group-title="General",TV BRICS Chinese [1080p]
@@ -142,7 +138,5 @@ https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8
 https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
 #EXTINF:-1 tvg-id="YanbianCineseComprehensiveChannel.cn@SD" tvg-name="Yanbian Cinese Comprehensive Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/ybtv2.jpg" tvg-country="CN" tvg-language="English" group-title="General",Yanbian Cinese Comprehensive Channel
 https://srs.iybtv.cn/video/YBTV11/index.m3u8
-#EXTINF:-1 tvg-id="YichangSanxiaGeneralChannel.cn@SD" tvg-name="Yichang Sanxia General Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/ycsxggpd.jpg" tvg-country="CN" tvg-language="English" group-title="General",Yichang Sanxia General Channel
-https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
 #EXTINF:-1 tvg-id="ZhejiangInternationalChannel.cn@SD" tvg-name="Zhejiang International Channel" tvg-logo="https://i.imgur.com/XOL1Hph.png" tvg-country="CN" tvg-language="English" group-title="Undefined",Zhejiang International Channel
 https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8

@@ -6,10 +6,8 @@ https://mediaserver.abnvideos.com/streams/abnsat.m3u8
 https://imn-live.esite-lab.com/hls/iraqia-kurdish.m3u8
 #EXTINF:-1 tvg-id="AlIraqiaNews.iq@SD" tvg-name="Al Iraqia News" tvg-logo="https://i.imgur.com/feQTXeZ.jpg" tvg-country="IQ" tvg-language="English" group-title="News",Al Iraqia News
 https://imn-live.esite-lab.com/hls/iraqia-news.m3u8
-#EXTINF:-1 tvg-id="AlIraqiaSport.iq@SD" tvg-name="Al Iraqia Sport" tvg-logo="https://i.imgur.com/DrrlxTO.png" tvg-country="IQ" tvg-language="English" group-title="Sports",Al Iraqia Sport
-https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
-#EXTINF:-1 tvg-id="AlAimmaTV.iq@SD" tvg-name="Al-Aimma TV" tvg-logo="https://alaimma.tv/alaimma-logo.png" tvg-country="IQ" tvg-language="English" group-title="Religious",Al-Aimma TV [1080p]
-https://alaimma.tv/live/index.m3u8
+#EXTINF:-1 tvg-id="AlJawadainTV.iq@SD" tvg-name="Al-Jawadain TV" tvg-logo="https://i.imgur.com/Eo3UYCK.png" tvg-country="IQ" tvg-language="English" group-title="Religious",Al-Jawadain TV
+https://live.aljawadain.org/live/aljawadaintv/playlist.m3u8
 #EXTINF:-1 tvg-id="AlawlaTV.iq@SD" tvg-name="Alawla TV" tvg-logo="https://i.imgur.com/3Kv0t3X.png" tvg-country="IQ" tvg-language="English" group-title="General",Alawla TV [1080p]
 https://live.alawla.tv/hls/stream.m3u8
 #EXTINF:-1 tvg-id="AlghadeerTV.iq@SD" tvg-name="Alghadeer TV" tvg-logo="https://i.imgur.com/YPj6kXq.png" tvg-country="IQ" tvg-language="English" group-title="News",Alghadeer TV [1080p]
@@ -18,10 +16,14 @@ https://sd343444.vodu.store:3356/live/Alghadeer/index.m3u8
 https://ktvlive.online/stream/hls/ch1.m3u8
 #EXTINF:-1 tvg-id="AmozhgaryTV.iq@SD" tvg-name="Amozhgary TV" tvg-logo="https://i.imgur.com/sseqFsO.png" tvg-country="IQ" tvg-language="English" group-title="Religious",Amozhgary TV
 https://app-live.org/live/3268334b/index.m3u8
+#EXTINF:-1 tvg-id="AvarTV.iq@HD" tvg-name="Avar TV" tvg-logo="https://i.imgur.com/JazFBkW.jpeg" tvg-country="IQ" tvg-language="English" group-title="Undefined",Avar TV [1080p]
+https://avr.host247.net/live/AvarTv/playlist.m3u8
 #EXTINF:-1 tvg-id="BeitolAbbasTVChannel.iq@SD" tvg-name="BeitolAbbas TV Channel" tvg-logo="https://i.imgur.com/s8PfUQy.png" tvg-country="IQ" tvg-language="English" group-title="Religious",BeitolAbbas TV Channel [1080p]
 https://live.beitolabbas.tv/live/beitolabbastv.m3u8
-#EXTINF:-1 tvg-id="DijlahTV.iq@SD" tvg-name="Dijlah TV" tvg-logo="https://i.imgur.com/kyzH3G5.png" tvg-country="IQ" tvg-language="English" group-title="News",Dijlah TV [1080p]
+#EXTINF:-1 tvg-id="DijlahTV.iq@SD" tvg-name="Dijlah" tvg-logo="https://i.imgur.com/kyzH3G5.png" tvg-country="IQ" tvg-language="English" group-title="News",Dijlah [1080p]
 https://ghaasiflu.online/Dijlah/index.m3u8
+#EXTINF:-1 tvg-id="dijlah.mirror.2" tvg-name="Dijlah [Mirror 2]" tvg-logo="" tvg-country="IQ" tvg-language="English" group-title="IQ",Dijlah [Mirror 2] [1080p]
+https://ghaasiflu.online/Dijlah/index.m3u8#17090aa4ef6a809aacb677de1f5792179c1adad9b12ae4c7b1536472d11acf32
 #EXTINF:-1 tvg-id="FarmodaTV.iq@HD" tvg-name="FarmodaTV" tvg-logo="https://i.imgur.com/x4KCQlH.png" tvg-country="IQ" tvg-language="English" group-title="Religious",FarmodaTV [1080p]
 https://avr.host247.net/live/FarmodaTV/playlist.m3u8
 #EXTINF:-1 tvg-id="ImamHusseinTV1.iq@SD" tvg-name="Imam Hussein TV 1" tvg-logo="https://i.imgur.com/pDdUvz7.png" tvg-country="IQ" tvg-language="English" group-title="Religious",Imam Hussein TV 1 [1080p]
@@ -48,8 +50,6 @@ https://hlspackager.akamaized.net/live/DB/K24/HLS/K24.m3u8
 https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8
 #EXTINF:-1 tvg-id="KurdsatNews.iq@SD" tvg-name="Kurdsat News" tvg-logo="https://i.imgur.com/F3XRwkt.png" tvg-country="IQ" tvg-language="English" group-title="News",Kurdsat News [1080p]
 https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8
-#EXTINF:-1 tvg-id="kurdsat.news.mirror.2" tvg-name="Kurdsat News [Mirror 2]" tvg-logo="" tvg-country="IQ" tvg-language="English" group-title="IQ",Kurdsat News [Mirror 2] [1080p]
-https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8#58db5bb33f4703e17df0eb0c395af9364a4b3a9c52687d9d3d504188c16ef11e
 #EXTINF:-1 tvg-id="ManuChat.iq@SD" tvg-name="Manu Chat" tvg-logo="https://i.imgur.com/voyoljW.png" tvg-country="IQ" tvg-language="English" group-title="Undefined",Manu Chat
 https://vmi747311.contaboserver.net/hls/livetv.m3u8
 #EXTINF:-1 tvg-id="MarjaeyatTVArabic.iq@SD" tvg-name="Marjaeyat TV Arabic" tvg-logo="https://i.imgur.com/LsYYkUI.png" tvg-country="IQ" tvg-language="English" group-title="Religious",Marjaeyat TV Arabic [1080p]
