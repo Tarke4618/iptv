@@ -1,37 +1,14 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="AbaiTV.kz@SD" tvg-name="Abai TV" tvg-logo="https://i.imgur.com/Nw2R7Dq.png" tvg-country="KZ" tvg-language="English" group-title="Culture",Abai TV [1080p]
-https://abaitv-stream.qazcdn.com/abaitv/abaitv/playlist.m3u8
 #EXTINF:-1 tvg-id="Balapan.kz@HD" tvg-name="Balapan HD" tvg-logo="https://vote.rtrk.kz/img/balapan-logo.png" tvg-country="KZ" tvg-language="English" group-title="Kids",Balapan HD [1080p]
 https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8
-#EXTINF:-1 tvg-id="BalapanInternational.kz@SD" tvg-name="Balapan International" tvg-logo="https://otv.server-img.lfstrm.tv/images/channel_logos/logo_638108d82e47243302bc81f1.png" tvg-country="KZ" tvg-language="English" group-title="Kids",Balapan International [1080p]
-https://live-3.otcnet.ru/Balapan/index.m3u8
-#EXTINF:-1 tvg-id="mjh-c31" tvg-name="C31" tvg-logo="https://i.mjh.nz/.images/c31.png" tvg-country="KZ" tvg-language="English" group-title="Melbourne",C31 [480p]
-#EXTVLCOPT:http-user-agent=otg/1.5.1 (appletv apple tv 4; tvos16.0; appletv.client) libcurl/7.58.0 openssl/1.0.2o zlib/1.2.11 clib/1.8.56
-#EXTVLCOPT:http-referrer=
-#EXTKODIPROP:https://i.mjh.nz/.r/c31.m3u8=User-Agent=otg%2F1.5.1%20%28appletv%20apple%20tv%204%3B%20tvos16.0%3B%20appletv.client%29%20libcurl%2F7.58.0%20openssl%2F1.0.2o%20zlib%2F1.2.11%20clib%2F1.8.56|Referer=
-https://i.mjh.nz/.r/c31.m3u8
-#EXTINF:-1 tvg-id="JibekJoly.kz@HD" tvg-name="Jibek Joly HD" tvg-logo="https://i.imgur.com/SqyXtgK.png" tvg-country="KZ" tvg-language="English" group-title="General",Jibek Joly HD [1080p]
-https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8
-#EXTINF:-1 tvg-id="Channel5.ru@SD" tvg-name="Kanal 5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/5-tv_logo_%282023%29.svg/960px-5-tv_logo_%282023%29.svg.png" tvg-country="KZ" tvg-language="English" group-title="General",Kanal 5 [480p]
-http://31.148.5.241/kanal_5/index.m3u8
 #EXTINF:-1 tvg-id="KTK.kz@HD" tvg-name="KTK HD" tvg-logo="https://i.imgur.com/BurrNTo.png" tvg-country="KZ" tvg-language="English" group-title="General",KTK HD [720p]
 http://89.218.30.37/ktklive/live.hq/playlist.m3u8
 #EXTINF:-1 tvg-id="NickelodeonCIS.kz@SD" tvg-name="Nickelodeon CIS" tvg-logo="https://i.imgur.com/E84jnP8.png" tvg-country="KZ" tvg-language="English" group-title="Kids",Nickelodeon CIS [1080p]
 https://stream8.cinerama.uz/1500/playlist.m3u8
-#EXTINF:-1 tvg-id="NTKTV.ua@SD" tvg-name="NTK TV" tvg-logo="https://www.ntktv.ua/bitrix/templates/ntk_copy/images/logo.png" tvg-country="KZ" tvg-language="English" group-title="General",NTK TV
-https://stream.ntktv.ua/s/ntk/ntk.m3u8
-#EXTINF:-1 tvg-id="NTKTV.ua" tvg-name="NTK TV [Mirror 2]" tvg-logo="https://www.ntktv.ua/bitrix/templates/ntk_copy/images/logo.png" tvg-country="KZ" tvg-language="English" group-title="Ukraine",NTK TV [Mirror 2]
-http://stream.ntktv.ua/s/ntk/ntk.m3u8
-#EXTINF:-1 tvg-id="QazaqstanInternational.kz" tvg-name="Qazaqstan" tvg-logo="" tvg-country="KZ" tvg-language="English" group-title="Kazakhstan",Qazaqstan [1080p]
-https://qazaqstantv-stream.qazcdn.com/international/international/playlist.m3u8
 #EXTINF:-1 tvg-id="QazaqstanInternational.kz@SD" tvg-name="Qazaqstan International" tvg-logo="https://cdn.qazaqstan.tv/qazaqstan.png?w=420&h=196&format=png&resize=aspectfill&g=centeralt=" tvg-country="KZ" tvg-language="English" group-title="General",Qazaqstan International [1080p]
 https://stream8.cinerama.uz/1431/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="SilkWay.kz@SD" tvg-name="Silk Way" tvg-logo="https://i.imgur.com/SJNDksF.png" tvg-country="KZ" tvg-language="English" group-title="General",Silk Way [1080p]
 https://hlspackager.akamaized.net/live/DB/SILKWAY/SILKWAY/SILKWAY.m3u8
-#EXTINF:-1 tvg-id="SilkWayCinema.kz@SD" tvg-name="Silk Way Cinema" tvg-logo="https://www.cableman.ru/sites/default/files/Silk-way-CINEMA.png" tvg-country="KZ" tvg-language="English" group-title="Movies",Silk Way Cinema [1080p]
-https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8
 #EXTINF:-1 tvg-id="Ulytau.kz@SD" tvg-name="Ulytau" tvg-logo="https://i.imgur.com/jTL6TvC.png" tvg-country="KZ" tvg-language="English" group-title="General",Ulytau [720p]
 https://ulytau.tv/hls/master.m3u8
-#EXTINF:-1 tvg-id="Belarus5.by" tvg-name="Беларусь 5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Belarus_5_logo.svg/960px-Belarus_5_logo.svg.png" tvg-country="KZ" tvg-language="English" group-title="Belarus",Беларусь 5 [1080p]
-https://edge55.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8

@@ -1,74 +1,246 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
+#EXTINF:-1 tvg-id="AMC.hu" tvg-name="AMC Ⓖ" tvg-logo="https://www.tvmustra.hu/logok/csatikon/amc.gif" tvg-country="HU" tvg-language="English" group-title="Hungary",AMC Ⓖ [1080p]
+http://141.94.193.53/AMC_HD/index.m3u8
 #EXTINF:-1 tvg-id="ApostolTV.hu@SD" tvg-name="Apostol TV" tvg-logo="https://i.imgur.com/C43Cc9N.png" tvg-country="HU" tvg-language="English" group-title="Religious",Apostol TV [480p]
 https://live.apostoltv.hu/live/playlist.m3u8
 #EXTINF:-1 tvg-id="Arena4.hu@SD" tvg-name="Arena4" tvg-logo="https://i.imgur.com/uAaQDr6.png" tvg-country="HU" tvg-language="English" group-title="Sports",Arena4
 http://88.212.7.14/live/arena4/index.m3u8
+#EXTINF:-1 tvg-id="ATV.hu" tvg-name="ATV [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Atv_logo_2018.png/250px-Atv_logo_2018.png" tvg-country="HU" tvg-language="English" group-title="Hungary",ATV [Mirror 2] [1080p]
+http://141.94.193.53/ATV_HD/index.m3u8
 #EXTINF:-1 tvg-id="BalatonTV.hu@SD" tvg-name="Balaton TV" tvg-logo="https://balatontelevizio.hu/wp-content/uploads/2020/05/balaton_tv_logo.png" tvg-country="HU" tvg-language="English" group-title="Undefined",Balaton TV
 https://stream.iptvservice.eu/hls/balatontv.m3u8
-#EXTINF:-1 tvg-id="DunaTV.hu" tvg-name="Duna TV Ⓖ" tvg-logo="https://i.imgur.com/b4RXacY.png" tvg-country="HU" tvg-language="English" group-title="Hungary",Duna TV Ⓖ [1080p]
-http://141.94.193.53:80/Duna_HD/index.m3u8
+#EXTINF:-1 tvg-id="Cool.hu" tvg-name="Cool" tvg-logo="https://media.port.hu/images/001/591/100x100/760.jpg" tvg-country="HU" tvg-language="English" group-title="Hungary",Cool [1080p]
+http://141.94.193.53/Cool_HD/index.m3u8
+#EXTINF:-1 tvg-id="DikhTV.hu@SD" tvg-name="Dikh TV" tvg-logo="https://i.imgur.com/aAcORTL.png" tvg-country="HU" tvg-language="English" group-title="Culture",Dikh TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/dikh/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/dikh/index.m3u8
+#EXTINF:-1 tvg-id="DunaTV.hu" tvg-name="Duna" tvg-logo="https://i.imgur.com/b4RXacY.png" tvg-country="HU" tvg-language="English" group-title="Hungary",Duna [1080p]
+http://141.94.193.53/Duna_HD/index.m3u8
+#EXTINF:-1 tvg-id="Duna.hu@SD" tvg-name="Duna [Mirror 2]" tvg-logo="https://i.imgur.com/oPbsSlp.png" tvg-country="HU" tvg-language="English" group-title="General",Duna [Mirror 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/duna_hun/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/duna_hun/index.m3u8
+#EXTINF:-1 tvg-id="DunaWorld.hu@SD" tvg-name="Duna World" tvg-logo="https://i.imgur.com/uOBQJZS.png" tvg-country="HU" tvg-language="English" group-title="General",Duna World
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/duna_world_hun/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/duna_world_hun/index.m3u8
+#EXTINF:-1 tvg-id="DunaWorld.hu" tvg-name="Duna World / M4+ Sport" tvg-logo="https://i.imgur.com/DciAdFF.png" tvg-country="HU" tvg-language="Spanish" group-title="Hungary",Duna World / M4+ Sport [1080p]
+http://141.94.193.53/Duna_World_M4_Sport+_HD/index.m3u8
+#EXTINF:-1 tvg-id="Eurosport1.hu" tvg-name="EuroSport1" tvg-logo="https://files.cdn.magio.tv/tv_logos/eurosport-1-hd.png" tvg-country="HU" tvg-language="English" group-title="Hungary",EuroSport1 [1080p]
+http://141.94.193.53/Eurosport_1_HD/index.m3u8
+#EXTINF:-1 tvg-id="BonumTV.hu" tvg-name="EWTN [Mirror 3]" tvg-logo="https://katolikus.tv/wp-content/themes/bonum/img/ewtn-badge.jpg" tvg-country="HU" tvg-language="English" group-title="Hungary",EWTN [Mirror 3]
+https://hls.iptvservice.eu/hls/ewtn-hd.m3u8
 #EXTINF:-1 tvg-id="EWTNBonumTV.hu@SD" tvg-name="EWTN/Bonum TV" tvg-logo="https://i.imgur.com/LdsRz2E.png" tvg-country="HU" tvg-language="English" group-title="Religious",EWTN/Bonum TV
 https://dash2.antik.sk/live/ewtn_bonum/index.m3u8
-#EXTINF:-1 tvg-id="Film4.hu" tvg-name="Film4 Ⓖ" tvg-logo="https://www.tvmustra.hu/logok/csatikon/film4.gif" tvg-country="HU" tvg-language="English" group-title="Hungary",Film4 Ⓖ [1080p]
-http://141.94.193.53:80/Film4_HD/index.m3u8
+#EXTINF:-1 tvg-id="FEM3.hu@SD" tvg-name="FEM3" tvg-logo="https://i.imgur.com/AF4Sz8Z.png" tvg-country="HU" tvg-language="English" group-title="Entertainment",FEM3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/test_fem3_atktv/playlist.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/test_fem3_atktv/playlist.m3u8
+#EXTINF:-1 tvg-id="FilmCafe.hu@Hungary" tvg-name="Film Cafe" tvg-logo="https://i.imgur.com/jaKRnzU.png" tvg-country="HU" tvg-language="English" group-title="Movies",Film Cafe
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/film_cafe/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F120.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/film_cafe/index.m3u8
+#EXTINF:-1 tvg-id="Film+.hu" tvg-name="Film+" tvg-logo="https://www.tvmustra.hu/logok/csatikon/filmplussz.gif" tvg-country="HU" tvg-language="English" group-title="Hungary",Film+ [1080p]
+http://141.94.193.53/Film+_HD/index.m3u8
+#EXTINF:-1 tvg-id="Film4.hu" tvg-name="Film4" tvg-logo="https://www.tvmustra.hu/logok/csatikon/film4.gif" tvg-country="HU" tvg-language="English" group-title="Hungary",Film4 [1080p]
+http://141.94.193.53/Film4_HD/index.m3u8
+#EXTINF:-1 tvg-id="Film4.hu@SD" tvg-name="Film4 [Mirror 2]" tvg-logo="https://i.imgur.com/X5N8CHf.png" tvg-country="HU" tvg-language="English" group-title="Movies",Film4 [Mirror 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/film4_hun/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/film4_hun/index.m3u8
 #EXTINF:-1 tvg-id="Galaxy4.hu" tvg-name="Galaxy4" tvg-logo="https://www.tvmustra.hu/logok/csatikon/galaxy4.gif" tvg-country="HU" tvg-language="English" group-title="Hungary",Galaxy4 [1080p]
-http://141.94.193.53:80/Galaxy4_HD/index.m3u8
+http://141.94.193.53/Galaxy4_HD/index.m3u8
 #EXTINF:-1 tvg-id="Galaxy4.hu@SD" tvg-name="Galaxy4 [Mirror 2]" tvg-logo="https://i.imgur.com/fTG99xh.png" tvg-country="HU" tvg-language="English" group-title="General",Galaxy4 [Mirror 2]
 https://budapest-cache-1.antik.sk/live/test_galaxy_4_atk_1200/playlist.m3u8
-#EXTINF:-1 tvg-id="HirTV.hu@SD" tvg-name="Hir TV" tvg-logo="https://i.imgur.com/xmIUDRN.png" tvg-country="HU" tvg-language="English" group-title="News",Hir TV
-https://video11.videa.hu/static/live/8.3754346.2530409.1.0.1.1/index.m3u8
-#EXTINF:-1 tvg-id="HRFernsehen.de" tvg-name="HR Ⓖ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/HR-Fernsehen_Logo_2023.svg/500px-HR-Fernsehen_Logo_2023.svg.png" tvg-country="HU" tvg-language="English" group-title="Germany",HR Ⓖ [720p]
-https://hrhlsde.akamaized.net/hls/live/2024526/hrhlsde/master.m3u8
-#EXTINF:-1 tvg-id="HTVLive.do@SD" tvg-name="HTV" tvg-logo="https://i.imgur.com/0WBsAin.png" tvg-country="HU" tvg-language="English" group-title="Entertainment",HTV [1080p]
-https://stream1.28tv.online/HTVLiveCanal52/index.m3u8
-#EXTINF:-1 tvg-id="HTV.us@SD" tvg-name="HTV [Mirror 2]" tvg-logo="https://i.imgur.com/NlKFNHS.png" tvg-country="HU" tvg-language="English" group-title="Music",HTV [Mirror 2]
-http://45.171.64.30:6060/play/a012/index.m3u8
-#EXTINF:-1 tvg-id="IzauraTV.hu" tvg-name="Izaura TV Ⓖ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Izaura_TV_logo.svg/250px-Izaura_TV_logo.svg.png" tvg-country="HU" tvg-language="English" group-title="Hungary",Izaura TV Ⓖ [1080p]
-http://141.94.193.53:80/Izaura_TV_HD/index.m3u8
-#EXTINF:-1 tvg-id="jimjam" tvg-name="Jimjam" tvg-logo="" tvg-country="HU" tvg-language="English" group-title="Kids",Jimjam [480p]
-http://185.227.34.179:8080/jimjam/index.m3u8#46ced5e056ebae15ffb14039e8d2e1f2cdd8bcc0b2c5f59c4e5551658bd7f82c
+#EXTINF:-1 tvg-id="hegyvid.k.tv" tvg-name="Hegyvidék TV" tvg-logo="https://hegyvidektv.hu/wp-content/uploads/2025/05/BUDATV_logo_picon.png" tvg-country="HU" tvg-language="English" group-title="Hungary",Hegyvidék TV
+http://budatv.streaming.aiproduction.hu/playlist.m3u
+#EXTINF:-1 tvg-id="h.r.fm" tvg-name="Hír FM" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0d/HirFM_logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" tvg-country="HU" tvg-language="English" group-title="Hungary",Hír FM
+https://budapest-cache-1.antik.sk/live/hir_rm/index.m3u8
+#EXTINF:-1 tvg-id="IzauraTV.hu" tvg-name="Izaura TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Izaura_TV_logo.svg/250px-Izaura_TV_logo.svg.png" tvg-country="HU" tvg-language="English" group-title="Hungary",Izaura TV [1080p]
+http://141.94.193.53/Izaura_TV_HD/index.m3u8
+#EXTINF:-1 tvg-id="IzauraTV.hu@SD" tvg-name="Izaura TV [Mirror 2]" tvg-logo="https://i.imgur.com/p9YFnpw.png" tvg-country="HU" tvg-language="English" group-title="Entertainment",Izaura TV [Mirror 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/izaura/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/izaura/index.m3u8
+#EXTINF:-1 tvg-id="JimJam.hu@SD" tvg-name="JimJam" tvg-logo="https://i.imgur.com/ODhkYyx.png" tvg-country="HU" tvg-language="English" group-title="Kids",JimJam
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/jim_jam_hun/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F120.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/jim_jam_hun/index.m3u8
+#EXTINF:-1 tvg-id="JockyTV.hu@SD" tvg-name="Jocky TV" tvg-logo="https://i.imgur.com/wLawFVP.png" tvg-country="HU" tvg-language="English" group-title="Entertainment",Jocky TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/jocky/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F120.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/jocky/index.m3u8
+#EXTINF:-1 tvg-id="juventus.r.di" tvg-name="Juventus Rádió" tvg-logo="https://myonlineradio.hu/public/uploads/radio_img/juventus-radio/play_250_250.webp" tvg-country="HU" tvg-language="English" group-title="Hungary",Juventus Rádió
+https://budapest-cache-1.antik.sk/live/juventus/index.m3u8
+#EXTINF:-1 tvg-id="Kolyokklub.hu@SD" tvg-name="Kolyokklub" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/K%C3%B6ly%C3%B6kklub_II.svg/1920px-K%C3%B6ly%C3%B6kklub_II.svg.png" tvg-country="HU" tvg-language="English" group-title="Kids",Kolyokklub
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/kolyokklub_atk/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F120.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/kolyokklub_atk/index.m3u8
+#EXTINF:-1 tvg-id="KossuthRadio.hu" tvg-name="Kossuth Rádió" tvg-logo="https://upload.wikimedia.org/wikipedia/hu/6/69/Mr1.png?utm_source=hu.wikipedia.org&utm_campaign=index&utm_content=original" tvg-country="HU" tvg-language="English" group-title="Hungary",Kossuth Rádió
+https://budapest-cache-1.antik.sk/live/kossuth_radio/index.m3u8
 #EXTINF:-1 tvg-id="LiceumTV.hu@SD" tvg-name="Liceum TV" tvg-logo="https://i.imgur.com/Hf122ZD.png" tvg-country="HU" tvg-language="English" group-title="Culture;Education",Liceum TV
 http://193.225.32.62:8890/live.m3u8
-#EXTINF:-1 tvg-id="M1.lt@SD" tvg-name="M-1" tvg-logo="https://i.ibb.co/gb4NmNHT/M1-2025.png" tvg-country="HU" tvg-language="English" group-title="Music",M-1 [1080p]
-https://m-1.data.lt/m-1/smil:m-1.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="M1.hu" tvg-name="M-1 [Mirror 2]" tvg-logo="https://i.imgur.com/neddXUd.png" tvg-country="HU" tvg-language="English" group-title="Hungary",M-1 [Mirror 2] [1080p]
-http://141.94.193.53:80/M1_HD/index.m3u8
+#EXTINF:-1 tvg-id="M1.hu" tvg-name="M1 HD" tvg-logo="https://i.imgur.com/neddXUd.png" tvg-country="HU" tvg-language="English" group-title="Hungary",M1 HD [1080p]
+http://141.94.193.53/M1_HD/index.m3u8
+#EXTINF:-1 tvg-id="M1.hu@HD" tvg-name="M1 HD [Mirror 2]" tvg-logo="https://i.imgur.com/r4tgKZK.png" tvg-country="HU" tvg-language="English" group-title="News",M1 HD [Mirror 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/test_m_1_hungary_1200_atk/playlist.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/test_m_1_hungary_1200_atk/playlist.m3u8
 #EXTINF:-1 tvg-id="M2.hu@SD" tvg-name="M2" tvg-logo="https://i.imgur.com/B0nYT0l.png" tvg-country="HU" tvg-language="English" group-title="Entertainment",M2
 http://88.212.7.14/live/m2_hun/index.m3u8
-#EXTINF:-1 tvg-id="M4Sport.hu" tvg-name="M4 Sport Ⓖ" tvg-logo="https://nb1.hu/uploads/news/3/31023.jpg" tvg-country="HU" tvg-language="English" group-title="Hungary",M4 Sport Ⓖ [1080p]
-http://141.94.193.53:80/M4_Sport_HD/index.m3u8
+#EXTINF:-1 tvg-id="M4Sport.hu@SD" tvg-name="M4 Sport" tvg-logo="https://i.imgur.com/TQ4uJZk.png" tvg-country="HU" tvg-language="English" group-title="Sports",M4 Sport
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/uatlmvixrr/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F120.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/uatlmvixrr/index.m3u8
 #EXTINF:-1 tvg-id="M5.hu@SD" tvg-name="M5" tvg-logo="https://i.imgur.com/y21wFd0.png" tvg-country="HU" tvg-language="English" group-title="Education",M5
 http://88.212.7.14/live/test_m_5_hun_atk_1200/playlist.m3u8
+#EXTINF:-1 tvg-id="MagyarMoziTV.hu@SD" tvg-name="Magyar Mozi TV" tvg-logo="https://i.imgur.com/cXajs8V.png" tvg-country="HU" tvg-language="English" group-title="Movies",Magyar Mozi TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/mozi/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/mozi/index.m3u8
 #EXTINF:-1 tvg-id="Match4.hu@SD" tvg-name="Match4" tvg-logo="https://i.imgur.com/hzexBLX.png" tvg-country="HU" tvg-language="English" group-title="Sports",Match4 [1080p]
 http://141.94.193.53/Match4_HD/index.m3u8
-#EXTINF:-1 tvg-id="MAX4.hu@SD" tvg-name="Max4." tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Max4_logo.png/960px-Max4_logo.png" tvg-country="HU" tvg-language="English" group-title="Movies",Max4. [1080p]
+#EXTINF:-1 tvg-id="MAX4.hu@SD" tvg-name="MAX4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Max4_logo.png/960px-Max4_logo.png" tvg-country="HU" tvg-language="English" group-title="Movies",MAX4 [1080p]
 http://141.94.193.53/MAX4_HD/index.m3u8
-#EXTINF:-1 tvg-id="max4.mirror.2" tvg-name="Max4. [Mirror 2]" tvg-logo="https://www.tvmustra.hu/logok/csatikon/max4.gif" tvg-country="HU" tvg-language="English" group-title="Hungary",Max4. [Mirror 2] [1080p]
-http://141.94.193.53:80/MAX4_HD/index.m3u8
+#EXTINF:-1 tvg-id="Minimax.hu@SD" tvg-name="Minimax" tvg-logo="https://i.imgur.com/WWOlm1x.png" tvg-country="HU" tvg-language="English" group-title="Kids",Minimax
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/minimax_hun/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F120.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/minimax_hun/index.m3u8
 #EXTINF:-1 tvg-id="MoraNetTV.hu@SD" tvg-name="Mora-Net TV" tvg-logo="https://i.imgur.com/yT0RmKi.png" tvg-country="HU" tvg-language="English" group-title="General",Mora-Net TV
 https://stream.moranettv.hu/live/index.m3u8
-#EXTINF:-1 tvg-id="MoziPlus.hu" tvg-name="Mozi+ Ⓖ" tvg-logo="https://www.sms.cz/kategorie/televize/bmp/loga/velka/mozi.png" tvg-country="HU" tvg-language="English" group-title="Hungary",Mozi+ Ⓖ [1080p]
-http://141.94.193.53:80/Mozi+_HD/index.m3u8
-#EXTINF:-1 tvg-id="OxygenMusic.hu@HD" tvg-name="Oxygen Music" tvg-logo="https://oxygenmusic.hu/static/media/logo.png" tvg-country="HU" tvg-language="English" group-title="Music",Oxygen Music
-https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8
+#EXTINF:-1 tvg-id="MoziPlus.hu" tvg-name="Mozi+" tvg-logo="https://www.sms.cz/kategorie/televize/bmp/loga/velka/mozi.png" tvg-country="HU" tvg-language="English" group-title="Hungary",Mozi+ [1080p]
+http://141.94.193.53/Mozi+_HD/index.m3u8
+#EXTINF:-1 tvg-id="MoziPlus.hu@SD" tvg-name="Mozi+ [Mirror 2]" tvg-logo="https://i.imgur.com/LtCnPFJ.png" tvg-country="HU" tvg-language="English" group-title="Movies",Mozi+ [Mirror 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/mozi_plusz/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/mozi_plusz/index.m3u8
+#EXTINF:-1 tvg-id="Moziklub.hu@SD" tvg-name="Moziklub" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Moziklub.svg/1920px-Moziklub.svg.png" tvg-country="HU" tvg-language="English" group-title="Entertainment",Moziklub
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/moziklub_atk/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F120.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/moziklub_atk/index.m3u8
+#EXTINF:-1 tvg-id="Moziverzum.hu@SD" tvg-name="Moziverzum" tvg-logo="https://i.imgur.com/NMifecQ.png" tvg-country="HU" tvg-language="English" group-title="Movies",Moziverzum
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/moziverzum/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/moziverzum/index.m3u8
+#EXTINF:-1 tvg-id="MuzsikaTV.hu@SD" tvg-name="Muzsika TV" tvg-logo="https://i.imgur.com/kmQ5vYC.png" tvg-country="HU" tvg-language="English" group-title="Music",Muzsika TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/test_muzsika_hungary_1200_atk/playlist.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/test_muzsika_hungary_1200_atk/playlist.m3u8
+#EXTINF:-1 tvg-id="nat.geo" tvg-name="Nat Geo" tvg-logo="https://www.tvmustra.hu/logok/csatikon/nghd.gif" tvg-country="HU" tvg-language="English" group-title="Hungary",Nat Geo [1080p]
+http://141.94.193.53/Nat_Geo_HD/index.m3u8
 #EXTINF:-1 tvg-id="OzdiVarosiTV.hu@SD" tvg-name="Ozdi Varosi TV" tvg-logo="https://i.imgur.com/t0Aq3UD.png" tvg-country="HU" tvg-language="English" group-title="General",Ozdi Varosi TV
 http://stream.nmih.hu:7980/live.m3u8
-#EXTINF:-1 tvg-id="RMTV.bg@SD" tvg-name="RMTV" tvg-logo="https://rmtv.bg/img/logo.png" tvg-country="HU" tvg-language="English" group-title="Undefined",RMTV
-https://transcoder1.bitcare.eu/streaming/rimextv/rmtv.m3u8
-#EXTINF:-1 tvg-id="RTLGold.lu@SD" tvg-name="Rtlgold" tvg-logo="https://i.imgur.com/LzHQoUv.png" tvg-country="HU" tvg-language="English" group-title="Music",Rtlgold [1080p]
-https://stream.rtl.lu/data/live/tele/rtlgold/playlist.m3u8
-#EXTINF:-1 tvg-id="rtlgold.mirror.2" tvg-name="Rtlgold [Mirror 2]" tvg-logo="" tvg-country="HU" tvg-language="English" group-title="Music",Rtlgold [Mirror 2] [1080p]
-https://stream.rtl.lu/data/live/tele/rtlgold/playlist.m3u8#3376ca05f35c8e5e5e426260a38cc0d6741487050ae904d172c66b4c08fc5424
-#EXTINF:-1 tvg-id="RTLGold.hu@SD" tvg-name="Rtlgold [Mirror 3]" tvg-logo="https://i.imgur.com/PwbLDUQ.png" tvg-country="HU" tvg-language="English" group-title="Undefined",Rtlgold [Mirror 3]
+#EXTINF:-1 tvg-id="OzoneTV.hu@SD" tvg-name="Ozone TV" tvg-logo="https://i.imgur.com/eSNF9qt.png" tvg-country="HU" tvg-language="English" group-title="Science",Ozone TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/ozone/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F120.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/ozone/index.m3u8
+#EXTINF:-1 tvg-id="retr.r.di" tvg-name="Retró Rádió" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6c/Retroradio.svg/revision/latest?cb=20210520195847" tvg-country="HU" tvg-language="English" group-title="Hungary",Retró Rádió
+https://budapest-cache-1.antik.sk/live/retro/index.m3u8
+#EXTINF:-1 tvg-id="RTLGold.hu@SD" tvg-name="RTL Gold" tvg-logo="https://i.imgur.com/PwbLDUQ.png" tvg-country="HU" tvg-language="English" group-title="Undefined",RTL Gold
 https://budapest-cache-1.antik.sk/live/test_film_plus_2_hungary_1200_atk/playlist.m3u8
-#EXTINF:-1 tvg-id="Story4.hu" tvg-name="Story4." tvg-logo="https://www.tvmustra.hu/logok/csatikon/story4.gif" tvg-country="HU" tvg-language="English" group-title="Hungary",Story4. [1080p]
-http://141.94.193.53:80/Story4_HD/index.m3u8
-#EXTINF:-1 tvg-id="TheFishingHuntingChannel.hu@SD" tvg-name="The Fishing & Hunting Channel" tvg-logo="https://i.imgur.com/KcTTnUA.png" tvg-country="HU" tvg-language="English" group-title="Outdoor",The Fishing & Hunting Channel
+#EXTINF:-1 tvg-id="RTLHarom.hu@SD" tvg-name="RTL Harom" tvg-logo="https://i.imgur.com/c4Hhhzs.png" tvg-country="HU" tvg-language="English" group-title="Undefined",RTL Harom
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/test_rtl_plus_hungary_1200_atk/playlist.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/test_rtl_plus_hungary_1200_atk/playlist.m3u8
+#EXTINF:-1 tvg-id="RTLKetto.hu@SD" tvg-name="RTL Ketto" tvg-logo="https://i.imgur.com/IVv0qrI.png" tvg-country="HU" tvg-language="English" group-title="Undefined",RTL Ketto
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/test_rtl2_hungary_1200_atk/playlist.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/test_rtl2_hungary_1200_atk/playlist.m3u8
+#EXTINF:-1 tvg-id="RTLKlub.hu" tvg-name="RTL Klub" tvg-logo="https://i.imgur.com/ruRshE1.png" tvg-country="HU" tvg-language="English" group-title="Hungary",RTL Klub [1080p]
+http://141.94.193.53/RTL_HD/index.m3u8
+#EXTINF:-1 tvg-id="RTLOtthon.hu@SD" tvg-name="RTL Otthon" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/RTL_Otthon.svg/1920px-RTL_Otthon.svg.png" tvg-country="HU" tvg-language="English" group-title="Entertainment",RTL Otthon
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/rtl_otthon_atk/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/rtl_otthon_atk/index.m3u8
+#EXTINF:-1 tvg-id="r.di.1" tvg-name="Rádió1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/52/Radio1.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" tvg-country="HU" tvg-language="English" group-title="Hungary",Rádió1
+https://budapest-cache-1.antik.sk/live/radio_1/index.m3u8
+#EXTINF:-1 tvg-id="SlagerTV.hu@SD" tvg-name="Slager TV" tvg-logo="https://i.imgur.com/qDNRgSQ.png" tvg-country="HU" tvg-language="English" group-title="Music",Slager TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/test_slager_tv_hungary_1200_atk/playlist.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/test_slager_tv_hungary_1200_atk/playlist.m3u8
+#EXTINF:-1 tvg-id="sl.ger.fm" tvg-name="Sláger FM" tvg-logo="https://myonlineradio.hu/public/uploads/radio_img/slager-fm/play_250_250.webp" tvg-country="HU" tvg-language="English" group-title="Hungary",Sláger FM
+https://budapest-cache-1.antik.sk/live/slager/index.m3u8
+#EXTINF:-1 tvg-id="SorozatPlus.hu@SD" tvg-name="Sorozat+" tvg-logo="https://i.imgur.com/KsxWZIw.png" tvg-country="HU" tvg-language="English" group-title="Undefined",Sorozat+
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/test_sorozat_hungary_1200_atk/playlist.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/test_sorozat_hungary_1200_atk/playlist.m3u8
+#EXTINF:-1 tvg-id="Sorozatklub.hu@SD" tvg-name="Sorozatklub" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Sorozatklub.svg/1920px-Sorozatklub.svg.png" tvg-country="HU" tvg-language="English" group-title="Entertainment",Sorozatklub
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/sorozatklub_atk/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F120.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/sorozatklub_atk/index.m3u8
+#EXTINF:-1 tvg-id="Spektrum.hu" tvg-name="Spektrum" tvg-logo="https://media.port.hu/images/001/591/100x100/776.jpg" tvg-country="HU" tvg-language="English" group-title="Hungary",Spektrum [1080p]
+http://141.94.193.53/Spektrum_HD/index.m3u8
+#EXTINF:-1 tvg-id="SpektrumHome.hu" tvg-name="Spektrum Home" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2d/Spektrum-home.png" tvg-country="HU" tvg-language="English" group-title="Hungary",Spektrum Home [1080p]
+http://141.94.193.53/Spektrum_Home_HD/index.m3u8
+#EXTINF:-1 tvg-id="Spiler1.hu@SD" tvg-name="Spiler 1" tvg-logo="https://i.imgur.com/pbk8c4x.png" tvg-country="HU" tvg-language="English" group-title="Sports",Spiler 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/spiler1/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/spiler1/index.m3u8
+#EXTINF:-1 tvg-id="Spiler2.hu@SD" tvg-name="Spiler 2" tvg-logo="https://i.imgur.com/1e0VsVH.png" tvg-country="HU" tvg-language="English" group-title="Sports",Spiler 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/spiler2/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/spiler2/index.m3u8
+#EXTINF:-1 tvg-id="Sport1.hu" tvg-name="Sport1 HD" tvg-logo="https://www.tvmustra.hu/logok/csatikon/sport1.gif" tvg-country="HU" tvg-language="English" group-title="Hungary",Sport1 HD [1080p]
+http://141.94.193.53/Sport_1_HD/index.m3u8
+#EXTINF:-1 tvg-id="Sport2.hu" tvg-name="Sport2 HD" tvg-logo="https://www.tvmustra.hu/logok/csatikon/sport2.gif" tvg-country="HU" tvg-language="English" group-title="Hungary",Sport2 HD [1080p]
+http://141.94.193.53/Sport_2_HD/index.m3u8
+#EXTINF:-1 tvg-id="Story4.hu" tvg-name="Story4" tvg-logo="https://www.tvmustra.hu/logok/csatikon/story4.gif" tvg-country="HU" tvg-language="English" group-title="Hungary",Story4 [1080p]
+http://141.94.193.53/Story4_HD/index.m3u8
+#EXTINF:-1 tvg-id="Story4.hu@SD" tvg-name="Story4 [Mirror 2]" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/c7/Story4_2026.svg/revision/latest?cb=20260903131013" tvg-country="HU" tvg-language="English" group-title="Undefined",Story4 [Mirror 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/test_story_4_atk_1200/playlist.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F149.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/test_story_4_atk_1200/playlist.m3u8
+#EXTINF:-1 tvg-id="SuperTV2.hu@SD" tvg-name="Super TV2" tvg-logo="https://i.imgur.com/JCu1u2v.png" tvg-country="HU" tvg-language="English" group-title="Undefined",Super TV2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/test_super_tv2_hungary_1200_atk/playlist.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/test_super_tv2_hungary_1200_atk/playlist.m3u8
+#EXTINF:-1 tvg-id="TheFishingHuntingChannel.hu@HD" tvg-name="The Fishing & Hunting Channel HD" tvg-logo="https://i.imgur.com/KcTTnUA.png" tvg-country="HU" tvg-language="English" group-title="Outdoor",The Fishing & Hunting Channel HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/fishing_hun/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F120.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/fishing_hun/index.m3u8
+#EXTINF:-1 tvg-id="TheFishingHuntingChannel.hu@SD" tvg-name="The Fishing & Hunting Channel HD [Mirror 2]" tvg-logo="https://i.imgur.com/KcTTnUA.png" tvg-country="HU" tvg-language="English" group-title="Outdoor",The Fishing & Hunting Channel HD [Mirror 2]
 http://88.212.7.14/live/test_fishing_hunting/playlist.m3u8
-#EXTINF:-1 tvg-id="TVEger.hu@SD" tvg-name="TV Eger" tvg-logo="https://i.imgur.com/GUVW073.png" tvg-country="HU" tvg-language="English" group-title="Undefined",TV Eger
-http://stream.tveger.hu:8010/live.m3u8
-#EXTINF:-1 tvg-id="Viasat3.hu" tvg-name="Viasat3." tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ad/Viasat3_%281%29.png?utm_source=hu.wikipedia.org&utm_campaign=index&utm_content=original" tvg-country="HU" tvg-language="English" group-title="Hungary",Viasat3. [1080p]
-http://141.94.193.53:80/VIASAT3_HD/index.m3u8
+#EXTINF:-1 tvg-id="TVPaprika.hu" tvg-name="TV Paprika" tvg-logo="https://www.tvmustra.hu/logok/csatikon/tvpaprika.gif" tvg-country="HU" tvg-language="English" group-title="Hungary",TV Paprika [1080p]
+http://141.94.193.53/TV_Paprika_HD/index.m3u8
+#EXTINF:-1 tvg-id="TV2.hu" tvg-name="TV2 [Mirror 2]" tvg-logo="https://nlc.p3k.hu/uploads/2021/09/tv2-logo.jpg" tvg-country="HU" tvg-language="English" group-title="Hungary",TV2 [Mirror 2] [1080p]
+http://141.94.193.53/TV2_HD/index.m3u8
+#EXTINF:-1 tvg-id="TV2Comedy.hu@SD" tvg-name="TV2 Comedy" tvg-logo="https://i.imgur.com/B02hbcV.png" tvg-country="HU" tvg-language="English" group-title="Comedy",TV2 Comedy
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/tv2_comedy/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/tv2_comedy/index.m3u8
+#EXTINF:-1 tvg-id="TV2Kids.hu@SD" tvg-name="TV2 Kids" tvg-logo="https://i.imgur.com/Zltlezm.png" tvg-country="HU" tvg-language="English" group-title="Kids",TV2 Kids
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/tv2_kids/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/tv2_kids/index.m3u8
+#EXTINF:-1 tvg-id="TV2Sef.hu@SD" tvg-name="TV2 Sef" tvg-logo="https://i.imgur.com/8GFj3XP.png" tvg-country="HU" tvg-language="English" group-title="Undefined",TV2 Sef
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/test_lichi_tv_atk_tv/playlist.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/test_lichi_tv_atk_tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Viasat3.hu" tvg-name="Viasat 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ad/Viasat3_%281%29.png?utm_source=hu.wikipedia.org&utm_campaign=index&utm_content=original" tvg-country="HU" tvg-language="English" group-title="Hungary",Viasat 3 [1080p]
+http://141.94.193.53/VIASAT3_HD/index.m3u8
+#EXTINF:-1 tvg-id="Viasat3.hu@SD" tvg-name="Viasat 3 [Mirror 2]" tvg-logo="https://i.imgur.com/ehx7R3A.png" tvg-country="HU" tvg-language="English" group-title="Undefined",Viasat 3 [Mirror 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/viasat3/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/viasat3/index.m3u8
+#EXTINF:-1 tvg-id="Viasat6.hu@SD" tvg-name="Viasat 6" tvg-logo="https://i.imgur.com/kypSbFX.png" tvg-country="HU" tvg-language="English" group-title="Undefined",Viasat 6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/viasat6/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/viasat6/index.m3u8
+#EXTINF:-1 tvg-id="ViasatExplore.hu" tvg-name="Viasat Explore [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/71/Viasat_Explore_2026.svg?utm_source=hu.wikipedia.org&utm_campaign=index&utm_content=original" tvg-country="HU" tvg-language="English" group-title="Hungary",Viasat Explore [Mirror 2] [1080p]
+http://141.94.193.53/Viasat_Explore_HD/index.m3u8
+#EXTINF:-1 tvg-id="ViasatHistory.hu" tvg-name="Viasat History [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9e/Viasat_History_2026.svg?utm_source=hu.wikipedia.org&utm_campaign=index&utm_content=original" tvg-country="HU" tvg-language="English" group-title="Hungary",Viasat History [Mirror 2] [1080p]
+http://141.94.193.53/Viasat_History_HD/index.m3u8
+#EXTINF:-1 tvg-id="viasat.nature.mirror.2" tvg-name="Viasat Nature [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0a/Viasat_Nature_2026.svg?utm_source=hu.wikipedia.org&utm_campaign=index&utm_content=original" tvg-country="HU" tvg-language="English" group-title="Hungary",Viasat Nature [Mirror 2] [1080p]
+http://141.94.193.53/Viasat_Nature_HD/index.m3u8
+#EXTINF:-1 tvg-id="Viasat2.hu@SD" tvg-name="Viasat2" tvg-logo="https://i.imgur.com/lEAhKPa.png" tvg-country="HU" tvg-language="English" group-title="Undefined",Viasat2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/viasat2/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/viasat2/index.m3u8
 #EXTINF:-1 tvg-id="VTV.mv@SD" tvg-name="VTV" tvg-logo="https://i.imgur.com/6bY9Umo.png" tvg-country="HU" tvg-language="English" group-title="News",VTV
 https://sunplay-cdn.bitratelabs.com/live/local-channel/vtv-7a0f24809c234ea78d972b1f336ac1b9/index.m3u8
+#EXTINF:-1 tvg-id="Zenebutik.hu@SD" tvg-name="Zenebutik" tvg-logo="https://i.imgur.com/xGUlF78.png" tvg-country="HU" tvg-language="English" group-title="Undefined",Zenebutik
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/zenebutik/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/zenebutik/index.m3u8

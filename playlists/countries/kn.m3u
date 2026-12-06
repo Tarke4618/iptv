@@ -4,5 +4,9 @@
 https://media.slactech.com:1936/NTvDirect/ngrp:NTvDirect_all/playlist.m3u8
 #EXTINF:-1 tvg-id="TelevisionCaribbean.kn@SD" tvg-name="Television Caribbean" tvg-logo="https://i.imgur.com/Ogw0COv.png" tvg-country="KN" tvg-language="English" group-title="General",Television Caribbean
 https://live.kingdom-tv.com:3545/stream/play.m3u8
+#EXTINF:-1 tvg-id="TVC.pl@SD" tvg-name="TVC" tvg-logo="https://i.imgur.com/1Wmib2f.png" tvg-country="KN" tvg-language="English" group-title="Undefined",TVC
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+#EXTKODIPROP:http://92.114.85.87:8010/play/a00m/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F154.0.0.0%20Safari%2F537.36
+http://92.114.85.87:8010/play/a00m/index.m3u8
 #EXTINF:-1 tvg-id="ZIZTV.kn@SD" tvg-name="ZIZ TV" tvg-logo="https://i.imgur.com/fB09i6X.png" tvg-country="KN" tvg-language="English" group-title="General",ZIZ TV [1080p]
 https://media.slactech.com:1936/ZIZDirect/ZIZDirect/playlist.m3u8

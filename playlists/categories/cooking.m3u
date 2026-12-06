@@ -1,9 +1,5 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="a09s" tvg-name="A09S" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Cooking",A09S
-http://190.61.101.11:7050/play/a09s/index.m3u8?hls#3df10d7f6192314f6252ce077df87b8055e619b37749096c17a6867e90dc432b
-#EXTINF:-1 tvg-id="a09v" tvg-name="A09V" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Cooking",A09V
-http://168.196.127.137:6001/play/a09v/index.m3u8#029d834dcadaa9825e8e96987b5af16f35aa4865862b27f38114a0f715b64330
 #EXTINF:-1 tvg-id="AsianFoodNetwork.sg@Vietnam" tvg-name="Asian Food Network Vietnam" tvg-logo="https://i.imgur.com/pux6WN8.png" tvg-country="United States" tvg-language="English" group-title="Cooking",Asian Food Network Vietnam [1080p]
 https://freem3u.xyz/api/live/play.m3u8?vid=215
 #EXTINF:-1 tvg-id="BBCFood.us@SD" tvg-name="BBC Food" tvg-logo="https://i.imgur.com/kcmHcSx.png" tvg-country="United Kingdom" tvg-language="English" group-title="Cooking",BBC Food [1080p]
@@ -20,49 +16,31 @@ https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13.m3u8
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13_5000k.m3u8
 #EXTINF:-1 tvg-id="CookingChannel.us@SD" tvg-name="Cooking Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Cooking_Channel.svg/960px-Cooking_Channel.svg.png" tvg-country="US" tvg-language="English" group-title="Cooking",Cooking Channel [1080p]
 http://23.237.104.106:8080/USA_COOKING/index.m3u8
-#EXTINF:-1 tvg-id="DensFoodChannel.id@SD" tvg-name="Dens Food Channel" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501416_tvchannels_v1.jpg" tvg-country="ID" tvg-language="English" group-title="Cooking",Dens Food Channel
-https://op-flashcon-digdayahd-1.dens.tv/h/h221/02.m3u8
+#EXTINF:-1 tvg-id="ElGourmet.ar@Panregional" tvg-name="El Gourmet" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b2/El_Gourmet_logo.png" tvg-country="AR" tvg-language="English" group-title="Cooking",El Gourmet [1080p]
+http://15.204.246.24:8080/ElGourmetHD/index.m3u8
 #EXTINF:-1 tvg-id="ElGourmet.ar@South" tvg-name="El Gourmet South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b2/El_Gourmet_logo.png" tvg-country="United States" tvg-language="English" group-title="Cooking",El Gourmet South [1080p]
 https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
-#EXTINF:-1 tvg-id="ElGourmet.ar@Panregional" tvg-name="Elgourmet Hd" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b2/El_Gourmet_logo.png" tvg-country="AR" tvg-language="English" group-title="Cooking",Elgourmet Hd [1080p]
-https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8#3eac4d9b698ac30a885ab99a63e56aad96331fd9ad17592ac11f6011c18aa9b6
-#EXTINF:-1 tvg-id="ElGourmet.ar@Panregional" tvg-name="Elgourmet Hd [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b2/El_Gourmet_logo.png" tvg-country="AR" tvg-language="English" group-title="Cooking",Elgourmet Hd [Mirror 2] [1080p]
-http://15.204.246.24:8080/ElGourmetHD/index.m3u8
-#EXTINF:-1 tvg-id="elgourmet.hd.mirror.3" tvg-name="Elgourmet Hd [Mirror 3]" tvg-logo="" tvg-country="AR" tvg-language="English" group-title="Cooking",Elgourmet Hd [Mirror 3] [1080p]
-http://190.93.224.42/EL-GOURMET/index.m3u8#98559c3b1a30deb6cb8f5336dccace49a9226d849744bde9e72921102088419f
-#EXTINF:-1 tvg-id="elgourmethd" tvg-name="Elgourmethd" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Cooking",Elgourmethd [1080p]
-http://15.204.246.24:8080/ElGourmetHD/index.m3u8#47ddfd22b9b0f16a3a9920dbf59bbc2b5dfa8f6818dc49f792838727aa899912
-#EXTINF:-1 tvg-id="FoodFood.in" tvg-name="Food Food" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Food%20Food.png" tvg-country="India" tvg-language="Hindi" group-title="Cooking",Food Food [720p]
+#EXTINF:-1 tvg-id="FoodFood.in" tvg-name="Food Food" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Food%20Food.png" tvg-country="IN" tvg-language="Hindi" group-title="Cooking",Food Food [720p]
 https://samitaorigin.tangotv.in/FOODFOOD/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="FoodNetwork.us@East" tvg-name="Food Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" tvg-country="CA" tvg-language="English" group-title="Cooking",Food Network [1080p]
 http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
-#EXTINF:-1 tvg-id="FoodNetwork.hu@SD" tvg-name="Food Network [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" tvg-country="CA" tvg-language="English" group-title="Cooking",Food Network [Mirror 2]
+#EXTINF:-1 tvg-id="FoodNetwork.hu@SD" tvg-name="Food Network [Mirror 3]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" tvg-country="CA" tvg-language="English" group-title="Cooking",Food Network [Mirror 3]
 http://88.212.7.14/live/fn_hungary/index.m3u8
 #EXTINF:-1 tvg-id="FoodNetworkLatinAmerica.us@Panregional" tvg-name="Food Network Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" tvg-country="US" tvg-language="English" group-title="Cooking",Food Network Latin America
 http://168.196.127.137:6001/play/a09v/index.m3u8
-#EXTINF:-1 tvg-id="GustoTV.ca@SD" tvg-name="Gusto TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Gusto_TV.png" tvg-country="NZ" tvg-language="English" group-title="Cooking",Gusto TV [1080p]
-https://e75fc053c0d2406fb74cdd71d77e1a7f.mediatailor.us-east-1.amazonaws.com/v1/master/f4e8c53a8367a5b58e20ce054ea3ce25a3e904d3/RakutenTV-eu_GustoTV/playlist.m3u8
-#EXTINF:-1 tvg-id="b8c4f2efe56a512890042011e5cc0884" tvg-name="Hell's Kitchen | Kitchen Nightmares" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b8c4f2efe56a512890042011e5cc0884/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1673453935313_FilmRise-Cooking_260x147_copy.png" tvg-country="United States" tvg-language="English" group-title="Cooking",Hell's Kitchen | Kitchen Nightmares [720p]
-https://jmp2.uk/rok-b8c4f2efe56a512890042011e5cc0884.m3u8
-#EXTINF:-1 tvg-id="Hungry.us@SD" tvg-name="Hungry" tvg-logo="https://i.imgur.com/MIUDYh0.png" tvg-country="US" tvg-language="English" group-title="Cooking",Hungry [720p]
-https://dos35knl8v49a.cloudfront.net/v1/food/samsungheadend_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-id="37ac7c2cc65f7fff8199119c422f7744" tvg-name="Iron Chef en español" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/37ac7c2cc65f7fff8199119c422f7744/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1787161944895_iron_chef_en_espanol_logo_hud.png" tvg-country="United States" tvg-language="English" group-title="Cooking",Iron Chef en español [1080p]
-https://jmp2.uk/rok-37ac7c2cc65f7fff8199119c422f7744.m3u8
+#EXTINF:-1 tvg-id="gusto-tv-new" tvg-name="Gusto TV" tvg-logo="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/1C9943C5-A055-4CEB-9ED4-A184056D102F/3-1x1.png" tvg-country="NZ" tvg-language="English" group-title="Cooking",Gusto TV [1080p]
+https://563f72af.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0d1c3RvVFZfSExT/playlist.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_categories=IAB1&ads.content_genre=cooking&ads.content_livestream=0&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_type=web&ads.device_year&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=85.90.197.220&ads.market=gr&ads.network_name=RakutenTV&ads.nonce&ads.os_language&ads.placement=1&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=12&ads.rtv_channel_name=gusto-tv-new_gr&ads.rtv_content_id=4111&ads.rtv_content_language=en&ads.rtvid=267071&ads.streaming_id=fcf445de-2d69-457e-ae41-fa28e3e3d904&ads.tivo_devcountry&ads.tivo_devmakedate&ads.tivo_mvpd&ads.tivo_platform&ads.tivo_usid&ads.tivo_uxloc&ads.user_type=visitor&ads.wurl_channel_id=858
+#EXTINF:-1 tvg-id="gusto-tv-new" tvg-name="Gusto TV [Mirror 3]" tvg-logo="" tvg-country="NZ" tvg-language="English" group-title="Cooking",Gusto TV [Mirror 3] [1080p]
+https://563f72af.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0d1c3RvVFZfSExT/playlist.m3u8?ads.amznbrmid=&ads.amznregion=&ads.amznslots=&ads.app_bundle=&ads.app_store_url=rakuten.tv&ads.app_version=&ads.brand_name=&ads.content_categories=IAB1&ads.content_genre=cooking&ads.content_livestream=0&ads.device_lmt=1&ads.device_make=&ads.device_model=&ads.device_type=web&ads.device_year=&ads.env=prod&ads.extra_eids=&ads.gam_correlator=&ads.gdpr_consent=&ads.ifa_type=&ads.inv_partner_domain=rakuten.tv&ads.ip=172.69.52.150&ads.market=lt&ads.network_name=RakutenTV&ads.nonce=&ads.os_language=&ads.placement=1&ads.player_height=&ads.player_width=&ads.pod_type=playerpage_midroll&ads.ppid=&ads.prodq=1&ads.rating=7&ads.rtv_channel_name=gusto-tv-new_lt&ads.rtv_content_id=4112&ads.rtv_content_language=en&ads.rtvid=267071&ads.streaming_id=3b623d46-6246-4719-888b-72f8163e0528&ads.tivo_devcountry=&ads.tivo_devmakedate=&ads.tivo_mvpd=&ads.tivo_platform=&ads.tivo_usid=&ads.tivo_uxloc=&ads.user_type=visitor&ads.wurl_channel_id=858
 #EXTINF:-1 tvg-id="KulinarTV.ru@SD" tvg-name="Kulinar TV" tvg-logo="https://smotret.tv/images/kulinar-tv.webp" tvg-country="RU" tvg-language="English" group-title="Cooking",Kulinar TV
 https://api.alpaca.t62a.com/hls/9110/stream0.m3u8
-#EXTINF:-1 tvg-id="lsqvc4us" tvg-name="Lsqvc4us" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Cooking",Lsqvc4us [720p]
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc4us/master.m3u8#23ec258f521ea2476e7143e4f05555bcad4bf283be2e6fbd4d3d57bac9f60808
 #EXTINF:-1 tvg-id="RecipeTV.us@SD" tvg-name="Recipe.TV" tvg-logo="https://i.imgur.com/HcL4a8z.png" tvg-country="US" tvg-language="English" group-title="Cooking",Recipe.TV [720p]
 https://a-cdn.klowdtv.com/live2/recipetv_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="TastemadeenEspanol.us@SD" tvg-name="Tastemade en Espanol" tvg-logo="https://i.imgur.com/8s6aRwv.png" tvg-country="US" tvg-language="English" group-title="Cooking",Tastemade en Espanol [1080p]
 https://tastemadees16us-xumo.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="TastemadeTravel.us@SD" tvg-name="Tastemade Travel" tvg-logo="https://i.imgur.com/8s6aRwv.png" tvg-country="US" tvg-language="English" group-title="Cooking",Tastemade Travel [1080p]
+#EXTINF:-1 tvg-id="TastemadeTravel.us@SD" tvg-name="Tastemade Travel [Mirror 2]" tvg-logo="https://i.imgur.com/8s6aRwv.png" tvg-country="US" tvg-language="English" group-title="Cooking",Tastemade Travel [Mirror 2] [1080p]
 https://d6ef3usc6d9cl.cloudfront.net/Tastemade_Travel.m3u8
 #EXTINF:-1 tvg-id="Tastemade.us@UK" tvg-name="Tastemade UK" tvg-logo="https://i.imgur.com/xP7Ehn8.png" tvg-country="United Kingdom" tvg-language="English" group-title="Cooking",Tastemade UK [1080p]
 https://tastemade-tdint-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Telecafe.ru@SD" tvg-name="Telecafe" tvg-logo="https://i.imgur.com/1H3h1HL.png" tvg-country="CO" tvg-language="English" group-title="Cooking",Telecafe [1080p]
 https://stream8.cinerama.uz/1035/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="usa.cooking" tvg-name="Usa Cooking" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Cooking",Usa Cooking [1080p]
-http://23.237.104.106:8080/USA_COOKING/index.m3u8#fdd27edd6afaade9d57fbb7185a95872276a535c1d3ae6cdb310a5cddaf8fefe
-#EXTINF:-1 tvg-id="usa.food.network" tvg-name="Usa Food Network" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Cooking",Usa Food Network [1080p]
-http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8#0ff33b134c68e11b07c70d3b09ddb4ceff22c873eb55d88986785ba21b2ab505

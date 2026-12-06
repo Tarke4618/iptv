@@ -2,147 +2,138 @@
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
 #EXTINF:-1 tvg-id="5AABTV.ca@SD" tvg-name="5AAB TV" tvg-logo="https://i.imgur.com/jrGrfof.png" tvg-country="CA" tvg-language="English" group-title="Entertainment",5AAB TV [720p]
 http://158.69.124.9:1935/5aabtv/5aabtv/playlist.m3u8
-#EXTINF:-1 tvg-id="AdultSwim.us@East" tvg-name="Adult Swim" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png" tvg-country="CA" tvg-language="English" group-title="Entertainment",Adult Swim [480p]
-http://138.121.15.230:9002/ADULT-SWIM/index.m3u8#d085a9812fb16cd40fcc73f380d6abacb79496078fe73edd72bf5af01619c3be
-#EXTINF:-1 tvg-id="AdultSwim.us@East" tvg-name="Adult Swim [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png" tvg-country="CA" tvg-language="English" group-title="Entertainment",Adult Swim [Mirror 2]
+#EXTINF:-1 tvg-id="AdultSwim.us@East" tvg-name="Adult Swim" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png" tvg-country="CA" tvg-language="English" group-title="Entertainment",Adult Swim
 https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8
+#EXTINF:-1 tvg-id="adult.swim.mirror.2" tvg-name="Adult Swim [Mirror 2]" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/adultswim.png" tvg-country="CA" tvg-language="English" group-title="International;Comedy",Adult Swim [Mirror 2]
+https://adultswim-vodlive.cdn.turner.com/live/infomercials/stream_7.m3u8
+#EXTINF:-1 tvg-id="adult.swim.mirror.3" tvg-name="Adult Swim [Mirror 3]" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/adultswim.png" tvg-country="CA" tvg-language="English" group-title="International;Comedy",Adult Swim [Mirror 3]
+https://adultswim-vodlive.cdn.turner.com/live/rick-and-morty/stream_7.m3u8
 #EXTINF:-1 tvg-id="AmazingDiscoveriesTV.ca@SD" tvg-name="Amazing Discoveries TV" tvg-logo="https://i.imgur.com/I0oPFTj.png" tvg-country="CA" tvg-language="English" group-title="Religious",Amazing Discoveries TV
 https://uni01rtmp.tulix.tv/amazingdtv/amazingdtv/playlist.m3u8
-#EXTINF:-1 tvg-id="AzStarTV.ca@SD" tvg-name="Az Star TV" tvg-logo="https://i.imgur.com/di3XX5L.png" tvg-country="CA" tvg-language="English" group-title="General",Az Star TV [1080p]
-http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AMGTV.us@SD" tvg-name="AMG TV" tvg-logo="https://i.imgur.com/m5Anun9.png" tvg-country="CA" tvg-language="English" group-title="Family",AMG TV [1080p]
+https://2-fss-2.streamhoster.com/pl_138/201660-1270634-1/playlist.m3u8
 #EXTINF:-1 tvg-id="AzanTV.ca@SD" tvg-name="Azan TV" tvg-logo="https://i.imgur.com/JlqS6I4.jpeg" tvg-country="CA" tvg-language="English" group-title="Religious",Azan TV
 https://dbcanada.sonarbanglatv.com/azantv/atv/index.m3u8
 #EXTINF:-1 tvg-id="Boomerang.us@SD" tvg-name="Boomerang HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png" tvg-country="CA" tvg-language="English" group-title="Kids",Boomerang HD [1080p]
 http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
-#EXTINF:-1 tvg-id="boomerang.hd.mirror.2" tvg-name="Boomerang HD [Mirror 2]" tvg-logo="" tvg-country="CA" tvg-language="English" group-title="CA",Boomerang HD [Mirror 2] [720p]
-https://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8#28364aaa001a26c9da30b5228164331b75a7a19ac9faa35a9249a3081be70ddd
-#EXTINF:-1 tvg-id="Boomerang.fr@HD" tvg-name="Boomerang HD [Mirror 3]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png" tvg-country="CA" tvg-language="English" group-title="Kids",Boomerang HD [Mirror 3] [480p]
+#EXTINF:-1 tvg-id="Boomerang.fr@HD" tvg-name="Boomerang HD [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png" tvg-country="CA" tvg-language="English" group-title="Kids",Boomerang HD [Mirror 2] [480p]
 http://41.205.93.154/BOOMERANG/index.m3u8
+#EXTINF:-1 tvg-id="Bravo.us@East" tvg-name="Bravo" tvg-logo="https://i.imgur.com/JmTIRLF.png" tvg-country="CA" tvg-language="English" group-title="Undefined",Bravo
+http://41.205.93.154/BRAVO/index.m3u8
 #EXTINF:-1 tvg-id="CMalayalamTV.ca@SD" tvg-name="C Malayalam TV" tvg-logo="https://i.imgur.com/rpg0bQA.png" tvg-country="CA" tvg-language="English" group-title="Culture",C Malayalam TV [720p]
 https://2-fss-2.streamhoster.com/pl_120/206508-3261972-1/playlist.m3u8
-#EXTINF:-1 tvg-id="CanadaOne.ca@SD" tvg-name="Canadaone" tvg-logo="" tvg-country="CA" tvg-language="English" group-title="Undefined",Canadaone [720p]
+#EXTINF:-1 tvg-id="CanadaOne.ca@SD" tvg-name="Canada One" tvg-logo="https://i.imgur.com/1D8LfbD.png" tvg-country="CA" tvg-language="English" group-title="Undefined",Canada One [720p]
 http://cdn8.live247stream.com/canadaone/tv/playlist.m3u8
-#EXTINF:-1 tvg-id="canadaone.mirror.2" tvg-name="Canadaone [Mirror 2]" tvg-logo="" tvg-country="CA" tvg-language="English" group-title="CA",Canadaone [Mirror 2] [720p]
-http://cdn8.live247stream.com/canadaone/tv/playlist.m3u8#889b3c4ab08e7f1f8cef33a00b85bdf8ef1a43fd5951d0c544959974245d84a5
-#EXTINF:-1 tvg-id="CBCNewsNetwork.ca@SD" tvg-name="CBC News Network" tvg-logo="https://i.imgur.com/SjTdhvJ.png" tvg-country="CA" tvg-language="English" group-title="News",CBC News Network [1080p]
-https://aka-live1050.delivery.roku.com/0c24a9ef-e9c3-485c-bf68-3f1ae5ef3e85/t2-origin/out/v1/live.m3u8
 #EXTINF:-1 tvg-id="CBNTV.vg@SD" tvg-name="CBN TV" tvg-logo="https://i.imgur.com/SHBAblV.png" tvg-country="CA" tvg-language="English" group-title="General",CBN TV [720p]
 https://5790d294af2dc.streamlock.net/CBNVI/CBNVI/playlist.m3u8
 #EXTINF:-1 tvg-id="CityNewsCalgary.ca@SD" tvg-name="CityNews Calgary" tvg-logo="https://m.media-amazon.com/images/I/51Icdznow+L.png" tvg-country="CA" tvg-language="English" group-title="News",CityNews Calgary [720p]
 https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/master.m3u8
 #EXTINF:-1 tvg-id="CityNewsEdmonton.ca@SD" tvg-name="CityNews Edmonton" tvg-logo="https://m.media-amazon.com/images/I/51Icdznow+L.png" tvg-country="CA" tvg-language="English" group-title="News",CityNews Edmonton
 https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/Video-2Mbps.m3u8
-#EXTINF:-1 tvg-id="CityNewsToronto.ca@SD" tvg-name="CityNews Toronto" tvg-logo="https://m.media-amazon.com/images/I/51Icdznow+L.png" tvg-country="CA" tvg-language="English" group-title="News",CityNews Toronto [720p]
-https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/master.m3u8
 #EXTINF:-1 tvg-id="CityNewsVancouver.ca@SD" tvg-name="CityNews Vancouver" tvg-logo="https://m.media-amazon.com/images/I/51Icdznow+L.png" tvg-country="CA" tvg-language="English" group-title="News",CityNews Vancouver [720p]
 https://citynewsregional.akamaized.net/hls/live/1024054/Regional_Live_9/master.m3u8
-#EXTINF:-1 tvg-id="citytv" tvg-name="Citytv" tvg-logo="" tvg-country="CA" tvg-language="English" group-title="Music",Citytv [1080p]
-https://tv.city.bg/play/tshls/citytv/index.m3u8#64d2afe3ab69634ea5489d87fa8045e91eecad018e8d78f065be7c044968b482
-#EXTINF:-1 tvg-id="CKNOFM.ca@SD" tvg-name="CKNO-FM" tvg-logo="https://i.imgur.com/sF2g7KE.png" tvg-country="CA" tvg-language="English" group-title="Music",CKNO-FM [480p]
-https://videostream.jpbgdigital.com/NOWTV.m3u8
 #EXTINF:-1 tvg-id="CP24.ca@SD" tvg-name="CP24" tvg-logo="https://i.imgur.com/YzjZUEl.png" tvg-country="CA" tvg-language="English" group-title="News",CP24
 https://tvsen6.aynaott.com/cp24/index.m3u8
-#EXTINF:-1 tvg-id="cp24.mirror.2" tvg-name="CP24 [Mirror 2]" tvg-logo="" tvg-country="CA" tvg-language="English" group-title="CA",CP24 [Mirror 2]
-https://tvsen6.aynaott.com/cp24/index.m3u8#68ffc26d8380a3ca82405c2926c452b94a03f490174b576180d6166292ee6f6c
-#EXTINF:-1 tvg-id="DesheBidesheTV.ca@SD" tvg-name="DesheBideshe TV" tvg-logo="https://i.imgur.com/Ek1Ohj6.png" tvg-country="CA" tvg-language="English" group-title="General",DesheBideshe TV
-https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8
-#EXTINF:-1 tvg-id="DeshiTV.ca@SD" tvg-name="Deshi TV" tvg-logo="https://i.imgur.com/PzqzgMm.png" tvg-country="CA" tvg-language="English" group-title="General",Deshi TV
-https://deshitv.deshitv24.net/live/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="DocumentaryPlus.us@US" tvg-name="Documentary+" tvg-logo="https://i.imgur.com/x57klfS.png" tvg-country="CA" tvg-language="English" group-title="Documentary",Documentary+ [1080p]
+https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="DukhNivaran.ca@SD" tvg-name="Dukh Nivaran" tvg-logo="https://i.imgur.com/Zh60l1x.png" tvg-country="CA" tvg-language="English" group-title="Culture",Dukh Nivaran
 http://cdn12.henico.net:8080/live/dncal/index.m3u8
-#EXTINF:-1 tvg-id="ErfanHalghehTV.ca@SD" tvg-name="Erfan Halgheh TV" tvg-logo="https://i.ibb.co/mGC5BMR/erfan-halgheh-tv-au.png" tvg-country="CA" tvg-language="English" group-title="Religious",Erfan Halgheh TV
-https://hls.erfanhalgheh.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="FEVATV.ca@SD" tvg-name="FEVA TV" tvg-logo="https://i.imgur.com/QSi0YTS.png" tvg-country="CA" tvg-language="English" group-title="Entertainment",FEVA TV [1080p]
-https://d3c1w351ahk83d.cloudfront.net/scheduler/scheduleMaster/416.m3u8
 #EXTINF:-1 tvg-id="FoodNetwork.us@East" tvg-name="Food Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" tvg-country="CA" tvg-language="English" group-title="Cooking",Food Network [1080p]
 http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
-#EXTINF:-1 tvg-id="FoodNetwork.hu@SD" tvg-name="Food Network [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" tvg-country="CA" tvg-language="English" group-title="Cooking",Food Network [Mirror 2]
-http://88.212.7.14/live/fn_hungary/index.m3u8
-#EXTINF:-1 tvg-id="FoodNetwork.cz@SD" tvg-name="Food Network [Mirror 3]" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/75/FN-Logo.svg/revision/latest?cb=20171221110545" tvg-country="CA" tvg-language="English" group-title="Undefined",Food Network [Mirror 3]
+#EXTINF:-1 tvg-id="FoodNetwork.cz@SD" tvg-name="Food Network [Mirror 2]" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/75/FN-Logo.svg/revision/latest?cb=20171221110545" tvg-country="CA" tvg-language="English" group-title="Undefined",Food Network [Mirror 2]
 http://88.212.15.50/live/test_food_network_atk_tv/playlist.m3u8
+#EXTINF:-1 tvg-id="FoodNetwork.hu@SD" tvg-name="Food Network [Mirror 3]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" tvg-country="CA" tvg-language="English" group-title="Cooking",Food Network [Mirror 3]
+http://88.212.7.14/live/fn_hungary/index.m3u8
 #EXTINF:-1 tvg-id="GaundaPunjabTV.ca@SD" tvg-name="Gaunda Punjab TV" tvg-logo="https://i.imgur.com/ArRZRM3.png" tvg-country="CA" tvg-language="English" group-title="General",Gaunda Punjab TV [720p]
 http://cdn6.live247stream.com/gaundapunjab/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="GurSikhSabhaTV.ca@SD" tvg-name="GurSikh Sabha TV" tvg-logo="https://i.imgur.com/2EKCtQm.png" tvg-country="CA" tvg-language="English" group-title="Religious",GurSikh Sabha TV
 http://cdn12.henico.net:8080/live/gsctv/index.m3u8
 #EXTINF:-1 tvg-id="HamdardTV.ca@SD" tvg-name="Hamdard TV" tvg-logo="https://i.ibb.co/JcD2xck/logo-hamda.png" tvg-country="CA" tvg-language="English" group-title="News",Hamdard TV [720p]
 https://tv.hamdardtv.com/hamdard/index.m3u8
-#EXTINF:-1 tvg-id="hamdard.tv.mirror.2" tvg-name="Hamdard TV [Mirror 2]" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/hamdard-tv-1650133223593.webp" tvg-country="CA" tvg-language="English" group-title="News",Hamdard TV [Mirror 2]
-https://tv.hamdardtv.com/hamdard/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="Historia.es@SD" tvg-name="Historia" tvg-logo="https://i.imgur.com/VUy8xIG.png" tvg-country="CA" tvg-language="English" group-title="Entertainment",Historia [1080p]
-https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8
-#EXTINF:-1 tvg-id="67603668f433320008760af1" tvg-name="Homeful [Mirror 3]" tvg-logo="https://images.pluto.tv/channels/67603668f433320008760af1/colorLogoPNG.png" tvg-country="CA" tvg-language="English" group-title="Brazil",Homeful [Mirror 3]
-https://jmp2.uk/plu-67603668f433320008760af1.m3u8
-#EXTINF:-1 tvg-id="HyderTV.ca@SD" tvg-name="Hyder" tvg-logo="https://i.imgur.com/reHjjRZ.png" tvg-country="CA" tvg-language="English" group-title="Culture",Hyder [720p]
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-5fd115bdb7ef8d002dcf1820" tvg-name="Hard Knocks" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/hardknocks_logo_dark.png" tvg-country="CA" tvg-language="English" group-title="NZ",Hard Knocks [1080p]
+https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-5fd115bdb7ef8d002dcf1820/?X-Plex-Token=_J5xsc7yVZMx-3xguJ3j
+#EXTINF:-1 tvg-id="2adb34" tvg-name="Hard Knocks [Mirror 2]" tvg-logo="https://i.imgur.com/ixAkq26.png" tvg-country="CA" tvg-language="English" group-title="USA PLEX",Hard Knocks [Mirror 2] [1080p]
+https://d3uyzhwvmemdyf.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/HardKnocks-PLEX/121.m3u8
+#EXTINF:-1 tvg-id="HyderTV.ca@SD" tvg-name="Hyder TV" tvg-logo="https://i.imgur.com/reHjjRZ.png" tvg-country="CA" tvg-language="English" group-title="Culture",Hyder TV [720p]
 https://cdn.live247stream.com/hyder/tv/playlist.m3u8
-#EXTINF:-1 tvg-id="hyder.mirror.2" tvg-name="Hyder [Mirror 2]" tvg-logo="" tvg-country="CA" tvg-language="English" group-title="CA",Hyder [Mirror 2] [720p]
-https://cdn.live247stream.com/hyder/tv/playlist.m3u8#4098c39a5f541cd86565e03fead0428ad152d07ccba7c3763db0cc82ac3d1532
 #EXTINF:-1 tvg-id="IciRDI.ca" tvg-name="ICI RDI" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/ICI_RDI_logo.svg/500px-ICI_RDI_logo.svg.png" tvg-country="CA" tvg-language="English" group-title="Canada",ICI RDI [720p]
 https://rcavlive.akamaized.net/hls/live/704025/xcanrdi/master.m3u8
-#EXTINF:-1 tvg-id="ICnet2.ca@SD" tvg-name="ICnet 2" tvg-logo="https://i.imgur.com/Ke5xn4E.png" tvg-country="CA" tvg-language="English" group-title="Religious",ICnet 2
-https://icnet2hls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="ICI Tele HD" tvg-name="ICI Télé HD Ⓖ" tvg-logo="https://i.imgur.com/HsSi3NV.png" tvg-country="CA" tvg-language="English" group-title="Canada",ICI Télé HD Ⓖ [720p]
+https://rcavlive.akamaized.net/hls/live/696615/xcancbft/master.m3u8
 #EXTINF:-1 tvg-id="icnet3.ca@SD" tvg-name="icnet 3" tvg-logo="" tvg-country="CA" tvg-language="English" group-title="Religious",icnet 3
 https://ic3hls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="Legislative Assembly of Ontario" tvg-name="Legislative Assembly of Ontario" tvg-logo="https://i.imgur.com/CDXKBdO.jpg" tvg-country="CA" tvg-language="English" group-title="CANADA",Legislative Assembly of Ontario [720p]
+http://origin-http-delivery.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8
 #EXTINF:-1 tvg-id="LoveNature.ca@4K" tvg-name="Love Nature HD" tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png" tvg-country="CA" tvg-language="English" group-title="Outdoor",Love Nature HD [1080p]
 https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
-#EXTINF:-1 tvg-id="love.nature.hd.mirror.2" tvg-name="Love Nature HD [Mirror 2]" tvg-logo="" tvg-country="CA" tvg-language="English" group-title="CA",Love Nature HD [Mirror 2] [1080p]
-https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8#807fe9db71f34d298a396d73b024e2facb65924ae19c8b6e4fbb812013aa9dc8
-#EXTINF:-1 tvg-id="LoveNature.ca@HD" tvg-name="Love Nature HD [Mirror 3]" tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png" tvg-country="CA" tvg-language="English" group-title="Outdoor",Love Nature HD [Mirror 3] [1080p]
+#EXTINF:-1 tvg-id="LoveNature.ca@HD" tvg-name="Love Nature HD [Mirror 2]" tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png" tvg-country="CA" tvg-language="English" group-title="Outdoor",Love Nature HD [Mirror 2] [1080p]
 https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
+#EXTINF:-1 tvg-id="MediasetItalia.it@SD" tvg-name="Mediaset Italia" tvg-logo="https://i.imgur.com/F4gyqhw.png" tvg-country="CA" tvg-language="English" group-title="General",Mediaset Italia [1080p]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTKODIPROP:https://d3k8wzt41aflvx.cloudfront.net/MediasetEU/Live.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F149.0.0.0%20Safari%2F537.36
+https://d3k8wzt41aflvx.cloudfront.net/MediasetEU/Live.m3u8
 #EXTINF:-1 tvg-id="MHZ.ca@SD" tvg-name="MHZ" tvg-logo="https://i.imgur.com/a5fw83n.jpg" tvg-country="CA" tvg-language="English" group-title="Entertainment",MHZ [720p]
 https://mhz-samsung-linear-ca.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="MiracleChannel.se@SD" tvg-name="Miracle Channel" tvg-logo="https://i.imgur.com/yrt7Rw9.png" tvg-country="CA" tvg-language="English" group-title="News",Miracle Channel [1080p]
-https://live.miracleonline.org/hls/miracle1.m3u8
-#EXTINF:-1 tvg-id="681ba2ad93d3d19bcab47433" tvg-name="NatureTime" tvg-logo="https://images.pluto.tv/channels/681ba2ad93d3d19bcab47433/colorLogoPNG_1785430696843.png" tvg-country="CA" tvg-language="English" group-title="Brazil",NatureTime
-https://jmp2.uk/plu-681ba2ad93d3d19bcab47433.m3u8
-#EXTINF:-1 tvg-id="OntarioParliamentaryNetwork.ca@SD" tvg-name="Ontario Parliamentary Network" tvg-logo="https://i.imgur.com/xKXs6ER.png" tvg-country="CA" tvg-language="English" group-title="Legislative",Ontario Parliamentary Network [720p]
-https://origin-http-delivery.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8
+#EXTINF:-1 tvg-id="NatureTime.ca@SD" tvg-name="Nature Time" tvg-logo="https://i.imgur.com/72JmyjM.png" tvg-country="CA" tvg-language="English" group-title="Documentary",Nature Time [1080p]
+https://bamusa-naturetime-emea-eng-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Ontario Parliamentary Network (FR)" tvg-name="Ontario Parliamentary Network" tvg-logo="https://i.imgur.com/BQWfhEr.jpg" tvg-country="CA" tvg-language="English" group-title="CANADA",Ontario Parliamentary Network [720p]
+http://origin-http-delivery.isilive.ca/live/_definst_/ontla/house-fr/playlist.m3u8
 #EXTINF:-1 tvg-id="PardesiTV.ca@SD" tvg-name="Pardesi TV" tvg-logo="https://i.imgur.com/CwAdPpZ.jpg" tvg-country="CA" tvg-language="English" group-title="Culture",Pardesi TV
 http://stream.pardesitv.online/pardesi/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="PrimeAsiaTV.ca@SD" tvg-name="Primeasia" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Prime_Asia_HD.png" tvg-country="CA" tvg-language="English" group-title="Undefined",Primeasia [1080p]
-https://stream.ottlive.co.in/primeasia/index.m3u8#6f488f280ea5ec7d430df15a3ece50da4e12d889eb33d84eca42b0338ad594d4
-#EXTINF:-1 tvg-id="PrimeAsiaTV.ca@SD" tvg-name="Primeasia [Mirror 2]" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Prime_Asia_HD.png" tvg-country="CA" tvg-language="English" group-title="Undefined",Primeasia [Mirror 2] [1080p]
-http://primeasia.selfip.net/Samsung/index.m3u8
 #EXTINF:-1 tvg-id="ProbashiTVNews.ca@SD" tvg-name="Probashi TV News" tvg-logo="https://i.imgur.com/7oTsfQ4.png" tvg-country="CA" tvg-language="English" group-title="News",Probashi TV News [720p]
 http://158.69.24.53:8080/probashi_tv/index.m3u8
 #EXTINF:-1 tvg-id="PTCPunjabiCanada.ca@SD" tvg-name="PTC Punjabi Canada" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/88/PTC_Punjabi.png" tvg-country="CA" tvg-language="English" group-title="Undefined",PTC Punjabi Canada [1080p]
 https://stream.ottlive.co.in/ptccanada/index.m3u8
-#EXTINF:-1 tvg-id="RadioTeleEvangileSansLimite.ca@SD" tvg-name="Radio Tele Evangile Sans Limite" tvg-logo="https://i.imgur.com/CL32kFA.png" tvg-country="CA" tvg-language="English" group-title="Religious",Radio Tele Evangile Sans Limite [1080p]
-https://5790d294af2dc.streamlock.net/8124/8124/chunklist.m3u8
-#EXTINF:-1 tvg-id="SardariTV.ca@SD" tvg-name="Sardari TV" tvg-logo="" tvg-country="CA" tvg-language="English" group-title="Undefined",Sardari TV [1080p]
+#EXTINF:-1 tvg-id="qello.concerts.by.stingray" tvg-name="Qello Concerts by Stingray" tvg-logo="" tvg-country="CA" tvg-language="English" group-title="Music",Qello Concerts by Stingray [1080p]
+https://lotus.stingray.com/ads/qello-qello001-montreal/orkatv/master.m3u8?ads.currentEpoch=1776194441&ads.ip=104.23.198.47&ads.userAgent=Mozilla%2F5.0+%28Windows%3B+U%3B+Windows+NT+6.1%3B+en-US%29+AppleWebKit%2F533.20.25+%28KHTML%2C+like+Gecko%29+Version%2F5.0.4+Safari%2F533.20.27&ads.deviceId=[DID]&ads.ifaType=ppid&ads.deviceMake=&ads.deviceModel=&ads.deviceType=[DEVICE_TYPE]&ads.appName=OrkaTV&ads.appBundle=tv.orka.watch.webclient&ads.appStoreUrl=https%3A%2F%2Fwatch.orka.tv&ads.appDomain=watch.orka.tv&ads.url=[URL]&ads.stationName=Qello+Concerts+by+Stingray&ads.language=en&ads.networkName=OrkaTV&ads.publisherId=99388254&ads.publisherName=OrkaTV&ads.lat=34.2666&ads.lon=-118.7643&ads.width=[W]&ads.height=[H]&ads.maxAds=[POD_AD_SLOTS]&ads.maxPodDurationSec=120&ads.minPodDurationSec=15&ads.podDuration=120&ads.contentLivestream=1&ads.iabCategory=IAB1&ads.doNotTrack=0&ads.gdpr=0&ads.gdprConsent=&ads.usPrivacy=1---&ads.coppa=0&ads.limitAdTracking=0
+#EXTINF:-1 tvg-id="mjh-10-aussiedramapopup" tvg-name="Rush" tvg-logo="https://10.com.au/ip/s3/2023/01/24/082f00086b990e915cd774644d67484c-1213111.png?image-profile=logo" tvg-country="CA" tvg-language="English" group-title="Au",Rush
+#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
+#EXTVLCOPT:http-referrer=
+#EXTKODIPROP:https://i.mjh.nz/.r/10-aussiedramapopup.m3u8=User-Agent=otg%2F1.5.1%20%28AppleTv%20Apple%20TV%204%3B%20tvOS16.0%3B%20appletv.client%29%20libcurl%2F7.58.0%20OpenSSL%2F1.0.2o%20zlib%2F1.2.11%20clib%2F1.8.56|Referer=
+https://i.mjh.nz/.r/10-aussiedramapopup.m3u8
+#EXTINF:-1 tvg-id="SardariTV.ca@SD" tvg-name="Sardari TV" tvg-logo="https://i.imgur.com/AhbJjPL.jpg" tvg-country="CA" tvg-language="English" group-title="Undefined",Sardari TV [1080p]
 http://158.69.124.9:1935/sardaritv/sardaritv/playlist.m3u8
 #EXTINF:-1 tvg-id="SikhSpiritualCentreRexdale.ca@SD" tvg-name="Sikh Spiritual Centre Rexdale" tvg-logo="https://i.imgur.com/YKXoIsr.png" tvg-country="CA" tvg-language="English" group-title="Undefined",Sikh Spiritual Centre Rexdale
 https://cdn12.henico.net:8443/live/ssct/index.m3u8
-#EXTINF:-1 tvg-id="SohailTV.ca@SD" tvg-name="Sohail" tvg-logo="https://i.ibb.co/dtzjKfT/Sohail-TV.png" tvg-country="CA" tvg-language="English" group-title="General",Sohail [1080p]
+#EXTINF:-1 tvg-id="SohailTV.ca@SD" tvg-name="Sohail TV" tvg-logo="https://i.ibb.co/dtzjKfT/Sohail-TV.png" tvg-country="CA" tvg-language="English" group-title="General",Sohail TV [1080p]
 https://iptv.sohailtv.com/sohail/playlist/index.m3u8
-#EXTINF:-1 tvg-id="sohail.mirror.2" tvg-name="Sohail [Mirror 2]" tvg-logo="" tvg-country="CA" tvg-language="English" group-title="CA",Sohail [Mirror 2] [1080p]
-https://iptv.sohailtv.com/sohail/playlist/index.m3u8#f464e5bbe243260f78eb0ee6281c3d13c1dafe2878356686a7d9af0ad612498a
 #EXTINF:-1 tvg-id="StingrayCityscapes.ca@HD" tvg-name="Stingray Cityscapes" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZlXPCl4ze9lr2DnadYazKxuyyEEWmgO1O1Q&s" tvg-country="CA" tvg-language="English" group-title="Music",Stingray Cityscapes [1080p]
 https://aka-live1050.delivery.roku.com/7572d640-7373-4137-8b14-a3afff395349/t2-origin/out/v1/live.m3u8
-#EXTINF:-1 tvg-id="6a74c028c1842722eafad356" tvg-name="Stingray Cityscapes [Mirror 2]" tvg-logo="https://images.pluto.tv/channels/6a74c028c1842722eafad356/colorLogoPNG_1789406891412.png" tvg-country="CA" tvg-language="English" group-title="Brazil",Stingray Cityscapes [Mirror 2]
-https://jmp2.uk/plu-6a74c028c1842722eafad356.m3u8
+#EXTINF:-1 tvg-id="stingray.classic.rock" tvg-name="Stingray Classic Rock" tvg-logo="" tvg-country="CA" tvg-language="English" group-title="Music",Stingray Classic Rock [1080p]
+https://lotus.stingray.com/ads/ose-101ads-montreal/orkatv/master.m3u8?ads.currentEpoch=1776194442&ads.ip=104.23.198.47&ads.userAgent=Mozilla%2F5.0+%28Windows%3B+U%3B+Windows+NT+6.1%3B+en-US%29+AppleWebKit%2F533.20.25+%28KHTML%2C+like+Gecko%29+Version%2F5.0.4+Safari%2F533.20.27&ads.deviceId=[DID]&ads.ifaType=ppid&ads.deviceMake=&ads.deviceModel=&ads.deviceType=[DEVICE_TYPE]&ads.appName=OrkaTV&ads.appBundle=tv.orka.watch.webclient&ads.appStoreUrl=https%3A%2F%2Fwatch.orka.tv&ads.appDomain=watch.orka.tv&ads.url=[URL]&ads.stationName=Stingray+Classic+Rock&ads.language=en&ads.networkName=OrkaTV&ads.publisherId=99388254&ads.publisherName=OrkaTV&ads.lat=34.2666&ads.lon=-118.7643&ads.width=[W]&ads.height=[H]&ads.maxAds=[POD_AD_SLOTS]&ads.maxPodDurationSec=120&ads.minPodDurationSec=15&ads.podDuration=120&ads.contentLivestream=1&ads.iabCategory=IAB1&ads.doNotTrack=0&ads.gdpr=0&ads.gdprConsent=&ads.usPrivacy=1---&ads.coppa=0&ads.limitAdTracking=0
 #EXTINF:-1 tvg-id="StingrayCozyCafe.ca@HD" tvg-name="Stingray Cozy Cafe" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-PtqqxxfI0SgHcNO5YJqxdufqnVtPFwpDvQ&s" tvg-country="CA" tvg-language="English" group-title="Music",Stingray Cozy Cafe [1080p]
 https://aka-live1050.delivery.roku.com/372c813e-1fb9-41d4-a4d0-5fbd803659c5/t2-origin/out/v1/live.m3u8
+#EXTINF:-1 tvg-id="stingray.easy.listening" tvg-name="Stingray Easy Listening" tvg-logo="" tvg-country="CA" tvg-language="English" group-title="Music",Stingray Easy Listening [1080p]
+https://lotus.stingray.com/ads/ose-137ads-montreal/orkatv/master.m3u8?ads.currentEpoch=1776194442&ads.ip=104.23.198.47&ads.userAgent=Mozilla%2F5.0+%28Windows%3B+U%3B+Windows+NT+6.1%3B+en-US%29+AppleWebKit%2F533.20.25+%28KHTML%2C+like+Gecko%29+Version%2F5.0.4+Safari%2F533.20.27&ads.deviceId=[DID]&ads.ifaType=ppid&ads.deviceMake=&ads.deviceModel=&ads.deviceType=[DEVICE_TYPE]&ads.appName=OrkaTV&ads.appBundle=tv.orka.watch.webclient&ads.appStoreUrl=https%3A%2F%2Fwatch.orka.tv&ads.appDomain=watch.orka.tv&ads.url=[URL]&ads.stationName=Stingray+Easy+Listening&ads.language=en&ads.networkName=OrkaTV&ads.publisherId=99388254&ads.publisherName=OrkaTV&ads.lat=34.2666&ads.lon=-118.7643&ads.width=[W]&ads.height=[H]&ads.maxAds=[POD_AD_SLOTS]&ads.maxPodDurationSec=120&ads.minPodDurationSec=15&ads.podDuration=120&ads.contentLivestream=1&ads.iabCategory=IAB1&ads.doNotTrack=0&ads.gdpr=0&ads.gdprConsent=&ads.usPrivacy=1---&ads.coppa=0&ads.limitAdTracking=0
+#EXTINF:-1 tvg-id="stingray.flashback.70s" tvg-name="Stingray Flashback 70s" tvg-logo="" tvg-country="CA" tvg-language="English" group-title="Music",Stingray Flashback 70s [1080p]
+https://lotus.stingray.com/ads/ose-115ads-montreal/orkatv/master.m3u8?ads.currentEpoch=1776194442&ads.ip=104.23.198.47&ads.userAgent=Mozilla%2F5.0+%28Windows%3B+U%3B+Windows+NT+6.1%3B+en-US%29+AppleWebKit%2F533.20.25+%28KHTML%2C+like+Gecko%29+Version%2F5.0.4+Safari%2F533.20.27&ads.deviceId=[DID]&ads.ifaType=ppid&ads.deviceMake=&ads.deviceModel=&ads.deviceType=[DEVICE_TYPE]&ads.appName=OrkaTV&ads.appBundle=tv.orka.watch.webclient&ads.appStoreUrl=https%3A%2F%2Fwatch.orka.tv&ads.appDomain=watch.orka.tv&ads.url=[URL]&ads.stationName=Stingray+Flashback+70s&ads.language=en&ads.networkName=OrkaTV&ads.publisherId=99388254&ads.publisherName=OrkaTV&ads.lat=34.2666&ads.lon=-118.7643&ads.width=[W]&ads.height=[H]&ads.maxAds=[POD_AD_SLOTS]&ads.maxPodDurationSec=120&ads.minPodDurationSec=15&ads.podDuration=120&ads.contentLivestream=1&ads.iabCategory=IAB1&ads.doNotTrack=0&ads.gdpr=0&ads.gdprConsent=&ads.usPrivacy=1---&ads.coppa=0&ads.limitAdTracking=0
+#EXTINF:-1 tvg-id="stingray.greatest.hits" tvg-name="Stingray Greatest Hits" tvg-logo="" tvg-country="CA" tvg-language="English" group-title="Music",Stingray Greatest Hits [1080p]
+https://lotus.stingray.com/ads/ose-155ads-montreal/orkatv/master.m3u8?ads.currentEpoch=1776194441&ads.ip=104.23.198.47&ads.userAgent=Mozilla%2F5.0+%28Windows%3B+U%3B+Windows+NT+6.1%3B+en-US%29+AppleWebKit%2F533.20.25+%28KHTML%2C+like+Gecko%29+Version%2F5.0.4+Safari%2F533.20.27&ads.deviceId=[DID]&ads.ifaType=ppid&ads.deviceMake=&ads.deviceModel=&ads.deviceType=[DEVICE_TYPE]&ads.appName=OrkaTV&ads.appBundle=tv.orka.watch.webclient&ads.appStoreUrl=https%3A%2F%2Fwatch.orka.tv&ads.appDomain=watch.orka.tv&ads.url=[URL]&ads.stationName=Stingray+Greatest+Hits&ads.language=en&ads.networkName=OrkaTV&ads.publisherId=99388254&ads.publisherName=OrkaTV&ads.lat=34.2666&ads.lon=-118.7643&ads.width=[W]&ads.height=[H]&ads.maxAds=[POD_AD_SLOTS]&ads.maxPodDurationSec=120&ads.minPodDurationSec=15&ads.podDuration=120&ads.contentLivestream=1&ads.iabCategory=IAB1&ads.doNotTrack=0&ads.gdpr=0&ads.gdprConsent=&ads.usPrivacy=1---&ads.coppa=0&ads.limitAdTracking=0
+#EXTINF:-1 tvg-id="stingray.hip.hop" tvg-name="Stingray Hip Hop" tvg-logo="" tvg-country="CA" tvg-language="English" group-title="Music",Stingray Hip Hop [1080p]
+https://lotus.stingray.com/ads/ose-133ads-montreal/orkatv/master.m3u8?ads.currentEpoch=1776194442&ads.ip=104.23.198.47&ads.userAgent=Mozilla%2F5.0+%28Windows%3B+U%3B+Windows+NT+6.1%3B+en-US%29+AppleWebKit%2F533.20.25+%28KHTML%2C+like+Gecko%29+Version%2F5.0.4+Safari%2F533.20.27&ads.deviceId=[DID]&ads.ifaType=ppid&ads.deviceMake=&ads.deviceModel=&ads.deviceType=[DEVICE_TYPE]&ads.appName=OrkaTV&ads.appBundle=tv.orka.watch.webclient&ads.appStoreUrl=https%3A%2F%2Fwatch.orka.tv&ads.appDomain=watch.orka.tv&ads.url=[URL]&ads.stationName=Stingray+Hip+Hop&ads.language=en&ads.networkName=OrkaTV&ads.publisherId=99388254&ads.publisherName=OrkaTV&ads.lat=34.2666&ads.lon=-118.7643&ads.width=[W]&ads.height=[H]&ads.maxAds=[POD_AD_SLOTS]&ads.maxPodDurationSec=120&ads.minPodDurationSec=15&ads.podDuration=120&ads.contentLivestream=1&ads.iabCategory=IAB1&ads.doNotTrack=0&ads.gdpr=0&ads.gdprConsent=&ads.usPrivacy=1---&ads.coppa=0&ads.limitAdTracking=0
+#EXTINF:-1 tvg-id="StingrayHolidayscapes.ca@HD" tvg-name="Stingray Holidayscapes" tvg-logo="https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2F9cb4b15c-8244-4499-ae2c-9a92d4cdff6d%2F13895_SHS_Plex_Logos_Holidays_1500x1000_Dark-Background.png" tvg-country="CA" tvg-language="English" group-title="Music",Stingray Holidayscapes [1080p]
+https://d10cyxntpn0bwm.cloudfront.net/master.m3u8
+#EXTINF:-1 tvg-id="stingray.holidayscapes.mirror.2" tvg-name="Stingray Holidayscapes [Mirror 2]" tvg-logo="" tvg-country="CA" tvg-language="English" group-title="CA",Stingray Holidayscapes [Mirror 2] [1080p]
+https://d10cyxntpn0bwm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-udbgiwo3vva3o/master.m3u8
+#EXTINF:-1 tvg-id="stingray.hot.country" tvg-name="Stingray Hot Country" tvg-logo="" tvg-country="CA" tvg-language="English" group-title="Music",Stingray Hot Country [1080p]
+https://lotus.stingray.com/ads/ose-108ads-montreal/orkatv/master.m3u8?ads.currentEpoch=1776194442&ads.ip=104.23.198.47&ads.userAgent=Mozilla%2F5.0+%28Windows%3B+U%3B+Windows+NT+6.1%3B+en-US%29+AppleWebKit%2F533.20.25+%28KHTML%2C+like+Gecko%29+Version%2F5.0.4+Safari%2F533.20.27&ads.deviceId=[DID]&ads.ifaType=ppid&ads.deviceMake=&ads.deviceModel=&ads.deviceType=[DEVICE_TYPE]&ads.appName=OrkaTV&ads.appBundle=tv.orka.watch.webclient&ads.appStoreUrl=https%3A%2F%2Fwatch.orka.tv&ads.appDomain=watch.orka.tv&ads.url=[URL]&ads.stationName=Stingray+Hot+Country&ads.language=en&ads.networkName=OrkaTV&ads.publisherId=99388254&ads.publisherName=OrkaTV&ads.lat=34.2666&ads.lon=-118.7643&ads.width=[W]&ads.height=[H]&ads.maxAds=[POD_AD_SLOTS]&ads.maxPodDurationSec=120&ads.minPodDurationSec=15&ads.podDuration=120&ads.contentLivestream=1&ads.iabCategory=IAB1&ads.doNotTrack=0&ads.gdpr=0&ads.gdprConsent=&ads.usPrivacy=1---&ads.coppa=0&ads.limitAdTracking=0
 #EXTINF:-1 tvg-id="StingrayiConcerts.ca@HD" tvg-name="Stingray iConcerts HD" tvg-logo="https://i.imgur.com/GKc7RFz.png" tvg-country="CA" tvg-language="English" group-title="Music",Stingray iConcerts HD
 https://dash4.antik.sk/live/test_stingray_iconcerts_hd_hevc50/playlist.m3u8
-#EXTINF:-1 tvg-id="TAGTV.ca@SD" tvg-name="TAG" tvg-logo="https://i.imgur.com/4PA2adF.png" tvg-country="CA" tvg-language="English" group-title="Undefined",TAG [1080p]
+#EXTINF:-1 tvg-id="stingray.naturescape" tvg-name="Stingray Naturescape" tvg-logo="" tvg-country="CA" tvg-language="English" group-title="Music",Stingray Naturescape [1080p]
+https://lotus.stingray.com/ads/naturescape-a003-montreal/orkatv/master.m3u8?cb=1758811172&ip=&ua=Mozilla%2F5.0+%28SMART-TV%3B+Linux%3B+Tizen+6.0%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+SamsungBrowser%2F4.0+Chrome%2F76.0.3809.146+TV+Safari%2F537.36&did=[DID]&device_make=&device_model=&app_name=OrkaTV&app_bundle=&app_store_url=https%3A%2F%2Fwatch.orka.tv&url=[URL]&dnt=0&gdpr_consent=&gdpr=0&us_privacy=1---&coppa=0&lmt=0&content_livestream=1&channel_name=Stingray+Naturescape&language=en&network_name=OrkaTV&ifa_type=&appdomain=orka.tv&publisherid=99388254&publishername=OrkaTV&lat=&lon=&width=[W]&height=[H]&pod_max_dur=POD_MAX_DUR&content_id=CONTENT_ID&content_episode=CONTENT_EPISODE&content_title=CONTENT_TITLE&content_producer_name=CONTENT_PRODUCER_NAME
+#EXTINF:-1 tvg-id="stingray.remember.the.80s" tvg-name="Stingray Remember the 80s" tvg-logo="" tvg-country="CA" tvg-language="English" group-title="Music",Stingray Remember the 80s [1080p]
+https://lotus.stingray.com/ads/ose-128ads-montreal/orkatv/master.m3u8?ads.currentEpoch=1776194442&ads.ip=104.23.198.47&ads.userAgent=Mozilla%2F5.0+%28Windows%3B+U%3B+Windows+NT+6.1%3B+en-US%29+AppleWebKit%2F533.20.25+%28KHTML%2C+like+Gecko%29+Version%2F5.0.4+Safari%2F533.20.27&ads.deviceId=[DID]&ads.ifaType=ppid&ads.deviceMake=&ads.deviceModel=&ads.deviceType=[DEVICE_TYPE]&ads.appName=OrkaTV&ads.appBundle=tv.orka.watch.webclient&ads.appStoreUrl=https%3A%2F%2Fwatch.orka.tv&ads.appDomain=watch.orka.tv&ads.url=[URL]&ads.stationName=Stingray+Remember+the+80s&ads.language=en&ads.networkName=OrkaTV&ads.publisherId=99388254&ads.publisherName=OrkaTV&ads.lat=34.2666&ads.lon=-118.7643&ads.width=[W]&ads.height=[H]&ads.maxAds=[POD_AD_SLOTS]&ads.maxPodDurationSec=120&ads.minPodDurationSec=15&ads.podDuration=120&ads.contentLivestream=1&ads.iabCategory=IAB1&ads.doNotTrack=0&ads.gdpr=0&ads.gdprConsent=&ads.usPrivacy=1---&ads.coppa=0&ads.limitAdTracking=0
+#EXTINF:-1 tvg-id="stingray.smooth.jazz" tvg-name="Stingray Smooth Jazz" tvg-logo="" tvg-country="CA" tvg-language="English" group-title="Music",Stingray Smooth Jazz [1080p]
+https://lotus.stingray.com/ads/ose-140ads-montreal/orkatv/master.m3u8?ads.currentEpoch=1776194442&ads.ip=104.23.198.47&ads.userAgent=Mozilla%2F5.0+%28Windows%3B+U%3B+Windows+NT+6.1%3B+en-US%29+AppleWebKit%2F533.20.25+%28KHTML%2C+like+Gecko%29+Version%2F5.0.4+Safari%2F533.20.27&ads.deviceId=[DID]&ads.ifaType=ppid&ads.deviceMake=&ads.deviceModel=&ads.deviceType=[DEVICE_TYPE]&ads.appName=OrkaTV&ads.appBundle=tv.orka.watch.webclient&ads.appStoreUrl=https%3A%2F%2Fwatch.orka.tv&ads.appDomain=watch.orka.tv&ads.url=[URL]&ads.stationName=Stingray+Smooth+Jazz&ads.language=en&ads.networkName=OrkaTV&ads.publisherId=99388254&ads.publisherName=OrkaTV&ads.lat=34.2666&ads.lon=-118.7643&ads.width=[W]&ads.height=[H]&ads.maxAds=[POD_AD_SLOTS]&ads.maxPodDurationSec=120&ads.minPodDurationSec=15&ads.podDuration=120&ads.contentLivestream=1&ads.iabCategory=IAB1&ads.doNotTrack=0&ads.gdpr=0&ads.gdprConsent=&ads.usPrivacy=1---&ads.coppa=0&ads.limitAdTracking=0
+#EXTINF:-1 tvg-id="TAGTV.ca@SD" tvg-name="TAG TV" tvg-logo="https://i.imgur.com/4PA2adF.png" tvg-country="CA" tvg-language="English" group-title="Undefined",TAG TV [1080p]
 http://cdn11.live247stream.com/tag/tv/playlist.m3u8
-#EXTINF:-1 tvg-id="tag.mirror.2" tvg-name="TAG [Mirror 2]" tvg-logo="" tvg-country="CA" tvg-language="English" group-title="CA",TAG [Mirror 2] [1080p]
-http://cdn11.live247stream.com/tag/tv/playlist.m3u8#a8f6d92511a1b5101b0962d3b0b78da03586dfbacc4bf88a092639d5cd0e06c0
 #EXTINF:-1 tvg-id="TCM.us@East" tvg-name="TCM" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png" tvg-country="CA" tvg-language="English" group-title="Classic;Movies",TCM
 https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
 #EXTINF:-1 tvg-id="TeletoonPlus.pl@HD" tvg-name="Teletoon+ HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/T%C3%A9l%C3%A9toon%2B_Logo.png/960px-T%C3%A9l%C3%A9toon%2B_Logo.png" tvg-country="CA" tvg-language="English" group-title="Animation;Kids",Teletoon+ HD
 http://92.114.85.87:8009/play/a006/index.m3u8
-#EXTINF:-1 tvg-id="TSC.ca@SD" tvg-name="TSC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/TSC_logo.svg/960px-TSC_logo.svg.png" tvg-country="CA" tvg-language="English" group-title="Shop",TSC [720p]
-https://tscamd.akamaized.net/hls/live/503340/TSCLive/master.m3u8
 #EXTINF:-1 tvg-id="TSNTheOcho.ca@SD" tvg-name="TSN The Ocho" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400003R3_20240709T002034SQUARE.png" tvg-country="CA" tvg-language="English" group-title="Sports",TSN The Ocho [1080p]
 https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rds8g35qfqrnv/TSN_The_Ocho.m3u8
-#EXTINF:-1 tvg-id="TVPunjab.ca@SD" tvg-name="TV Punjab" tvg-logo="https://en.tvpunjab.com/storage/2022/03/logo-2022.png" tvg-country="CA" tvg-language="English" group-title="News",TV Punjab [720p]
-https://932y483pdjv8-hls-live.5centscdn.com/stream/deb10bae362f810630ec3abedcae5894.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="tv.punjab.mirror.2" tvg-name="TV Punjab [Mirror 2]" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/81f70XEPGOL-1652167939940.webp" tvg-country="CA" tvg-language="English" group-title="News",TV Punjab [Mirror 2]
-https://932y483pdjv8-hls-live.5centscdn.com/stream/deb10bae362f810630ec3abedcae5894.sdp/chunks.m3u8
 #EXTINF:-1 tvg-id="TVOKids.ca@SD" tvg-name="TVOKids" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Tvokids-logo.svg/960px-Tvokids-logo.svg.png" tvg-country="CA" tvg-language="English" group-title="Kids",TVOKids [720p]
 https://fastly.live.brightcove.com/6369851620112/us-east-1/15364602001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoicGZncmlmLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiMTUzNjQ2MDIwMDEiLCJlaG4iOiJmYXN0bHkubGl2ZS5icmlnaHRjb3ZlLmNvbSIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiMTUzNjQ2MDIwMDEiXSwianRpIjoiNjM2OTg1MTYyMDExMiJ9.zRE6fD9JwdbNLUIK5zgvlTAvXCQ3HeeE5p0yH0Pd3-Q/playlist-hls.m3u8
 #EXTINF:-1 tvg-id="WildTV.ca@SD" tvg-name="Wild TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/a/a7/Wild_TV_logo_2020.png/960px-Wild_TV_logo_2020.png" tvg-country="CA" tvg-language="English" group-title="Undefined",Wild TV [1080p]
 https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8
-#EXTINF:-1 tvg-id="wild.tv.mirror.2" tvg-name="Wild TV [Mirror 2]" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/WILDTV-1726163553535-1739729857426.webp" tvg-country="CA" tvg-language="English" group-title="Lifestyle",Wild TV [Mirror 2] [1080p]
-https://d2rlaw70a3lx3m.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/Khabriya-MuxIP-WildTV/476.m3u8
