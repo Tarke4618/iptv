@@ -1,17 +1,9 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="1AlmereTV.nl@SD" tvg-name="1AlmereTV" tvg-logo="https://i.imgur.com/XfkbTrU.png" tvg-country="NL" tvg-language="English" group-title="General",1AlmereTV [720p]
-https://d3472rjicrodic.cloudfront.net/nlpo/clr-nlpo/709d5260/index.m3u8
 #EXTINF:-1 tvg-id="1TwenteTV.nl@SD" tvg-name="1Twente TV" tvg-logo="https://i.imgur.com/ftiuNK3.png" tvg-country="NL" tvg-language="English" group-title="General",1Twente TV
 https://ms7.mx-cd.net/dtv-11/198-989148/1Twente_TV.smil/chunklist_w954512639_b4292608_slNLD.m3u8
 #EXTINF:-1 tvg-id="360TuneBox.nl@SD" tvg-name="360TuneBox" tvg-logo="https://i.imgur.com/1Fyezng.png" tvg-country="NL" tvg-language="English" group-title="Music",360TuneBox
 https://dash3.antik.sk/live/test_360_tunebox_medium_atk/playlist.m3u8
-#EXTINF:-1 tvg-id="AltenaTV.nl@SD" tvg-name="Altena TV" tvg-logo="https://i.imgur.com/0wblu0I.png" tvg-country="NL" tvg-language="English" group-title="Undefined",Altena TV [720p]
-https://dnx1f4sl30ba2.cloudfront.net/nlpo/clr-nlpo/altenatv/index.m3u8
-#EXTINF:-1 tvg-id="AssenTV.nl@SD" tvg-name="Assen TV" tvg-logo="https://i.imgur.com/upik15D.png" tvg-country="NL" tvg-language="English" group-title="General",Assen TV [720p]
-https://takeoff.jetstre.am/?account=OmroepAssen&file=OmroepAssenTV/playlist.m3u8&output=playlist.m3u8&protocol=https&service=webdav&type=live
-#EXTINF:-1 tvg-id="AT5.nl@SD" tvg-name="AT5" tvg-logo="https://i.imgur.com/iAiSlEL.png" tvg-country="NL" tvg-language="English" group-title="General",AT5 [1080p]
-https://takeoff.jetstre.am/?account=atvijf&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live
 #EXTINF:-1 tvg-id="BEATTV.nl@SD" tvg-name="BEATTV" tvg-logo="https://i.imgur.com/egK33Dj.png" tvg-country="NL" tvg-language="English" group-title="Entertainment;Music",BEATTV
 https://tv.beatfm.nl/live.m3u8
 #EXTINF:-1 tvg-id="BNRNieuwsradio.nl@SD" tvg-name="BNR Nieuwsradio" tvg-logo="https://i.imgur.com/d0KLwkj.png" tvg-country="NL" tvg-language="English" group-title="Undefined",BNR Nieuwsradio
@@ -32,109 +24,73 @@ https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv1&output=playlist.m3u8&pro
 https://dash2.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8
 #EXTINF:-1 tvg-id="FastFunBox.nl@SD" tvg-name="Fast&FunBox" tvg-logo="https://i.imgur.com/a9ZtP17.png" tvg-country="NL" tvg-language="English" group-title="Sports",Fast&FunBox
 https://dash3.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8
-#EXTINF:-1 tvg-id="FightBox.nl@HD" tvg-name="FightBox HD" tvg-logo="https://i.imgur.com/mRsnztA.png" tvg-country="NL" tvg-language="English" group-title="Sports",FightBox HD
-https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
+#EXTINF:-1 tvg-id="FightBox.nl@SD" tvg-name="FightBox" tvg-logo="https://i.imgur.com/mRsnztA.png" tvg-country="NL" tvg-language="English" group-title="Sports",FightBox [720p]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+#EXTKODIPROP:https://webtvstream.bhtelecom.ba/fightbox.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F149.0.0.0%20Safari%2F537.3
+https://webtvstream.bhtelecom.ba/fightbox.m3u8
 #EXTINF:-1 tvg-id="FomixTV.nl@HD" tvg-name="FomixTV" tvg-logo="https://i.imgur.com/7SLYEMG.png" tvg-country="NL" tvg-language="English" group-title="General;Music;Public",FomixTV [1080p]
 #EXTVLCOPT:http-referrer=https://www.fomix.nl
 #EXTKODIPROP:https://stream.fomixmedia.nl/FomixTV/video.m3u8=Referer=https%3A%2F%2Fwww.fomix.nl
 https://stream.fomixmedia.nl/FomixTV/video.m3u8
-#EXTINF:-1 tvg-id="Gametoon.nl@SD" tvg-name="Gametoon" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/b/b6/Gametoon_HD_logo.png" tvg-country="NL" tvg-language="English" group-title="Entertainment",Gametoon [720p]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
-#EXTKODIPROP:https://webtvstream.bhtelecom.ba/gametoon.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36
-https://webtvstream.bhtelecom.ba/gametoon.m3u8
-#EXTINF:-1 tvg-id="GigantFM.nl@SD" tvg-name="Gigant FM" tvg-logo="https://i.imgur.com/LwEHfjD.png" tvg-country="NL" tvg-language="English" group-title="Music",Gigant FM
-https://video.uitzending.tv:19360/gigantfm/gigantfm.m3u8
 #EXTINF:-1 tvg-id="Haarlem105TV.nl@SD" tvg-name="Haarlem105 TV" tvg-logo="https://i.imgur.com/xyOVVZ0.png" tvg-country="NL" tvg-language="English" group-title="General",Haarlem105 TV [720p]
 https://d2qm50imcbcfqx.cloudfront.net/nlpo/clr-nlpo/haarlem105/index.m3u8
-#EXTINF:-1 tvg-id="infast.mirror.2" tvg-name="INFAST [Mirror 2]" tvg-logo="" tvg-country="NL" tvg-language="English" group-title="NL",INFAST [Mirror 2] [1080p]
-https://amg00861-amg00861c8-samsung-sg-4630.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="infast.mirror.3" tvg-name="INFAST [Mirror 3]" tvg-logo="https://c.kmpr.in/assets/tv_channels_150/7237.jpg" tvg-country="NL" tvg-language="English" group-title="Amagi Channels",INFAST [Mirror 3] [1080p]
-https://cdn-apse1-prod.tsv2.amagi.tv/linear/partner-infast/playlist.m3u8
-#EXTINF:-1 tvg-id="intravel" tvg-name="INTRAVEL" tvg-logo="" tvg-country="NL" tvg-language="English" group-title="NL",INTRAVEL [1080p]
-https://amg00861-amg00861c22-samsung-sg-5412.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="InTrouble.nl@SD" tvg-name="INTROUBLE" tvg-logo="https://i.imgur.com/a40chFI.png" tvg-country="NL" tvg-language="English" group-title="Auto;Outdoor;Sports",INTROUBLE [1080p]
+#EXTINF:-1 tvg-id="infast" tvg-name="INFAST" tvg-logo="" tvg-country="NL" tvg-language="English" group-title="Reality",INFAST [1080p]
+https://lifestyle-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lifestylehd/CDN/playlist.m3u8?ads_amagi_channel_id=830&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=entertainment%2Chobbies&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=185.213.23.63&ads_market=no&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=6&ads_rtv_channel_name=infast_no&ads_rtv_content_id=4489&ads_rtv_content_language=en&ads_rtvid=271863&ads_streaming_id=d50e970e-ec9e-449b-a63e-9f0a3300fb32&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
+#EXTINF:-1 tvg-id="infast" tvg-name="INFAST [Mirror 2]" tvg-logo="" tvg-country="NL" tvg-language="English" group-title="Reality",INFAST [Mirror 2] [1080p]
+https://lifestyle-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lifestylehd/CDN/playlist.m3u8?ads_amagi_channel_id=830&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=entertainment%2Chobbies&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=172.68.243.171&ads_market=dk&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=infast_dk&ads_rtv_content_id=4491&ads_rtv_content_language=en&ads_rtvid=271863&ads_streaming_id=04ae000a-ed90-40a3-919d-b36a9838a784&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
+#EXTINF:-1 tvg-id="infast" tvg-name="INFAST [Mirror 3]" tvg-logo="" tvg-country="NL" tvg-language="English" group-title="Reality",INFAST [Mirror 3] [1080p]
+https://lifestyle-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lifestylehd/CDN/playlist.m3u8?ads_amagi_channel_id=830&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=entertainment%2Chobbies&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=193.29.139.147&ads_market=nl&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=infast_nl&ads_rtv_content_id=5964&ads_rtv_content_language=en&ads_rtvid=271863&ads_streaming_id=668b0b0b-cb25-47c8-926b-eb261a86c340&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
+#EXTINF:-1 tvg-id="intravel" tvg-name="INTRAVEL" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Intravel.png" tvg-country="NL" tvg-language="English" group-title="Livsstil",INTRAVEL [1080p]
+https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist/amg00861-terninternationalfast-intravelsamsunguk-rakutenuk/playlist.m3u8?ads_amagi_channel_id=912&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=outdoors&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=172.68.243.171&ads_market=dk&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=7&ads_rtv_channel_name=intravel_dk&ads_rtv_content_id=5919&ads_rtv_content_language=en&ads_rtvid=271863&ads_streaming_id=48235eed-2e96-4408-9ede-67be01136627&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
+#EXTINF:-1 tvg-id="intravel" tvg-name="INTRAVEL [Mirror 2]" tvg-logo="" tvg-country="NL" tvg-language="English" group-title="Lifestyle",INTRAVEL [Mirror 2] [1080p]
+https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist/amg00861-terninternationalfast-intravelsamsunguk-rakutenuk/playlist.m3u8?ads_amagi_channel_id=912&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=outdoors&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=193.29.139.147&ads_market=nl&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=6&ads_rtv_channel_name=intravel_nl&ads_rtv_content_id=5917&ads_rtv_content_language=en&ads_rtvid=271863&ads_streaming_id=477824ef-aae0-4dab-8097-3dd07c2556f8&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
+#EXTINF:-1 tvg-id="intravel" tvg-name="INTRAVEL [Mirror 3]" tvg-logo="" tvg-country="NL" tvg-language="English" group-title="Livsstil",INTRAVEL [Mirror 3] [1080p]
+https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist/amg00861-terninternationalfast-intravelsamsunguk-rakutenuk/playlist.m3u8?ads_amagi_channel_id=912&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=outdoors&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=185.213.23.63&ads_market=no&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=6&ads_rtv_channel_name=intravel_no&ads_rtv_content_id=5921&ads_rtv_content_language=en&ads_rtvid=271863&ads_streaming_id=591b8707-183d-45c6-a0fe-c5b5f2b5980c&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
+#EXTINF:-1 tvg-id="InTrouble.nl@SD" tvg-name="InTrouble HD" tvg-logo="https://i.imgur.com/a40chFI.png" tvg-country="NL" tvg-language="English" group-title="Auto;Outdoor;Sports",InTrouble HD [1080p]
 https://amg00861-amg00861c6-stirr-us-8229.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="introuble.mirror.2" tvg-name="INTROUBLE [Mirror 2]" tvg-logo="" tvg-country="NL" tvg-language="English" group-title="NL",INTROUBLE [Mirror 2] [1080p]
-https://amg00861-amg00861c6-samsung-th-4637.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="introuble.mirror.3" tvg-name="INTROUBLE [Mirror 3]" tvg-logo="https://c.kmpr.in/assets/tv_channels_150/7239.jpg" tvg-country="NL" tvg-language="English" group-title="Amagi Channels",INTROUBLE [Mirror 3] [1080p]
-https://cdn-apse1-prod.tsv2.amagi.tv/linear/partner-introuble/playlist.m3u8
-#EXTINF:-1 tvg-id="inwild.mirror.2" tvg-name="INWILD [Mirror 2]" tvg-logo="https://c.kmpr.in/assets/tv_channels_150/7240.jpg" tvg-country="NL" tvg-language="English" group-title="Amagi Channels",INWILD [Mirror 2] [1080p]
-https://cdn-apse1-prod.tsv2.amagi.tv/linear/partner-inwild/playlist.m3u8
-#EXTINF:-1 tvg-id="inwild.mirror.3" tvg-name="INWILD [Mirror 3]" tvg-logo="" tvg-country="NL" tvg-language="English" group-title="NL",INWILD [Mirror 3] [1080p]
-https://amg00861-amg00861c7-samsung-sg-4633.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="inwonder.mirror.2" tvg-name="Inwonder [Mirror 2]" tvg-logo="" tvg-country="NL" tvg-language="English" group-title="NL",Inwonder [Mirror 2] [1080p]
-https://amg00861-amg00861c9-samsung-th-4640.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="JinTV.nl@SD" tvg-name="Jin TV" tvg-logo="https://i.imgur.com/37ajg2j.png" tvg-country="NL" tvg-language="English" group-title="Culture",Jin TV
-https://live.jintv.org/medialive/jintv.m3u8
+#EXTINF:-1 tvg-id="inwild" tvg-name="INWILD" tvg-logo="" tvg-country="NL" tvg-language="English" group-title="Uncategorized",INWILD [1080p]
+https://amg00861-amg00861c7-rlaxx-us-6736.playouts.now.amagi.tv/playlist/amg00861-terninternationalfast-inwildhd-rlaxxus/playlist.m3u8?tag_id=110397&app_name=Whale+TV%2B&app_store=Browser&ic=IAB1&url=&wtv_channel_id=0307&content_producer_name=AmagiConnect_InsightTV_INWILD&content_categories=IAB1-7%2CIAB19-29%2CIAB20-1%2CIAB20&content_custom_1_param=Amagi&content_custom_2_param=F%2CM&content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49&tv_language=&device_make=&tv_vendor=&brand_name=&device_model=&tv_model=&gdpr=1&gdpr_consent=&did=&ua=&ip=&dnt=&lmt=&coppa=0&us_privacy=1YNN&min_dur=5&max_dur=30&cb=&sid=&h=&w=&content_livestream=1&placement=1&ap=1&mute=0&skip=0&ads.gdpr=0
+#EXTINF:-1 tvg-id="inwild.mirror.2" tvg-name="INWILD [Mirror 2]" tvg-logo="" tvg-country="NL" tvg-language="English" group-title="NL",INWILD [Mirror 2] [1080p]
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00861-terninternation-inwild-samsungau/playlist.m3u8
+#EXTINF:-1 tvg-id="InWonder.nl@SD" tvg-name="Inwonder HD" tvg-logo="https://cdn.uc.assets.prezly.com/f12e798d-6da4-46e1-8ec5-e391d6762659/InWonder_portrait-purple.png" tvg-country="NL" tvg-language="English" group-title="Science",Inwonder HD [1080p]
+https://amg00861-terninternation-inwonder-samsungau-1k63k.amagi.tv/playlist/amg00861-terninternation-inwonder-samsungau/playlist.m3u8
+#EXTINF:-1 tvg-id="inwonder.hd.mirror.2" tvg-name="Inwonder HD [Mirror 2]" tvg-logo="" tvg-country="NL" tvg-language="English" group-title="NL",Inwonder HD [Mirror 2] [1080p]
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00861-terninternation-inwonderhd-fetchtvau/playlist.m3u8
+#EXTINF:-1 tvg-id="inwonder.hd.mirror.3" tvg-name="Inwonder HD [Mirror 3]" tvg-logo="" tvg-country="NL" tvg-language="English" group-title="NL",Inwonder HD [Mirror 3] [1080p]
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00861-terninternation-inwonderhd-xiaomi/playlist.m3u8
 #EXTINF:-1 tvg-id="KempenTV.nl@SD" tvg-name="KempenTV" tvg-logo="https://i.imgur.com/ZiPL9ar.png" tvg-country="NL" tvg-language="English" group-title="General",KempenTV [720p]
 http://ms7.mx-cd.net/tv/Omroep_de_Kempen.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="L1TV.nl" tvg-name="L1 TV [Mirror 2]" tvg-logo="https://i.imgur.com/Jyhn1iP.png" tvg-country="NL" tvg-language="English" group-title="Netherlands",L1 TV [Mirror 2] [720p]
+#EXTINF:-1 tvg-id="L1TV.nl" tvg-name="L1 Ⓢ" tvg-logo="https://i.imgur.com/Jyhn1iP.png" tvg-country="NL" tvg-language="English" group-title="Netherlands",L1 Ⓢ [720p]
 http://d34pj260kw1xmk.cloudfront.net/live/l1/tv/index.m3u8
-#EXTINF:-1 tvg-id="LangstraatTV.nl@SD" tvg-name="Langstraat TV" tvg-logo="https://i.imgur.com/xchUfks.png" tvg-country="NL" tvg-language="English" group-title="General",Langstraat TV [720p]
-https://d1qpgfi3ivud4k.cloudfront.net/nlpo/clr-nlpo/langstraat/index.m3u8
 #EXTINF:-1 tvg-id="LansingerlandTV.nl@SD" tvg-name="Lansingerland TV" tvg-logo="https://i.imgur.com/1r7IZ7Q.png" tvg-country="NL" tvg-language="English" group-title="General",Lansingerland TV [720p]
 https://ms7.mx-cd.net/tv/278-3414514/RTV_Lansingerland.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="LEOMiddelseTV.nl@SD" tvg-name="LEO Middelse TV" tvg-logo="https://i.imgur.com/wF3FFZv.png" tvg-country="NL" tvg-language="English" group-title="General",LEO Middelse TV [720p]
 https://ms7.mx-cd.net/tv/238-2061506/Omroep_LEO_TV.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="LONTV.nl@SD" tvg-name="LON TV" tvg-logo="https://i.imgur.com/bH4XSGw.png" tvg-country="NL" tvg-language="English" group-title="Undefined",LON TV
-https://streamingserver02.omroepnuenen.nl/lon/lonweb/chunklist_w1463772894.m3u8
-#EXTINF:-1 tvg-id="MagicPowerRadio.nl@SD" tvg-name="Magic PowerRadio" tvg-logo="https://i.imgur.com/sWcwIte.png" tvg-country="NL" tvg-language="English" group-title="Entertainment",Magic PowerRadio
-https://server-23.stream-server.nl:1936/Magic-PowerRadio/Magic-PowerRadio/playlist.m3u8
-#EXTINF:-1 tvg-id="MerweTV.nl@SD" tvg-name="MerweTV" tvg-logo="https://i.imgur.com/JjB7U1q.png" tvg-country="NL" tvg-language="English" group-title="General",MerweTV [720p]
-https://d2ycaxub5x98iw.cloudfront.net/nlpo/clr-nlpo/merwetv/index.m3u8
-#EXTINF:-1 tvg-id="NH.nl@SD" tvg-name="NH" tvg-logo="https://i.imgur.com/SPkK4md.png" tvg-country="NL" tvg-language="English" group-title="General;News",NH [1080p]
-https://takeoff.jetstre.am/?account=nhnieuws&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live
+#EXTINF:-1 tvg-id="MaLive.nl@SD" tvg-name="MaLive" tvg-logo="https://i.imgur.com/0Vzg2OR.png" tvg-country="NL" tvg-language="English" group-title="Entertainment",MaLive
+https://live.salto.nl/hls/malive_high.m3u8
 #EXTINF:-1 tvg-id="NH.nl" tvg-name="NH Nieuws" tvg-logo="https://i.imgur.com/SQPVOwn.png" tvg-country="NL" tvg-language="English" group-title="Netherlands",NH Nieuws [1080p]
 https://rrr.sz.xlcdn.com/?account=nhnieuws&file=live&type=live&service=wowza&protocol=https&output=playlist.m3u8
-#EXTINF:-1 tvg-id="NOOSTV.nl@SD" tvg-name="NOOS TV" tvg-logo="https://i.imgur.com/X8xLcpT.png" tvg-country="NL" tvg-language="English" group-title="General",NOOS TV [720p]
-https://ms2.mx-cd.net/tv/276-2860564/Omroep_NOOS.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="OmroepBrabant.nl@SD" tvg-name="Omroep Brabant" tvg-logo="https://i.imgur.com/KLYsKKC.png" tvg-country="NL" tvg-language="English" group-title="General",Omroep Brabant [1080p]
 https://d3slqp9xhts6qb.cloudfront.net/live/omroepbrabant/tv/index.m3u8
 #EXTINF:-1 tvg-id="OmroepBrabantTV.nl" tvg-name="Omroep Brabant [Mirror 2]" tvg-logo="https://i.imgur.com/Jv7IjHJ.png" tvg-country="NL" tvg-language="English" group-title="Netherlands",Omroep Brabant [Mirror 2] [1080p]
 http://d3slqp9xhts6qb.cloudfront.net/live/omroepbrabant/tv/index.m3u8
-#EXTINF:-1 tvg-id="OmroepBrabantRadio.nl@SD" tvg-name="Omroep Brabant Radio" tvg-logo="" tvg-country="NL" tvg-language="English" group-title="General",Omroep Brabant Radio [1080p]
-https://d3slqp9xhts6qb.cloudfront.net/live/omroepbrabant/visualradio/index.m3u8
 #EXTINF:-1 tvg-id="OmroepDommelland.nl@SD" tvg-name="Omroep Dommelland" tvg-logo="https://i.imgur.com/6Tkd9Pv.png" tvg-country="NL" tvg-language="English" group-title="General",Omroep Dommelland [720p]
 https://de68fck4398ez.cloudfront.net/nlpo/clr-nlpo/omroepdommelland/index.m3u8
-#EXTINF:-1 tvg-id="OmroepFlevoland.nl@SD" tvg-name="Omroep Flevoland" tvg-logo="https://i.imgur.com/rF4MTYD.png" tvg-country="NL" tvg-language="English" group-title="General",Omroep Flevoland [720p]
-https://d5ms27yy6exnf.cloudfront.net/live/omroepflevoland/tv/index.m3u8
-#EXTINF:-1 tvg-id="Omroep Flevoland" tvg-name="Omroep Flevoland [Mirror 2]" tvg-logo="https://i.imgur.com/b6eHPxa.jpg" tvg-country="NL" tvg-language="English" group-title="NETHERLANDS",Omroep Flevoland [Mirror 2] [720p]
-http://d5ms27yy6exnf.cloudfront.net/live/omroepflevoland/tv/index.m3u8
 #EXTINF:-1 tvg-id="OmroepGelderland.nl@HD" tvg-name="Omroep Gelderland HD" tvg-logo="https://i.imgur.com/G08hKit.png" tvg-country="NL" tvg-language="English" group-title="General",Omroep Gelderland HD [1080p]
 https://d2od87akyl46nm.cloudfront.net/live/omroepgelderland/tvgelderland-hls/index.m3u8
-#EXTINF:-1 tvg-id="OmroepHoekscheWaard.nl@SD" tvg-name="Omroep Hoeksche Waard" tvg-logo="https://i.imgur.com/pgMwNGV.png" tvg-country="NL" tvg-language="English" group-title="General",Omroep Hoeksche Waard [480p]
-https://ms2.mx-cd.net/tv/272-2641704/Hoeksche_Waard_TV.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="OmroepLandvanCuijk.nl@SD" tvg-name="Omroep Land van Cuijk" tvg-logo="https://i.imgur.com/Pt2gXJ1.png" tvg-country="NL" tvg-language="English" group-title="General",Omroep Land van Cuijk [720p]
-https://d3go236bg358u.cloudfront.net/nlpo/clr-nlpo/omroeplandvancuijk/index.m3u8
-#EXTINF:-1 tvg-id="OmroepLingewaard.nl@SD" tvg-name="Omroep Lingewaard" tvg-logo="https://i.imgur.com/FqyTFVN.png" tvg-country="NL" tvg-language="English" group-title="General",Omroep Lingewaard [720p]
-https://highvolume02.streampartner.nl/omroeplingewaard_1/omroeplingewaard_1/playlist.m3u8
 #EXTINF:-1 tvg-id="OmroepPeelrand.nl@SD" tvg-name="Omroep Peelrand" tvg-logo="https://i.imgur.com/K4AhATP.png" tvg-country="NL" tvg-language="English" group-title="General",Omroep Peelrand [720p]
 https://ms7.mx-cd.net/dtv-11/208-1258878/Omroep_Peelrand_TV.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="OmroepSudwest.nl@SD" tvg-name="Omroep Sudwest" tvg-logo="https://i.imgur.com/XtKLmQS.png" tvg-country="NL" tvg-language="English" group-title="General",Omroep Sudwest [720p]
 https://d2ecwd3cgy6wo0.cloudfront.net/nlpo/clr-nlpo/omroepsudwest/index.m3u8
 #EXTINF:-1 tvg-id="OmroepTilburg.nl@SD" tvg-name="Omroep Tilburg" tvg-logo="https://i.imgur.com/rhazkU7.png" tvg-country="NL" tvg-language="English" group-title="General",Omroep Tilburg [720p]
 https://ms7.mx-cd.net/tv/184-782326/Omroep_Tilburg_TV.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Omroep Tilburg" tvg-name="Omroep Tilburg [Mirror 2]" tvg-logo="https://i.imgur.com/rhazkU7.png" tvg-country="NL" tvg-language="English" group-title="NETHERLANDS",Omroep Tilburg [Mirror 2]
-https://ms2.mx-cd.net/tv/184-782326/Omroep_Tilburg_TV.smil/chunklist_w1521128841_b1894400_slNLD.m3u8
-#EXTINF:-1 tvg-id="OmroepVenlo.nl@SD" tvg-name="Omroep Venlo" tvg-logo="https://i.imgur.com/zjDZdmM.png" tvg-country="NL" tvg-language="English" group-title="General",Omroep Venlo [720p]
-https://d2pqcu7r58rgg1.cloudfront.net/nlpo/clr-nlpo/omroepvenlo/index.m3u8
-#EXTINF:-1 tvg-id="OmroepVenray.nl@SD" tvg-name="Omroep Venray" tvg-logo="https://i.imgur.com/uVqTbi2.png" tvg-country="NL" tvg-language="English" group-title="General",Omroep Venray [720p]
-https://d3j015sg8r68y.cloudfront.net/nlpo/clr-nlpo/omroepvenray/index.m3u8
 #EXTINF:-1 tvg-id="OmroepWest.nl@HD" tvg-name="Omroep West HD" tvg-logo="https://i.imgur.com/5IDb9fk.png" tvg-country="NL" tvg-language="English" group-title="Undefined",Omroep West HD [1080p]
 https://d1axml5ozykh3g.cloudfront.net/live/omroepwest/tv/index.m3u8
-#EXTINF:-1 tvg-id="OmroepZeeland.nl@SD" tvg-name="Omroep Zeeland" tvg-logo="https://i.imgur.com/3c3QUSn.png" tvg-country="NL" tvg-language="English" group-title="General",Omroep Zeeland [1080p]
-https://d3isaxd2t6q8zm.cloudfront.net/live/omroepzeeland/tv/index.m3u8
-#EXTINF:-1 tvg-id="OmroepZeelandTV.nl" tvg-name="Omroep Zeeland [Mirror 2]" tvg-logo="https://i.imgur.com/8aLDyUI.png" tvg-country="NL" tvg-language="English" group-title="Netherlands",Omroep Zeeland [Mirror 2] [1080p]
+#EXTINF:-1 tvg-id="OmroepZeelandTV.nl" tvg-name="Omroep Zeeland" tvg-logo="https://i.imgur.com/8aLDyUI.png" tvg-country="NL" tvg-language="English" group-title="Netherlands",Omroep Zeeland [1080p]
 http://d3isaxd2t6q8zm.cloudfront.net/live/omroepzeeland/tv/index.m3u8
 #EXTINF:-1 tvg-id="OmropFryslan.nl@SD" tvg-name="Omrop Fryslan" tvg-logo="https://i.imgur.com/khacDTU.png" tvg-country="NL" tvg-language="English" group-title="General",Omrop Fryslan [1080p]
 https://s-d15f8b0b.b.cdn.bluebillywig.com/live/omropfryslan/f8f68bd5/index.m3u8
-#EXTINF:-1 tvg-id="OmropFryslanTV.nl" tvg-name="Omrop Fryslân" tvg-logo="https://i.imgur.com/0VKJLAK.png" tvg-country="NL" tvg-language="English" group-title="Netherlands",Omrop Fryslân [1080p]
-https://d3pvma9xb2775h.cloudfront.net/live/omropfryslan/f8f68bd5/playlist.m3u8
-#EXTINF:-1 tvg-id="OOGTV.nl@SD" tvg-name="OOG TV" tvg-logo="https://i.imgur.com/WzxY0PL.png" tvg-country="NL" tvg-language="English" group-title="General",OOG TV [720p]
-https://d1xcc1603wntzx.cloudfront.net/nlpo/clr-nlpo/oogtv/index.m3u8
-#EXTINF:-1 tvg-id="OPENRotterdamTV.nl@SD" tvg-name="Open Rotterdam" tvg-logo="https://i.imgur.com/nWahRAb.png" tvg-country="NL" tvg-language="English" group-title="General",Open Rotterdam [720p]
-https://ms2.mx-cd.net/tv/141-573555/OPEN_Rotterdam.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Open Rotterdam" tvg-name="Open Rotterdam [Mirror 2]" tvg-logo="http://www.juliette-events.nl/wp-content/uploads/2014/09/Logo-OPEN-Rotterdam-november-20131.png" tvg-country="NL" tvg-language="English" group-title="NETHERLANDS",Open Rotterdam [Mirror 2] [720p]
+#EXTINF:-1 tvg-id="Open Rotterdam" tvg-name="Open Rotterdam" tvg-logo="http://www.juliette-events.nl/wp-content/uploads/2014/09/Logo-OPEN-Rotterdam-november-20131.png" tvg-country="NL" tvg-language="English" group-title="NETHERLANDS",Open Rotterdam [720p]
 http://ms2.mx-cd.net/tv/141-573555/OPEN_Rotterdam.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ORTSTV.nl@SD" tvg-name="ORTS TV" tvg-logo="https://i.imgur.com/RZM4Myo.png" tvg-country="NL" tvg-language="English" group-title="General",ORTS TV [720p]
 https://ms7.mx-cd.net/tv/200-1006554/ORTS_TV.smil/playlist.m3u8
@@ -144,24 +100,26 @@ https://rrr.sz.xlcdn.com/?account=ndc_mediagroep&file=NDC1&output=playlist.m3u8&
 https://rrr.sz.xlcdn.com/?account=ndc_mediagroep&file=NDC2&output=playlist.m3u8&service=wowza&type=live
 #EXTINF:-1 tvg-id="PodiumTV3.nl@SD" tvg-name="Podium.TV 3" tvg-logo="https://i.imgur.com/bAhMhuz.jpg" tvg-country="NL" tvg-language="English" group-title="Undefined",Podium.TV 3 [1080p]
 https://rrr.sz.xlcdn.com/?account=ndc_mediagroep&file=NDC3&output=playlist.m3u8&service=wowza&type=live
-#EXTINF:-1 tvg-id="Radio350.nl@SD" tvg-name="Radio 350" tvg-logo="https://i.imgur.com/3nkzXup.png" tvg-country="NL" tvg-language="English" group-title="Undefined",Radio 350
-https://stream.radio350.nl/hls/radio350.m3u8
+#EXTINF:-1 tvg-id="Radio10.nl@SD" tvg-name="Radio 10" tvg-logo="https://i.imgur.com/2oGtj7r.png" tvg-country="NL" tvg-language="English" group-title="Undefined",Radio 10 [1080p]
+https://radio10.prd1.talpatvcdn.nl/2b725bc7c93f477eaf0e43955ea8a6c1/index.m3u8
+#EXTINF:-1 tvg-id="Radio538.nl@SD" tvg-name="Radio 538" tvg-logo="https://i.imgur.com/sd7BX9H.png" tvg-country="NL" tvg-language="English" group-title="Undefined",Radio 538 [1080p]
+https://radio538.prd1.talpatvcdn.nl/22e9bbf9616547d7bc162c993009c533/index.m3u8
 #EXTINF:-1 tvg-id="RadioAalsmeerTV.nl@SD" tvg-name="Radio Aalsmeer TV" tvg-logo="https://i.imgur.com/SYzjLlI.png" tvg-country="NL" tvg-language="English" group-title="Undefined",Radio Aalsmeer TV
 https://radioaalsmeer.nl:4443/live/tv.m3u8
 #EXTINF:-1 tvg-id="RadioJND.nl@SD" tvg-name="Radio JND" tvg-logo="https://i.imgur.com/nyVlZeL.png" tvg-country="NL" tvg-language="English" group-title="Music",Radio JND [1080p]
 https://radiojnd.cdn.hostin.cc/radiojnd/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioNLTV.nl@SD" tvg-name="RadioNL TV" tvg-logo="https://i.imgur.com/TVaMJYB.png" tvg-country="NL" tvg-language="English" group-title="Music",RadioNL TV [1080p]
 https://stream.radionl.tv/radionltv/radionltv/playlist.m3u8
-#EXTINF:-1 tvg-id="RadioToppers.nl@SD" tvg-name="RadioToppers" tvg-logo="https://i.imgur.com/9OMsUd7.png" tvg-country="NL" tvg-language="English" group-title="Entertainment",RadioToppers [720p]
-https://server-67.stream-server.nl:1936/RadioToppers/RadioToppers/playlist.m3u8
-#EXTINF:-1 tvg-id="RPLWoerden.nl@SD" tvg-name="RPL Woerden" tvg-logo="https://i.imgur.com/UdYMXWQ.png" tvg-country="NL" tvg-language="English" group-title="General",RPL Woerden [720p]
-https://d1893oi5c6e5u0.cloudfront.net/nlpo/clr-nlpo/rpltvwoerden/index.m3u8
+#EXTINF:-1 tvg-id="RN7.nl@SD" tvg-name="RN7" tvg-logo="https://i.imgur.com/dYBTrLc.png" tvg-country="NL" tvg-language="English" group-title="Undefined",RN7 [720p]
+https://streams.rn7.nl/memfs/49823eea-a17d-4e39-a435-75b6d60df96e.m3u8
 #EXTINF:-1 tvg-id="RTV1.rs@SD" tvg-name="RTV 1" tvg-logo="https://i.imgur.com/CG44YT3.png" tvg-country="NL" tvg-language="English" group-title="General",RTV 1 [1080p]
 http://212.200.230.50:1935/RTV/rtv1/playlist.m3u8
-#EXTINF:-1 tvg-id="RTVDrenthe.nl@SD" tvg-name="RTV Drenthe" tvg-logo="https://i.imgur.com/UBQCjnG.png" tvg-country="NL" tvg-language="English" group-title="Undefined",RTV Drenthe [1080p]
-https://cdn.rtvdrenthe.nl/live/rtvdrenthe/tv/index.m3u8
-#EXTINF:-1 tvg-id="RTVLOVE.nl@SD" tvg-name="RTV LOVE" tvg-logo="https://i.imgur.com/hucwX6v.png" tvg-country="NL" tvg-language="English" group-title="General",RTV LOVE [720p]
-https://d2o8iss0ldenh4.cloudfront.net/nlpo/clr-nlpo/rtvlove/index.m3u8
+#EXTINF:-1 tvg-id="RTV1.nl@SD" tvg-name="RTV 1 [Mirror 2]" tvg-logo="https://i.imgur.com/lRCsPWT.png" tvg-country="NL" tvg-language="English" group-title="Undefined",RTV 1 [Mirror 2] [720p]
+https://dy7fxpkq4ggk8.cloudfront.net/nlpo/clr-nlpo/rtv1/index.m3u8
+#EXTINF:-1 tvg-id="RTVHorizon.nl@SD" tvg-name="RTV Horizon" tvg-logo="https://i.imgur.com/wnRsI8B.png" tvg-country="NL" tvg-language="English" group-title="Undefined",RTV Horizon
+https://tv.rtvhorizon.nl/hls/horizon/1_2/index.m3u8
+#EXTINF:-1 tvg-id="RTVMaastricht.nl@SD" tvg-name="RTV Maastricht" tvg-logo="https://i.imgur.com/nYl8H2e.png" tvg-country="NL" tvg-language="English" group-title="Undefined",RTV Maastricht [720p]
+http://stream.rtvmaastricht.nl:8081/rtvm_live/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="RTVMeppel.nl@SD" tvg-name="RTV Meppel" tvg-logo="https://i.imgur.com/RosyQkb.png" tvg-country="NL" tvg-language="English" group-title="General",RTV Meppel [720p]
 https://d2eanln3bsfb0d.cloudfront.net/nlpo/clr-nlpo/rtvmeppel/index.m3u8
 #EXTINF:-1 tvg-id="RTVNoord.nl" tvg-name="RTV Noord" tvg-logo="https://i.imgur.com/pO5Mexa.png" tvg-country="NL" tvg-language="English" group-title="Netherlands",RTV Noord [1080p]
@@ -170,65 +128,41 @@ https://media.rtvnoord.nl/live/rtvnoord/tv/playlist.m3u8
 https://media.rtvnoord.nl/live/rtvnoord/tv/index.m3u8
 #EXTINF:-1 tvg-id="RTVNoordExtra.nl@SD" tvg-name="RTV Noord Extra" tvg-logo="https://i.imgur.com/T0UvltB.png" tvg-country="NL" tvg-language="English" group-title="Undefined",RTV Noord Extra [1080p]
 https://media.rtvnoord.nl/live/rtvnoord/extra/index.m3u8
-#EXTINF:-1 tvg-id="RTV Noordoost Friesland" tvg-name="RTV Noordoost Friesland" tvg-logo="https://i.imgur.com/xC9hOVK.png" tvg-country="NL" tvg-language="English" group-title="NETHERLANDS",RTV Noordoost Friesland [720p]
-http://593aed234297b.streamlock.net/rtvnof/rtvnof/playlist.m3u8
 #EXTINF:-1 tvg-id="RTVOost.nl@SD" tvg-name="RTV Oost" tvg-logo="https://i.imgur.com/nTR6q9H.png" tvg-country="NL" tvg-language="English" group-title="Undefined",RTV Oost [1080p]
 https://d34cg2bnc08ruf.cloudfront.net/live/rtvoost/tv/index.m3u8
-#EXTINF:-1 tvg-id="RTVPurmerend.nl@SD" tvg-name="RTV Purmerend" tvg-logo="https://i.imgur.com/dLKSpqz.png" tvg-country="NL" tvg-language="English" group-title="Undefined",RTV Purmerend [720p]
-https://ms2.mx-cd.net/dtv-10/268-2641474/RTV_Purmerend_TV.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="RTVRijnmond.nl@SD" tvg-name="RTV Rijnmond" tvg-logo="https://i.imgur.com/fJTs9xH.png" tvg-country="NL" tvg-language="English" group-title="Undefined",RTV Rijnmond [1080p]
-https://dcur8bjarl5c2.cloudfront.net/live/rijnmond/tv/index.m3u8
-#EXTINF:-1 tvg-id="RTVUtrecht.nl@SD" tvg-name="RTV Utrecht" tvg-logo="https://i.imgur.com/nrvs30l.png" tvg-country="NL" tvg-language="English" group-title="Undefined",RTV Utrecht [1080p]
-https://d18rwjdhpr8dcw.cloudfront.net/live/rtvutrecht/rtvutrecht/index.m3u8
-#EXTINF:-1 tvg-id="RTVUtrecht.nl" tvg-name="RTV Utrecht [Mirror 2]" tvg-logo="https://i.imgur.com/c0I24N6.png" tvg-country="NL" tvg-language="English" group-title="Netherlands",RTV Utrecht [Mirror 2] [1080p]
-http://media.rtvutrecht.nl/live/rtvutrecht/rtvutrecht/index.m3u8
 #EXTINF:-1 tvg-id="RTVVeluwezoomTV.nl@SD" tvg-name="RTV Veluwezoom TV" tvg-logo="https://i.imgur.com/KeHbJTM.png" tvg-country="NL" tvg-language="English" group-title="Undefined",RTV Veluwezoom TV [720p]
 https://dt4pogjgi3q8s.cloudfront.net/nlpo/clr-nlpo/rtvveluwezoom/index.m3u8
 #EXTINF:-1 tvg-id="RTVWesterwolde.nl@SD" tvg-name="RTV Westerwolde" tvg-logo="https://i.imgur.com/002YXP6.png" tvg-country="NL" tvg-language="English" group-title="Undefined",RTV Westerwolde
 https://media.rtvwesterwolde.nl/hls/live/index.m3u8
-#EXTINF:-1 tvg-id="RTVZulthe.nl@SD" tvg-name="RTV Zulthe" tvg-logo="https://i.imgur.com/Z3zUUsJ.png" tvg-country="NL" tvg-language="English" group-title="General",RTV Zulthe [720p]
-http://ms7.mx-cd.net/tv/212-1299944/RTV-Zulthe.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Salto1.nl@SD" tvg-name="Salto 1" tvg-logo="https://i.imgur.com/hyubvS5.png" tvg-country="NL" tvg-language="English" group-title="Entertainment",Salto 1 [720p]
 https://d11lnfpmek70tc.cloudfront.net/nlpo/clr-nlpo/2103d417/index.m3u8
+#EXTINF:-1 tvg-id="Salto2.nl@SD" tvg-name="Salto 2" tvg-logo="https://i.imgur.com/6H3ycdL.png" tvg-country="NL" tvg-language="English" group-title="Culture",Salto 2 [720p]
+https://d11lnfpmek70tc.cloudfront.net/nlpo/clr-nlpo/bad78523/index.m3u8
 #EXTINF:-1 tvg-id="SchieTV.nl@SD" tvg-name="Schie TV" tvg-logo="https://i.imgur.com/kt4Aqvq.png" tvg-country="NL" tvg-language="English" group-title="Undefined",Schie TV [720p]
 https://d2n2i1jp4j20kw.cloudfront.net/nlpo/clr-nlpo/schietv/index.m3u8
-#EXTINF:-1 tvg-id="SleutelstadTV.nl@SD" tvg-name="Sleutelstad TV" tvg-logo="https://i.imgur.com/ljVGMWV.png" tvg-country="NL" tvg-language="English" group-title="General",Sleutelstad TV
-https://video-eu1.streamerr.co/hls/s7fdeb27a49/live.m3u8
 #EXTINF:-1 tvg-id="SRCTV.nl@SD" tvg-name="SRC TV" tvg-logo="https://i.imgur.com/VSSbjrM.png" tvg-country="NL" tvg-language="English" group-title="General",SRC TV [720p]
 http://highvolume155.streampartner.nl/adminsrc/adminsrc/playlist.m3u8
-#EXTINF:-1 tvg-id="StreekstadCentral.nl@SD" tvg-name="Streekstad Central" tvg-logo="https://i.imgur.com/9gM6rPb.png" tvg-country="NL" tvg-language="English" group-title="General",Streekstad Central
-https://videostreams.streekstadcentraal.nl/hls/streekstad_alkmaar/streekstad_alkmaar.m3u8
 #EXTINF:-1 tvg-id="StreekTV.nl@SD" tvg-name="StreekTV" tvg-logo="https://i.imgur.com/48lkh57.png" tvg-country="NL" tvg-language="English" group-title="Undefined",StreekTV [720p]
 http://cdn22.streampartner.nl/streektv/streektv/playlist.m3u8
-#EXTINF:-1 tvg-id="Studio040TV.nl@SD" tvg-name="Studio040 TV" tvg-logo="https://i.imgur.com/NBludRL.png" tvg-country="NL" tvg-language="English" group-title="General",Studio040 TV [720p]
-https://d591ovpa48r6h.cloudfront.net/nlpo/clr-nlpo/studio040tv/index.m3u8
+#EXTINF:-1 tvg-id="StudioRheden.nl@SD" tvg-name="Studio Rheden" tvg-logo="https://i.imgur.com/swfxaac.png" tvg-country="NL" tvg-language="English" group-title="Undefined",Studio Rheden
+https://stream.studiorhedenlive.nl/hlstv/stream.m3u8
 #EXTINF:-1 tvg-id="tmf-nl" tvg-name="TMF" tvg-logo="https://www.maxx-xs.nl/images/assets/3/c/3c123778ef66464786705dc4138303ec/COV/cover_l_01.png" tvg-country="NL" tvg-language="English" group-title="Muziek",TMF [1080p]
 https://tmf-nl-nl.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-yourchannels-10-restreaming/bitok/eyJzdGlkIjoiNzAzZTA2OTMtYjNlNy00OWI2LTlhMzktZWFkNmUwZjkzY2I5IiwibWt0IjoibmwiLCJjaCI6IjEwIiwicHRmIjo1fQ%3D%3D/mpgmedia/TMF/TMF_NL/TMF_NL.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_livestream=0&ads.content_url=rakuten.tv&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_year&ads.did&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.google_ad_manager_nonce&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=193.29.139.147&ads.market=nl&ads.network_name=RakutenTV&ads.os_language&ads.placement=1&ads.platform=web&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=12&ads.rtv_channel_name=tmf-nl_nl&ads.rtv_content_id=10&ads.rtv_content_language=nl&ads.rtv_language=nl&ads.rtvid=271863&ads.streaming_id=703e0693-b3e7-49b6-9a39-ead6e0f93cb9&ads.tivo_devcountry&ads.tivo_devmakedate&ads.tivo_mvpd&ads.tivo_platform&ads.tivo_usid&ads.tivo_uxloc&ads.user_type=visitor&ads.yourchannels_channel_id=10&channel_id=10&publishing_platform_id=5&tenant_identifier=yourchannels
 #EXTINF:-1 tvg-id="TMF.nl@HDFAST" tvg-name="TMF [Mirror 2]" tvg-logo="https://www.maxx-xs.nl/images/assets/3/c/3c123778ef66464786705dc4138303ec/COV/cover_l_01.png" tvg-country="NL" tvg-language="English" group-title="Classic;Music",TMF [Mirror 2] [1080p]
 https://tmf-nl-nl.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-yourchannels-10-restreaming/bitok/eyJzdGlkIjoiMzUzNGNiZTAtNWY4MS00ZmU4LWE1NGYtYjgyMjJmMTM3ZmZjIiwibWt0IjoibmwiLCJjaCI6IjEwIiwicHRmIjo1fQ%3D%3D/mpgmedia/TMF/TMF_NL/TMF_NL.m3u8
-#EXTINF:-1 tvg-id="tmf-be" tvg-name="TMF [Mirror 3]" tvg-logo="" tvg-country="NL" tvg-language="English" group-title="Musique",TMF [Mirror 3] [1080p]
-https://tmf-be-be.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-yourchannels-22-restreaming/bitok/eyJzdGlkIjoiYjYxZmE3NTctMmNkMy00NzA5LTkyOTgtZGQ5Mjc1Nzc0NTU2IiwibWt0IjoiYmUiLCJjaCI6IjIyIiwicHRmIjo1fQ%3D%3D/mpgmedia/TMF/TMF_NL/TMF_NL.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_livestream=0&ads.content_url=rakuten.tv&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_year&ads.did&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.google_ad_manager_nonce&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=45.40.121.12&ads.market=be&ads.network_name=RakutenTV&ads.os_language&ads.placement=1&ads.platform=web&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=12&ads.rtv_channel_name=tmf-be_be&ads.rtv_content_id=22&ads.rtv_content_language=nl&ads.rtv_language=nl&ads.rtvid=271863&ads.streaming_id=b61fa757-2cd3-4709-9298-dd9275774556&ads.tivo_devcountry&ads.tivo_devmakedate&ads.tivo_mvpd&ads.tivo_platform&ads.tivo_usid&ads.tivo_uxloc&ads.user_type=visitor&ads.yourchannels_channel_id=22&channel_id=22&publishing_platform_id=5&tenant_identifier=yourchannels
 #EXTINF:-1 tvg-id="TVEllef.nl@SD" tvg-name="TV Ellef" tvg-logo="https://i.imgur.com/FaCd2QY.png" tvg-country="NL" tvg-language="English" group-title="Undefined",TV Ellef [1080p]
 http://cdn22.streampartner.nl/tvellef/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="TVRain.nl@SD" tvg-name="TV Rain" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Tvrain.svg/960px-Tvrain.svg.png" tvg-country="NL" tvg-language="English" group-title="Undefined",TV Rain [1080p]
-https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8
-#EXTINF:-1 tvg-id="TVWest.ug@SD" tvg-name="TV West" tvg-logo="https://i.imgur.com/EiJzkIz.png" tvg-country="NL" tvg-language="English" group-title="General",TV West [720p]
-https://stream.hydeinnovations.com/tvwest-flussonic/index.m3u8
-#EXTINF:-1 tvg-id="UStad" tvg-name="UStad" tvg-logo="https://www.ustad.nl/inc/css/images/logo-rtvutrecht.png" tvg-country="NL" tvg-language="English" group-title="NETHERLANDS",UStad [1080p]
-https://d18rwjdhpr8dcw.cloudfront.net/live/rtvutrecht/ustad/index.m3u8
-#EXTINF:-1 tvg-id="UStad.nl@SD" tvg-name="UStad [Mirror 2]" tvg-logo="https://i.imgur.com/9F8ieEz.png" tvg-country="NL" tvg-language="English" group-title="Undefined",UStad [Mirror 2] [1080p]
+#EXTINF:-1 tvg-id="UStad.nl@SD" tvg-name="UStad" tvg-logo="https://i.imgur.com/9F8ieEz.png" tvg-country="NL" tvg-language="English" group-title="Undefined",UStad [1080p]
 http://media.rtvutrecht.nl/live/rtvutrecht/ustad/index.m3u8
 #EXTINF:-1 tvg-id="VechtdalTV.nl@SD" tvg-name="Vechtdal TV" tvg-logo="https://i.imgur.com/MhcKEwr.png" tvg-country="NL" tvg-language="English" group-title="Undefined",Vechtdal TV [720p]
 https://ms2.mx-cd.net/tv/81-334271/VechtdalTV.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="WeertFMTV.nl@SD" tvg-name="WeertFM TV" tvg-logo="https://i.imgur.com/8bt6xt2.png" tvg-country="NL" tvg-language="English" group-title="General",WeertFM TV [720p]
-https://ms2.mx-cd.net/tv/151-573495/WeertFM_TV.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="WOS.nl@SD" tvg-name="WOS" tvg-logo="https://i.imgur.com/L7MUBIo.png" tvg-country="NL" tvg-language="English" group-title="Undefined",WOS [1080p]
 https://ms2.mx-cd.net/dtv-11/99-660295/WOS.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="WOS TV" tvg-name="WOS [Mirror 2]" tvg-logo="https://i.imgur.com/UtOWySG.jpg" tvg-country="NL" tvg-language="English" group-title="NETHERLANDS",WOS [Mirror 2] [1080p]
-https://ms7.mx-cd.net/dtv-11/99-660295/WOS.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="xite" tvg-name="Xite" tvg-logo="" tvg-country="NL" tvg-language="English" group-title="NL",Xite [1080p]
-https://xite-germany-lg.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="xite.hits" tvg-name="Xite Hits" tvg-logo="" tvg-country="NL" tvg-language="English" group-title="NL",Xite Hits [1080p]
-https://xite-hitsuk-lg.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="623b92a2ccefed0007b1db48" tvg-name="XITE Classic Country [Mirror 2]" tvg-logo="https://images.pluto.tv/channels/623b92a2ccefed0007b1db48/colorLogoPNG.png" tvg-country="NL" tvg-language="English" group-title="United States",XITE Classic Country [Mirror 2]
+https://jmp2.uk/plu-623b92a2ccefed0007b1db48.m3u8
+#EXTINF:-1 tvg-id="623b93628e6ded0007337d4d" tvg-name="XITE Gospel [Mirror 2]" tvg-logo="https://images.pluto.tv/channels/623b93628e6ded0007337d4d/colorLogoPNG.png" tvg-country="NL" tvg-language="English" group-title="United States",XITE Gospel [Mirror 2]
+https://jmp2.uk/plu-623b93628e6ded0007337d4d.m3u8
+#EXTINF:-1 tvg-id="623a1b5188ecdc0007c9ef5a" tvg-name="XITE Rock x Metal [Mirror 2]" tvg-logo="https://images.pluto.tv/channels/623a1b5188ecdc0007c9ef5a/colorLogoPNG.png" tvg-country="NL" tvg-language="English" group-title="United States",XITE Rock x Metal [Mirror 2]
+https://jmp2.uk/plu-623a1b5188ecdc0007c9ef5a.m3u8
 #EXTINF:-1 tvg-id="ZO34.nl@SD" tvg-name="ZO!34" tvg-logo="https://i.imgur.com/yiihDg6.png" tvg-country="NL" tvg-language="English" group-title="Undefined",ZO!34
 https://video.uitzending.tv:19360/zo34/zo34.m3u8
