@@ -1,13 +1,11 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
+#EXTINF:-1 tvg-id="30AWeLoveCars.us@SD" tvg-name="30A We Love Cars" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxroqfE_hvEApKMQx03sSYXPeEh4ClaF5QSa8XfRwJW_So3vfSN0CjqzxN30H-qEBswqU&usqp=CAU" tvg-country="US" tvg-language="English" group-title="Auto",30A We Love Cars [720p]
+https://30a-tv.com/feeds/vidaa/cars.m3u8
 #EXTINF:-1 tvg-id="AutoPlus.ru@SD" tvg-name="Auto Plus" tvg-logo="https://i.imgur.com/sVc8cFt.png" tvg-country="RU" tvg-language="English" group-title="Auto",Auto Plus [1080p]
 https://stream8.cinerama.uz/1036/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Automotolachaine.fr@SD" tvg-name="Automoto la chaine" tvg-logo="https://i.imgur.com/ebf2uc7.png" tvg-country="FR" tvg-language="English" group-title="Auto",Automoto la chaine [720p]
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="AvtoradioUkraine.ua@SD" tvg-name="Avtoradio Ukraine" tvg-logo="https://i.imgur.com/4m6ZnU3.png" tvg-country="UA" tvg-language="English" group-title="Auto",Avtoradio Ukraine [1080p]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTKODIPROP:http://138.201.201.47//playlist.php?id=avtoradio_fm=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F156.0.0.0%20Safari%2F537.36
-http://138.201.201.47//playlist.php?id=avtoradio_fm
 #EXTINF:-1 tvg-id="CarsTV.us@SD" tvg-name="Cars.TV" tvg-logo="https://i.imgur.com/JLSHiTp.png" tvg-country="US" tvg-language="English" group-title="Auto",Cars.TV [720p]
 https://a-cdn.klowdtv.com/live2/carstv_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="CityEdenAutoGid.ru@HD" tvg-name="City Eden AutoGid" tvg-logo="https://i.imgur.com/qpe8L27.png" tvg-country="RU" tvg-language="English" group-title="Auto",City Eden AutoGid
@@ -26,7 +24,15 @@ https://stream1.sersat.com/hls/garagetv.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/motorvision_en/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="PlutoTVCars.us@SD" tvg-name="Pluto TV Cars [Mirror 2]" tvg-logo="https://images.pluto.tv/channels/69c592dff0f1a7d732dc6e36/colorLogoPNG_1774557827331.png" tvg-country="US" tvg-language="English" group-title="Auto",Pluto TV Cars [Mirror 2]
 https://jmp2.uk/plu-5812b3a4249444e05d09cc46.m3u8
-#EXTINF:-1 tvg-id="PlutoTVMotor.de@ES" tvg-name="Pluto TV Motor [Mirror 2]" tvg-logo="https://images.pluto.tv/channels/6080345ebb49b90007ce0baf/colorLogoPNG.png" tvg-country="DE" tvg-language="English" group-title="Auto",Pluto TV Motor [Mirror 2]
+#EXTINF:-1 tvg-id="PlutoTVMotor.de@ES" tvg-name="Pluto TV Motor" tvg-logo="https://images.pluto.tv/channels/6080345ebb49b90007ce0baf/colorLogoPNG.png" tvg-country="DE" tvg-language="English" group-title="Auto",Pluto TV Motor
 https://jmp2.uk/plu-6080345ebb49b90007ce0baf.m3u8
+#EXTINF:-1 tvg-id="PowerNationTV.us@SD" tvg-name="POWERNATION" tvg-logo="https://i.imgur.com/jguTO8E.png" tvg-country="US" tvg-language="English" group-title="Auto",POWERNATION [1080p]
+https://amg01258-raycomsports-powernationau-samsungau-18bwc.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ShiftTV.hr@SD" tvg-name="Shift" tvg-logo="https://i.imgur.com/mudXVT8.png" tvg-country="HR" tvg-language="English" group-title="Auto",Shift [1080p]
+https://hls.shift.tv/live/shifttv/playlist.m3u8
+#EXTINF:-1 tvg-id="SPEEDVISION.us@SD" tvg-name="Speedvision" tvg-logo="https://i.imgur.com/3CTudqH.png" tvg-country="US" tvg-language="English" group-title="Auto",Speedvision [1080p]
+https://linear-1683.frequency.stream/mt/vizio/1683/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="TVNTurbo.pl@SD" tvg-name="TVN Turbo" tvg-logo="https://i.imgur.com/4qtR66S.png" tvg-country="PL" tvg-language="English" group-title="Auto",TVN Turbo [720p]
 http://91.226.96.110:5555/tvnturbo/index.m3u8
+#EXTINF:-1 tvg-id="wedotvCars.ch@INT" tvg-name="wedotv Cars" tvg-logo="https://i.imgur.com/tzLxfjw.png" tvg-country="CH" tvg-language="English" group-title="Auto",wedotv Cars [720p]
+https://a-cdn.klowdtv.com/live3/cars_720p/playlist.m3u8

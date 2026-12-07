@@ -2,16 +2,14 @@
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
 #EXTINF:-1 tvg-id="AlHiwarTV.uk@SD" tvg-name="Al Hiwar TV" tvg-logo="https://i.imgur.com/UjOxwdd.png" tvg-country="UK" tvg-language="English" group-title="Education",Al Hiwar TV [1080p]
 https://mn-nl.mncdn.com/alhiwar_live/smil:alhiwar.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Animaux.fr@SD" tvg-name="Animaux" tvg-logo="https://i.imgur.com/FM9FVAG.png" tvg-country="FR" tvg-language="English" group-title="Education",Animaux [720p]
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="BUTV10.us@SD" tvg-name="BUTV10" tvg-logo="https://i.imgur.com/Iv1Fe67.png" tvg-country="US" tvg-language="English" group-title="Education",BUTV10 [720p]
-https://cdnapisec.kaltura.com/p/2184561/sp/218456100/playManifest/entryId/1_68qxw4eu/format/applehttp/a.m3u8
+#EXTINF:-1 tvg-id="BATVEducationalChannel.us@SD" tvg-name="BATV Educational Channel" tvg-logo="https://i.imgur.com/eDoJqtg.png" tvg-country="US" tvg-language="English" group-title="Education",BATV Educational Channel [1080p]
+https://livestream.telvue.com/billerica2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="CampusTV.hn@SD" tvg-name="Campus TV" tvg-logo="https://i.imgur.com/E1TmADM.png" tvg-country="HN" tvg-language="English" group-title="Education",Campus TV
 https://5e85d90130e77.streamlock.net/6052/6052/playlist.m3u8
-#EXTINF:-1 tvg-id="canal.educa.o" tvg-name="Canal Educação" tvg-logo="https://i.imgur.com/OOB7nrS.png" tvg-country="BR" tvg-language="English" group-title="Education",Canal Educação [720p]
-https://canaleducacao-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 tvg-id="CanalFutura.br@SD" tvg-name="Canal Futura" tvg-logo="https://i.imgur.com/LgynEBC.png" tvg-country="BR" tvg-language="English" group-title="Education",Canal Futura [720p]
 http://170.83.16.50/FUTURA/index.m3u8
+#EXTINF:-1 tvg-id="CanalUniversidad.ar@SD" tvg-name="Canal Universidad" tvg-logo="https://i.imgur.com/trmPKYw.png" tvg-country="AR" tvg-language="English" group-title="Education",Canal Universidad
+https://videostream.shockmedia.com.ar/hls/canaluniversidadmdp/canaluniversidadmdp.m3u8
 #EXTINF:-1 tvg-id="CCTV10.cn@SD" tvg-name="CCTV-10" tvg-logo="https://i.imgur.com/sSSO7UD.png" tvg-country="CN" tvg-language="English" group-title="Education",CCTV-10
 http://74.91.26.218:82/live/cctv10hd.m3u8
 #EXTINF:-1 tvg-id="CCTV7.cn@SD" tvg-name="CCTV-7" tvg-logo="https://i.imgur.com/CKcPMQC.png" tvg-country="CN" tvg-language="English" group-title="Education",CCTV-7
@@ -64,12 +62,12 @@ https://cdn-live.dltv.ac.th/dltv07.m3u8
 https://cdn-live.dltv.ac.th/dltv08.m3u8
 #EXTINF:-1 tvg-id="DLTV9.th@SD" tvg-name="DLTV 9" tvg-logo="https://i.imgur.com/yPeSAry.png" tvg-country="TH" tvg-language="English" group-title="Education",DLTV 9 [1080p]
 https://cdn-live.dltv.ac.th/dltv09.m3u8
-#EXTINF:-1 tvg-id="EBCLifelongLearning.kh@SD" tvg-name="EBC Lifelong Learning" tvg-logo="https://elearning.ebc.edu.kh/pluginfile.php/1/theme_remui/logo/1770608989/ebc-logo.png" tvg-country="KH" tvg-language="English" group-title="Education",EBC Lifelong Learning [720p]
-https://iptv.ebc.edu.kh/iptv/channel/2.m3u8
-#EXTINF:-1 tvg-id="EBS1TV.kr@SD" tvg-name="EBS 1TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/EBS_1TV_Logo.svg/960px-EBS_1TV_Logo.svg.png" tvg-country="KR" tvg-language="English" group-title="Education",EBS 1TV
-https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8
 #EXTINF:-1 tvg-id="EBS2TV.kr@SD" tvg-name="EBS 2TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/EBS_2TV_Logo.svg/960px-EBS_2TV_Logo.svg.png" tvg-country="KR" tvg-language="English" group-title="Education",EBS 2TV
 https://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-id="EBSEnglish.kr@SD" tvg-name="EBS English" tvg-logo="https://i.imgur.com/5wLJzb0.png" tvg-country="KR" tvg-language="English" group-title="Education",EBS English
+https://ebsonair.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-id="EBSPlus2.kr@SD" tvg-name="EBS Plus 2" tvg-logo="https://i.imgur.com/pllIMGi.png" tvg-country="KR" tvg-language="English" group-title="Education",EBS Plus 2
+https://ebsonair.ebs.co.kr/plus2familypc/familypc1m/playlist.m3u8
 #EXTINF:-1 tvg-id="EducaTV.ec@SD" tvg-name="Educa TV" tvg-logo="https://i.imgur.com/nDRVsIc.png" tvg-country="EC" tvg-language="English" group-title="Education",Educa TV [720p]
 https://avm.ecuamedia.net/educatv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="Eduvision.co@SD" tvg-name="Eduvision" tvg-logo="https://i.imgur.com/ppBdqel.png" tvg-country="CO" tvg-language="English" group-title="Education",Eduvision
@@ -78,10 +76,18 @@ https://stmv3.voxtvhd.com.br/conex2/conex2/playlist.m3u8
 https://stream8.cinerama.uz/1442/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="GillettePublicAccessTelevisionChannel189.us@SD" tvg-name="Gillette Public Access Television Channel 189" tvg-logo="https://yt3.googleusercontent.com/ytc/AGIKgqMoPQ32FU8R2lR71LXhYrC3tCHfjJEXcm6E9PEO=s176-c-k-c0x00ffffff-no-rj" tvg-country="US" tvg-language="English" group-title="Education",Gillette Public Access Television Channel 189
 https://securestream11.champds.com/LIVE/GilletteWYLIVE3/GilletteWYLIVE3.m3u8
-#EXTINF:-1 tvg-id="HTV4.vn@HD" tvg-name="HTV4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/HTV4_logo.webp/960px-HTV4_logo.webp.png" tvg-country="VN" tvg-language="English" group-title="Education",HTV4 [1080p]
-https://freem3u.xyz/api/live/play.m3u8?vid=9
-#EXTINF:-1 tvg-id="KiteVicters.in@SD" tvg-name="Kite Victers" tvg-logo="https://i.imgur.com/kj4OEsb.png" tvg-country="IN" tvg-language="Hindi" group-title="Education",Kite Victers [1080p]
-https://932y4x26ljv8-hls-live.5centscdn.com/victers/tv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="GVision.cl@SD" tvg-name="GVision" tvg-logo="https://i.imgur.com/jUPHG21.png" tvg-country="CL" tvg-language="English" group-title="Education",GVision [720p]
+https://videostream.chileservidores.com:8081/tome/index.m3u8
+#EXTINF:-1 tvg-id="Gyandarshan.in@HD" tvg-name="Gyandarshan HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GYANDARSHAN/images/LOGO_HD/image.png" tvg-country="IN" tvg-language="Hindi" group-title="Education",Gyandarshan HD [720p]
+https://mumt05.tangotv.in/87NeALx2GYANDARSHAN/index.m3u8
+#EXTINF:-1 tvg-id="Gyandarshan.in@SD" tvg-name="Gyandarshan HD [Mirror 2]" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GYANDARSHAN/images/LOGO_HD/image.png" tvg-country="IN" tvg-language="Hindi" group-title="Education",Gyandarshan HD [Mirror 2] [480p]
+https://cdn.pishow.tv/ott/live/14/master.m3u8
+#EXTINF:-1 tvg-id="ILCECanal15SummaSaberes.mx@SD" tvg-name="ILCE Canal 15 Summa Saberes" tvg-logo="https://i.imgur.com/r7czgOc.png" tvg-country="MX" tvg-language="English" group-title="Education",ILCE Canal 15 Summa Saberes [720p]
+https://live-ilce.ovp-vivaro.digital/ovp-origin-abr/ngrp:6359ef999f3fb_all/playlist.m3u8
+#EXTINF:-1 tvg-id="ISTV.br@SD" tvg-name="ISTV [Mirror 2]" tvg-logo="https://i.imgur.com/RUKVrOH.png" tvg-country="BR" tvg-language="English" group-title="Education",ISTV [Mirror 2]
+https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
+#EXTINF:-1 tvg-id="LeominsterTVEducational.us@SD" tvg-name="Leominster TV Educational" tvg-logo="https://i.imgur.com/Cy94oLl.png" tvg-country="US" tvg-language="English" group-title="Education",Leominster TV Educational [720p]
+https://livestream.telvue.com/leominster2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="M5.hu@SD" tvg-name="M5" tvg-logo="https://i.imgur.com/y21wFd0.png" tvg-country="HU" tvg-language="English" group-title="Education",M5
 http://88.212.7.14/live/test_m_5_hun_atk_1200/playlist.m3u8
 #EXTINF:-1 tvg-id="NashuaETV.us@SD" tvg-name="Nashua ETV" tvg-logo="https://i.imgur.com/iv9Vfcb.png" tvg-country="US" tvg-language="English" group-title="Education",Nashua ETV [720p]
@@ -90,12 +96,14 @@ https://livestream.telvue.com/nashuanh2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/pla
 https://livestream.telvue.com/natickpegasus1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="NBS.kr@SD" tvg-name="NBS" tvg-logo="https://i.imgur.com/pOSroOE.png" tvg-country="KR" tvg-language="English" group-title="Education",NBS [720p]
 https://media.joycorp.co.kr:4443/live/ngrp:live_all/playlist.m3u8
-#EXTINF:-1 tvg-id="NRWision.de@SD" tvg-name="NRWision" tvg-logo="https://i.imgur.com/RkF2Kmx.png" tvg-country="DE" tvg-language="English" group-title="Education",NRWision [1080p]
-https://fms.nrwision.de/live/ngrp:livestreamHD.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="OEncantadordeCaes.us@Brazil" tvg-name="O Encantador de Caes" tvg-logo="https://i.imgur.com/sQn6vvh.png" tvg-country="US" tvg-language="English" group-title="Education",O Encantador de Caes
+https://jmp2.uk/plu-61099df8cee03b00074b2ecf.m3u8
 #EXTINF:-1 tvg-id="OneTVESchoolCambodia.kh@SD" tvg-name="One TV E-School Cambodia" tvg-logo="https://i.imgur.com/wLzVdeT.png" tvg-country="KH" tvg-language="English" group-title="Education",One TV E-School Cambodia
 http://49.156.33.114:5080/live/streams/elearning.playlist.m3u8
-#EXTINF:-1 tvg-id="OUN.kr@SD" tvg-name="OUN" tvg-logo="https://i.imgur.com/7s6JtcU.png" tvg-country="KR" tvg-language="English" group-title="Education",OUN
-https://live.knou.ac.kr/knou1/live1/playlist.m3u8
+#EXTINF:-1 tvg-id="PalestineEdu.ps@SD" tvg-name="Palestine Edu" tvg-logo="https://i.imgur.com/AwVHXyC.png" tvg-country="PS" tvg-language="English" group-title="Education",Palestine Edu [1080p]
+https://pbc.furrera.ps/PalestineEDU/index.m3u8
+#EXTINF:-1 tvg-id="PayamJavanTV.us@SD" tvg-name="Payam Javan TV" tvg-logo="https://i.imgur.com/GYfsHh9.png" tvg-country="US" tvg-language="English" group-title="Education",Payam Javan TV [720p]
+https://uni01rtmp.tulix.tv/kensecure/pjtv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="PBS.us@East" tvg-name="PBS" tvg-logo="https://i.imgur.com/8c8isLj.png" tvg-country="US" tvg-language="English" group-title="Education",PBS [1080p]
 https://pbs.lls.cdn.pbs.org/est/index.m3u8
 #EXTINF:-1 tvg-id="PBSAmerica.uk@SD" tvg-name="PBS America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/PBS_America_2022.svg/960px-PBS_America_2022.svg.png" tvg-country="UK" tvg-language="English" group-title="Education",PBS America [480p]
@@ -104,29 +112,31 @@ http://185.19.191.2:8090/PBS/index.m3u8
 https://hls-kmosdt.lls.cdn.pbs.org/hls/live/index.m3u8
 #EXTINF:-1 tvg-id="PBS.us@KQED" tvg-name="PBS KQED" tvg-logo="https://i.imgur.com/8c8isLj.png" tvg-country="United States" tvg-language="English" group-title="Education",PBS KQED [1080p]
 https://kqeddt2.lls.pbs.org/kqeddt2-hls.m3u8
+#EXTINF:-1 tvg-id="PBS.us@KVIE" tvg-name="PBS KVIE" tvg-logo="https://i.imgur.com/8c8isLj.png" tvg-country="United States" tvg-language="English" group-title="Education",PBS KVIE [1080p]
+https://kviedt2.lls.pbs.org/kviedt2-hls.m3u8
 #EXTINF:-1 tvg-id="PBS.us@WJXT" tvg-name="PBS WJXT" tvg-logo="https://i.imgur.com/8c8isLj.png" tvg-country="United States" tvg-language="English" group-title="Education",PBS WJXT [720p]
 https://dai.google.com/linear/hls/event/RDmbn03GRCOLNG1eetEKhg/master.m3u8
+#EXTINF:-1 tvg-id="PersianaMedical.fr@SD" tvg-name="Persiana Medical" tvg-logo="" tvg-country="FR" tvg-language="English" group-title="Education",Persiana Medical
+https://phd2hls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="PlatziTV.es@SD" tvg-name="Platzi TV" tvg-logo="https://i.imgur.com/vEzeqHP.png" tvg-country="ES" tvg-language="English" group-title="Education",Platzi TV [720p]
 https://mdstrm.com/live-stream-playlist/629a63ae8df27c082901f78b.m3u8
 #EXTINF:-1 tvg-id="PlutoTVMisterios.us@BR" tvg-name="Pluto TV Misterios [Mirror 2]" tvg-logo="https://images.pluto.tv/channels/5fac52f142044f00078e2a51/colorLogoPNG.png" tvg-country="US" tvg-language="English" group-title="Education",Pluto TV Misterios [Mirror 2]
 https://jmp2.uk/plu-5fac52f142044f00078e2a51.m3u8
-#EXTINF:-1 tvg-id="PlutoTVMisterios.us@LatAm" tvg-name="Pluto TV Misterios LatAm" tvg-logo="https://images.pluto.tv/channels/5fac52f142044f00078e2a51/colorLogoPNG.png" tvg-country="United States" tvg-language="English" group-title="Education",Pluto TV Misterios LatAm
-https://jmp2.uk/plu-5dcde2f53449c50009b2b4dc.m3u8
-#EXTINF:-1 tvg-id="PlutoTVNatureza.us@BR" tvg-name="Pluto TV Natureza [Mirror 2]" tvg-logo="https://images.pluto.tv/channels/5f1213ba0ecebc00070e170f/colorLogoPNG.png" tvg-country="US" tvg-language="English" group-title="Education",Pluto TV Natureza [Mirror 2]
+#EXTINF:-1 tvg-id="PlutoTVNatureza.us@BR" tvg-name="Pluto TV Natureza" tvg-logo="https://images.pluto.tv/channels/5f1213ba0ecebc00070e170f/colorLogoPNG.png" tvg-country="US" tvg-language="English" group-title="Education",Pluto TV Natureza
 https://jmp2.uk/plu-5f1213ba0ecebc00070e170f.m3u8
 #EXTINF:-1 tvg-id="PlutoTVPaisagensporStingray.us@BR" tvg-name="Pluto TV Paisagens por Stingray" tvg-logo="https://images.pluto.tv/channels/604a8dedbca75b0007b1c753/colorLogoPNG.png" tvg-country="US" tvg-language="English" group-title="Education",Pluto TV Paisagens por Stingray
 https://jmp2.uk/plu-604a8dedbca75b0007b1c753.m3u8
-#EXTINF:-1 tvg-id="PlutoTVVidaReal.us@BR" tvg-name="Pluto TV Vida Real [Mirror 3]" tvg-logo="https://images.pluto.tv/channels/5f32d4d9ec194100070c7449/colorLogoPNG_1732044921019.png" tvg-country="US" tvg-language="English" group-title="Education",Pluto TV Vida Real [Mirror 3]
-https://jmp2.uk/plu-5f32d4d9ec194100070c7449.m3u8
 #EXTINF:-1 tvg-id="PlutoTVVidaReal.us@LatAm" tvg-name="Pluto TV Vida Real LatAm" tvg-logo="https://images.pluto.tv/channels/5f32d4d9ec194100070c7449/colorLogoPNG_1732044921019.png" tvg-country="United States" tvg-language="English" group-title="Education",Pluto TV Vida Real LatAm
 https://jmp2.uk/plu-5df265697ec3510009df1ef0.m3u8
 #EXTINF:-1 tvg-id="ProntosocorroHistoriasDeEmergencia.us@Brazil" tvg-name="Pronto-socorro: Historias De Emergencia" tvg-logo="https://i.imgur.com/0PkyJ3U.png" tvg-country="US" tvg-language="English" group-title="Education",Pronto-socorro: Historias De Emergencia
 https://jmp2.uk/plu-61bb72a7bf8c520007a8fd27.m3u8
 #EXTINF:-1 tvg-id="RChannel.th@SD" tvg-name="R Channel" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/R%20Channel.png" tvg-country="TH" tvg-language="English" group-title="Education",R Channel
 http://180.180.243.239/streams/3/hls
-#EXTINF:-1 tvg-id="RyongnamsanTelevision.kp@HD" tvg-name="Ryongnamsan Television" tvg-logo="https://i.imgur.com/1BHJjY4.png" tvg-country="KP" tvg-language="English" group-title="Education",Ryongnamsan Television [1080p]
-https://live.koryocdn.org/ryongnamsan/index.m3u8
-#EXTINF:-1 tvg-id="ShamsTV.af@SD" tvg-name="Shams TV" tvg-logo="https://i.imgur.com/Lsy31iZ.jpeg" tvg-country="AF" tvg-language="English" group-title="Education",Shams TV [1080p]
+#EXTINF:-1 tvg-id="RedApple21.us@SD" tvg-name="Red Apple 21" tvg-logo="https://i.imgur.com/ICcQUCH.png" tvg-country="US" tvg-language="English" group-title="Education",Red Apple 21 [480p]
+https://cs.ebmcdn.net/eastbay-live-hs-1/fcps/mp4:fcps/playlist.m3u8
+#EXTINF:-1 tvg-id="RedeMinas.br@SD" tvg-name="Rede Minas" tvg-logo="https://i.imgur.com/MtQWAHv.png" tvg-country="BR" tvg-language="English" group-title="Education",Rede Minas [720p]
+https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
+#EXTINF:-1 tvg-id="ShamsTV.af@SD" tvg-name="Shams TV [Mirror 2]" tvg-logo="https://i.imgur.com/Lsy31iZ.jpeg" tvg-country="AF" tvg-language="English" group-title="Education",Shams TV [Mirror 2] [1080p]
 https://fflive-darya-educationtv.b-cdn.net/master.m3u8
 #EXTINF:-1 tvg-id="SMCTVChannel24.us@SD" tvg-name="SMCTV Channel 24" tvg-logo="https://i.imgur.com/4Autljp.png" tvg-country="US" tvg-language="English" group-title="Education",SMCTV Channel 24 [1080p]
 https://livestream.telvue.com/santamariactv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
@@ -134,10 +144,14 @@ https://livestream.telvue.com/santamariactv2/f7b44cfafd5c52223d5498196c8a2e7b.sd
 https://streamingcws30.com/suyapa/videosuyapa/playlist.m3u8
 #EXTINF:-1 tvg-id="TelevisaoAcademica.mz@SD" tvg-name="Televisao Academica" tvg-logo="https://i.imgur.com/YmxGoPW.png" tvg-country="MZ" tvg-language="English" group-title="Education",Televisao Academica [720p]
 https://stream-hls.castr-cdn.com/696393a1681ed8469d37aba8/live_9fb9b070eeea11f088034b4b9dd1fd84/index.m3u8
+#EXTINF:-1 tvg-id="TRTEBA.tr@SD" tvg-name="TRT EBA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/TRT_EBA_TV_logo.svg/960px-TRT_EBA_TV_logo.svg.png" tvg-country="TR" tvg-language="English" group-title="Education",TRT EBA [720p]
+https://tv-e-okul01.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TUTV.us@SD" tvg-name="TUTV" tvg-logo="https://i.imgur.com/At0BPeA.png" tvg-country="US" tvg-language="English" group-title="Education",TUTV [1080p]
 https://livestream.telvue.com/templeuni1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="TVMaya.gt@SD" tvg-name="TV Maya" tvg-logo="https://i.imgur.com/BGFa4OO.png" tvg-country="IN" tvg-language="Hindi" group-title="Education",TV Maya [720p]
 https://5ca9af4645e15.streamlock.net/mayas/videomayas/playlist.m3u8
+#EXTINF:-1 tvg-id="TVUG.mx@SD" tvg-name="TV UG" tvg-logo="https://i.imgur.com/pxkDpTU.jpeg" tvg-country="MX" tvg-language="English" group-title="Education",TV UG [1080p]
+https://5ca3e84a76d30.streamlock.net/universidadgto/videouniversidadgto/playlist.m3u8
 #EXTINF:-1 tvg-id="TVK2.kh@SD" tvg-name="TVK 2" tvg-logo="https://i.imgur.com/L36ptO2.png" tvg-country="KH" tvg-language="English" group-title="Education",TVK 2 [720p]
 https://live.kh.malimarcdn.com/live/tvk2.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="UCTV.us@SD" tvg-name="UCTV" tvg-logo="https://i.imgur.com/ehMz9T5.png" tvg-country="TW" tvg-language="English" group-title="Education",UCTV [720p]
@@ -148,11 +162,17 @@ https://tls-cl.cdnz.cl/umag1/ngrp:live_all/playlist.m3u8
 https://video.compuwebecuador.com:3323/live/uniandeslive.m3u8
 #EXTINF:-1 tvg-id="UTalcaTV.cl@SD" tvg-name="UTalca TV" tvg-logo="https://i.imgur.com/2AK61FQ.png" tvg-country="CL" tvg-language="English" group-title="Education",UTalca TV
 https://unlimited1-us.dps.live/campustv/campustv.smil/campustv/livestream1/chunks.m3u8
-#EXTINF:-1 tvg-id="Vive.ve@SD" tvg-name="Vive [Mirror 2]" tvg-logo="https://i.imgur.com/VEYhkDq.png" tvg-country="VE" tvg-language="English" group-title="Education",Vive [Mirror 2]
+#EXTINF:-1 tvg-id="Vive.ve@SD" tvg-name="Vive" tvg-logo="https://i.imgur.com/VEYhkDq.png" tvg-country="VE" tvg-language="English" group-title="Education",Vive
 http://200.59.191.177:8000/play/a0l6/index.m3u8
+#EXTINF:-1 tvg-id="VyasChannel.in@SD" tvg-name="Vyas Channel" tvg-logo="https://www.yupptv.com/seo_img/UGC_GEC_big.jpg" tvg-country="IN" tvg-language="Hindi" group-title="Education",Vyas Channel [1080p]
+https://playhls.media.nic.in/hls/live/vyas/vyas.m3u8
 #EXTINF:-1 tvg-id="WorldChannel.us@SD" tvg-name="World Channel" tvg-logo="https://worldchannel.org/static/images/logo-world-channel.png" tvg-country="US" tvg-language="English" group-title="Education",World Channel [1080p]
 https://world.lls.pbs.org/index.m3u8
 #EXTINF:-1 tvg-id="WorldChannel.us@WGTV" tvg-name="World Channel WGTV" tvg-logo="https://worldchannel.org/static/images/logo-world-channel.png" tvg-country="United States" tvg-language="English" group-title="Education",World Channel WGTV [1080p]
 https://wgtvdt3.lls.pbs.org/wgtvdt3-cmaf-hls.m3u8
-#EXTINF:-1 tvg-id="Zoom.co@SD" tvg-name="Zoom [Mirror 2]" tvg-logo="https://i.imgur.com/euy5zp6.png" tvg-country="IN" tvg-language="Hindi" group-title="Education",Zoom [Mirror 2] [480p]
+#EXTINF:-1 tvg-id="XHUNESTDT.mx@SD" tvg-name="XHUNES-TDT" tvg-logo="https://i.imgur.com/LbZkdca.png" tvg-country="MX" tvg-language="English" group-title="Education",XHUNES-TDT
+https://tv91.hostingnuclear.com:19360/xhunestv/xhunestv.m3u8
+#EXTINF:-1 tvg-id="Yaslyk.tm@SD" tvg-name="Yaslyk" tvg-logo="https://i.imgur.com/QVWBNGM.png" tvg-country="TM" tvg-language="English" group-title="Education",Yaslyk
+https://alpha.tv.online.tm/hls/ch002.m3u8
+#EXTINF:-1 tvg-id="Zoom.co@SD" tvg-name="Zoom [Mirror 3]" tvg-logo="https://i.imgur.com/euy5zp6.png" tvg-country="IN" tvg-language="Hindi" group-title="Education",Zoom [Mirror 3] [480p]
 http://138.121.15.230:9002/ZOOM/index.m3u8

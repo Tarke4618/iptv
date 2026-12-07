@@ -1,9 +1,5 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="mjh-10-forty-eight-hours" tvg-name="48 Hours" tvg-logo="https://10.com.au/ip/s3/2023/06/28/7dd910de29f31095b69e17f1da8f3f0e-1245997.png" tvg-country="United States" tvg-language="English" group-title="Au",48 Hours [1080p]
-https://dai.google.com/linear/hls/event/JUr94WL2QAiVpGNHY5n5dA/master.m3u8?imafw__fw_app_bundle=%5BAPP+ID%5D&imafw__fw_did=%5Bidtype%3AdeviceID%5D&imafw__fw_is_lat=%5BLIMITED+AD+TRACKING%5D&imafw__fw_us_privacy=%5BCCPA+STRING%5D&imafw__fw_vcid2=%5Bunique_identifier%5D&imafw_csid=%5BSITE+SECTION%5D&is_lat=%5BLIMITED+AD+TRACKING%5D
-#EXTINF:-1 tvg-id="mjh-10-forty-eight-hours" tvg-name="48 Hours [Mirror 2]" tvg-logo="https://10.com.au/ip/s3/2023/06/28/7dd910de29f31095b69e17f1da8f3f0e-1245997.png" tvg-country="US" tvg-language="English" group-title="Au",48 Hours [Mirror 2]
-https://dai.google.com/ssai/event/fSgdoXm-R_aErKhotQBb7A/master.m3u8
 #EXTINF:-1 tvg-id="mjh-60-minutes-australia-fast" tvg-name="60 Minutes Australia" tvg-logo="https://imageresizer.static9.net.au/kufGcZyXI7lNm32WrMV86xPNAnk=/768x0/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2024%2F04%2F585173%2Fsquircle_60mins.png" tvg-country="United States" tvg-language="English" group-title="Au",60 Minutes Australia [720p]
 #EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
 #EXTVLCOPT:http-referrer=
@@ -21,20 +17,20 @@ https://i.mjh.nz/.r/9crime-fast.m3u8
 https://i.mjh.nz/.r/9mysteryparanormal-fast.m3u8
 #EXTINF:-1 tvg-id="mjh-10-adultanimation" tvg-name="Adult Animation" tvg-logo="https://10.com.au/ip/s3/2024/03/21/fb3a87d8a0126b81727106f43c2a2aef-1304705.png" tvg-country="AU" tvg-language="English" group-title="Au",Adult Animation
 https://dai.google.com/ssai/event/6885G93zTmyzbak-8UU-dw/master.m3u8
-#EXTINF:-1 tvg-id="mjh-10-adultanimation" tvg-name="Adult Animation [Mirror 2]" tvg-logo="https://10.com.au/ip/s3/2024/03/21/fb3a87d8a0126b81727106f43c2a2aef-1304705.png?image-profile=logo" tvg-country="AU" tvg-language="English" group-title="Au",Adult Animation [Mirror 2]
-#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
-#EXTVLCOPT:http-referrer=
-#EXTKODIPROP:https://i.mjh.nz/.r/10-adultanimation.m3u8=User-Agent=otg%2F1.5.1%20%28AppleTv%20Apple%20TV%204%3B%20tvOS16.0%3B%20appletv.client%29%20libcurl%2F7.58.0%20OpenSSL%2F1.0.2o%20zlib%2F1.2.11%20clib%2F1.8.56|Referer=
-https://i.mjh.nz/.r/10-adultanimation.m3u8
 #EXTINF:-1 tvg-id="mjh-10-anthonybourdain" tvg-name="Anthony Bourdain: Parts Unknown" tvg-logo="https://10.com.au/ip/s3/2025/05/26/cbf83588f02110ded81566ecc62e2f0e-1380501.png" tvg-country="US" tvg-language="English" group-title="Au",Anthony Bourdain: Parts Unknown
 https://dai.google.com/ssai/event/Bq73CiC7S5yYOroR_-PlDg/master.m3u8
-#EXTINF:-1 tvg-id="mjh-10-becker" tvg-name="Becker" tvg-logo="https://10.com.au/ip/s3/2023/06/28/e0449ed804aaacb1de64f87d94912dd3-1246030.png" tvg-country="AU" tvg-language="English" group-title="Au",Becker
-https://dai.google.com/ssai/event/EeIWvRTXQ-2uYMHsz-BCWA/master.m3u8
-#EXTINF:-1 tvg-id="mjh-10-christmasmovies" tvg-name="Christmas Movies" tvg-logo="https://10.com.au/ip/s3/2025/11/24/9e410ae2839bab3195b8faa894027f1e-1401189.png?image-profile=logo" tvg-country="United States" tvg-language="English" group-title="Au",Christmas Movies
+#EXTINF:-1 tvg-id="mjh-10-anthonybourdain" tvg-name="Anthony Bourdain: Parts Unknown [Mirror 2]" tvg-logo="https://10.com.au/ip/s3/2025/05/26/cbf83588f02110ded81566ecc62e2f0e-1380501.png?image-profile=logo" tvg-country="US" tvg-language="English" group-title="Au",Anthony Bourdain: Parts Unknown [Mirror 2]
 #EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
 #EXTVLCOPT:http-referrer=
-#EXTKODIPROP:https://i.mjh.nz/.r/10-christmasmovies.m3u8=User-Agent=otg%2F1.5.1%20%28AppleTv%20Apple%20TV%204%3B%20tvOS16.0%3B%20appletv.client%29%20libcurl%2F7.58.0%20OpenSSL%2F1.0.2o%20zlib%2F1.2.11%20clib%2F1.8.56|Referer=
-https://i.mjh.nz/.r/10-christmasmovies.m3u8
+#EXTKODIPROP:https://i.mjh.nz/.r/10-anthonybourdain.m3u8=User-Agent=otg%2F1.5.1%20%28AppleTv%20Apple%20TV%204%3B%20tvOS16.0%3B%20appletv.client%29%20libcurl%2F7.58.0%20OpenSSL%2F1.0.2o%20zlib%2F1.2.11%20clib%2F1.8.56|Referer=
+https://i.mjh.nz/.r/10-anthonybourdain.m3u8
+#EXTINF:-1 tvg-id="mjh-ausbiz-fast" tvg-name="ausbiz" tvg-logo="https://i.mjh.nz/.images/auto-ausbiz-fast-b12203.png" tvg-country="AU" tvg-language="English" group-title="Au",ausbiz [720p]
+#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
+#EXTVLCOPT:http-referrer=
+#EXTKODIPROP:https://i.mjh.nz/.r/ausbiz-fast.m3u8=User-Agent=otg%2F1.5.1%20%28AppleTv%20Apple%20TV%204%3B%20tvOS16.0%3B%20appletv.client%29%20libcurl%2F7.58.0%20OpenSSL%2F1.0.2o%20zlib%2F1.2.11%20clib%2F1.8.56|Referer=
+https://i.mjh.nz/.r/ausbiz-fast.m3u8
+#EXTINF:-1 tvg-id="mjh-10-becker" tvg-name="Becker [Mirror 2]" tvg-logo="https://10.com.au/ip/s3/2023/06/28/e0449ed804aaacb1de64f87d94912dd3-1246030.png" tvg-country="AU" tvg-language="English" group-title="Au",Becker [Mirror 2]
+https://dai.google.com/ssai/event/EeIWvRTXQ-2uYMHsz-BCWA/master.m3u8
 #EXTINF:-1 tvg-id="mjh-10-crime-hunters" tvg-name="Crime Hunters" tvg-logo="https://10.com.au/ip/s3/2024/03/06/cb69de15e7b8989a218ad25b7f6547ef-1301820.png" tvg-country="United States" tvg-language="English" group-title="Au",Crime Hunters
 https://dai.google.com/ssai/event/wi89ITUMQyyPp3Jyp0cHcg/master.m3u8
 #EXTINF:-1 tvg-id="mjh-10-crime-hunters" tvg-name="Crime Hunters [Mirror 2]" tvg-logo="https://10.com.au/ip/s3/2024/03/06/cb69de15e7b8989a218ad25b7f6547ef-1301820.png?image-profile=logo" tvg-country="United States" tvg-language="English" group-title="Au",Crime Hunters [Mirror 2]
@@ -42,13 +38,13 @@ https://dai.google.com/ssai/event/wi89ITUMQyyPp3Jyp0cHcg/master.m3u8
 #EXTVLCOPT:http-referrer=
 #EXTKODIPROP:https://i.mjh.nz/.r/10-crime-hunters.m3u8=User-Agent=otg%2F1.5.1%20%28AppleTv%20Apple%20TV%204%3B%20tvOS16.0%3B%20appletv.client%29%20libcurl%2F7.58.0%20OpenSSL%2F1.0.2o%20zlib%2F1.2.11%20clib%2F1.8.56|Referer=
 https://i.mjh.nz/.r/10-crime-hunters.m3u8
-#EXTINF:-1 tvg-id="mjh-10-crime-time" tvg-name="Crime Time" tvg-logo="https://10.com.au/ip/s3/2024/09/25/c27b803a4128c5b097cd3a23e1be973c-1341004.png?image-profile=logo" tvg-country="US" tvg-language="English" group-title="Au",Crime Time
+#EXTINF:-1 tvg-id="mjh-10-crime-time" tvg-name="Crime Time" tvg-logo="https://10.com.au/ip/s3/2024/09/25/c27b803a4128c5b097cd3a23e1be973c-1341004.png" tvg-country="US" tvg-language="English" group-title="Au",Crime Time
+https://dai.google.com/ssai/event/oO7UNo45SCOmonWYG2j4nA/master.m3u8
+#EXTINF:-1 tvg-id="mjh-10-crime-time" tvg-name="Crime Time [Mirror 2]" tvg-logo="https://10.com.au/ip/s3/2024/09/25/c27b803a4128c5b097cd3a23e1be973c-1341004.png?image-profile=logo" tvg-country="US" tvg-language="English" group-title="Au",Crime Time [Mirror 2]
 #EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
 #EXTVLCOPT:http-referrer=
 #EXTKODIPROP:https://i.mjh.nz/.r/10-crime-time.m3u8=User-Agent=otg%2F1.5.1%20%28AppleTv%20Apple%20TV%204%3B%20tvOS16.0%3B%20appletv.client%29%20libcurl%2F7.58.0%20OpenSSL%2F1.0.2o%20zlib%2F1.2.11%20clib%2F1.8.56|Referer=
 https://i.mjh.nz/.r/10-crime-time.m3u8
-#EXTINF:-1 tvg-id="mjh-10-crime-time" tvg-name="Crime Time [Mirror 2]" tvg-logo="https://10.com.au/ip/s3/2024/09/25/c27b803a4128c5b097cd3a23e1be973c-1341004.png" tvg-country="US" tvg-language="English" group-title="Au",Crime Time [Mirror 2]
-https://dai.google.com/ssai/event/oO7UNo45SCOmonWYG2j4nA/master.m3u8
 #EXTINF:-1 tvg-id="mjh-10-dallascheerleaders" tvg-name="Dallas Cowboy Cheerleaders: Making The Team" tvg-logo="https://10.com.au/ip/s3/2026/10/13/0908d845bb84c3146f50501d394ca2a6-1466626.png?image-profile=logo" tvg-country="United States" tvg-language="English" group-title="Au",Dallas Cowboy Cheerleaders: Making The Team
 #EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
 #EXTVLCOPT:http-referrer=
@@ -95,18 +91,6 @@ https://i.mjh.nz/.r/10-haveyoubeenpayingattention.m3u8
 #EXTVLCOPT:http-referrer=
 #EXTKODIPROP:https://i.mjh.nz/.r/10-jamieoliver.m3u8=User-Agent=otg%2F1.5.1%20%28AppleTv%20Apple%20TV%204%3B%20tvOS16.0%3B%20appletv.client%29%20libcurl%2F7.58.0%20OpenSSL%2F1.0.2o%20zlib%2F1.2.11%20clib%2F1.8.56|Referer=
 https://i.mjh.nz/.r/10-jamieoliver.m3u8
-#EXTINF:-1 tvg-id="mjh-10-jamieoliverchristmas" tvg-name="Jamie Oliver Christmas" tvg-logo="https://10.com.au/ip/s3/2026/11/17/0ee490e0283a089053d3e89f0b207e8e-1473234.png?image-profile=logo" tvg-country="United States" tvg-language="English" group-title="Au",Jamie Oliver Christmas
-#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
-#EXTVLCOPT:http-referrer=
-#EXTKODIPROP:https://i.mjh.nz/.r/10-jamieoliverchristmas.m3u8=User-Agent=otg%2F1.5.1%20%28AppleTv%20Apple%20TV%204%3B%20tvOS16.0%3B%20appletv.client%29%20libcurl%2F7.58.0%20OpenSSL%2F1.0.2o%20zlib%2F1.2.11%20clib%2F1.8.56|Referer=
-https://i.mjh.nz/.r/10-jamieoliverchristmas.m3u8
-#EXTINF:-1 tvg-id="mjh-10-judge-judy" tvg-name="Judge Judy [Mirror 2]" tvg-logo="https://10.com.au/ip/s3/2022/09/02/461008ac0d02137f713ec0e4883be6c4-1177265.png" tvg-country="DE" tvg-language="English" group-title="Au",Judge Judy [Mirror 2]
-https://dai.google.com/ssai/event/Lz_k3PqgS5C--gzfSd_Y6A/master.m3u8
-#EXTINF:-1 tvg-id="mjh-10-judge-judy" tvg-name="Judge Judy [Mirror 3]" tvg-logo="https://10.com.au/ip/s3/2022/09/02/461008ac0d02137f713ec0e4883be6c4-1177265.png?image-profile=logo" tvg-country="DE" tvg-language="English" group-title="Au",Judge Judy [Mirror 3]
-#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
-#EXTVLCOPT:http-referrer=
-#EXTKODIPROP:https://i.mjh.nz/.r/10-judge-judy.m3u8=User-Agent=otg%2F1.5.1%20%28AppleTv%20Apple%20TV%204%3B%20tvOS16.0%3B%20appletv.client%29%20libcurl%2F7.58.0%20OpenSSL%2F1.0.2o%20zlib%2F1.2.11%20clib%2F1.8.56|Referer=
-https://i.mjh.nz/.r/10-judge-judy.m3u8
 #EXTINF:-1 tvg-id="mjh-lmn-fast" tvg-name="LMN" tvg-logo="https://imageresizer.static9.net.au/pEZzrJfH9LZQzOaS0IYXJ0TGXjA=/768x0/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F10%2F804379%2Fgroup-61765.png" tvg-country="US" tvg-language="English" group-title="Au",LMN [720p]
 #EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
 #EXTVLCOPT:http-referrer=
@@ -124,13 +108,11 @@ https://dai.google.com/ssai/event/TkQrelvOQWCmdTZwLt1XMA/master.m3u8
 #EXTVLCOPT:http-referrer=
 #EXTKODIPROP:https://i.mjh.nz/.r/10-medical-emergency.m3u8=User-Agent=otg%2F1.5.1%20%28AppleTv%20Apple%20TV%204%3B%20tvOS16.0%3B%20appletv.client%29%20libcurl%2F7.58.0%20OpenSSL%2F1.0.2o%20zlib%2F1.2.11%20clib%2F1.8.56|Referer=
 https://i.mjh.nz/.r/10-medical-emergency.m3u8
-#EXTINF:-1 tvg-id="mjh-10-mtv-the-shores" tvg-name="MTV The Shores [Mirror 2]" tvg-logo="https://10.com.au/ip/s3/2023/07/11/3901f5c4522a0c36cfed8630ab781a5e-1248401.png?image-profile=logo" tvg-country="DE" tvg-language="English" group-title="Au",MTV The Shores [Mirror 2]
+#EXTINF:-1 tvg-id="mjh-10-nexttopmodel" tvg-name="Next Top Model" tvg-logo="https://10.com.au/ip/s3/2026/08/04/7b46b0620b6c96c6afcd7c47bf356f79-1448048.png?image-profile=logo" tvg-country="United States" tvg-language="English" group-title="Au",Next Top Model
 #EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
 #EXTVLCOPT:http-referrer=
-#EXTKODIPROP:https://i.mjh.nz/.r/10-mtv-the-shores.m3u8=User-Agent=otg%2F1.5.1%20%28AppleTv%20Apple%20TV%204%3B%20tvOS16.0%3B%20appletv.client%29%20libcurl%2F7.58.0%20OpenSSL%2F1.0.2o%20zlib%2F1.2.11%20clib%2F1.8.56|Referer=
-https://i.mjh.nz/.r/10-mtv-the-shores.m3u8
-#EXTINF:-1 tvg-id="mjh-10-nick-jr" tvg-name="Nick Jr Club [Mirror 3]" tvg-logo="https://10.com.au/ip/s3/2024/06/06/d14509f218578984e3a6f6f34f0ee12c-1319009.png" tvg-country="AU" tvg-language="English" group-title="Au",Nick Jr Club [Mirror 3]
-https://dai.google.com/ssai/event/BNQotvteTASZaD7fBNKdbw/master.m3u8
+#EXTKODIPROP:https://i.mjh.nz/.r/10-nexttopmodel.m3u8=User-Agent=otg%2F1.5.1%20%28AppleTv%20Apple%20TV%204%3B%20tvOS16.0%3B%20appletv.client%29%20libcurl%2F7.58.0%20OpenSSL%2F1.0.2o%20zlib%2F1.2.11%20clib%2F1.8.56|Referer=
+https://i.mjh.nz/.r/10-nexttopmodel.m3u8
 #EXTINF:-1 tvg-id="mjh-10-nickteen" tvg-name="NickTeen" tvg-logo="https://10.com.au/ip/s3/2024/06/04/ecc540be818b29d753e036e046028a27-1318595.png" tvg-country="US" tvg-language="English" group-title="Au",NickTeen
 https://dai.google.com/ssai/event/qGM7kLD1R8CLZMqKq_P5Vg/master.m3u8
 #EXTINF:-1 tvg-id="mjh-10-nickteen" tvg-name="NickTeen [Mirror 2]" tvg-logo="https://10.com.au/ip/s3/2024/06/04/ecc540be818b29d753e036e046028a27-1318595.png?image-profile=logo" tvg-country="US" tvg-language="English" group-title="Au",NickTeen [Mirror 2]
@@ -138,10 +120,8 @@ https://dai.google.com/ssai/event/qGM7kLD1R8CLZMqKq_P5Vg/master.m3u8
 #EXTVLCOPT:http-referrer=
 #EXTKODIPROP:https://i.mjh.nz/.r/10-nickteen.m3u8=User-Agent=otg%2F1.5.1%20%28AppleTv%20Apple%20TV%204%3B%20tvOS16.0%3B%20appletv.client%29%20libcurl%2F7.58.0%20OpenSSL%2F1.0.2o%20zlib%2F1.2.11%20clib%2F1.8.56|Referer=
 https://i.mjh.nz/.r/10-nickteen.m3u8
-#EXTINF:-1 tvg-id="mjh-10-nicktoons-90s" tvg-name="NickToons 90s" tvg-logo="https://10.com.au/ip/s3/2024/06/07/a1aaf63737e7d2076759dd850b58471a-1319376.png" tvg-country="AU" tvg-language="English" group-title="Au",NickToons 90s
+#EXTINF:-1 tvg-id="mjh-10-nicktoons-90s" tvg-name="NickToons 90s [Mirror 2]" tvg-logo="https://10.com.au/ip/s3/2024/06/07/a1aaf63737e7d2076759dd850b58471a-1319376.png" tvg-country="AU" tvg-language="English" group-title="Au",NickToons 90s [Mirror 2]
 https://dai.google.com/ssai/event/6u_sxN5IRZ2W22tdrqhsTA/master.m3u8
-#EXTINF:-1 tvg-id="mjh-10-nicktoons" tvg-name="Nicktoons [Mirror 3]" tvg-logo="https://10.com.au/ip/s3/2024/06/04/f2f7c4166d8450351c2ae5d8b28c769e-1318512.png" tvg-country="AU" tvg-language="English" group-title="Au",Nicktoons [Mirror 3]
-https://dai.google.com/ssai/event/srJbbHmDT-6UxEKb47pGbQ/master.m3u8
 #EXTINF:-1 tvg-id="mjh-10-prisoner-cell-block-h" tvg-name="Prisoner: Cell Block H" tvg-logo="https://10.com.au/ip/s3/2022/09/26/b6430b0f79d6b4c9fc5c6ea295bbae03-1182444.png" tvg-country="United States" tvg-language="English" group-title="Au",Prisoner: Cell Block H
 https://dai.google.com/ssai/event/fyziAodMQgCd0jAE3mH3JA/master.m3u8
 #EXTINF:-1 tvg-id="mjh-10-prisoner-cell-block-h" tvg-name="Prisoner: Cell Block H [Mirror 2]" tvg-logo="https://10.com.au/ip/s3/2022/09/26/b6430b0f79d6b4c9fc5c6ea295bbae03-1182444.png?image-profile=logo" tvg-country="United States" tvg-language="English" group-title="Au",Prisoner: Cell Block H [Mirror 2]
@@ -151,16 +131,6 @@ https://dai.google.com/ssai/event/fyziAodMQgCd0jAE3mH3JA/master.m3u8
 https://i.mjh.nz/.r/10-prisoner-cell-block-h.m3u8
 #EXTINF:-1 tvg-id="mjh-10-aussiedramapopup" tvg-name="Rush" tvg-logo="https://10.com.au/ip/s3/2023/01/24/082f00086b990e915cd774644d67484c-1213111.png" tvg-country="CA" tvg-language="English" group-title="Au",Rush
 https://dai.google.com/ssai/event/uDKRbOJFQrSFElWu49cdsg/master.m3u8
-#EXTINF:-1 tvg-id="mjh-10-aussiedramapopup" tvg-name="Rush [Mirror 2]" tvg-logo="https://10.com.au/ip/s3/2023/01/24/082f00086b990e915cd774644d67484c-1213111.png?image-profile=logo" tvg-country="CA" tvg-language="English" group-title="Au",Rush [Mirror 2]
-#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
-#EXTVLCOPT:http-referrer=
-#EXTKODIPROP:https://i.mjh.nz/.r/10-aussiedramapopup.m3u8=User-Agent=otg%2F1.5.1%20%28AppleTv%20Apple%20TV%204%3B%20tvOS16.0%3B%20appletv.client%29%20libcurl%2F7.58.0%20OpenSSL%2F1.0.2o%20zlib%2F1.2.11%20clib%2F1.8.56|Referer=
-https://i.mjh.nz/.r/10-aussiedramapopup.m3u8
-#EXTINF:-1 tvg-id="mjh-seinfeld-fast" tvg-name="Seinfeld" tvg-logo="https://imageresizer.static9.net.au/yKlUxIHgYC5cpCmL1DYpRCQ6w4o=/768x0/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2024%2F04%2F585342%2Fgroup-61657.png" tvg-country="United States" tvg-language="English" group-title="Au",Seinfeld [720p]
-#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
-#EXTVLCOPT:http-referrer=
-#EXTKODIPROP:https://i.mjh.nz/.r/seinfeld-fast.m3u8=User-Agent=otg%2F1.5.1%20%28AppleTv%20Apple%20TV%204%3B%20tvOS16.0%3B%20appletv.client%29%20libcurl%2F7.58.0%20OpenSSL%2F1.0.2o%20zlib%2F1.2.11%20clib%2F1.8.56|Referer=
-https://i.mjh.nz/.r/seinfeld-fast.m3u8
 #EXTINF:-1 tvg-id="mjh-10-sitcomcentral" tvg-name="Sitcom Central" tvg-logo="https://10.com.au/ip/s3/2026/11/03/9b6127d5c344faf363a70b45ecbe827f-1470465.png?image-profile=logo" tvg-country="United States" tvg-language="English" group-title="Au",Sitcom Central
 #EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
 #EXTVLCOPT:http-referrer=
@@ -171,9 +141,9 @@ https://i.mjh.nz/.r/10-sitcomcentral.m3u8
 #EXTVLCOPT:http-referrer=
 #EXTKODIPROP:https://i.mjh.nz/.r/sky-news-now.m3u8=User-Agent=otg%2F1.5.1%20%28AppleTv%20Apple%20TV%204%3B%20tvOS16.0%3B%20appletv.client%29%20libcurl%2F7.58.0%20OpenSSL%2F1.0.2o%20zlib%2F1.2.11%20clib%2F1.8.56|Referer=
 https://i.mjh.nz/.r/sky-news-now.m3u8
-#EXTINF:-1 tvg-id="mjh-10-spongebobsquarepants" tvg-name="SpongeBob SquarePants" tvg-logo="https://10.com.au/ip/s3/2024/05/27/ee4d9694aa3f7a2fe97b6f18aa773b88-1316803.png" tvg-country="US" tvg-language="English" group-title="Au",SpongeBob SquarePants
+#EXTINF:-1 tvg-id="mjh-10-spongebobsquarepants" tvg-name="SpongeBob SquarePants [Mirror 2]" tvg-logo="https://10.com.au/ip/s3/2024/05/27/ee4d9694aa3f7a2fe97b6f18aa773b88-1316803.png" tvg-country="US" tvg-language="English" group-title="Au",SpongeBob SquarePants [Mirror 2]
 https://dai.google.com/ssai/event/1nOSQsd2Tty6ZD8yOg0aYA/master.m3u8
-#EXTINF:-1 tvg-id="mjh-10-spongebobsquarepants" tvg-name="SpongeBob SquarePants [Mirror 2]" tvg-logo="https://10.com.au/ip/s3/2024/05/27/ee4d9694aa3f7a2fe97b6f18aa773b88-1316803.png?image-profile=logo" tvg-country="US" tvg-language="English" group-title="Au",SpongeBob SquarePants [Mirror 2]
+#EXTINF:-1 tvg-id="mjh-10-spongebobsquarepants" tvg-name="SpongeBob SquarePants [Mirror 3]" tvg-logo="https://10.com.au/ip/s3/2024/05/27/ee4d9694aa3f7a2fe97b6f18aa773b88-1316803.png?image-profile=logo" tvg-country="US" tvg-language="English" group-title="Au",SpongeBob SquarePants [Mirror 3]
 #EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
 #EXTVLCOPT:http-referrer=
 #EXTKODIPROP:https://i.mjh.nz/.r/10-spongebobsquarepants.m3u8=User-Agent=otg%2F1.5.1%20%28AppleTv%20Apple%20TV%204%3B%20tvOS16.0%3B%20appletv.client%29%20libcurl%2F7.58.0%20OpenSSL%2F1.0.2o%20zlib%2F1.2.11%20clib%2F1.8.56|Referer=
@@ -200,13 +170,8 @@ https://dai.google.com/ssai/event/HWeCCtszQ96CEOVyjUtdGA/master.m3u8
 #EXTVLCOPT:http-referrer=
 #EXTKODIPROP:https://i.mjh.nz/.r/10-cheapseats.m3u8=User-Agent=otg%2F1.5.1%20%28AppleTv%20Apple%20TV%204%3B%20tvOS16.0%3B%20appletv.client%29%20libcurl%2F7.58.0%20OpenSSL%2F1.0.2o%20zlib%2F1.2.11%20clib%2F1.8.56|Referer=
 https://i.mjh.nz/.r/10-cheapseats.m3u8
-#EXTINF:-1 tvg-id="mjh-10-grahamnorton" tvg-name="The Graham Norton Show [Mirror 2]" tvg-logo="https://10.com.au/ip/s3/2023/07/12/bcb38e1591564d24894210f4abd02423-1248623.png" tvg-country="UK" tvg-language="English" group-title="Au",The Graham Norton Show [Mirror 2] [1080p]
+#EXTINF:-1 tvg-id="mjh-10-grahamnorton" tvg-name="The Graham Norton Show [Mirror 3]" tvg-logo="https://10.com.au/ip/s3/2023/07/12/bcb38e1591564d24894210f4abd02423-1248623.png" tvg-country="UK" tvg-language="English" group-title="Au",The Graham Norton Show [Mirror 3] [1080p]
 https://dai.google.com/ssai/event/WazfGj4sR_2eMpzIi6CdhQ/master.m3u8
-#EXTINF:-1 tvg-id="mjh-10-grahamnorton" tvg-name="The Graham Norton Show [Mirror 3]" tvg-logo="https://10.com.au/ip/s3/2023/07/12/bcb38e1591564d24894210f4abd02423-1248623.png?image-profile=logo" tvg-country="UK" tvg-language="English" group-title="Au",The Graham Norton Show [Mirror 3] [1080p]
-#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
-#EXTVLCOPT:http-referrer=
-#EXTKODIPROP:https://i.mjh.nz/.r/10-grahamnorton.m3u8=User-Agent=otg%2F1.5.1%20%28AppleTv%20Apple%20TV%204%3B%20tvOS16.0%3B%20appletv.client%29%20libcurl%2F7.58.0%20OpenSSL%2F1.0.2o%20zlib%2F1.2.11%20clib%2F1.8.56|Referer=
-https://i.mjh.nz/.r/10-grahamnorton.m3u8
 #EXTINF:-1 tvg-id="mjh-10-theonlywayisessex" tvg-name="The Only Way Is Essex" tvg-logo="https://10.com.au/ip/s3/2024/10/21/644463c986545838587c1b800be3da68-1345463.png" tvg-country="United States" tvg-language="English" group-title="Au",The Only Way Is Essex
 https://dai.google.com/ssai/event/krsZpY39RO6h-8Lq8YccvQ/master.m3u8
 #EXTINF:-1 tvg-id="mjh-10-theonlywayisessex" tvg-name="The Only Way Is Essex [Mirror 2]" tvg-logo="https://10.com.au/ip/s3/2024/10/21/644463c986545838587c1b800be3da68-1345463.png?image-profile=logo" tvg-country="United States" tvg-language="English" group-title="Au",The Only Way Is Essex [Mirror 2]
@@ -223,13 +188,13 @@ https://dai.google.com/ssai/event/y4cLpk6XT9iWyrwB7zoneQ/master.m3u8
 https://i.mjh.nz/.r/10-seasonalmovies.m3u8
 #EXTINF:-1 tvg-id="mjh-10-true-stories" tvg-name="True Stories" tvg-logo="https://10.com.au/ip/s3/2022/09/22/bf31efb3f5efe008cc774909b0cef282-1181809.png" tvg-country="United States" tvg-language="English" group-title="Au",True Stories
 https://dai.google.com/ssai/event/ObeG614fSKOcAMkorKZjyw/master.m3u8
-#EXTINF:-1 tvg-id="mjh-10-undercoverboss" tvg-name="Undercover Boss" tvg-logo="https://10.com.au/ip/s3/2024/10/21/45e53866fa7cd6757ddf34e52e7a9262-1345397.png?image-profile=logo" tvg-country="United States" tvg-language="English" group-title="Au",Undercover Boss
+#EXTINF:-1 tvg-id="mjh-10-undercoverboss" tvg-name="Undercover Boss" tvg-logo="https://10.com.au/ip/s3/2024/10/21/45e53866fa7cd6757ddf34e52e7a9262-1345397.png" tvg-country="United States" tvg-language="English" group-title="Au",Undercover Boss
+https://dai.google.com/ssai/event/uSRPvxsiRtGFfNWPMLNijg/master.m3u8
+#EXTINF:-1 tvg-id="mjh-10-undercoverboss" tvg-name="Undercover Boss [Mirror 2]" tvg-logo="https://10.com.au/ip/s3/2024/10/21/45e53866fa7cd6757ddf34e52e7a9262-1345397.png?image-profile=logo" tvg-country="United States" tvg-language="English" group-title="Au",Undercover Boss [Mirror 2]
 #EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
 #EXTVLCOPT:http-referrer=
 #EXTKODIPROP:https://i.mjh.nz/.r/10-undercoverboss.m3u8=User-Agent=otg%2F1.5.1%20%28AppleTv%20Apple%20TV%204%3B%20tvOS16.0%3B%20appletv.client%29%20libcurl%2F7.58.0%20OpenSSL%2F1.0.2o%20zlib%2F1.2.11%20clib%2F1.8.56|Referer=
 https://i.mjh.nz/.r/10-undercoverboss.m3u8
-#EXTINF:-1 tvg-id="mjh-10-undercoverboss" tvg-name="Undercover Boss [Mirror 2]" tvg-logo="https://10.com.au/ip/s3/2024/10/21/45e53866fa7cd6757ddf34e52e7a9262-1345397.png" tvg-country="United States" tvg-language="English" group-title="Au",Undercover Boss [Mirror 2]
-https://dai.google.com/ssai/event/uSRPvxsiRtGFfNWPMLNijg/master.m3u8
 #EXTINF:-1 tvg-id="mjh-10-wildest" tvg-name="Wildest" tvg-logo="https://10.com.au/ip/s3/2026/04/28/230f46ab9b55bdb4f98a00f616d8b0a2-1424324.png?image-profile=logo" tvg-country="United States" tvg-language="English" group-title="Au",Wildest [1080p]
 #EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
 #EXTVLCOPT:http-referrer=
@@ -237,8 +202,3 @@ https://dai.google.com/ssai/event/uSRPvxsiRtGFfNWPMLNijg/master.m3u8
 https://i.mjh.nz/.r/10-wildest.m3u8
 #EXTINF:-1 tvg-id="mjh-10-world-of-survivor" tvg-name="World Of Survivor" tvg-logo="https://10.com.au/ip/s3/2024/09/24/6a7955dee63fad795d40332b9cfbf8ce-1340644.png" tvg-country="United States" tvg-language="English" group-title="Au",World Of Survivor
 https://dai.google.com/ssai/event/98ajzpAtT6GqU0rh-KSoiw/master.m3u8
-#EXTINF:-1 tvg-id="mjh-10-world-of-survivor" tvg-name="World Of Survivor [Mirror 2]" tvg-logo="https://10.com.au/ip/s3/2024/09/24/6a7955dee63fad795d40332b9cfbf8ce-1340644.png?image-profile=logo" tvg-country="United States" tvg-language="English" group-title="Au",World Of Survivor [Mirror 2]
-#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
-#EXTVLCOPT:http-referrer=
-#EXTKODIPROP:https://i.mjh.nz/.r/10-world-of-survivor.m3u8=User-Agent=otg%2F1.5.1%20%28AppleTv%20Apple%20TV%204%3B%20tvOS16.0%3B%20appletv.client%29%20libcurl%2F7.58.0%20OpenSSL%2F1.0.2o%20zlib%2F1.2.11%20clib%2F1.8.56|Referer=
-https://i.mjh.nz/.r/10-world-of-survivor.m3u8
