@@ -398,6 +398,7 @@ impl PlaylistWriter {
             index["sources"][name] = json!({
                 "alive": stat.alive,
                 "imported": stat.imported,
+                "exclusive_verified": stat.exclusive_verified,
                 "url": stat.url,
                 "verified_percent": stat.verified_percent,
             });
@@ -426,6 +427,7 @@ impl PlaylistWriter {
             all_channels.len()
         ));
 
+        readme.push_str("[Verified playlist](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/all.m3u) · [News](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/categories/news.m3u) · [Coverage across the last three scheduled refreshes](playlists/coverage.json)\n\n");
         readme.push_str("## By Language\n\n");
         readme.push_str("| Language | Verified Channels | Raw M3U URL | Backups |\n");
         readme.push_str("| :--- | :---: | :--- | :--- |\n");
@@ -479,12 +481,15 @@ impl PlaylistWriter {
         ));
 
         readme.push_str("\n## Source Statistics\n\n");
-        readme.push_str("Verified yield is the percentage of a source's distinct stream URLs verified during this refresh. Sources can share URLs.\n\n");
-        readme.push_str("| Source | Verified / Imported | Verified yield |\n");
-        readme.push_str("| :--- | :---: | :---: |\n");
+        readme.push_str("Sources are ranked first by verified URLs supplied by no other feed in this refresh, before mirror grouping. Shared URLs still count toward each source's verified yield (verified / distinct imported URLs).\n\n");
+        readme.push_str(
+            "| Source | Exclusive verified URLs | Verified / Imported | Verified yield |\n",
+        );
+        readme.push_str("| :--- | :---: | :---: | :---: |\n");
         let mut ranked: Vec<_> = source_stats.values().collect();
         ranked.sort_by_key(|s| {
             (
+                std::cmp::Reverse(s.exclusive_verified),
                 std::cmp::Reverse(s.verified_percent),
                 std::cmp::Reverse(s.alive),
                 &s.source,
@@ -492,9 +497,11 @@ impl PlaylistWriter {
         });
         for stat in ranked {
             readme.push_str(&format!(
-                "| [{}]({}) | {} / {} | {} |\n",
+                "| [{}]({}) | {} | {} / {} | {} |\n",
                 stat.source,
                 stat.url,
+                stat.exclusive_verified
+                    .map_or_else(|| "—".into(), |n| n.to_string()),
                 stat.alive,
                 stat.imported,
                 stat.verified_percent

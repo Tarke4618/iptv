@@ -1,11 +1,16 @@
 use std::collections::{BTreeSet, HashMap, HashSet};
+use std::fs;
+use std::path::Path;
 use std::sync::LazyLock;
 
-use anyhow::{Result, ensure};
+use anyhow::{Context, Result, ensure};
+use base64::{Engine, engine::general_purpose::URL_SAFE_NO_PAD};
 use futures_util::{StreamExt, stream};
 use regex::Regex;
 use scraper::{Html, Selector};
-use serde::Deserialize;
+use serde::{Deserialize, Serialize};
+use sha2::{Digest, Sha256};
+use tempfile::NamedTempFile;
 use tracing::{info, warn};
 use url::Url;
 
@@ -17,21 +22,88 @@ use crate::models::{Channel, SourceStat};
 const MAX_FEEDS_PER_DIRECTORY: usize = 128;
 const CONCURRENT_FEEDS: usize = 4;
 
+/// Only directory membership is cached. Feed contents and stream health are fetched anew.
+#[derive(Serialize, Deserialize)]
+struct DirectoryListing {
+    directory: Url,
+    feeds: Vec<Url>,
+}
+
+impl DirectoryListing {
+    fn save(&self, path: &Path) -> Result<()> {
+        let parent = path.parent().context("missing directory cache parent")?;
+        fs::create_dir_all(parent)?;
+        let mut tmp = NamedTempFile::new_in(parent)?;
+        serde_json::to_writer_pretty(tmp.as_file_mut(), self)?;
+        tmp.persist(path)?;
+        Ok(())
+    }
+}
+
 impl M3UParser {
-    async fn discover(&self, directory: &ExternalSource) -> Result<Vec<ExternalSource>> {
-        let response = self
-            .client
-            .get(&directory.url)
-            .send()
-            .await?
-            .error_for_status()?;
+    async fn fetch_directory(&self, directory: &Url) -> Result<DirectoryListing> {
+        let mut request = self.client.get(directory.clone());
+        if directory
+            .as_str()
+            .starts_with("https://api.github.com/repos/")
+            && let Ok(token) = std::env::var("GITHUB_TOKEN")
+            && !token.is_empty()
+        {
+            request = request.bearer_auth(token);
+        }
+        let response = request.send().await?.error_for_status()?;
         let base = response.url().clone();
         let body = read_text(response, 2 * 1024 * 1024).await?;
         let urls = directory_urls(&base, &body)?;
-        info!("{}: {} published playlist URLs", directory.name, urls.len());
-        Ok(urls
+        ensure!(!urls.is_empty(), "directory returned no playlist links");
+        Ok(DirectoryListing {
+            directory: directory.clone(),
+            feeds: urls.into_iter().take(MAX_FEEDS_PER_DIRECTORY).collect(),
+        })
+    }
+
+    async fn discover(&self, directory: &ExternalSource) -> Result<Vec<ExternalSource>> {
+        let url = Url::parse(&directory.url)?;
+        let cache_key = URL_SAFE_NO_PAD.encode(Sha256::digest(url.as_str().as_bytes()));
+        let path = self.directory_cache.join(format!("{cache_key}.json"));
+        let listing = match self.fetch_directory(&url).await {
+            Ok(listing) => {
+                if let Err(e) = listing.save(&path) {
+                    warn!("Could not cache directory '{}': {e}", directory.name);
+                }
+                info!(
+                    "{}: {} published playlist URLs",
+                    directory.name,
+                    listing.feeds.len()
+                );
+                listing
+            }
+            Err(error) => {
+                let bytes = fs::read(&path)
+                    .with_context(|| format!("{error}; no readable directory cache"))?;
+                let cached: DirectoryListing = serde_json::from_slice(&bytes)
+                    .with_context(|| format!("{error}; invalid directory cache"))?;
+                ensure!(
+                    cached.directory == url
+                        && !cached.feeds.is_empty()
+                        && cached.feeds.len() <= MAX_FEEDS_PER_DIRECTORY
+                        && cached
+                            .feeds
+                            .iter()
+                            .all(|u| matches!(u.scheme(), "https" | "http")),
+                    "{error}; invalid cached listing for {url}"
+                );
+                warn!(
+                    "{}: using {} cached feed URLs after directory failure: {error}",
+                    directory.name,
+                    cached.feeds.len()
+                );
+                cached
+            }
+        };
+        Ok(listing
+            .feeds
             .into_iter()
-            .take(MAX_FEEDS_PER_DIRECTORY)
             .map(|url| ExternalSource {
                 name: format!(
                     "{}: {}",
@@ -200,21 +272,33 @@ impl SourceInventory {
         verified: &[Channel],
         verification_enabled: bool,
     ) -> HashMap<String, SourceStat> {
-        let live: HashSet<&str> = verified.iter().map(|ch| ch.stream_url.as_str()).collect();
+        let mut providers_per_url = HashMap::<&str, usize>::new();
+        if verification_enabled {
+            providers_per_url.extend(verified.iter().map(|ch| (ch.stream_url.as_str(), 0)));
+            for (_, _, candidates) in &self.feeds {
+                for url in candidates {
+                    if let Some(count) = providers_per_url.get_mut(url.as_str()) {
+                        *count += 1;
+                    }
+                }
+            }
+        }
         let mut stats = HashMap::new();
         for (mut name, url, candidates) in self.feeds {
             if stats.contains_key(&name) {
                 name = format!("{name} ({url})");
             }
             let imported = candidates.len();
-            let alive = if verification_enabled {
-                candidates
-                    .iter()
-                    .filter(|u| live.contains(u.as_str()))
-                    .count()
-            } else {
-                0
-            };
+            let mut alive = 0;
+            let mut exclusive = 0;
+            for url in candidates {
+                if let Some(&providers) = providers_per_url.get(url.as_str()) {
+                    alive += 1;
+                    if providers == 1 {
+                        exclusive += 1;
+                    }
+                }
+            }
             let verified_percent =
                 (verification_enabled && imported > 0).then(|| (100 * alive / imported) as u8);
             stats.insert(
@@ -224,6 +308,7 @@ impl SourceInventory {
                     url,
                     alive,
                     imported,
+                    exclusive_verified: verification_enabled.then_some(exclusive),
                     verified_percent,
                 },
             );
@@ -264,6 +349,7 @@ mod tests {
         );
         let server_task = tokio::spawn(async move {
             let mut requests = Vec::new();
+            let mut directory_reads = 0;
             loop {
                 let (mut socket, _) = server.accept().await.unwrap();
                 let mut line = String::new();
@@ -273,13 +359,27 @@ mod tests {
                     .unwrap();
                 let path = line.split_whitespace().nth(1).unwrap();
                 let (status, body) = match path {
-                    "/index" => ("200 OK", page.as_str()),
+                    "/index" => {
+                        directory_reads += 1;
+                        match directory_reads {
+                            1 => ("200 OK", page.as_str()),
+                            3 => ("200 OK", "<html>No links available</html>"),
+                            4 => ("200 OK", r#"<a href="/two.m3u">Two</a>"#),
+                            _ => ("403 Forbidden", ""),
+                        }
+                    }
                     "/one.m3u" => (
                         "200 OK",
                         "#EXTM3U\n#EXTINF:-1,Shared News\n/live.m3u8\n#EXTINF:-1,Duplicate\n/live.m3u8\n#EXTINF:-1,Extensionless TV\n/live\n",
                     ),
-                    "/two.m3u" => ("200 OK", "#EXTM3U\n#EXTINF:-1,Shared News\n/live.m3u8\n"),
-                    "/dead.m3u" => ("404 Not Found", ""),
+                    "/two.m3u" if directory_reads == 1 => {
+                        ("200 OK", "#EXTM3U\n#EXTINF:-1,Shared News\n/live.m3u8\n")
+                    }
+                    "/two.m3u" => (
+                        "200 OK",
+                        "#EXTM3U\n#EXTINF:-1,Shared News\n/live.m3u8\n#EXTINF:-1,New News\n/new.m3u8\n",
+                    ),
+                    "/dead.m3u" | "/other-directory" => ("404 Not Found", ""),
                     "/done" => break,
                     _ => panic!("unexpected request {path}"),
                 };
@@ -304,7 +404,9 @@ mod tests {
             channels: HashMap::new(),
             logos: HashMap::new(),
         });
-        let parser = M3UParser::new(config);
+        let cache = tempfile::tempdir().unwrap();
+        let mut parser = M3UParser::new(config.clone());
+        parser.directory_cache = cache.path().into();
         let (channels, inventory) = parser.collect_sources(&classifier, Vec::new()).await;
         assert_eq!(channels.len(), 2);
         assert_eq!(channels[0].stream_url, format!("{base}/live.m3u8"));
@@ -315,10 +417,47 @@ mod tests {
             (2, Some(50))
         );
         assert_eq!(stats["Directory: two.m3u"].verified_percent, Some(100));
+        assert_eq!(stats["Directory: two.m3u"].exclusive_verified, Some(0));
         assert_eq!(stats["Dead"].verified_percent, None);
+
+        // A fresh process sees the cached listing after a 403 but imports today's feed contents.
+        let mut parser = M3UParser::new(config);
+        parser.directory_cache = cache.path().into();
+        let (channels, inventory) = parser.collect_sources(&classifier, Vec::new()).await;
+        assert_eq!(channels.len(), 3);
+        let stats = inventory.stats(&channels, true);
+        assert_eq!(stats["One"].alive, 2);
+        assert_eq!(stats["One"].exclusive_verified, Some(1));
+        assert_eq!(stats["Directory: two.m3u"].exclusive_verified, Some(1));
+        let directory = &parser.config.playlist_directories[0];
+        assert_eq!(parser.discover(directory).await.unwrap().len(), 2); // Empty 200
+        assert_eq!(parser.discover(directory).await.unwrap().len(), 1); // Publisher removed one
+        assert_eq!(parser.discover(directory).await.unwrap().len(), 1); // Another 403
+        assert!(
+            parser
+                .discover(&feed("Directory", "other-directory"))
+                .await
+                .is_err()
+        );
         let _ = parser.client.get(format!("{base}/done")).send().await;
         let mut requests = server_task.await.unwrap();
         requests.sort();
-        assert_eq!(requests, ["/dead.m3u", "/index", "/one.m3u", "/two.m3u"]);
+        assert_eq!(
+            requests,
+            [
+                "/dead.m3u",
+                "/dead.m3u",
+                "/index",
+                "/index",
+                "/index",
+                "/index",
+                "/index",
+                "/one.m3u",
+                "/one.m3u",
+                "/other-directory",
+                "/two.m3u",
+                "/two.m3u"
+            ]
+        );
     }
 }

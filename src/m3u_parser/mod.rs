@@ -5,6 +5,7 @@ pub use discovery::SourceInventory;
 use anyhow::{Result, ensure};
 use reqwest::{Client, Response, Url};
 use std::collections::HashMap;
+use std::path::PathBuf;
 use std::sync::LazyLock;
 use tracing::{info, warn};
 
@@ -29,6 +30,7 @@ pub(crate) async fn read_text(mut response: Response, limit: usize) -> Result<St
 pub struct M3UParser {
     config: Config,
     client: Client,
+    directory_cache: PathBuf,
 }
 
 impl M3UParser {
@@ -39,7 +41,11 @@ impl M3UParser {
             .build()
             .expect("Failed to create HTTP client");
 
-        Self { config, client }
+        Self {
+            config,
+            client,
+            directory_cache: PathBuf::from("cache/source_directories"),
+        }
     }
 
     pub async fn parse_source(

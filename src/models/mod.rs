@@ -176,6 +176,9 @@ pub struct SourceStat {
     pub url: String,
     pub alive: usize,
     pub imported: usize,
+    /// Verified URLs that no other imported feed supplied in this refresh.
+    #[serde(default)]
+    pub exclusive_verified: Option<usize>,
     /// Percent of distinct URLs from this feed verified during this refresh.
     #[serde(default)]
     pub verified_percent: Option<u8>,

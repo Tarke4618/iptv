@@ -1,10 +1,12 @@
-use anyhow::Result;
-use dashmap::DashMap;
-use reqwest::{Client, StatusCode};
-use std::collections::HashMap;
-use std::sync::Arc;
+mod schedule;
+
+use anyhow::{Result, ensure};
+use regex::Regex;
+use reqwest::{Client, RequestBuilder, StatusCode, Url};
+use std::collections::HashSet;
+use std::sync::{Arc, LazyLock};
 use std::time::{Duration, Instant};
-use tokio::sync::Semaphore;
+use tokio::task::JoinSet;
 use tracing::{debug, info, warn};
 
 use crate::geo_blocked::GeoBlockedManager;
@@ -17,11 +19,11 @@ pub struct StreamVerifier {
     client: Client,
     max_workers: usize,
     max_verify_seconds: u64,
-    host_semaphores: Arc<DashMap<String, Arc<Semaphore>>>,
 }
 
 impl StreamVerifier {
     pub async fn new(max_workers: usize, max_verify_seconds: u64) -> Result<Self> {
+        ensure!(max_workers > 0, "verification needs at least one worker");
         let client = Client::builder()
             .user_agent(DEFAULT_UA)
             .timeout(Duration::from_secs(6))
@@ -34,7 +36,6 @@ impl StreamVerifier {
             client,
             max_workers,
             max_verify_seconds,
-            host_semaphores: Arc::new(DashMap::new()),
         })
     }
 
@@ -50,144 +51,78 @@ impl StreamVerifier {
             total, self.max_workers
         );
 
-        // Group by host for fair scheduling
-        let mut host_groups: HashMap<String, Vec<Channel>> = HashMap::new();
-        for ch in channels {
-            let host = extract_host(&ch.stream_url).unwrap_or_else(|| "unknown".to_string());
-            host_groups.entry(host).or_default().push(ch);
-        }
-
-        // Create semaphores per host (max 4 concurrent per host)
-        for host in host_groups.keys() {
-            self.host_semaphores
-                .insert(host.clone(), Arc::new(Semaphore::new(4)));
-        }
-
-        // Flatten with round-robin scheduling across hosts
-        let mut scheduled = Vec::new();
-        let mut host_iters: HashMap<String, std::vec::IntoIter<Channel>> = host_groups
-            .into_iter()
-            .map(|(k, v)| (k, v.into_iter()))
-            .collect();
-
-        let mut round = 0;
-        while !host_iters.is_empty() && scheduled.len() < total {
-            let mut empty_hosts = Vec::new();
-            for (host, iter) in host_iters.iter_mut() {
-                if let Some(ch) = iter.next() {
-                    scheduled.push((host.clone(), ch));
-                } else {
-                    empty_hosts.push(host.clone());
-                }
+        // Previously published URLs are a scheduling hint, never a substitute for a fresh check.
+        let previous: HashSet<String> = match tokio::fs::read_to_string("playlists/all.m3u").await {
+            Ok(text) => text
+                .lines()
+                .map(str::trim)
+                .filter(|s| !s.is_empty() && !s.starts_with('#'))
+                .map(str::to_owned)
+                .collect(),
+            Err(e) => {
+                info!("No previous playlist available for prioritization: {e}");
+                HashSet::new()
             }
-            for host in empty_hosts {
-                host_iters.remove(&host);
-            }
-            round += 1;
-            if round > 10000 {
-                break;
-            } // Safety
-        }
-
-        info!(
-            "Scheduled {} channels across {} hosts",
-            scheduled.len(),
-            self.host_semaphores.len()
-        );
-
-        // Progress bar
-        let pb = indicatif::ProgressBar::new(scheduled.len() as u64);
+        };
+        let mut schedule = schedule::Schedule::new(channels, &previous);
+        let pb = indicatif::ProgressBar::new(total as u64);
         pb.set_style(indicatif::ProgressStyle::default_bar()
             .template("{spinner:.green} [{elapsed_precise}] [{bar:40.cyan/blue}] {pos}/{len} ({eta}) {msg}")
             .unwrap()
             .progress_chars("##-"));
 
-        let verified = Arc::new(tokio::sync::Mutex::new(Vec::new()));
-        let checked = Arc::new(std::sync::atomic::AtomicUsize::new(0));
-        let live_count = Arc::new(std::sync::atomic::AtomicUsize::new(0));
-
-        let semaphore = Arc::new(Semaphore::new(self.max_workers));
-
-        // Cancellation channel (sender broadcasts stop, receiver checks in tasks)
-        let (cancel_sender, cancel_receiver) = tokio::sync::watch::channel(false);
-        let cancel_sender = Arc::new(cancel_sender);
-
-        // Timeout context
-        let verify_ctx =
-            tokio::time::timeout(Duration::from_secs(self.max_verify_seconds), async {
-                let mut handles = Vec::new();
-
-                for (host, ch) in scheduled {
-                    let permit = semaphore.clone().acquire_owned().await.unwrap();
-                    let host_sem = self
-                        .host_semaphores
-                        .get(&host)
-                        .map(|e| e.clone())
-                        .unwrap_or_else(|| Arc::new(Semaphore::new(4)));
-                    let host_permit = host_sem.clone().acquire_owned().await.unwrap();
-
-                    let client = self.client.clone();
-                    let health_cache = health_cache.clone();
-                    let geo_manager = geo_manager.clone();
-                    let verified = verified.clone();
-                    let checked = checked.clone();
-                    let live_count = live_count.clone();
-                    let pb = pb.clone();
-                    let cancel_receiver = cancel_receiver.clone();
-
-                    let handle = tokio::spawn(async move {
-                        // Check for cancellation
-                        if *cancel_receiver.borrow() {
-                            drop(host_permit);
-                            drop(permit);
-                            return;
-                        }
-
-                        let _host_permit = host_permit;
-                        let _permit = permit;
-
-                        let result = verify_channel(&client, ch, &health_cache, &geo_manager).await;
-
-                        let c = checked.fetch_add(1, std::sync::atomic::Ordering::Relaxed) + 1;
-                        if let Ok(Some(v)) = result {
-                            live_count.fetch_add(1, std::sync::atomic::Ordering::Relaxed);
-                            verified.lock().await.push(v);
-                        }
-
-                        if c.is_multiple_of(50) || c == total {
-                            pb.set_position(c as u64);
-                            pb.set_message(format!(
-                                "{} live",
-                                live_count.load(std::sync::atomic::Ordering::Relaxed)
-                            ));
-                        }
-                    });
-                    handles.push(handle);
+        let mut verified = Vec::new();
+        let mut checked = 0_usize;
+        let mut jobs = JoinSet::new();
+        let deadline = tokio::time::sleep(Duration::from_secs(self.max_verify_seconds));
+        tokio::pin!(deadline);
+        loop {
+            while jobs.len() < self.max_workers {
+                let Some((host, ch)) = schedule.next() else {
+                    break;
+                };
+                let client = self.client.clone();
+                let health_cache = health_cache.clone();
+                let geo_manager = geo_manager.clone();
+                jobs.spawn(async move {
+                    (
+                        host,
+                        verify_channel(&client, ch, &health_cache, &geo_manager).await,
+                    )
+                });
+            }
+            tokio::select! {
+                biased;
+                _ = &mut deadline => {
+                    warn!("Verification timed out after {} seconds", self.max_verify_seconds);
+                    jobs.shutdown().await;
+                    break;
                 }
-
-                for handle in handles {
-                    let _ = handle.await;
+                joined = jobs.join_next() => {
+                    let Some(joined) = joined else { break };
+                    let (host, result) = joined?;
+                    schedule.finished(host);
+                    checked += 1;
+                    if let Ok(Some(channel)) = result {
+                        verified.push(channel);
+                    }
+                    if checked.is_multiple_of(50) || checked == total {
+                        pb.set_position(checked as u64);
+                        pb.set_message(format!("{} live", verified.len()));
+                    }
                 }
-            })
-            .await;
-
-        pb.finish_with_message(format!(
-            "Verified: {} live / {} total",
-            live_count.load(std::sync::atomic::Ordering::Relaxed),
-            total
-        ));
-
-        if verify_ctx.is_err() {
-            warn!(
-                "Verification timed out after {} seconds",
-                self.max_verify_seconds
-            );
-            cancel_sender.send(true).ok();
+            }
         }
-
-        let mut result = verified.lock().await.drain(..).collect::<Vec<_>>();
-        result.sort_by_key(|a| a.name.to_lowercase());
-        Ok(result)
+        info!(
+            "Completed {checked}/{total} candidate checks; {} live",
+            verified.len()
+        );
+        pb.finish_with_message(format!(
+            "Verified: {} live / {checked} checked",
+            verified.len()
+        ));
+        verified.sort_by_key(|ch| ch.name.to_lowercase());
+        Ok(verified)
     }
 }
 
@@ -201,22 +136,15 @@ async fn verify_channel(
     let original_url = channel.stream_url.clone();
 
     // Follow redirects and get master playlist
-    let mut current_url = original_url.clone();
-    let mut export_url = original_url.clone();
+    let origin = Url::parse(&original_url)?;
+    let mut current_url = origin.clone();
+    let mut segment = None;
     let mut max_height = 0;
     let mut audio_tracks = Vec::new();
 
-    for _hop in 0..3 {
-        // Get per-host semaphore (acquired in verify_all)
-        let _host = extract_host(&current_url).unwrap_or_else(|| "unknown".to_string());
-
-        let mut req = client.get(&current_url).header("Accept", "*/*");
-
-        // Add extra headers
-        for (k, v) in &channel.extra_headers {
-            req = req.header(k, v);
-        }
-
+    // Allow up to three master hops followed by the media playlist.
+    for _ in 0..=3 {
+        let req = stream_request(client, &channel, &origin, current_url);
         let resp = match tokio::time::timeout(Duration::from_millis(4500), req.send()).await {
             Ok(Ok(r)) => r,
             Ok(Err(e)) => {
@@ -246,33 +174,19 @@ async fn verify_channel(
             return Ok(None);
         }
 
-        let body = match tokio::time::timeout(Duration::from_millis(5000), resp.bytes()).await {
-            Ok(Ok(b)) => b,
+        let text = match tokio::time::timeout(
+            Duration::from_secs(5),
+            crate::m3u_parser::read_text(resp, 8 * 1024 * 1024),
+        )
+        .await
+        {
+            Ok(Ok(text)) => text,
             _ => return Ok(None),
         };
-
-        let text = String::from_utf8_lossy(&body);
-        // Use byte-based slicing to avoid UTF-8 char boundary panic
-        let head = if text.len() > 300 {
-            // text is a Cow<str> from from_utf8_lossy, so byte index == char index for ASCII
-            // but we need to handle multi-byte chars at boundary
-            let bytes = text.as_bytes();
-            let len = bytes.len().min(300);
-            // Find valid UTF-8 boundary at or before 300 bytes
-            let end = std::str::from_utf8(&bytes[..len])
-                .map(|_| len)
-                .unwrap_or_else(|e| e.valid_up_to());
-            &text[..end]
-        } else {
-            &text
-        };
-
+        let head = &text[..text.floor_char_boundary(text.len().min(300))];
         if !head.contains("#EXTM3U") {
             return Ok(None);
         }
-
-        // Update export_url to the final resolved URL after first hop
-        export_url = final_url.to_string();
 
         // Parse playlist for variants and audio tracks
         let (has_variant, best_variant, height, audio) = parse_master_playlist(&text, &final_url)?;
@@ -282,30 +196,35 @@ async fn verify_channel(
         }
 
         if has_variant {
-            // This is a master playlist, switch to the best variant
-            let variant_url = best_variant.clone();
-            current_url = variant_url;
-            export_url = best_variant; // Update export_url to variant URL
+            current_url = Url::parse(&best_variant)?;
         } else {
-            // This is a variant playlist (segment playlist)
+            segment = first_media_segment(&text, &final_url);
             break;
         }
     }
 
-    // Verify first segment from the resolved playlist URL
-    let seg_url = extract_first_segment(&export_url).await?;
-    if seg_url.is_empty() {
+    let Some(segment) = segment else {
+        return Ok(None);
+    };
+    let req = stream_request(client, &channel, &origin, segment);
+    let mut response = match tokio::time::timeout(Duration::from_secs(4), req.send()).await {
+        Ok(Ok(r)) if r.status().is_success() => r,
+        _ => return Ok(None),
+    };
+    let content_type = response
+        .headers()
+        .get(reqwest::header::CONTENT_TYPE)
+        .and_then(|value| value.to_str().ok())
+        .unwrap_or_default()
+        .to_ascii_lowercase();
+    if content_type.starts_with("text/html") || content_type.contains("mpegurl") {
         return Ok(None);
     }
-
-    let seg_resp =
-        match tokio::time::timeout(Duration::from_secs(4), client.get(&seg_url).send()).await {
-            Ok(Ok(r)) if r.status().is_success() || r.status() == StatusCode::PARTIAL_CONTENT => r,
-            _ => return Ok(None),
-        };
-
-    // Read first chunk to confirm stream is live
-    let _ = tokio::time::timeout(Duration::from_secs(2), seg_resp.bytes()).await;
+    if !matches!(tokio::time::timeout(Duration::from_secs(2), response.chunk()).await,
+        Ok(Ok(Some(bytes))) if !bytes.is_empty())
+    {
+        return Ok(None);
+    }
 
     let latency_ms = start.elapsed().as_millis() as u64;
     let quality_tag = if max_height >= 1080 {
@@ -319,9 +238,6 @@ async fn verify_channel(
     }
     .to_string();
 
-    // Keep the original URL as stream_url for proper HLS playback
-    // The export_url is the resolved playlist URL (master or variant)
-    channel.stream_url = original_url.clone();
     channel.height = max_height;
     channel.quality_tag = quality_tag;
     channel.latency_ms = latency_ms;
@@ -340,21 +256,32 @@ async fn verify_channel(
     Ok(Some(channel))
 }
 
-fn extract_host(url: &str) -> Option<String> {
-    url::Url::parse(url).ok()?.host_str().map(|s| s.to_string())
+fn stream_request(client: &Client, channel: &Channel, origin: &Url, target: Url) -> RequestBuilder {
+    let same_origin = target.origin() == origin.origin();
+    let mut request = client.get(target).header("Accept", "*/*");
+    for (name, value) in &channel.extra_headers {
+        if same_origin
+            || !(name.eq_ignore_ascii_case("cookie") || name.eq_ignore_ascii_case("authorization"))
+        {
+            request = request.header(name, value);
+        }
+    }
+    request
 }
 
 fn parse_master_playlist(
     text: &str,
     base_url: &reqwest::Url,
 ) -> Result<(bool, String, u32, Vec<crate::models::AudioTrack>)> {
-    let re_resolution = regex::Regex::new(r"RESOLUTION=\d+x(\d+)").unwrap();
-    let re_bandwidth = regex::Regex::new(r"BANDWIDTH=(\d+)").unwrap();
-    let re_media = regex::Regex::new(r#"#EXT-X-MEDIA:TYPE=AUDIO[^\n]*"#).unwrap();
-    let re_media_name = regex::Regex::new(r#"NAME="([^"]*)""#).unwrap();
-    let re_media_lang = regex::Regex::new(r#"LANGUAGE="([^"]*)""#).unwrap();
-    let re_media_default = regex::Regex::new(r#"DEFAULT=YES"#).unwrap();
-    let re_media_uri = regex::Regex::new(r#"URI="([^"]*)""#).unwrap();
+    static RESOLUTION: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"RESOLUTION=\d+x(\d+)").unwrap());
+    static BANDWIDTH: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"BANDWIDTH=(\d+)").unwrap());
+    static MEDIA: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"#EXT-X-MEDIA:TYPE=AUDIO[^\n]*").unwrap());
+    static MEDIA_NAME: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"NAME="([^"]*)""#).unwrap());
+    static MEDIA_LANG: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r#"LANGUAGE="([^"]*)""#).unwrap());
+    static MEDIA_URI: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"URI="([^"]*)""#).unwrap());
 
     let mut best_variant = String::new();
     let mut best_bw = 0;
@@ -362,20 +289,20 @@ fn parse_master_playlist(
     let mut audio_tracks = Vec::new();
 
     // Parse audio tracks
-    for caps in re_media.captures_iter(text) {
+    for caps in MEDIA.captures_iter(text) {
         let media_line = caps.get(0).map(|m| m.as_str()).unwrap_or("");
-        let name = re_media_name
+        let name = MEDIA_NAME
             .captures(media_line)
             .and_then(|c| c.get(1))
             .map(|m| m.as_str().to_string())
             .unwrap_or_default();
-        let language = re_media_lang
+        let language = MEDIA_LANG
             .captures(media_line)
             .and_then(|c| c.get(1))
             .map(|m| m.as_str().to_string())
             .unwrap_or_default();
-        let is_default = re_media_default.is_match(media_line);
-        let uri = re_media_uri
+        let is_default = media_line.contains("DEFAULT=YES");
+        let uri = MEDIA_URI
             .captures(media_line)
             .and_then(|c| c.get(1))
             .map(|m| m.as_str().to_string())
@@ -402,14 +329,14 @@ fn parse_master_playlist(
             continue;
         }
 
-        if let Some(caps) = re_resolution.captures(line)
+        if let Some(caps) = RESOLUTION.captures(line)
             && let Ok(h) = caps[1].parse::<u32>()
         {
             max_height = max_height.max(h);
         }
 
         let mut bw = 0;
-        if let Some(caps) = re_bandwidth.captures(line) {
+        if let Some(caps) = BANDWIDTH.captures(line) {
             bw = caps[1].parse().unwrap_or(0);
         }
 
@@ -435,46 +362,20 @@ fn parse_master_playlist(
     ))
 }
 
-async fn extract_first_segment(playlist_url: &str) -> Result<String> {
-    // Fetch the variant playlist to get the first segment URL
-    let client = reqwest::Client::builder()
-        .user_agent(DEFAULT_UA)
-        .timeout(Duration::from_secs(10))
-        .build()?;
-
-    let resp = client.get(playlist_url).send().await?;
-    if !resp.status().is_success() {
-        debug!(
-            "Failed to fetch playlist for segment extraction: {}",
-            resp.status()
-        );
-        return Ok(String::new());
-    }
-
-    let base_url = resp.url().clone();
-    let body = resp.text().await?;
-    let first_ts = body
+fn first_media_segment(text: &str, base: &Url) -> Option<Url> {
+    // Media playlists can use signed, fragmented MP4, or extensionless segment URLs.
+    // Preserve support for older TS lists without the HLS target-duration tag.
+    let media_playlist = text
         .lines()
-        .find(|line| line.ends_with(".ts") && !line.starts_with('#'))
-        .map(|s| s.trim().to_string());
-
-    match first_ts {
-        Some(ts_url) => {
-            // Resolve relative URL to absolute
-            if ts_url.starts_with("http://") || ts_url.starts_with("https://") {
-                Ok(ts_url)
-            } else {
-                match base_url.join(&ts_url) {
-                    Ok(u) => Ok(u.to_string()),
-                    Err(e) => {
-                        debug!("Failed to resolve segment URL: {}", e);
-                        Ok(String::new())
-                    }
-                }
-            }
-        }
-        None => Ok(String::new()),
-    }
+        .any(|line| line.trim_start().starts_with("#EXT-X-TARGETDURATION:"));
+    text.lines()
+        .map(str::trim)
+        .filter(|line| !line.is_empty() && !line.starts_with('#'))
+        .filter_map(|line| base.join(line).ok())
+        .find(|url| {
+            matches!(url.scheme(), "http" | "https")
+                && (media_playlist || url.path().to_ascii_lowercase().ends_with(".ts"))
+        })
 }
 
 fn valid_name(name: &str) -> bool {
@@ -577,4 +478,95 @@ fn title_case(s: &str) -> String {
         })
         .collect::<Vec<_>>()
         .join(" ")
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use tokio::io::{AsyncBufReadExt, AsyncWriteExt, BufReader};
+    use tokio::net::TcpListener;
+
+    #[tokio::test]
+    async fn reuses_the_media_playlist_and_requires_segment_bytes() {
+        let listener = TcpListener::bind("127.0.0.1:0").await.unwrap();
+        let base = format!("http://{}", listener.local_addr().unwrap());
+        let server = tokio::spawn(async move {
+            let mut paths = Vec::new();
+            loop {
+                let (mut socket, _) = listener.accept().await.unwrap();
+                let mut lines = BufReader::new(&mut socket).lines();
+                let request = lines.next_line().await.unwrap().unwrap();
+                let path = request.split_whitespace().nth(1).unwrap();
+                if path == "/done" {
+                    break;
+                }
+                let mut referer = false;
+                while let Some(line) = lines.next_line().await.unwrap() {
+                    if line.is_empty() {
+                        break;
+                    }
+                    referer |= line.eq_ignore_ascii_case("referer: https://station.test/player");
+                }
+                assert!(referer, "missing playback header on {path}");
+                let body = match path {
+                    "/master" => {
+                        "#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=200,RESOLUTION=1280x720\nlive/media.m3u8\n"
+                    }
+                    "/live/media.m3u8" => {
+                        "#EXTM3U\n#EXT-X-TARGETDURATION:5\n#EXTINF:5,\nchunk.m4s?sig=AbC\n"
+                    }
+                    "/live/chunk.m4s?sig=AbC" => "media bytes",
+                    "/empty" => "#EXTM3U\n#EXTINF:5,\nempty.ts\n",
+                    "/empty.ts" => "",
+                    _ => panic!("unexpected URL {path}"),
+                };
+                paths.push(path.to_owned());
+                let response = format!(
+                    "HTTP/1.1 200 OK\r\nContent-Length: {}\r\nConnection: close\r\n\r\n{body}",
+                    body.len()
+                );
+                socket.write_all(response.as_bytes()).await.unwrap();
+            }
+            paths
+        });
+        let client = Client::new();
+        let temp = tempfile::tempdir().unwrap();
+        let health = HealthCache::new(temp.path().join("health.json").to_str().unwrap())
+            .await
+            .unwrap();
+        let geo = GeoBlockedManager::new(temp.path().to_str().unwrap())
+            .await
+            .unwrap();
+        let mut ch = Channel::new(
+            format!("{base}/master"),
+            "Station News".into(),
+            String::new(),
+        );
+        ch.extra_headers
+            .insert("Referer".into(), "https://station.test/player".into());
+        let live = verify_channel(&client, ch.clone(), &health, &geo)
+            .await
+            .unwrap()
+            .unwrap();
+        assert_eq!(live.stream_url, ch.stream_url);
+        assert_eq!(live.height, 720);
+        ch.stream_url = format!("{base}/empty");
+        assert!(
+            verify_channel(&client, ch, &health, &geo)
+                .await
+                .unwrap()
+                .is_none()
+        );
+        let _ = client.get(format!("{base}/done")).send().await;
+        assert_eq!(
+            server.await.unwrap(),
+            [
+                "/master",
+                "/live/media.m3u8",
+                "/live/chunk.m4s?sig=AbC",
+                "/empty",
+                "/empty.ts"
+            ]
+        );
+    }
 }
