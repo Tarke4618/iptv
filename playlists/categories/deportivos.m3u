@@ -1,16 +1,14 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="ETBD.TV" tvg-name="ETB Deportes" tvg-logo="https://graph.facebook.com/deportes.eitb.kirolak/picture?width=200&height=200" tvg-country="Spain" tvg-language="Spanish" group-title="Deportivos",ETB Deportes [720p]
-#EXTVLCOPT:http-referrer=https://kirolakeitb.eus/es/kirolak-360/en-directo/
-#EXTKODIPROP:https://multimedia.eitb.eus/live-content/oka1hd-hls/master.m3u8=Referer=https%3A%2F%2Fkirolakeitb.eus%2Fes%2Fkirolak-360%2Fen-directo%2F
-https://multimedia.eitb.eus/live-content/oka1hd-hls/master.m3u8
-#EXTINF:-1 tvg-id="ETBD.TV" tvg-name="ETB Deportes [Mirror 2]" tvg-logo="https://graph.facebook.com/deportes.eitb.kirolak/picture?width=200&height=200" tvg-country="United States" tvg-language="English" group-title="Deportivos",ETB Deportes [Mirror 2] [720p]
+#EXTINF:-1 tvg-id="ETBD.TV" tvg-name="ETB Deportes" tvg-logo="https://graph.facebook.com/deportes.eitb.kirolak/picture?width=200&height=200" tvg-country="United States" tvg-language="English" group-title="Deportivos",ETB Deportes [720p]
 #EXTVLCOPT:http-referrer=https://kirolakeitb.eus/es/kirolak-360/en-directo/
 #EXTKODIPROP:https://multimedia.eitb.eus/live-content/oka3hd-hls/master.m3u8=Referer=https%3A%2F%2Fkirolakeitb.eus%2Fes%2Fkirolak-360%2Fen-directo%2F
 https://multimedia.eitb.eus/live-content/oka3hd-hls/master.m3u8
-#EXTINF:-1 tvg-id="futsalmafer.tv" tvg-name="Futsalmafer.tv" tvg-logo="https://graph.facebook.com/futsalmafer.tv/picture?width=200&height=200" tvg-country="United States" tvg-language="English" group-title="Deportivos",Futsalmafer.tv [1080p]
-https://play.agenciastreaming.com:8081/futsalmafertv/index.m3u8
-#EXTINF:-1 tvg-id="RMTV.TV" tvg-name="Real Madrid TV EN" tvg-logo="https://graph.facebook.com/RealMadrid/picture?width=200&height=200" tvg-country="Spain" tvg-language="Spanish" group-title="Deportivos",Real Madrid TV EN [720p]
-https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8
-#EXTINF:-1 tvg-id="TDP.TV" tvg-name="Teledeporte" tvg-logo="https://graph.facebook.com/teledeporteRTVE/picture?width=200&height=200" tvg-country="ES" tvg-language="English" group-title="Deportivos",Teledeporte [1080p]
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=15601&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]
+#EXTINF:-1 tvg-id="ETBD.TV" tvg-name="ETB Deportes [Mirror 2]" tvg-logo="https://graph.facebook.com/deportes.eitb.kirolak/picture?width=200&height=200" tvg-country="Spain" tvg-language="Spanish" group-title="Deportivos",ETB Deportes [Mirror 2] [720p]
+#EXTVLCOPT:http-referrer=https://kirolakeitb.eus/es/kirolak-360/en-directo/
+#EXTKODIPROP:https://multimedia.eitb.eus/live-content/oka1hd-hls/master.m3u8=Referer=https%3A%2F%2Fkirolakeitb.eus%2Fes%2Fkirolak-360%2Fen-directo%2F
+https://multimedia.eitb.eus/live-content/oka1hd-hls/master.m3u8
+#EXTINF:-1 tvg-id="Horse.TV" tvg-name="Horse TV" tvg-logo="https://graph.facebook.com/horsetvES/picture?width=200&height=200" tvg-country="IT" tvg-language="English" group-title="Deportivos",Horse TV [480p]
+https://squirrel.cdn.plenitas.pro/hprse-es/hls/master.m3u8
+#EXTINF:-1 tvg-id="Nautical_Channel.TV" tvg-name="Nautical Channel" tvg-logo="https://graph.facebook.com/nauticalchannelesp/picture?width=200&height=200" tvg-country="RU" tvg-language="English" group-title="Deportivos",Nautical Channel [480p]
+https://squirrel.cdn.plenitas.pro/nautical-es/hls/master.m3u8

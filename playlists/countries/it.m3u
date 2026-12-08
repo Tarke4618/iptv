@@ -1,81 +1,47 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="7RadioVisione.it@HD" tvg-name="7 RadioVisione" tvg-logo="https://radio7note.com/img/favicon/android-icon-192x192.png" tvg-country="IT" tvg-language="English" group-title="Music",7 RadioVisione [720p]
-https://stream10.xdevel.com/video1s976543-1932/stream/playlist.m3u8
-#EXTINF:-1 tvg-id="A2i TV" tvg-name="A2i TV" tvg-logo="https://i.imgur.com/tH7EZL4.jpg" tvg-country="IT" tvg-language="English" group-title="FRANCE",A2i TV
-https://stream.sen-gt.com/A2itv/myStream/chunklist_w1124459956.m3u8
-#EXTINF:-1 tvg-id="ACISportTV.it@SD" tvg-name="ACI Sport TV SD" tvg-logo="https://i.imgur.com/U8cHMOt.png" tvg-country="IT" tvg-language="English" group-title="Sports",ACI Sport TV SD [720p]
-https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8
-#EXTINF:-1 tvg-id="AlmaTV.it" tvg-name="Alma TV" tvg-logo="https://i.imgur.com/Y8JiDwN.png" tvg-country="IT" tvg-language="English" group-title="Italy",Alma TV [480p]
-https://5f11919dca3bd.streamlock.net/almatv/almatv/playlist.m3u8
+#EXTINF:-1 tvg-id="TravelTV.it" tvg-name="4K Travel [Mirror 2]" tvg-logo="https://i.imgur.com/aXAUyLN.png" tvg-country="IT" tvg-language="Hindi" group-title="Italy",4K Travel [Mirror 2] [480p]
+https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8
 #EXTINF:-1 tvg-id="alpauno" tvg-name="Alpauno" tvg-logo="https://i.imgur.com/4QKFtUa.png" tvg-country="IT" tvg-language="English" group-title="Italy",Alpauno [720p]
 https://5f22d76e220e1.streamlock.net/alpaunotv/alpaunotv/playlist.m3u8
-#EXTINF:-1 tvg-id="AntennaSicilia.it@SD" tvg-name="Antenna Sicilia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fc/Antennasicilia.png" tvg-country="IT" tvg-language="English" group-title="General",Antenna Sicilia [720p]
-https://antennasicilialive.cdn.netrw.it/antennasicilialive/hls/ccr/antennasicilia/master.m3u8
-#EXTINF:-1 tvg-id="antenna.sud" tvg-name="Antenna Sud" tvg-logo="https://i.imgur.com/b8y6ImZ.png" tvg-country="IT" tvg-language="English" group-title="Italy",Antenna Sud [1080p]
-https://live-antennasud.cdn.netrw.it/antennasud/hls/ccr/antennasud/master.m3u8
+#EXTINF:-1 tvg-id="am.terni.television" tvg-name="AM Terni Television" tvg-logo="https://i.imgur.com/XLuIz5j.png" tvg-country="IT" tvg-language="English" group-title="Italy",AM Terni Television [1080p]
+https://stream9.xdevel.com/video0s976364-1176/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="antenna.sud.extra" tvg-name="Antenna Sud Extra" tvg-logo="https://i.imgur.com/6tBv8VD.png" tvg-country="IT" tvg-language="English" group-title="Italy",Antenna Sud Extra [720p]
 https://live-antennasud.cdn.netrw.it/antennasud/hls/ccr/extra/master.m3u8
-#EXTINF:-1 tvg-id="arte.network.orler" tvg-name="Arte Network Orler" tvg-logo="https://i.imgur.com/DP5y0Er.png" tvg-country="IT" tvg-language="French" group-title="Italy",Arte Network Orler [720p]
-https://tsw.streamingwebtv24.it:1936/artenetwork/artenetwork/playlist.m3u8
-#EXTINF:-1 tvg-id="bella.e.monella.tv" tvg-name="Bella e Monella TV" tvg-logo="https://i.imgur.com/yZONx5f.png" tvg-country="IT" tvg-language="English" group-title="Italy",Bella e Monella TV [720p]
-https://58d921499d3d3.streamlock.net/RadioBelllaemonellaTV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="bergamo.tv" tvg-name="Bergamo Tv" tvg-logo="https://i.imgur.com/1doR6Vl.png" tvg-country="IT" tvg-language="English" group-title="Italy",Bergamo Tv [1080p]
-https://db142859fd5541b09de25d6507f1f2d3.msvdn.net/live/S17501676/oIxAsgEEA46M/playlist.m3u8?DVR
+#EXTINF:-1 tvg-id="AuroraArte.it@SD" tvg-name="Aurora Arte" tvg-logo="https://i.imgur.com/Y1Yq3iV.png" tvg-country="IT" tvg-language="English" group-title="Culture",Aurora Arte [480p]
+https://59d7d6f47d7fc.streamlock.net/auroraarte/auroraarte/playlist.m3u8
 #EXTINF:-1 tvg-id="BikeChannel.it@HD" tvg-name="Bike Channel HD" tvg-logo="https://i.imgur.com/WrNxg2k.png" tvg-country="IT" tvg-language="English" group-title="Undefined",Bike Channel HD [1080p]
 https://018e1901ad234f04ae16388eda6778e5.msvdn.net/live/S94763187/reFXDHQfBndw/playlist.m3u8
 #EXTINF:-1 tvg-id="brindiamo" tvg-name="Brindiamo!" tvg-logo="" tvg-country="IT" tvg-language="English" group-title="Lifestyle",Brindiamo! [720p]
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads._fw_app_bundle=&ads._fw_app_store_url=rakuten.tv&ads._fw_content_category=IAB1&ads._fw_content_genre=entertainment&ads._fw_content_language=it&ads._fw_content_rating=tv-g&ads._fw_deviceMake&ads._fw_device_model&ads._fw_devicetype=3-connected_tv&ads._fw_gdpr=1&ads._fw_gdpr_consent&ads._fw_is_lat=1&ads._ifa_type&ads.amznbrmid&ads.amznregion&ads.amznslots&ads.appName=RakutenTV&ads.app_version&ads.brand_name&ads.caid=Brindiamo%21&ads.content_livestream=0&ads.csid=zeus_it_okproductionsbrindiamotv_ssai&ads.extra_eids&ads.gam_correlator&ads.google_ad_manager_nonce&ads.inv_partner_domain=rakuten.tv&ads.network_name=RakutenTV&ads.os_language&ads.placement=1&ads.prodq=1&ads.rakuten_content_type=live_channels&ads.rakuten_device_type=web&ads.rakuten_device_year&ads.rakuten_env=prod&ads.rakuten_market=it&ads.rakuten_pod_type=playerpage_midroll&ads.rakuten_rtv_content_id=3783&ads.rakuten_streaming_id=e011d3a4-2d83-4806-86cb-935ab91f1d9a&ads.rakuten_user_type=visitor&ads.rtv_channel_name=brindiamo_it&ads.tivo_devcountry&ads.tivo_devmakedate&ads.tivo_mvpd&ads.tivo_platform&ads.tivo_usid&ads.tivo_uxloc&ads.xumo_channelId=88883014&ads.xumo_channel_id=88883014&ads.xumo_contentId=2791&ads.xumo_contentName=OKProductionsBrindiamoTV&ads.xumo_ifa&ads.xumo_ifaType=ppid&ads.xumo_providerId=2791&ads.xumo_providerName=brindiamo-ita-rakutentv&ads.xumo_streamId=88883014
 #EXTINF:-1 tvg-id="CacciaePesca.it@SD" tvg-name="Caccia e Pesca" tvg-logo="https://i.imgur.com/uZr0cXB.png" tvg-country="IT" tvg-language="English" group-title="Outdoor",Caccia e Pesca [720p]
 http://102.129.186.182:81/cacciapesca/index.m3u8
-#EXTINF:-1 tvg-id="CameradeiDeputati.it@SD" tvg-name="Camera dei Deputati" tvg-logo="https://i.imgur.com/hv4zi9N.png" tvg-country="IT" tvg-language="English" group-title="Legislative",Camera dei Deputati
-https://video-ar.radioradicale.it/diretta/camera2/playlist.m3u8
-#EXTINF:-1 tvg-id="canale.10" tvg-name="Canale 10" tvg-logo="https://i.imgur.com/KuQcjYV.png" tvg-country="IT" tvg-language="English" group-title="Italy",Canale 10 [720p]
-https://nrvideo1.newradio.it:1936/desxcerbht/desxcerbht/playlist.m3u8
-#EXTINF:-1 tvg-id="Canale5.it@HD" tvg-name="Canale 5 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Canale_5_-_2018_logo.svg/960px-Canale_5_-_2018_logo.svg.png" tvg-country="IT" tvg-language="English" group-title="Entertainment",Canale 5 HD [1080p]
-https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/canale_5/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="canale.8.campania" tvg-name="Canale 8 Campania" tvg-logo="https://i.imgur.com/ElAS2WC.png" tvg-country="IT" tvg-language="English" group-title="Italy",Canale 8 Campania [480p]
 https://59d7d6f47d7fc.streamlock.net/canale8/canale8/playlist.m3u8
+#EXTINF:-1 tvg-id="CanaleItalia.it" tvg-name="Canale Italia" tvg-logo="https://i.imgur.com/QlwLRyh.png" tvg-country="IT" tvg-language="English" group-title="Italy",Canale Italia [480p]
+https://ovp-live.akamaized.net/ac115_live/canale1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Canale7.it@SD" tvg-name="Canale7" tvg-logo="https://canale7.tv/assets/front/img/fb_logo.jpg" tvg-country="IT" tvg-language="English" group-title="General",Canale7 [720p]
 http://wms.shared.streamshow.it/canale7/canale7/playlist.m3u8
-#EXTINF:-1 tvg-id="Canale8.it@SD" tvg-name="Canale8" tvg-logo="https://i.imgur.com/xwYmFgj.png" tvg-country="IT" tvg-language="English" group-title="Undefined",Canale8 [480p]
-http://wms.shared.streamshow.it/canale8/canale8/playlist.m3u8
-#EXTINF:-1 tvg-id="Class.CNBC.it" tvg-name="Class CNBC Ⓖ" tvg-logo="https://i.imgur.com/oAiSU8O.png" tvg-country="IT" tvg-language="English" group-title="Italy",Class CNBC Ⓖ [1080p]
-https://amg14891-amg14891c5-amgplt0020.playout.now3.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="class-cnbc" tvg-name="Class CNBC" tvg-logo="" tvg-country="IT" tvg-language="English" group-title="Notizie",Class CNBC [1080p]
+https://amg14891-amg14891c5-amgplt0148.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg14891-amg14891c5-amgplt0148/playlist.m3u8?ads_amagi_channel_id=1083&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB12&ads_content_genre=news%2Cbusiness&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=151.82.55.4&ads_market=it&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=12&ads_rtv_channel_name=class-cnbc_it&ads_rtv_content_id=7390&ads_rtv_content_language=it&ads_rtvid=271861&ads_streaming_id=e262f992-d572-4128-92bf-586a4fd5a920&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
 #EXTINF:-1 tvg-id="company.tv" tvg-name="Company Tv" tvg-logo="https://i.imgur.com/IbabUDd.png" tvg-country="IT" tvg-language="English" group-title="Italy",Company Tv [720p]
 https://company.fluid.stream/CompanyTV/smil:Company_ALL.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="DellaTV.it@HD" tvg-name="DellaTV" tvg-logo="https://i.imgur.com/6lvQ3Xz.png" tvg-country="IT" tvg-language="English" group-title="General",DellaTV [720p]
-https://183.giatvcdn.com/giatvplayout7/giatv-211474/playlist.m3u8
-#EXTINF:-1 tvg-id="delta.tv.mirror.3" tvg-name="Delta Tv [Mirror 3]" tvg-logo="https://i.imgur.com/mfwVXt7.png" tvg-country="IT" tvg-language="English" group-title="Italy",Delta Tv [Mirror 3]
-http://hbbtv-server.zivoli.it:8080/hls/deltatv/deltatv/index.m3u8
 #EXTINF:-1 tvg-id="Deluxe139.it@SD" tvg-name="Deluxe 139" tvg-logo="https://i.imgur.com/NbsGekl.png" tvg-country="IT" tvg-language="English" group-title="Undefined",Deluxe 139 [480p]
 https://59d7d6f47d7fc.streamlock.net/pierstyle/pierstyle/playlist.m3u8
-#EXTINF:-1 tvg-id="easy.tv.canale.190" tvg-name="Easy Tv Canale 190" tvg-logo="https://i.imgur.com/LKrVuRR.jpg" tvg-country="IT" tvg-language="English" group-title="Italy",Easy Tv Canale 190 [1080p]
-https://diretta.arcapuglia.it:8080/live/easytv/index.m3u8
-#EXTINF:-1 tvg-id="enjoy.television" tvg-name="Enjoy Television" tvg-logo="https://hostux.pics/images/2026/09/11/04_enjoy_television1ad11f59484e0115.png" tvg-country="IT" tvg-language="English" group-title="Italy",Enjoy Television [720p]
-https://str27.fluid.stream/EnjoyTelevision/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="esperia.tv" tvg-name="Esperia Tv" tvg-logo="https://patbuweb.com/tivustream/chanlogoz/ita/esperiatv.png" tvg-country="IT" tvg-language="English" group-title="Italy",Esperia Tv [720p]
 https://59d7d6f47d7fc.streamlock.net/esperiatv/esperiatv/playlist.m3u8
-#EXTINF:-1 tvg-id="extra.tv" tvg-name="Extra Tv" tvg-logo="https://i.imgur.com/KCBurST.png" tvg-country="IT" tvg-language="English" group-title="Italy",Extra Tv
-https://rst2.saiuzwebnetwork.it:8081/extratvlive/index.m3u8
-#EXTINF:-1 tvg-id="FMITALIA.it@SD" tvg-name="FM ITALIA" tvg-logo="https://i.imgur.com/54CO2u9.png" tvg-country="IT" tvg-language="English" group-title="Music",FM ITALIA [1080p]
-https://stream2.xdevel.com/video0s975817-1183/stream/playlist.m3u8
+#EXTINF:-1 tvg-id="fano.tv" tvg-name="Fano Tv" tvg-logo="https://i.imgur.com/orqEzJ6.png" tvg-country="IT" tvg-language="English" group-title="Italy",Fano Tv [1080p]
+https://diretta.arcapuglia.it:8080/live/fanotv/index.m3u8
+#EXTINF:-1 tvg-id="fascino.tv" tvg-name="Fascino Tv" tvg-logo="https://i.imgur.com/4XYYY5B.png" tvg-country="IT" tvg-language="English" group-title="Italy",Fascino Tv [1080p]
+https://64b16f23efbee.streamlock.net/canale157/canale157/playlist.m3u8
 #EXTINF:-1 tvg-id="gambero-rosso" tvg-name="Gambero Rosso" tvg-logo="" tvg-country="IT" tvg-language="English" group-title="Cucina",Gambero Rosso [1080p]
 https://amg14891-amg14891c3-amgplt0165.playout.now3.amagi.tv/playlist/amg14891-amg14891c3-amgplt0165/playlist.m3u8?ads_amagi_channel_id=1027&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=cooking&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=151.82.55.4&ads_market=it&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=gambero-rosso_it&ads_rtv_content_id=7031&ads_rtv_content_language=it&ads_rtvid=271861&ads_streaming_id=0c5edd85-1389-4ab0-8362-a865c9e115fa&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
-#EXTINF:-1 tvg-id="Giallo.it@SD" tvg-name="Giallo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Giallo_-_Logo_2014.svg/960px-Giallo_-_Logo_2014.svg.png" tvg-country="IT" tvg-language="English" group-title="Entertainment",Giallo [1080p]
-https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/GIALLO/CMAF/index.m3u8
-#EXTINF:-1 tvg-id="globo.tv.mirror.2" tvg-name="Globo Tv [Mirror 2]" tvg-logo="https://i.imgur.com/lR08pb3.jpeg" tvg-country="IT" tvg-language="English" group-title="Italy",Globo Tv [Mirror 2] [720p]
-https://nrvideo1.newradio.it:1936/awrgaebshj/awrgaebshj/playlist.m3u8
-#EXTINF:-1 tvg-id="grp.televisione" tvg-name="GRP Televisione" tvg-logo="https://i.imgur.com/1zNPpVE.png" tvg-country="IT" tvg-language="English" group-title="Italy",GRP Televisione [720p]
-https://webstream.multistream.it/memfs/a3195c96-f884-4c74-924f-2648814fc0b5.m3u8
-#EXTINF:-1 tvg-id="GRPVERATV.it@SD" tvg-name="GRP VERATV" tvg-logo="https://i.imgur.com/jasSHXJ.png" tvg-country="IT" tvg-language="English" group-title="General",GRP VERATV
-https://webstream.multistream.it/memfs/a3195c96-f884-4c74-924f-2648814fc0b5_output_0.m3u8
-#EXTINF:-1 tvg-id="horse.tv.mirror.3" tvg-name="Horse Tv [Mirror 3]" tvg-logo="https://image-cdn.metaxplay.tv/cmsMediaImage/202409/12921_720p_f_16x9.webp?v=1725346908" tvg-country="IT" tvg-language="English" group-title="BF | Horse Riding",Horse Tv [Mirror 3] [720p]
-https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=66d138b516e22be6830d8107&AV_CHANNEL_NAME=HORSE-TV&AV_CONTENT_LANGUAGE=en&AV_CONTENT_RATING=TV-G&cb=MX_CACHEBUSTER&AV_APPPKGNAME=MX_APP_BUNDLE&AV_APPNAME=MX_APP_NAME&AV_APPSTOREURL=MX_APP_STORE_URL&AV_WIDTH=MX_WIDTH&AV_HEIGHT=MX_HEIGHT&AV_LANGUAGE=MX_DEVICE_LANGUAGE&AV_IFA_TYPE=MX_IFA_TYPE&AV_CATEGORY=IAB17-16&AV_TITLE=HORSE-TV&AV_EPISODE=MX_CONTENT_EPISODE&AV_CONTENT_GENRE=Horse%20Riding&AV_GDPR=MX_GDPR&AV_CONSENT=MX_CONSENT&AV_COPPA=MX_COPPA&AV_IDFA=MX_IFA&AV_CCPA=MX_US_PRIVACY&AV_CONTENT_CHANNEL=HORSE-TV&AV_CUSTOM17=Google--520678__86__12921__0__0__0____MP&AV_CUSTOM18=MX_GIVN&AV_CUSTOM19=pn%3D2v2lTwj4%26context%3Dmid-12921
+#EXTINF:-1 tvg-id="Horse.TV" tvg-name="Horse TV" tvg-logo="https://graph.facebook.com/horsetvES/picture?width=200&height=200" tvg-country="IT" tvg-language="English" group-title="Deportivos",Horse TV [480p]
+https://squirrel.cdn.plenitas.pro/hprse-es/hls/master.m3u8
+#EXTINF:-1 tvg-id="HSE.de@SD" tvg-name="Hse24" tvg-logo="https://i.imgur.com/IecRNCk.png" tvg-country="IT" tvg-language="English" group-title="Shop",Hse24 [1080p]
+https://hse24.akamaized.net/hls/live/2006663/hse24/playlist.m3u8
 #EXTINF:-1 tvg-id="IcaroTV.it@SD" tvg-name="Icaro TV" tvg-logo="https://i.imgur.com/nWBWzNy.png" tvg-country="IT" tvg-language="English" group-title="General",Icaro TV [720p]
 https://59d7d6f47d7fc.streamlock.net/icarotv/icarotv/playlist.m3u8
-#EXTINF:-1 tvg-id="Italia1.it@HD" tvg-name="Italia 1 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Italia_1_logo.svg/500px-Italia_1_logo.svg.png" tvg-country="IT" tvg-language="English" group-title="General",Italia 1 HD [720p]
-https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/italia_1/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Italia2.it@SD" tvg-name="Italia2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Logo_Italia2.svg/960px-Logo_Italia2.svg.png" tvg-country="IT" tvg-language="English" group-title="Entertainment",Italia2 [720p]
 https://59d7d6f47d7fc.streamlock.net/italia2/italia2/playlist.m3u8
 #EXTINF:-1 tvg-id="Italiana.it@SD" tvg-name="Italiana" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/98/Italiana_%282026%29.svg/revision/latest?cb=20260824144626" tvg-country="IT" tvg-language="English" group-title="Documentary",Italiana [1080p]
@@ -86,58 +52,42 @@ https://d3k8wzt41aflvx.cloudfront.net/RAIScuola/Live.m3u8
 https://play.video.serverroom.net/lanuovatvbas/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="la.tenda.tv" tvg-name="La Tenda Tv" tvg-logo="https://i.imgur.com/XnBp0hT.png" tvg-country="IT" tvg-language="English" group-title="Italy",La Tenda Tv [1080p]
 https://2-fss-1.streamhoster.com/pl_148/206202-2980948-1/playlist.m3u8
-#EXTINF:-1 tvg-id="LA7.HD.it" tvg-name="LA7 HD [Mirror 2]" tvg-logo="https://i.imgur.com/F90mpSa.png" tvg-country="IT" tvg-language="English" group-title="Italy",LA7 HD [Mirror 2] [720p]
+#EXTINF:-1 tvg-id="LA7.HD.it" tvg-name="La7" tvg-logo="https://i.imgur.com/F90mpSa.png" tvg-country="IT" tvg-language="English" group-title="Italy",La7 [720p]
 https://d1chghleocc9sm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-evfku205gqrtf/Live.m3u8
-#EXTINF:-1 tvg-id="lab.tv" tvg-name="Lab Tv" tvg-logo="https://i.imgur.com/OpRS6Fl.png" tvg-country="IT" tvg-language="English" group-title="Italy",Lab Tv [1080p]
-https://customer-yzibk50951uq418a.cloudflarestream.com/a58893dee4b9922a75e41b4ec4243f84/manifest/video.m3u8
-#EXTINF:-1 tvg-id="LazioStyleChannel.it@HD" tvg-name="Lazio Style Channel HD" tvg-logo="https://i.imgur.com/vDB8HFq.png" tvg-country="IT" tvg-language="English" group-title="Sports",Lazio Style Channel HD [1080p]
-https://distribution.sportitalialive.it/origin/laziostyle_abr/playlist.m3u8
+#EXTINF:-1 tvg-id="La7Cinema.it@HD" tvg-name="La7 Cinema" tvg-logo="https://i.imgur.com/khPweok.png" tvg-country="IT" tvg-language="English" group-title="Undefined",La7 Cinema [720p]
+http://102.129.186.182:81/la7d/index.m3u8
+#EXTINF:-1 tvg-id="le.cronache.lucane.tv" tvg-name="Le Cronache Lucane Tv" tvg-logo="https://i.imgur.com/EBY3IZL.jpg" tvg-country="IT" tvg-language="English" group-title="Italy",Le Cronache Lucane Tv [720p]
+http://stucazz.com:8888/hls/cronache.m3u8
+#EXTINF:-1 tvg-id="LeCronacheTV.it@SD" tvg-name="Le Cronache TV" tvg-logo="https://i.imgur.com/d8ziiEJ.png" tvg-country="IT" tvg-language="English" group-title="General",Le Cronache TV [720p]
+http://77.68.40.210:8888/hls/cronache.m3u8
+#EXTINF:-1 tvg-id="LombardiaTV.it@SD" tvg-name="Lombardia TV" tvg-logo="https://i.imgur.com/frVhm9q.png" tvg-country="IT" tvg-language="English" group-title="General",Lombardia TV [720p]
+https://5db313b643fd8.streamlock.net/lmbiatv/lmbiatv/playlist.m3u8
 #EXTINF:-1 tvg-id="maria.vision" tvg-name="Maria Vision" tvg-logo="https://i.imgur.com/fdx5YXi.png" tvg-country="IT" tvg-language="English" group-title="Italy",Maria Vision [1080p]
 https://1601580044.rsc.cdn77.org/live/_jcn_/amls:CHANNEL_2/playlist.m3u8
-#EXTINF:-1 tvg-id="MedjugorjeItaliaTV.it@SD" tvg-name="Medjugorje Italia TV" tvg-logo="https://i.imgur.com/hkZScXf.png" tvg-country="IT" tvg-language="English" group-title="Religious",Medjugorje Italia TV [720p]
-https://5f22d76e220e1.streamlock.net/medjugorjeitaliatv/medjugorjeitaliatv/playlist.m3u8
-#EXTINF:-1 tvg-id="MilanTV.it@SD" tvg-name="Milan" tvg-logo="https://i.imgur.com/gAMQfUw.png" tvg-country="IT" tvg-language="English" group-title="Sports",Milan [720p]
-http://team-tv.co:81/milan/index.m3u8
-#EXTINF:-1 tvg-id="MinformoTV.it@SD" tvg-name="Minformo TV" tvg-logo="https://i.imgur.com/9Oq6fLw.png" tvg-country="IT" tvg-language="English" group-title="News",Minformo TV [720p]
-https://5db313b643fd8.streamlock.net/MinformoTV/MinformoTV/playlist.m3u8
-#EXTINF:-1 tvg-id="motori.tv" tvg-name="Motori Tv" tvg-logo="https://i.imgur.com/NWXQKbl.png" tvg-country="IT" tvg-language="English" group-title="Italy",Motori Tv [720p]
-https://64b16f23efbee.streamlock.net/servizio01/servizio01/playlist.m3u8
-#EXTINF:-1 tvg-id="Nove.it@SD" tvg-name="Nove" tvg-logo="https://i.imgur.com/rTjIkGO.png" tvg-country="IT" tvg-language="English" group-title="General",Nove [1080p]
-https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/NOVE/CMAF/index.m3u8
-#EXTINF:-1 tvg-id="nti.canale.271" tvg-name="NTI Canale 271" tvg-logo="https://i.imgur.com/zlmcUe0.jpg" tvg-country="IT" tvg-language="English" group-title="Italy",NTI Canale 271 [720p]
-https://www.ntimedia.it/video/S0B/S0B_master.m3u8
+#EXTINF:-1 tvg-id="MariaVisionItalia.it@SD" tvg-name="Maria Vision Italia" tvg-logo="https://i.imgur.com/gP3XAlV.jpeg" tvg-country="IT" tvg-language="English" group-title="Religious",Maria Vision Italia [1080p]
+https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:CHANNEL_2/playlist.m3u8
 #EXTINF:-1 tvg-id="NTN.ua@SD" tvg-name="NTN" tvg-logo="https://i.imgur.com/AmyCNJv.png" tvg-country="IT" tvg-language="English" group-title="General",NTN [720p]
 https://cdn15.live-tv.cloud/ua_infinitas_tv/ntn-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="nuvola.tv" tvg-name="Nuvola Tv" tvg-logo="https://i.imgur.com/EDGez2x.png" tvg-country="IT" tvg-language="English" group-title="Italy",Nuvola Tv [720p]
 https://stream.nuvola.tv:8181/memfs/4aaa6328-1879-4ebf-b18a-498146d0c61c.m3u8
-#EXTINF:-1 tvg-id="onda.novara.tv" tvg-name="Onda Novara Tv" tvg-logo="https://i.imgur.com/Qoh9CFy.png" tvg-country="IT" tvg-language="English" group-title="Italy",Onda Novara Tv [720p]
-https://585b674743bbb.streamlock.net/9006/9006/playlist.m3u8
-#EXTINF:-1 tvg-id="onda.tv.sicilia" tvg-name="Onda Tv Sicilia" tvg-logo="https://i.imgur.com/0c5Y6lr.png" tvg-country="IT" tvg-language="English" group-title="Italy",Onda Tv Sicilia [480p]
-https://5926fc9c7c5b2.streamlock.net/9040/9040/playlist.m3u8
+#EXTINF:-1 tvg-id="OndaNovaraTV.it@SD" tvg-name="Onda Novara TV" tvg-logo="https://i.imgur.com/DTxhOhT.png" tvg-country="IT" tvg-language="English" group-title="General",Onda Novara TV [720p]
+https://585b674743bbb.streamlock.net/9006/9006/master.m3u8
 #EXTINF:-1 tvg-id="onda.web.radio" tvg-name="Onda Web Radio" tvg-logo="https://i.imgur.com/3hTvrC8.jpg" tvg-country="IT" tvg-language="English" group-title="Italy",Onda Web Radio [480p]
 http://178.33.224.197:1935/ondaradioweb/ondaradioweb/playlist.m3u8
-#EXTINF:-1 tvg-id="OrlerTV.it@SD" tvg-name="Orler TV" tvg-logo="https://i.imgur.com/Ia7iULa.png" tvg-country="IT" tvg-language="English" group-title="Culture",Orler TV
-https://w1.mediastreaming.it/orlertv/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="PaciContemporaryChannel.it@SD" tvg-name="Paci Contemporary Channel" tvg-logo="https://i.imgur.com/RtOvD2M.png" tvg-country="IT" tvg-language="English" group-title="Culture",Paci Contemporary Channel [720p]
-https://5f22d76e220e1.streamlock.net/pacicontemporarychannel/pacicontemporarychannel/playlist.m3u8
-#EXTINF:-1 tvg-id="ParolediVita.it@SD" tvg-name="Paroledivita" tvg-logo="https://i.imgur.com/vkFlXbR.png" tvg-country="IT" tvg-language="English" group-title="Religious",Paroledivita [1080p]
+#EXTINF:-1 tvg-id="ParolediVita.it@SD" tvg-name="Parole di Vita" tvg-logo="https://i.imgur.com/vkFlXbR.png" tvg-country="IT" tvg-language="English" group-title="Religious",Parole di Vita [1080p]
 https://stream.paroledivita.org/paroledivita.m3u8
+#EXTINF:-1 tvg-id="partenope.tv" tvg-name="Partenope Tv" tvg-logo="https://i.imgur.com/FtuWkj1.png" tvg-country="IT" tvg-language="English" group-title="Italy",Partenope Tv [1080p]
+https://diretta.arcapuglia.it:8080/live/partenope/index.m3u8
 #EXTINF:-1 tvg-id="PeerTVAltoAdige.it@SD" tvg-name="Peer TV Alto Adige" tvg-logo="https://www.peer.biz/peertv-iptv/peer-tv-alto-adige.png" tvg-country="IT" tvg-language="English" group-title="Outdoor;Travel",Peer TV Alto Adige
 https://iptv.peer.biz/live/peertv-it.m3u8
-#EXTINF:-1 tvg-id="PeerTVSouthTyrol.it@SD" tvg-name="Peer TV South Tyrol" tvg-logo="https://www.peer.biz/peertv-iptv/peer-tv-south-tyrol.png" tvg-country="IT" tvg-language="English" group-title="Outdoor;Travel",Peer TV South Tyrol
-https://iptv.peer.biz/live/peertv-en.m3u8
 #EXTINF:-1 tvg-id="PeerTVSudtirol.it@SD" tvg-name="Peer TV Sudtirol" tvg-logo="https://www.peer.biz/peertv-iptv/peer-tv-suedtirol.png" tvg-country="IT" tvg-language="English" group-title="Outdoor;Travel",Peer TV Sudtirol
 https://iptv.peer.biz/live/peertv.m3u8
 #EXTINF:-1 tvg-id="PescaeCaccia.it@SD" tvg-name="Pesca e Caccia" tvg-logo="https://i.imgur.com/nW5dJBl.png" tvg-country="IT" tvg-language="English" group-title="Outdoor",Pesca e Caccia [720p]
 http://102.129.186.182:81/pescacaccia/index.m3u8
-#EXTINF:-1 tvg-id="prima.tv.napoli" tvg-name="Prima Tv Napoli" tvg-logo="https://i.imgur.com/yPuQeEy.jpg" tvg-country="IT" tvg-language="English" group-title="Italy",Prima Tv Napoli [720p]
-https://57068da1deb21.streamlock.net/primatvnapoli/primatvnapoli/playlist.m3u8
-#EXTINF:-1 tvg-id="PrimaFree.it@SD" tvg-name="Primafree" tvg-logo="https://irp.cdn-website.com/184bfd6a/MOBILE/jpg/477.jpg" tvg-country="IT" tvg-language="English" group-title="General",Primafree [720p]
-https://5f22d76e220e1.streamlock.net/primafree/primafree/playlist.m3u8
-#EXTINF:-1 tvg-id="quarto.canale.flegreo" tvg-name="Quarto Canale Flegreo" tvg-logo="https://i.imgur.com/8RKY3Du.png" tvg-country="IT" tvg-language="English" group-title="Italy",Quarto Canale Flegreo [720p]
-http://live.mariatvcdn.com/dialogos/171e41deedf405f10c7dd6311387fb43.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="R101TV.it" tvg-name="R101 TV Ⓖ" tvg-logo="https://i.imgur.com/mWeEa9T.png" tvg-country="IT" tvg-language="English" group-title="Italy",R101 TV Ⓖ [1080p]
-https://live02-seg.msr.cdn.mediaset.net/live/ch-er/er-clr.isml/index.m3u8
+#EXTINF:-1 tvg-id="Pop.uk@SD" tvg-name="POP" tvg-logo="https://i.imgur.com/fGUlCY3.png" tvg-country="IT" tvg-language="English" group-title="Undefined",POP [1080p]
+https://amg01753-narrativeentert-popkids-lggb-xyy5k.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-popkids-lggb/playlist.m3u8
+#EXTINF:-1 tvg-id="pop-kids" tvg-name="POP [Mirror 2]" tvg-logo="" tvg-country="IT" tvg-language="English" group-title="Kids",POP [Mirror 2] [1080p]
+https://narrative-popkids-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-narrative-popkids-rakuten/CDN/master.m3u8?ads_amagi_channel_id=850&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=children&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=54.229.151.97&ads_market=ie&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=pop-kids_ie&ads_rtv_content_id=6297&ads_rtv_content_language=en&ads_rtvid=271863&ads_streaming_id=997c2509-08d3-4901-b049-02e1ae4a6928&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
 #EXTINF:-1 tvg-id="Radio105TV.it" tvg-name="Radio 105 TV Ⓖ" tvg-logo="https://i.imgur.com/3NiLKvj.png" tvg-country="IT" tvg-language="English" group-title="Italy",Radio 105 TV Ⓖ [1080p]
 https://live02-seg.msr.cdn.mediaset.net/live/ch-ec/ec-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="radio.3m.inblu" tvg-name="Radio 3M InBlu" tvg-logo="https://i.imgur.com/d7O7Uqa.png" tvg-country="IT" tvg-language="English" group-title="Italy",Radio 3M InBlu
@@ -146,168 +96,98 @@ https://stream.mariatvcdn.com/telemistrettaradio/900bfcc0f9012ea272584fd5ff5281b
 http://178.32.140.155/canale51/canale51/playlist.m3u8
 #EXTINF:-1 tvg-id="radio.51.tv.mirror.2" tvg-name="Radio 51 Tv [Mirror 2]" tvg-logo="https://uaznao.com/wp-content/uploads/2023/03/radio51.png" tvg-country="IT" tvg-language="English" group-title="Italy",Radio 51 Tv [Mirror 2]
 https://59d7d6f47d7fc.streamlock.net/canale51/canale51/chunklist_w1193883900.m3u8
-#EXTINF:-1 tvg-id="radio.arancia.tv" tvg-name="Radio Arancia TV" tvg-logo="https://hostux.pics/images/2026/09/11/05_radio_arancia_tv84cccbbd33923281.png" tvg-country="IT" tvg-language="English" group-title="Italy",Radio Arancia TV [720p]
-https://stream3.xdevel.com/video0s975447-164/stream/playlist.m3u8
-#EXTINF:-1 tvg-id="radio.bianconera.tv" tvg-name="Radio Bianconera TV" tvg-logo="https://hostux.pics/images/2026/09/11/06_radio_bianconera_tv4a5c7bf00662f7ba.png" tvg-country="IT" tvg-language="English" group-title="Italy",Radio Bianconera TV [720p]
-https://tmw.fluid.stream/RadioBianconeraTV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="RadioBirikinaTV.it@SD" tvg-name="Radio Birikina Tv" tvg-logo="https://i.imgur.com/CFAx6m5.png" tvg-country="IT" tvg-language="English" group-title="Undefined",Radio Birikina Tv [720p]
+#EXTINF:-1 tvg-id="RadioBirikinaTV.it@SD" tvg-name="Radio Birikina TV" tvg-logo="https://i.imgur.com/CFAx6m5.png" tvg-country="IT" tvg-language="English" group-title="Undefined",Radio Birikina TV [720p]
 https://56b50ada2d659.streamlock.net/RadioBirikinaTV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="radio.birikina.tv.mirror.2" tvg-name="Radio Birikina Tv [Mirror 2]" tvg-logo="https://uaznao.com/wp-content/uploads/2023/03/radiobirikina.png" tvg-country="IT" tvg-language="English" group-title="Italy",Radio Birikina Tv [Mirror 2]
-https://tvd-bk.fluid.stream/RadioBirikinaTV/livestream/chunklist_w84398277.m3u8
 #EXTINF:-1 tvg-id="RadioBrunoTV.it@SD" tvg-name="Radio Bruno TV" tvg-logo="https://i.imgur.com/WBcwDb7.png" tvg-country="IT" tvg-language="English" group-title="Music",Radio Bruno TV [720p]
 http://stream7.xdevel.com/video0s975758-1051/stream/playlist.m3u8
-#EXTINF:-1 tvg-id="radio.delta.1.tv" tvg-name="Radio Delta 1 TV" tvg-logo="https://hostux.pics/images/2026/09/11/07_radio_delta_1_tvc17419f8a8df1da6.png" tvg-country="IT" tvg-language="English" group-title="Italy",Radio Delta 1 TV [720p]
-https://stream6.xdevel.com/video0s976486-1271/stream/playlist.m3u8
-#EXTINF:-1 tvg-id="radio.digiesse.tv" tvg-name="Radio Digiesse TV" tvg-logo="https://hostux.pics/images/2026/09/11/08_radio_digiesse_tv62f4f919c0d901ef.png" tvg-country="IT" tvg-language="English" group-title="Italy",Radio Digiesse TV [720p]
-https://w1.mediastreaming.it/digiesse/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="radio.ibiza" tvg-name="Radio Ibiza" tvg-logo="https://i.imgur.com/uu0DHY5.png" tvg-country="IT" tvg-language="English" group-title="Italy",Radio Ibiza [720p]
+#EXTINF:-1 tvg-id="RadioIbizaTV.it@SD" tvg-name="Radio Ibiza" tvg-logo="https://i.imgur.com/KfFqYQi.png" tvg-country="IT" tvg-language="English" group-title="Undefined",Radio Ibiza [720p]
+https://5929b138b139d.streamlock.net/RadioIbizaTV/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="radio.ibiza.mirror.2" tvg-name="Radio Ibiza [Mirror 2]" tvg-logo="https://i.imgur.com/uu0DHY5.png" tvg-country="IT" tvg-language="English" group-title="Italy",Radio Ibiza [Mirror 2] [720p]
 https://str48.fluid.stream/RadioIbizaTV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="radio-italia-live" tvg-name="Radio Italia Live" tvg-logo="" tvg-country="IT" tvg-language="English" group-title="Musica",Radio Italia Live [720p]
-https://amg00745-radioitailaspa-radioitalia-rakuten-sucsc.amagi.tv/hls/amagi_hls_data_rakutenAA-radioitalia-rakuten/CDN/master.m3u8?ads_amagi_channel_id=784&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=entertainment&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=151.82.55.4&ads_market=it&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=6&ads_rtv_channel_name=radio-italia-live_it&ads_rtv_content_id=3794&ads_rtv_content_language=it&ads_rtvid=271861&ads_streaming_id=fab248b0-473b-4739-ad7f-f6a2a780435a&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
-#EXTINF:-1 tvg-id="RadioItaliaTrendTV.it" tvg-name="Radio Italia Trend" tvg-logo="https://i.imgur.com/ecpfn3e.png" tvg-country="IT" tvg-language="English" group-title="VOD Italy",Radio Italia Trend [720p]
-https://radioitalia-samsungitaly.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="radio.juke.box.tv" tvg-name="Radio Juke Box TV" tvg-logo="https://hostux.pics/images/2026/09/11/10_radio_juke_box_tvaf2d724a9b16146f.png" tvg-country="IT" tvg-language="English" group-title="Italy",Radio Juke Box TV [720p]
-https://5926fc9c7c5b2.streamlock.net/9108/9108/playlist.m3u8
 #EXTINF:-1 tvg-id="KissKissTV.it" tvg-name="Radio KISS KISS TV" tvg-logo="https://i.imgur.com/UTStxDW.png" tvg-country="IT" tvg-language="English" group-title="Italy",Radio KISS KISS TV [720p]
 https://kk.fluid.stream/KKMulti/smil:KissKissTV.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="radio.monte.kronio.tv" tvg-name="Radio Monte Kronio Tv" tvg-logo="https://i.imgur.com/t0I2Shi.jpg" tvg-country="IT" tvg-language="English" group-title="Italy",Radio Monte Kronio Tv [1080p]
-https://648026e87a75e.streamlock.net/rmktv/rmktv/playlist.m3u8
-#EXTINF:-1 tvg-id="radio.napoli.emme" tvg-name="Radio Napoli Emme" tvg-logo="https://hostux.pics/images/2026/09/11/13_radio_napoli_emme7a755fab8578a752.png" tvg-country="IT" tvg-language="English" group-title="Italy",Radio Napoli Emme [1080p]
-http://rtmp.streams.ovh:1935/radionapoliemme/radionapoliemme/playlist.m3u8
-#EXTINF:-1 tvg-id="radio.padova.tv" tvg-name="Radio Padova TV" tvg-logo="https://hostux.pics/images/2026/09/11/15_radio_padova_tv46f0206ee59dba68.png" tvg-country="IT" tvg-language="English" group-title="Italy",Radio Padova TV [720p]
-https://58d921499d3d3.streamlock.net/RadioPadova/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="radio.piter.pan.tv" tvg-name="Radio Piter Pan Tv" tvg-logo="https://uaznao.com/wp-content/uploads/2023/03/radiopiterpan.png" tvg-country="IT" tvg-language="English" group-title="Italy",Radio Piter Pan Tv
-https://tvd-piter.fluid.stream/RadioPiterpanTV/livestream/chunklist_w1866496033.m3u8
+#EXTINF:-1 tvg-id="RadioMonteCarloTV.it" tvg-name="Radio Montecarlo TV Ⓖ" tvg-logo="https://i.imgur.com/3TMMXmS.png" tvg-country="IT" tvg-language="English" group-title="Italy",Radio Montecarlo TV Ⓖ [1080p]
+https://live02-seg.msr.cdn.mediaset.net/live/ch-bb/bb-clr.isml/index.m3u8
+#EXTINF:-1 tvg-id="RadioNumberOne.it@SD" tvg-name="Radio Number One" tvg-logo="https://i.imgur.com/8cpuaG5.png" tvg-country="IT" tvg-language="English" group-title="Undefined",Radio Number One [720p]
+https://56b50ada2d659.streamlock.net/RN1TV/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="radio.punto.zero.tv" tvg-name="Radio Punto Zero TV" tvg-logo="https://hostux.pics/images/2026/09/11/16_radio_punto_zero_tvb293db9d29587093.png" tvg-country="IT" tvg-language="English" group-title="Italy",Radio Punto Zero TV [1080p]
 https://58d921499d3d3.streamlock.net/RPZ/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="RadioRadioTV.it" tvg-name="Radio Radio Tv" tvg-logo="https://i.imgur.com/iKuRg2b.png" tvg-country="IT" tvg-language="English" group-title="Italy",Radio Radio Tv [720p]
-https://200912.global.ssl.fastly.net/646b335e2291a2022444bb7c/live_22f84390fe1411ed919df3da85a483cc/rewind-14400.m3u8
-#EXTINF:-1 tvg-id="radio.ritmo.80.tv" tvg-name="Radio Ritmo 80 TV" tvg-logo="https://hostux.pics/images/2026/09/11/17_radio_ritmo_80_tv695eff878745049b.png" tvg-country="IT" tvg-language="English" group-title="Italy",Radio Ritmo 80 TV [1080p]
-https://tvd-rit80.fluid.stream/Ritmo80TV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="RadioStudioDeltaTV.it@SD" tvg-name="Radio Studio Delta TV" tvg-logo="https://i.imgur.com/xJqVOpn.png" tvg-country="IT" tvg-language="English" group-title="Undefined",Radio Studio Delta TV [1080p]
-https://5ce9406b73c33.streamlock.net/RSD/ngrp:livestream_all/playlist.m3u8
+#EXTINF:-1 tvg-id="radio.studio.tv" tvg-name="Radio Studio TV" tvg-logo="https://hostux.pics/images/2026/09/11/18_radio_studio_tv037362682a113768.png" tvg-country="IT" tvg-language="English" group-title="Italy",Radio Studio TV [1080p]
+https://stream10.xdevel.com/video0s978116-2477/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioTaorminaSicilia.it@SD" tvg-name="Radio Taormina Sicilia" tvg-logo="https://i.imgur.com/SrhtocV.png" tvg-country="IT" tvg-language="English" group-title="Undefined",Radio Taormina Sicilia [1080p]
 https://stream2.xdevel.com/video1s3-7/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="radio.televisione.sarda" tvg-name="Radio Televisione Sarda" tvg-logo="https://hostux.pics/images/2026/09/11/20_radio_televisione_sarda1e0f712e2f44bb50.png" tvg-country="IT" tvg-language="German" group-title="Italy",Radio Televisione Sarda [1080p]
 https://stream.ejatv.com/memfs/dff807e1-b3b2-49f5-92d6-5b178be4eb6d.m3u8
 #EXTINF:-1 tvg-id="radio.tiv.azzurra" tvg-name="Radio Tivù Azzurra" tvg-logo="https://hostux.pics/images/2026/09/11/21_radio_tivu_azzurra44ecaf55746f67ba.png" tvg-country="IT" tvg-language="English" group-title="Italy",Radio Tivù Azzurra [720p]
 https://video.azotosolutions.com:9553/radiotivuazzurralive/radiotivuazzurralive/playlist.m3u8
-#EXTINF:-1 tvg-id="RadioTVSerieA.it" tvg-name="Radio TV Serie A" tvg-logo="https://i.imgur.com/2AvxGJF.png" tvg-country="IT" tvg-language="English" group-title="Italy",Radio TV Serie A [1080p]
-https://legaseriea-live-prd.cdn.netrw.it/out/v1/s-prd/ch-01-prd-s-v2/hls-ch-01-prd-s-hd/index%2Em3u8
-#EXTINF:-1 tvg-id="RadioZetaTV.it" tvg-name="Radio ZETA" tvg-logo="https://i.imgur.com/0MgCm1n.png" tvg-country="IT" tvg-language="English" group-title="Italy",Radio ZETA [1080p]
-https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S9346184/XEx1LqlYbNic/playlist.m3u8
 #EXTINF:-1 tvg-id="Radio24TV.it" tvg-name="Radio24-IlSole24OreTV" tvg-logo="https://i.imgur.com/NTqrdWW.png" tvg-country="IT" tvg-language="Telugu" group-title="Italy",Radio24-IlSole24OreTV [1080p]
 https://ilsole24ore-radiovisual.akamaized.net/hls/live/2035302/persidera/master.m3u8
-#EXTINF:-1 tvg-id="Radiofreccia.it@SD" tvg-name="Radiofreccia" tvg-logo="https://i.imgur.com/RxeRlar.png" tvg-country="IT" tvg-language="English" group-title="Music",Radiofreccia [1080p]
-https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/playlist_video.m3u8
-#EXTINF:-1 tvg-id="RadioItaliaTV.it" tvg-name="RadioItaliaTV" tvg-logo="https://i.imgur.com/4VCEJuJ.png" tvg-country="IT" tvg-language="English" group-title="Italy",RadioItaliaTV [480p]
-https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/master.m3u8
 #EXTINF:-1 tvg-id="Rai1.it" tvg-name="Rai 1" tvg-logo="https://i.imgur.com/CAx7yRm.png" tvg-country="IT" tvg-language="English" group-title="Italy",Rai 1 [1080p]
 https://d3k8wzt41aflvx.cloudfront.net/RAI1/Live.m3u8
-#EXTINF:-1 tvg-id="Rai1.it@SD" tvg-name="Rai 1 [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Rai_1_-_Logo_2016.svg/960px-Rai_1_-_Logo_2016.svg.png" tvg-country="IT" tvg-language="English" group-title="Undefined",Rai 1 [Mirror 2] [720p]
-http://team-tv.co:81/rai1/index.m3u8
-#EXTINF:-1 tvg-id="Rai2.it@SD" tvg-name="Rai 2 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Rai_2_-_Logo_2016.svg/960px-Rai_2_-_Logo_2016.svg.png" tvg-country="IT" tvg-language="English" group-title="Undefined",Rai 2 HD [1080p]
+#EXTINF:-1 tvg-id="Rai2.it@SD" tvg-name="Rai 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Rai_2_-_Logo_2016.svg/960px-Rai_2_-_Logo_2016.svg.png" tvg-country="IT" tvg-language="English" group-title="Undefined",Rai 2 [1080p]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTKODIPROP:https://d3k8wzt41aflvx.cloudfront.net/RAI2/Live.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F149.0.0.0%20Safari%2F537.36
 https://d3k8wzt41aflvx.cloudfront.net/RAI2/Live.m3u8
-#EXTINF:-1 tvg-id="Rai2.it@HD" tvg-name="Rai 2 HD [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Rai_2_-_Logo_2016.svg/960px-Rai_2_-_Logo_2016.svg.png" tvg-country="IT" tvg-language="English" group-title="Undefined",Rai 2 HD [Mirror 2] [720p]
-http://team-tv.co:81/rai2/index.m3u8
 #EXTINF:-1 tvg-id="Rai3.it" tvg-name="Rai 3" tvg-logo="https://i.imgur.com/9kuQCIi.png" tvg-country="IT" tvg-language="English" group-title="Italy",Rai 3 [1080p]
 https://d3k8wzt41aflvx.cloudfront.net/RAI3/Live.m3u8
-#EXTINF:-1 tvg-id="Rai3.it@HD" tvg-name="Rai 3 [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/960px-Rai_3_-_Logo_2016.svg.png" tvg-country="IT" tvg-language="English" group-title="Undefined",Rai 3 [Mirror 2] [720p]
-http://team-tv.co:81/rai3/index.m3u8
+#EXTINF:-1 tvg-id="Rai4.it@HD" tvg-name="Rai 4 HD" tvg-logo="https://i.imgur.com/sEY21rg.png" tvg-country="IT" tvg-language="English" group-title="Undefined",Rai 4 HD [720p]
+http://team-tv.co:81/rai4/index.m3u8
 #EXTINF:-1 tvg-id="RaiItalia.it@EuropeAfrica" tvg-name="Rai Italia" tvg-logo="https://i.imgur.com/1nN4rEP.png" tvg-country="IT" tvg-language="English" group-title="Undefined",Rai Italia [1080p]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTKODIPROP:https://d3k8wzt41aflvx.cloudfront.net/RAIEU/Live.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F149.0.0.0%20Safari%2F537.36
 https://d3k8wzt41aflvx.cloudfront.net/RAIEU/Live.m3u8
 #EXTINF:-1 tvg-id="RaiItaliaAmerica.it" tvg-name="Rai Italia Nord America" tvg-logo="https://i.imgur.com/riXPOTh.png" tvg-country="IT" tvg-language="English" group-title="Italy",Rai Italia Nord America [1080p]
 https://d3k8wzt41aflvx.cloudfront.net/RAIUSA/Live.m3u8
-#EXTINF:-1 tvg-id="RaiMovie.it@HD" tvg-name="Rai Movie HD" tvg-logo="https://i.imgur.com/0FjxXU9.png" tvg-country="IT" tvg-language="English" group-title="Movies",Rai Movie HD [720p]
-http://team-tv.co:81/raimovie/index.m3u8
 #EXTINF:-1 tvg-id="RaiNews24.it@HD" tvg-name="Rai News 24 HD" tvg-logo="https://i.imgur.com/n2u57y3.png" tvg-country="IT" tvg-language="English" group-title="News",Rai News 24 HD [1080p]
 https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8
 #EXTINF:-1 tvg-id="RaiStoria.it" tvg-name="Rai Storia" tvg-logo="https://i.imgur.com/K8y5q8x.png" tvg-country="IT" tvg-language="English" group-title="Italy",Rai Storia [1080p]
 https://d3k8wzt41aflvx.cloudfront.net/RAIStoria/Live.m3u8
-#EXTINF:-1 tvg-id="RaiSudtirol.it@SD" tvg-name="Rai Sudtirol" tvg-logo="https://i.imgur.com/Z3npd4M.png" tvg-country="IT" tvg-language="English" group-title="Undefined",Rai Sudtirol [1080p]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#EXTKODIPROP:https://wzstreaming.rai.it/TVlive/smil:liveStream.smil/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F149.0.0.0%20Safari%2F537.36
-https://wzstreaming.rai.it/TVlive/smil:liveStream.smil/index.m3u8
 #EXTINF:-1 tvg-id="RaiWorldPremium.it@SD" tvg-name="Rai World Premium" tvg-logo="https://i.imgur.com/tDuKkh3.png" tvg-country="IT" tvg-language="English" group-title="Undefined",Rai World Premium [1080p]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTKODIPROP:https://d3k8wzt41aflvx.cloudfront.net/RAIP/Live.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F149.0.0.0%20Safari%2F537.36
 https://d3k8wzt41aflvx.cloudfront.net/RAIP/Live.m3u8
-#EXTINF:-1 tvg-id="RDSSocialTV.it@SD" tvg-name="RDS Social TV" tvg-logo="https://i.imgur.com/bxGvE8C.png" tvg-country="IT" tvg-language="English" group-title="Undefined",RDS Social TV [1080p]
-https://stream.rdstv.radio/out/v1/ec85f72b87f04555aa41d616d5be41dc/index.m3u8
-#EXTINF:-1 tvg-id="RealTime.it@SD" tvg-name="Real Time HD" tvg-logo="https://i.imgur.com/SPlk2Gx.png" tvg-country="IT" tvg-language="English" group-title="Undefined",Real Time HD [1080p]
-https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8
-#EXTINF:-1 tvg-id="RealTime.it@HD" tvg-name="Real Time HD [Mirror 2]" tvg-logo="https://i.imgur.com/SPlk2Gx.png" tvg-country="IT" tvg-language="English" group-title="Undefined",Real Time HD [Mirror 2] [720p]
+#EXTINF:-1 tvg-id="RDSSocialTV.it" tvg-name="RDS Social TV" tvg-logo="https://i.imgur.com/TY6FhqI.png" tvg-country="IT" tvg-language="English" group-title="Italy",RDS Social TV [1080p]
+https://stream.rdstv.radio/index.m3u8
+#EXTINF:-1 tvg-id="RealTime.it@HD" tvg-name="Real Time HD" tvg-logo="https://i.imgur.com/SPlk2Gx.png" tvg-country="IT" tvg-language="English" group-title="Undefined",Real Time HD [720p]
 http://102.129.186.182:81/realtime/index.m3u8
 #EXTINF:-1 tvg-id="Rete4.it@HD" tvg-name="Rete 4 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Rete_4_-_Logo_2018.svg/500px-Rete_4_-_Logo_2018.svg.png" tvg-country="IT" tvg-language="English" group-title="Undefined",Rete 4 HD [720p]
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/rete_4/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="Rete55.it@SD" tvg-name="Rete 55" tvg-logo="https://i.imgur.com/UtS9YLc.png" tvg-country="IT" tvg-language="English" group-title="Undefined",Rete 55
-https://live1.giocabet.tv/stream/6/index.m3u8
-#EXTINF:-1 tvg-id="rete.7.tv" tvg-name="Rete 7 Tv" tvg-logo="https://i.imgur.com/lUTxfoh.png" tvg-country="IT" tvg-language="English" group-title="Italy",Rete 7 Tv
-https://stream.ets-sistemi.it:2020/hls/rete7-live/rete7-live.m3u8
-#EXTINF:-1 tvg-id="rete.mia" tvg-name="Rete Mia" tvg-logo="https://i.imgur.com/kCJ621Q.png" tvg-country="IT" tvg-language="English" group-title="Italy",Rete Mia [720p]
-https://5db313b643fd8.streamlock.net/rete/rete/playlist.m3u8
-#EXTINF:-1 tvg-id="rete.sole" tvg-name="Rete Sole" tvg-logo="https://i.imgur.com/u0ezKgE.png" tvg-country="IT" tvg-language="English" group-title="Italy",Rete Sole
-https://5926fc9c7c5b2.streamlock.net/9332/9332/playlist.m3u8
-#EXTINF:-1 tvg-id="RTL1025Traffic.it" tvg-name="RTL 102.5 Traffic" tvg-logo="https://i.imgur.com/GH7byqm.jpeg" tvg-country="IT" tvg-language="English" group-title="Italy",RTL 102.5 Traffic [1080p]
-https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S38122967/2lyQRIAAGgRR/playlist.m3u8
-#EXTINF:-1 tvg-id="rtn.napoli" tvg-name="RTN Napoli" tvg-logo="https://hostux.pics/images/2026/09/11/22_rtn_napoli29538077f1c13762.png" tvg-country="IT" tvg-language="English" group-title="Italy",RTN Napoli
-https://rst2.saiuzwebnetwork.it:8081/saiuz-2/index.m3u8
-#EXTINF:-1 tvg-id="RTTRTrento.it@SD" tvg-name="RTTR Trento" tvg-logo="https://i.imgur.com/6DyzN8M.png" tvg-country="IT" tvg-language="English" group-title="Undefined",RTTR Trento [1080p]
-https://5f204aff97bee.streamlock.net/RTTRlive/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="Senato TV" tvg-name="Senato TV" tvg-logo="https://i.imgur.com/u7wlwXg.png" tvg-country="IT" tvg-language="English" group-title="ITALY",Senato TV
-https://senato-live.morescreens.com/SENATO_1_001/playlist.m3u8?video_id=13440&uuid=&channel_name=senato_webtv1&detected_delivery_method=hls
-#EXTINF:-1 tvg-id="set.tv.cilento" tvg-name="Set Tv Cilento" tvg-logo="https://i.imgur.com/qN5D1jD.png" tvg-country="IT" tvg-language="English" group-title="Italy",Set Tv Cilento
-https://stream1.aswifi.it/settv/live/index.m3u8
+#EXTINF:-1 tvg-id="rete.8.sport" tvg-name="Rete 8 Sport" tvg-logo="https://i.imgur.com/uUAjWlF.png" tvg-country="IT" tvg-language="English" group-title="Italy",Rete 8 Sport [1080p]
+https://64b16f23efbee.streamlock.net/rete8sport/rete8sport/playlist.m3u8
+#EXTINF:-1 tvg-id="Rete8.it@SD" tvg-name="Rete8" tvg-logo="https://i.imgur.com/jojCxg3.png" tvg-country="IT" tvg-language="English" group-title="General",Rete8 [1080p]
+https://64b16f23efbee.streamlock.net/rete8/rete8/playlist.m3u8
+#EXTINF:-1 tvg-id="rtc.quarta.rete" tvg-name="RTC Quarta Rete" tvg-logo="https://i.imgur.com/rFGA6qL.png" tvg-country="IT" tvg-language="English" group-title="Italy",RTC Quarta Rete [1080p]
+https://msh0232.stream.seeweb.it/live/stream00.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="RTL.102.5.HD.it" tvg-name="RTL 102.5" tvg-logo="https://i.imgur.com/KdissvS.png" tvg-country="IT" tvg-language="English" group-title="Italy",RTL 102.5 [1080p]
+https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist.m3u8
+#EXTINF:-1 tvg-id="RTL1025Plus.it" tvg-name="RTL 102.5 + Plus" tvg-logo="https://i.imgur.com/mPqDtCO.png" tvg-country="IT" tvg-language="English" group-title="Italy",RTL 102.5 + Plus
+https://streamcdng14-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S82929343/cAcsSu4Wecc5/chunklist_b5256000.m3u8
 #EXTINF:-1 tvg-id="SferaTV.ua@SD" tvg-name="Sfera-TV" tvg-logo="https://i.imgur.com/S1h1t0G.png" tvg-country="IT" tvg-language="English" group-title="General",Sfera-TV [720p]
 http://cdn10.live-tv.od.ua:8081/sferarv/sferarv-abr/playlist.m3u8
-#EXTINF:-1 tvg-id="sicilia.24.tv" tvg-name="Sicilia 24 Tv" tvg-logo="https://i.imgur.com/GhQX36O.png" tvg-country="IT" tvg-language="English" group-title="Italy",Sicilia 24 Tv [720p]
-https://5f22d76e220e1.streamlock.net/sicilia24/sicilia24/playlist.m3u8
-#EXTINF:-1 tvg-id="sport-italia" tvg-name="Sport Italia" tvg-logo="" tvg-country="IT" tvg-language="English" group-title="Sport",Sport Italia [1080p]
-https://amg01370-italiansportcom-sportitalia-rakuten-3hmdb.amagi.tv/hls/amagi_hls_data_rakutenAA-sportitalia-rakuten/CDN/master.m3u8?ads_amagi_channel_id=781&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB17&ads_content_genre=sports&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=151.82.55.4&ads_market=it&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=6&ads_rtv_channel_name=sport-italia_it&ads_rtv_content_id=3741&ads_rtv_content_language=it&ads_rtvid=271861&ads_streaming_id=b86c9ad8-38d5-42b7-9010-e801b9bc6357&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
-#EXTINF:-1 tvg-id="Sportitalia.it" tvg-name="Sportitalia Plus" tvg-logo="https://i.imgur.com/hu56Ya5.png" tvg-country="IT" tvg-language="English" group-title="Italy",Sportitalia Plus [1080p]
-https://sportsitalia-samsungitaly.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Stereo5TV.it@SD" tvg-name="Stereo 5 TV" tvg-logo="https://i.imgur.com/sCDcYFW.png" tvg-country="IT" tvg-language="English" group-title="Undefined",Stereo 5 TV
 https://stream1.aswifi.it/stereo5/live/index.m3u8
-#EXTINF:-1 tvg-id="stiletv" tvg-name="Stiletv" tvg-logo="https://i.imgur.com/ZP3cJi7.png" tvg-country="IT" tvg-language="Telugu" group-title="Italy",Stiletv
-https://proxy.media.convergenze.it/stiletv/streams/oQOFd7JglHjO1631525551097.m3u8
+#EXTINF:-1 tvg-id="studio.100" tvg-name="Studio 100" tvg-logo="https://i.imgur.com/z84qFXd.png" tvg-country="IT" tvg-language="English" group-title="Italy",Studio 100 [1080p]
+https://cdn16.streamshow.it/cloud-studio100/studio100/playlist.m3u8
+#EXTINF:-1 tvg-id="super.j.tv" tvg-name="Super J Tv" tvg-logo="https://i.imgur.com/5oy5Nuu.png" tvg-country="IT" tvg-language="English" group-title="Italy",Super J Tv [1080p]
+https://59d39900ebfb8.streamlock.net/SuperJtv/SuperJtv/playlist.m3u8
 #EXTINF:-1 tvg-id="SuperTV.it@SD" tvg-name="Super TV" tvg-logo="https://i.imgur.com/hxF3yhw.png" tvg-country="IT" tvg-language="English" group-title="General;Series",Super TV [720p]
 http://wms.shared.streamshow.it/supertv/mp4:supertv/playlist.m3u8
 #EXTINF:-1 tvg-id="supertv.mirror.2" tvg-name="Supertv [Mirror 2]" tvg-logo="https://i.imgur.com/7gUZcEh.png" tvg-country="IT" tvg-language="English" group-title="Italy",Supertv [Mirror 2] [720p]
 http://wms.shared.streamshow.it:1935/supertv/supertv/live.m3u8
-#EXTINF:-1 tvg-id="tcf.tv" tvg-name="Tcf Tv" tvg-logo="https://i.imgur.com/fiylFs2.jpg" tvg-country="IT" tvg-language="English" group-title="Italy",Tcf Tv [720p]
-https://stream10.xdevel.com/video1s977294-1864/stream/playlist.m3u8
-#EXTINF:-1 tvg-id="tele.acras" tvg-name="Tele Acras" tvg-logo="https://i.imgur.com/90Lsv8q.png" tvg-country="IT" tvg-language="English" group-title="Italy",Tele Acras [1080p]
-https://5db313b643fd8.streamlock.net/teleacras/teleacras/playlist.m3u8
-#EXTINF:-1 tvg-id="tele.bari" tvg-name="Tele Bari" tvg-logo="https://i.imgur.com/HYSz4rx.png" tvg-country="IT" tvg-language="English" group-title="Italy",Tele Bari [1080p]
-https://w1.mediastreaming.it/telebari/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="tele.belluno" tvg-name="Tele Belluno" tvg-logo="https://i.imgur.com/YiM2Z7E.png" tvg-country="IT" tvg-language="English" group-title="Italy",Tele Belluno [720p]
-https://g2qd3exzy7an-hls-live.mariatvcdn.it/livetelebelluno/be0e3154b820953ce1a94a937bb2bb5d.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="tele.boario" tvg-name="Tele Boario" tvg-logo="https://i.imgur.com/LlLD3L6.png" tvg-country="IT" tvg-language="English" group-title="Italy",Tele Boario [720p]
 https://stream7.xdevel.com/video0s976425-1244/stream/playlist_dvr.m3u8
-#EXTINF:-1 tvg-id="tele.cupole" tvg-name="Tele Cupole" tvg-logo="https://i.imgur.com/ZmUI9zb.png" tvg-country="IT" tvg-language="English" group-title="Italy",Tele Cupole [720p]
-https://load-balancer.azotosolutions.com/cdnedge40/telecupole/playlist.m3u8
-#EXTINF:-1 tvg-id="tele.golfo.rtg" tvg-name="Tele Golfo RTG" tvg-logo="https://hostux.pics/images/2026/09/11/23_tele_golfo_rtg82613af55dc2f27c.png" tvg-country="IT" tvg-language="Spanish" group-title="Italy",Tele Golfo RTG [720p]
-https://nrvideo1.newradio.it:1936/vmbjrayngd/vmbjrayngd/playlist.m3u8
 #EXTINF:-1 tvg-id="tele.granducato" tvg-name="Tele Granducato" tvg-logo="https://hostux.pics/images/2026/09/11/24_tele_granducatod50b05fad56debe8.png" tvg-country="IT" tvg-language="English" group-title="Italy",Tele Granducato
 https://www.granducatotv.eu/tv/granducato/hls/index.flashls.m3u8.php?cid=0&m3u8=.m3u8
 #EXTINF:-1 tvg-id="tele.ischia" tvg-name="Tele Ischia" tvg-logo="https://i.imgur.com/vihHVQn.jpg" tvg-country="IT" tvg-language="English" group-title="Italy",Tele Ischia [480p]
 https://57068da1deb21.streamlock.net/livetv/livetv/playlist.m3u8
 #EXTINF:-1 tvg-id="tele.jonio" tvg-name="Tele Jonio" tvg-logo="https://i.imgur.com/qJeDV8R.png" tvg-country="IT" tvg-language="English" group-title="Italy",Tele Jonio [480p]
 http://59d7d6f47d7fc.streamlock.net/telejonio/telejonio/playlist.m3u8
-#EXTINF:-1 tvg-id="TeleLiguriaSud.it@SD" tvg-name="Tele Liguria Sud" tvg-logo="https://i.imgur.com/OxgSGUW.png" tvg-country="IT" tvg-language="English" group-title="Undefined",Tele Liguria Sud [720p]
-https://5f22d76e220e1.streamlock.net/tls/tls/playlist.m3u8
-#EXTINF:-1 tvg-id="tele.radio.ercolano" tvg-name="Tele Radio Ercolano" tvg-logo="https://i.imgur.com/YPuoy8N.jpg" tvg-country="IT" tvg-language="English" group-title="Italy",Tele Radio Ercolano
-https://rst2.saiuzwebnetwork.it:8081/teleradioercolano/index.m3u8
-#EXTINF:-1 tvg-id="tele.ritmo" tvg-name="Tele Ritmo" tvg-logo="https://hostux.pics/images/2026/09/11/27_tele_ritmo751eb955cbd7dec7.png" tvg-country="IT" tvg-language="English" group-title="Italy",Tele Ritmo [1080p]
-https://ed04.top-ix.org/avtvlive/teleritmo/streaming/playlist.m3u8
-#EXTINF:-1 tvg-id="tele8.tv" tvg-name="Tele8 Tv" tvg-logo="https://i.imgur.com/dM0HE6O.png" tvg-country="IT" tvg-language="English" group-title="Italy",Tele8 Tv
-https://57068da1deb21.streamlock.net/teletv8/teletv8/playlist.m3u8
-#EXTINF:-1 tvg-id="telecity.piemonte" tvg-name="Telecity Piemonte" tvg-logo="https://i.imgur.com/CrlzHjv.jpeg" tvg-country="IT" tvg-language="English" group-title="Italy",Telecity Piemonte [1080p]
-https://64b16f23efbee.streamlock.net/telecitypiemonte/telecitypiemonte/playlist.m3u8
+#EXTINF:-1 tvg-id="tele.laser" tvg-name="Tele Laser" tvg-logo="https://hostux.pics/images/2026/09/11/26_tele_lasera82328430bd5c30c.png" tvg-country="IT" tvg-language="English" group-title="Italy",Tele Laser [480p]
+https://585b674743bbb.streamlock.net/9022/9022/playlist.m3u8
+#EXTINF:-1 tvg-id="tele.nord.genova" tvg-name="Tele Nord Genova" tvg-logo="https://i.imgur.com/I6yegEK.png" tvg-country="IT" tvg-language="English" group-title="Italy",Tele Nord Genova [480p]
+https://64b16f23efbee.streamlock.net/telenord/telenord/playlist.m3u8
+#EXTINF:-1 tvg-id="tele.piadena" tvg-name="Tele Piadena" tvg-logo="https://i.imgur.com/VqaPuQN.png" tvg-country="IT" tvg-language="English" group-title="Italy",Tele Piadena [480p]
+https://stream3.xdevel.com/video0s975441-151/stream/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="telecity.valle.d.aosta" tvg-name="Telecity Valle D'Aosta" tvg-logo="https://i.imgur.com/T9EsAOX.jpeg" tvg-country="IT" tvg-language="English" group-title="Italy",Telecity Valle D'Aosta [1080p]
 https://64b16f23efbee.streamlock.net/telecityvda/telecityvda/playlist.m3u8
 #EXTINF:-1 tvg-id="telecolor.sicilia" tvg-name="Telecolor Sicilia" tvg-logo="https://i.imgur.com/rfNg6fw.png" tvg-country="IT" tvg-language="English" group-title="Italy",Telecolor Sicilia [720p]
@@ -318,63 +198,35 @@ https://59d7d6f47d7fc.streamlock.net/telefoggia/telefoggia/playlist.m3u8
 http://wms.shared.streamshow.it:1935/teleleonessa/teleleonessa/live.m3u8
 #EXTINF:-1 tvg-id="TeleMajg.it@SD" tvg-name="TeleMajg" tvg-logo="https://i.imgur.com/j5fnQ1h.png" tvg-country="IT" tvg-language="English" group-title="General",TeleMajg [720p]
 https://59d7d6f47d7fc.streamlock.net/telemajg/telemajg/playlist.m3u8
-#EXTINF:-1 tvg-id="TeleMistretta.it@SD" tvg-name="TeleMistretta" tvg-logo="https://i.imgur.com/BLhvyEi.png" tvg-country="IT" tvg-language="English" group-title="Undefined",TeleMistretta [1080p]
-https://live.mariatvcdn.com/telemistretta/8fbcd205ada81b295ee6c211c3a80dde.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="Telemontecarlo.it@SD" tvg-name="Telemontecarlo" tvg-logo="https://i.imgur.com/B0NbjcT.png" tvg-country="IT" tvg-language="English" group-title="Undefined",Telemontecarlo [720p]
-https://stream10.xdevel.com/video17s975955-2173/stream/playlist.m3u8
-#EXTINF:-1 tvg-id="Telenorba.it" tvg-name="Telenorba" tvg-logo="https://upload.wikimedia.org/wikipedia/it/thumb/2/28/Telenorba_-_Logo_2014.svg/500px-Telenorba_-_Logo_2014.svg.png" tvg-country="IT" tvg-language="English" group-title="Italy",Telenorba [1080p]
-https://live-telenorba.cdn.netrw.it/telenorba/hls/ccr/telenorba/master.m3u8
-#EXTINF:-1 tvg-id="TelepaceTrento.it@SD" tvg-name="Telepacetrento" tvg-logo="https://tvtvtv.ru/icons/telepace_trento.png" tvg-country="IT" tvg-language="English" group-title="Religious",Telepacetrento [480p]
-https://5a1178b42cc03.streamlock.net/telepacetrento/telepacetrento/playlist.m3u8
-#EXTINF:-1 tvg-id="Teleromagna.it@SD" tvg-name="Teleromagna" tvg-logo="https://i.imgur.com/GGPtHX3.png" tvg-country="IT" tvg-language="English" group-title="General",Teleromagna [480p]
-https://livetr.teleromagna.it/teleromagna/live/playlist.m3u8
-#EXTINF:-1 tvg-id="TeleSanDomenico.it@SD" tvg-name="TeleSanDomenico" tvg-logo="https://i.imgur.com/l52v9uv.png" tvg-country="IT" tvg-language="English" group-title="Religious",TeleSanDomenico [1080p]
-https://stream.mariatvcdn.com/tsd/7c59373bfdb38201b9215ff86f0ce6af.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="Teletricolore.it@SD" tvg-name="Teletricolore" tvg-logo="https://i.imgur.com/GajzIN6.png" tvg-country="IT" tvg-language="English" group-title="Undefined",Teletricolore [480p]
 https://59d7d6f47d7fc.streamlock.net/rs2/rs2/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleTusciaSabina2000.it@SD" tvg-name="TeleTusciaSabina 2000" tvg-logo="https://i.imgur.com/cfexNL9.png" tvg-country="IT" tvg-language="English" group-title="Undefined",TeleTusciaSabina 2000 [480p]
 http://ts2000tv.streaming.nextware.it:8081/ts2000tv/ts2000tv/playlist.m3u8
-#EXTINF:-1 tvg-id="teleuniverso" tvg-name="Teleuniverso" tvg-logo="https://i.imgur.com/u8E9wBb.png" tvg-country="IT" tvg-language="English" group-title="Italy",Teleuniverso
-https://stream.ets-sistemi.it:19360/teleuniverso/teleuniverso.m3u8
-#EXTINF:-1 tvg-id="televallo.trapani" tvg-name="Televallo Trapani" tvg-logo="https://i.imgur.com/P6zuiRH.png" tvg-country="IT" tvg-language="English" group-title="Italy",Televallo Trapani [480p]
-https://64b16f23efbee.streamlock.net/televallo/televallo/playlist.m3u8
+#EXTINF:-1 tvg-id="TGNorba24.it" tvg-name="TG Norba 24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Tg_norba24.png/500px-Tg_norba24.png" tvg-country="IT" tvg-language="English" group-title="Italy",TG Norba 24 [1080p]
+https://live-telenorba.cdn.netrw.it/telenorba/hls/ccr/tgnorba/master.m3u8
 #EXTINF:-1 tvg-id="TGCom24.it@SD" tvg-name="TGCom24" tvg-logo="https://i.imgur.com/fPmvbGH.png" tvg-country="IT" tvg-language="English" group-title="News",TGCom24 [1080p]
 https://d3k8wzt41aflvx.cloudfront.net/TGCOM24/Live.m3u8
-#EXTINF:-1 tvg-id="tgs.telegiornale.di.sicilia" tvg-name="TGS Telegiornale di Sicilia" tvg-logo="https://hostux.pics/images/2026/09/11/29_tgs_telegiornale_di_sicilia6c915db0091ed7a6.png" tvg-country="IT" tvg-language="English" group-title="Italy",TGS Telegiornale di Sicilia [720p]
-https://stream9.xdevel.com/video1s975436-830/stream/playlist.m3u8
-#EXTINF:-1 tvg-id="TravelTV.it" tvg-name="Travel 4K [Mirror 2]" tvg-logo="https://i.imgur.com/aXAUyLN.png" tvg-country="IT" tvg-language="Hindi" group-title="Italy",Travel 4K [Mirror 2] [480p]
-https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8
-#EXTINF:-1 tvg-id="trsp.tele.radio.san.pietro" tvg-name="TRSP Tele Radio San Pietro" tvg-logo="https://hostux.pics/images/2026/09/11/31_trsp_tele_radio_san_pietroe201f062394d1eaa.png" tvg-country="IT" tvg-language="English" group-title="Italy",TRSP Tele Radio San Pietro [720p]
-https://5a1178b42cc03.streamlock.net/trsptv/trsptv/playlist.m3u8
-#EXTINF:-1 tvg-id="tuscia.sabina.2000tv" tvg-name="Tuscia Sabina 2000Tv" tvg-logo="https://i.imgur.com/Tq5nEAy.png" tvg-country="IT" tvg-language="English" group-title="Italy",Tuscia Sabina 2000Tv
-http://ts2000tv.streaming.nextware.it:8081/ts2000tv/ts2000tv/chunks.m3u8
-#EXTINF:-1 tvg-id="tv.prato" tvg-name="Tv Prato" tvg-logo="https://i.imgur.com/zDeVpZd.png" tvg-country="IT" tvg-language="English" group-title="Italy",Tv Prato [1080p]
-https://live.mariatvcdn.com/tvprato/2db0dd5674586686a867ec52c3aa8e06.sdp/mono.m3u8
-#EXTINF:-1 tvg-id="TV2000.it@SD" tvg-name="Tv2000" tvg-logo="https://upload.wikimedia.org/wikipedia/it/thumb/0/0d/Logo_tv2000_2015.svg/960px-Logo_tv2000_2015.svg.png" tvg-country="IT" tvg-language="English" group-title="Religious",Tv2000 [1080p]
-https://hls-live-tv2000.akamaized.net/hls/live/2028510/tv2000/master.m3u8
+#EXTINF:-1 tvg-id="trg.media" tvg-name="TRG Media" tvg-logo="https://hostux.pics/images/2026/09/11/30_trg_media50fbce3fd42ecedb.png" tvg-country="IT" tvg-language="English" group-title="Italy",TRG Media
+https://www.trgmedia.it/hls/livestreamHD.m3u8
+#EXTINF:-1 tvg-id="trl.tele.radio.leo" tvg-name="TRL Tele Radio Leo" tvg-logo="https://i.imgur.com/qAagkJT.png" tvg-country="IT" tvg-language="English" group-title="Italy",TRL Tele Radio Leo [720p]
+https://5db313b643fd8.streamlock.net/TRL/TRL/playlist.m3u8
+#EXTINF:-1 tvg-id="TeleSanDomenico.it@SD" tvg-name="TSD" tvg-logo="https://i.imgur.com/l52v9uv.png" tvg-country="IT" tvg-language="English" group-title="Religious",TSD [1080p]
+https://stream.mariatvcdn.com/tsd/7c59373bfdb38201b9215ff86f0ce6af.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="tv.luna.napoli" tvg-name="Tv Luna Napoli" tvg-logo="https://i.imgur.com/jxhuoyE.png" tvg-country="IT" tvg-language="English" group-title="Italy",Tv Luna Napoli [1080p]
+https://diretta.arcapuglia.it:8080/live/teleluna/index.m3u8
 #EXTINF:-1 tvg-id="tv9Telemaremma.it@HD" tvg-name="tv9 Telemaremma" tvg-logo="https://i.imgur.com/3WAyf6H.png" tvg-country="IT" tvg-language="English" group-title="News",tv9 Telemaremma
 https://rtmp-live-ingest-us-east-1-universe-dacast-com.akamaized.net/transmuxv1/streams/2095a288-1384-ed2e-5da0-278ccbb72295.m3u8
-#EXTINF:-1 tvg-id="TVAVicenza.it@SD" tvg-name="TVA Vicenza" tvg-logo="https://upload.wikimedia.org/wikipedia/it/thumb/0/0f/TVA_Vicenza_-_Logo_2018.svg/512px-TVA_Vicenza_-_Logo_2018.svg.png" tvg-country="IT" tvg-language="English" group-title="Undefined",TVA Vicenza [720p]
-http://fms.tvavicenza.it:1935/live/diretta_1/playlist.m3u8
-#EXTINF:-1 tvg-id="tvl" tvg-name="TVL" tvg-logo="https://i.imgur.com/07geF0L.png" tvg-country="IT" tvg-language="English" group-title="Italy",TVL [720p]
-https://oj7lnw79lg82-hls-live.mariatvcdn.it/mariatvcdn/70564e1c6884c007c76f0c128d679eed.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="uno4.tv" tvg-name="Uno4 Tv" tvg-logo="https://i.imgur.com/wfPPpBA.png" tvg-country="IT" tvg-language="English" group-title="Italy",Uno4 Tv
 https://cdn.uno4.it/index.m3u8
-#EXTINF:-1 tvg-id="Value24TV.it@SD" tvg-name="Value 24 TV" tvg-logo="https://i.imgur.com/FdEyI96.png" tvg-country="IT" tvg-language="English" group-title="General",Value 24 TV [1080p]
-https://5f22d76e220e1.streamlock.net/canale1/canale1/playlist.m3u8
 #EXTINF:-1 tvg-id="VH1.us@East" tvg-name="VH1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/VH1_logonew.svg/960px-VH1_logonew.svg.png" tvg-country="IT" tvg-language="English" group-title="Music",VH1 [1080p]
 http://23.237.104.106:8080/USA_VH1/index.m3u8
-#EXTINF:-1 tvg-id="VideoCalabria.it" tvg-name="Video Calabria" tvg-logo="https://i.imgur.com/Bc2AvIm.png" tvg-country="IT" tvg-language="English" group-title="Italy",Video Calabria [480p]
-https://a8a02dd9a49a4fc9810743615c65ab73.msvdn.net/live/S76734991/i6NeNqLYaspb/playlist.m3u8
-#EXTINF:-1 tvg-id="video.regione.sicilia" tvg-name="Video Regione Sicilia" tvg-logo="https://i.imgur.com/0szwnR3.png" tvg-country="IT" tvg-language="English" group-title="Italy",Video Regione Sicilia [1080p]
-https://57214cb172d84f8cb311b91513952b03.msvdn.net/live/S40896499/ZuaLjACsWIL4/playlist.m3u8
+#EXTINF:-1 tvg-id="videonovara" tvg-name="Videonovara" tvg-logo="https://i.imgur.com/NnO7E5I.png" tvg-country="IT" tvg-language="English" group-title="Italy",Videonovara [1080p]
+https://ed04.top-ix.org/avtvlive/videonovara/streaming/playlist.m3u8
 #EXTINF:-1 tvg-id="videotelecarnia" tvg-name="Videotelecarnia" tvg-logo="https://i.imgur.com/r4K9JHW.png" tvg-country="IT" tvg-language="English" group-title="Italy",Videotelecarnia
 https://rst2.saiuzwebnetwork.it:8081/vtccarnia/index.m3u8
-#EXTINF:-1 tvg-id="vintage.radio.tv" tvg-name="Vintage Radio Tv" tvg-logo="https://i.imgur.com/n3LtBNT.jpg" tvg-country="IT" tvg-language="English" group-title="Italy",Vintage Radio Tv [720p]
-https://5f22d76e220e1.streamlock.net/vintageradiotv/vintageradiotv/playlist.m3u8
 #EXTINF:-1 tvg-id="VirginRadioTV.it" tvg-name="Virgin Radio TV Ⓖ" tvg-logo="https://i.imgur.com/7Im3HI1.png" tvg-country="IT" tvg-language="English" group-title="Italy",Virgin Radio TV Ⓖ [1080p]
 https://live02-seg.msr.cdn.mediaset.net/live/ch-ew/ew-clr.isml/index.m3u8
-#EXTINF:-1 tvg-id="OmroepBrabantRadio.nl@SD" tvg-name="Visualradio" tvg-logo="" tvg-country="IT" tvg-language="English" group-title="General",Visualradio [1080p]
-https://d3slqp9xhts6qb.cloudfront.net/live/omroepbrabant/visualradio/index.m3u8
+#EXTINF:-1 tvg-id="wltv" tvg-name="WLTV" tvg-logo="https://i.imgur.com/aL8jKtU.png" tvg-country="IT" tvg-language="English" group-title="Italy",WLTV [1080p]
+https://5db313b643fd8.streamlock.net/WLTV/WLTV/playlist.m3u8
 #EXTINF:-1 tvg-id="zerouno.tv.news" tvg-name="Zerouno Tv News" tvg-logo="https://i.imgur.com/vxRzyjE.png" tvg-country="IT" tvg-language="English" group-title="Italy",Zerouno Tv News [720p]
 https://5f22d76e220e1.streamlock.net/01news/01news/playlist.m3u8

@@ -1,276 +1,256 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="BabyFirst.us@US" tvg-name="1 Jb6940ei Tvhvihdl" tvg-logo="https://i.imgur.com/WxLHBwu.png" tvg-country="United States" tvg-language="English" group-title="Kids",1 Jb6940ei Tvhvihdl [1080p]
-https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
-#EXTINF:-1 tvg-id="123TV.ve@SD" tvg-name="123TV" tvg-logo="https://i.imgur.com/xXGeZms.png" tvg-country="VE" tvg-language="English" group-title="Kids",123TV
-http://200.59.191.177:8000/play/a0lb/index.m3u8
-#EXTINF:-1 tvg-id="4FunKids.pl@SD" tvg-name="4 Fun Kids" tvg-logo="https://i.imgur.com/2JO5Y8c.png" tvg-country="PL" tvg-language="English" group-title="Kids",4 Fun Kids [1080p]
+#EXTINF:-1 tvg-id="NickJrClub.au@AU" tvg-name="10 Nick Jr" tvg-logo="https://images.pluto.tv/channels/5f121460b73ac6000719fbaf/colorLogoPNG_1748348856602.png" tvg-country="United States" tvg-language="English" group-title="Kids",10 Nick Jr
+#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
+#EXTKODIPROP:https://i.mjh.nz/.r/10-nick-jr.m3u8=User-Agent=otg%2F1.5.1%20%28AppleTv%20Apple%20TV%204%3B%20tvOS16.0%3B%20appletv.client%29%20libcurl%2F7.58.0%20OpenSSL%2F1.0.2o%20zlib%2F1.2.11%20clib%2F1.8.56
+https://i.mjh.nz/.r/10-nick-jr.m3u8
+#EXTINF:-1 tvg-id="4FunKids.pl@SD" tvg-name="4FK" tvg-logo="https://i.imgur.com/2JO5Y8c.png" tvg-country="United States" tvg-language="English" group-title="Kids",4FK [1080p]
 https://stream.4fun.tv:8889/hls/4fk.m3u8
 #EXTINF:-1 tvg-id="90sKids.us@SD" tvg-name="90's Kids" tvg-logo="https://images.pluto.tv/channels/6452c814939a590008567a3b/colorLogoPNG_1731836283044.png" tvg-country="US" tvg-language="English" group-title="Kids",90's Kids
 https://jmp2.uk/plu-6452c814939a590008567a3b.m3u8
 #EXTINF:-1 tvg-id="90sKidsTV2.us@SD" tvg-name="90s Kids TV 2" tvg-logo="https://images.pluto.tv/channels/6452c77ed3fdde00080eb3a8/colorLogoPNG.png" tvg-country="US" tvg-language="English" group-title="Kids",90s Kids TV 2
 https://jmp2.uk/plu-6452c77ed3fdde00080eb3a8.m3u8
-#EXTINF:-1 tvg-id="CBeebies.pl@SD" tvg-name="A004 [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/1/16/CBeebies.svg/960px-CBeebies.svg.png" tvg-country="United States" tvg-language="English" group-title="Kids",A004 [Mirror 2]
-http://92.114.85.87:8017/play/a004/index.m3u8
-#EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us@Panregional" tvg-name="A00O" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png" tvg-country="United States" tvg-language="English" group-title="Kids",A00O
-http://181.224.200.5:2277/play/a00o/index.m3u8
-#EXTINF:-1 tvg-id="Chikitoonz.pe@SD" tvg-name="A00P" tvg-logo="https://chikitoonz.com/site/wp-content/uploads/2024/08/logochikitoonz2.png" tvg-country="United States" tvg-language="English" group-title="Kids",A00P
-http://45.70.201.81:8000/play/a00p/index.m3u8
+#EXTINF:-1 tvg-id="NickJr.pl@SD" tvg-name="A004" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" tvg-country="United States" tvg-language="English" group-title="Kids",A004
+http://92.114.85.87:8013/play/a004/index.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.pl" tvg-name="A005" tvg-logo="https://i.imgur.com/E84jnP8.png" tvg-country="United States" tvg-language="English" group-title="Kids",A005
+http://92.114.85.87:8013/play/a005/index.m3u8
+#EXTINF:-1 tvg-id="TeletoonPlus.pl@HD" tvg-name="A006 [Mirror 3]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/T%C3%A9l%C3%A9toon%2B_Logo.png/960px-T%C3%A9l%C3%A9toon%2B_Logo.png" tvg-country="United States" tvg-language="English" group-title="Kids",A006 [Mirror 3]
+http://92.114.85.87:8009/play/a006/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us@Chile" tvg-name="A01J" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png" tvg-country="United States" tvg-language="English" group-title="Kids",A01J
+http://38.224.231.176:8000/play/a01j/index.m3u8
 #EXTINF:-1 tvg-id="a01x" tvg-name="A01X" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Kids",A01X
 http://177.234.218.66:8084/play/a01x/index.m3u8
 #EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar@North" tvg-name="A02D" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" tvg-country="United States" tvg-language="English" group-title="Kids",A02D
 http://190.14.10.19:16000/play/a02d/index.m3u8
-#EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@SouthAtlantic" tvg-name="A03A" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-country="United States" tvg-language="English" group-title="Kids",A03A
-http://158.172.217.18:8000/play/a03a/index.m3u8
-#EXTINF:-1 tvg-id="CartoonNetworkArabic.ae@SD" tvg-name="A056" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Cartoon_Network_Arabic_logo.png/960px-Cartoon_Network_Arabic_logo.png" tvg-country="United States" tvg-language="English" group-title="Kids",A056
-http://149.100.11.252:8000/play/a056/index.m3u8
 #EXTINF:-1 tvg-id="BabyFirst.us@Spanish" tvg-name="A06J" tvg-logo="https://i.imgur.com/WxLHBwu.png" tvg-country="United States" tvg-language="English" group-title="Kids",A06J
 http://168.196.127.137:6001/play/a06j/index.m3u8
 #EXTINF:-1 tvg-id="a06z" tvg-name="A06Z" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Kids",A06Z
 http://190.14.10.19:16000/play/a06z/index.m3u8
-#EXTINF:-1 tvg-id="a07u" tvg-name="A07U" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Kids",A07U
-http://168.228.44.241:9997/play/a07u/index.m3u8
-#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Center" tvg-name="A0DN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" tvg-country="United States" tvg-language="English" group-title="Kids",A0DN
+#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Center" tvg-name="A0DN [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" tvg-country="United States" tvg-language="English" group-title="Kids",A0DN [Mirror 2]
 http://181.78.8.199:8000/play/a0dn/index.m3u8
 #EXTINF:-1 tvg-id="a0sa" tvg-name="A0SA" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Kids",A0SA
 http://181.78.106.127:5000/play/a0sa/index.m3u8
-#EXTINF:-1 tvg-id="ABCKids.au@Sydney" tvg-name="Abc Kids" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/29/ABC_Kids_%282020%29.svg/revision/latest/scale-to-width-down/512" tvg-country="AU" tvg-language="English" group-title="Kids",Abc Kids [720p]
+#EXTINF:-1 tvg-id="ABCEntertains.au@Sydney" tvg-name="Abc Me" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/35/ABC_Entertains_logo.svg/960px-ABC_Entertains_logo.svg.png" tvg-country="AU" tvg-language="English" group-title="Kids",Abc Me [720p]
 #EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
 #EXTVLCOPT:http-referrer=
-#EXTKODIPROP:https://c.mjh.nz/abc-kids.m3u8=User-Agent=otg%2F1.5.1%20%28AppleTv%20Apple%20TV%204%3B%20tvOS16.0%3B%20appletv.client%29%20libcurl%2F7.58.0%20OpenSSL%2F1.0.2o%20zlib%2F1.2.11%20clib%2F1.8.56|Referer=
-https://c.mjh.nz/abc-kids.m3u8
-#EXTINF:-1 tvg-id="AfarinTV.iq@SD" tvg-name="Afarin TV" tvg-logo="https://i.imgur.com/6MnXD7g.png" tvg-country="IQ" tvg-language="English" group-title="Kids",Afarin TV [1080p]
-https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="AkiliKids.ke@SD" tvg-name="Akilikids" tvg-logo="https://i.imgur.com/xFm2co6.png" tvg-country="KE" tvg-language="English" group-title="Kids",Akilikids [720p]
-https://m6.livecdn.io/akilikids.co.ke/akilikids.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="PBSKidsAlaska.us@SD" tvg-name="AKST" tvg-logo="https://i.imgur.com/ambc9le.png" tvg-country="United States" tvg-language="English" group-title="Kids",AKST [720p]
-https://livestream.pbskids.org/out/v1/94b88ad58fc14f84a9382341f1c00b82/akst.m3u8
-#EXTINF:-1 tvg-id="amg00286.pocketwatch.ryanandfriends.samsungnz" tvg-name="Amg00286 Pocketwatch Ryanandfriends Samsungnz" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Kids",Amg00286 Pocketwatch Ryanandfriends Samsungnz [1080p]
-https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00286-pocketwatch-ryanandfriends-samsungnz/playlist.m3u8
-#EXTINF:-1 tvg-id="amg01076.lightningintern.kartoonchannel.samsungnz" tvg-name="Amg01076 Lightningintern Kartoonchannel Samsungnz" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Kids",Amg01076 Lightningintern Kartoonchannel Samsungnz [1080p]
-https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-kartoonchannel-samsungnz/playlist.m3u8
-#EXTINF:-1 tvg-id="ToonGoggles.us@SD" tvg-name="Amg01329 Otterainc Toongoggles Samsungau" tvg-logo="https://i.imgur.com/JMnxswq.png" tvg-country="United States" tvg-language="English" group-title="Kids",Amg01329 Otterainc Toongoggles Samsungau [720p]
-https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/playlist/amg01329-otterainc-toongoggles-samsungau/playlist.m3u8
-#EXTINF:-1 tvg-id="amg01753.narrativeentert.tinypop.samsunguk" tvg-name="Amg01753 Narrativeentert Tinypop Samsunguk" tvg-logo="" tvg-country="United Kingdom" tvg-language="Spanish" group-title="Kids",Amg01753 Narrativeentert Tinypop Samsunguk [1080p]
-https://amg01753-narrativeentert-tinypop-samsunguk-hvvb7.amagi.tv/playlist/amg01753-narrativeentert-tinypop-samsunguk/playlist.m3u8
+#EXTKODIPROP:https://c.mjh.nz/abc-me.m3u8=User-Agent=otg%2F1.5.1%20%28AppleTv%20Apple%20TV%204%3B%20tvOS16.0%3B%20appletv.client%29%20libcurl%2F7.58.0%20OpenSSL%2F1.0.2o%20zlib%2F1.2.11%20clib%2F1.8.56|Referer=
+https://c.mjh.nz/abc-me.m3u8
+#EXTINF:-1 tvg-id="amg00627.banijayfast.mrbeanpopupcc.rakutenuk" tvg-name="Amg00627 Banijayfast Mrbeanpopupcc Rakutenuk" tvg-logo="" tvg-country="United Kingdom" tvg-language="English" group-title="Kids",Amg00627 Banijayfast Mrbeanpopupcc Rakutenuk [1080p]
+https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/playlist.m3u8
+#EXTINF:-1 tvg-id="amg01553.blueantmediaasi.zoomoonz.samsungnz" tvg-name="Amg01553 Blueantmediaasi Zoomoonz Samsungnz" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Kids",Amg01553 Blueantmediaasi Zoomoonz Samsungnz [1080p]
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01553-blueantmediaasi-zoomoonz-samsungnz/playlist.m3u8
+#EXTINF:-1 tvg-id="amg01553.blueantmediaasi.zoomoonz.samsungnz.mirror.2" tvg-name="Amg01553 Blueantmediaasi Zoomoonz Samsungnz [Mirror 2]" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Kids",Amg01553 Blueantmediaasi Zoomoonz Samsungnz [Mirror 2] [1080p]
+https://amg01553-blueantmediaasi-zoomoonz-samsungnz-rdufn.amagi.tv/playlist/amg01553-blueantmediaasi-zoomoonz-samsungnz/playlist.m3u8
+#EXTINF:-1 tvg-id="ANTENNAKids.ru@HD" tvg-name="ANTENNA Kids" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detskoe/picon.png" tvg-country="RU" tvg-language="English" group-title="Kids",ANTENNA Kids
+https://live.antenna-tv.com/detskoe/index.m3u8
 #EXTINF:-1 tvg-id="Aqlvoy.uz@SD" tvg-name="Aqlvoy" tvg-logo="https://i.imgur.com/ekF5cAi.png" tvg-country="UZ" tvg-language="English" group-title="Kids",Aqlvoy [1080p]
 https://stream8.cinerama.uz/1205/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="ArutzHaYeladim.il@SD" tvg-name="Arutz HaYeladim" tvg-logo="https://i.imgur.com/n1KusFW.png" tvg-country="IL" tvg-language="English" group-title="Kids",Arutz HaYeladim [720p]
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/kids_channel/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="BabySharkTV.us@SD" tvg-name="Baby Shark TV" tvg-logo="https://i.imgur.com/SbBKr8L.png" tvg-country="United States" tvg-language="English" group-title="Kids",Baby Shark TV [1080p]
-https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="baby-shark-tv" tvg-name="Baby Shark TV [Mirror 2]" tvg-logo="" tvg-country="US" tvg-language="English" group-title="Kids",Baby Shark TV [Mirror 2] [720p]
+#EXTINF:-1 tvg-id="AtfalMawahebTV.sa@SD" tvg-name="Atfal2" tvg-logo="https://i.imgur.com/Y2BqP9m.png" tvg-country="United States" tvg-language="English" group-title="Kids",Atfal2 [1080p]
+https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8
+#EXTINF:-1 tvg-id="baby-shark-tv" tvg-name="BABY SHARK TV [Mirror 2]" tvg-logo="" tvg-country="US" tvg-language="English" group-title="Kids",BABY SHARK TV [Mirror 2] [720p]
 https://c0c65b821b3542c3a4dca92702f59944.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BabySharkTV/playlist.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_categories=IAB1&ads.content_genre=animation%2Cchildren&ads.content_livestream=0&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_type=web&ads.device_year&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=54.229.151.97&ads.market=ie&ads.network_name=RakutenTV&ads.nonce&ads.os_language&ads.placement=1&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=7&ads.rtv_channel_name=baby-shark-tv_ie&ads.rtv_content_id=3597&ads.rtv_content_language=en&ads.rtvid=271863&ads.streaming_id=549caea3-8958-4023-b689-6ccad1a28998&ads.tivo_devcountry&ads.tivo_devmakedate&ads.tivo_mvpd&ads.tivo_platform&ads.tivo_usid&ads.tivo_uxloc&ads.user_type=visitor&ads.wurl_channel_id=696
-#EXTINF:-1 tvg-id="Balapan.kz@HD" tvg-name="Balapantv" tvg-logo="https://vote.rtrk.kz/img/balapan-logo.png" tvg-country="Russia" tvg-language="Russian" group-title="Kids",Balapantv [1080p]
-https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8
-#EXTINF:-1 tvg-id="barbie-friends-rakuten-tv" tvg-name="Barbie & Friends" tvg-logo="" tvg-country="United Kingdom" tvg-language="English" group-title="Kids",Barbie & Friends [1080p]
-https://barbie-friends-rakuten-tv-uk.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-7628-playout/master.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_livestream=0&ads.content_url=rakuten.tv&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_year&ads.did&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.google_ad_manager_nonce&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=51.89.194.151&ads.market=uk&ads.network_name=RakutenTV&ads.os_language&ads.placement=1&ads.platform=web&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=7&ads.rtv_channel_id=7628&ads.rtv_channel_name=barbie-friends-rakuten-tv_uk&ads.rtv_content_id=7628&ads.rtv_content_language=en&ads.rtv_language=en&ads.rtvid=271858&ads.streaming_id=7e8ba4a0-9c5b-40ec-98b4-5b6d78187c67&ads.tivo_devcountry&ads.tivo_devmakedate&ads.tivo_mvpd&ads.tivo_platform&ads.tivo_usid&ads.tivo_uxloc&ads.user_type=visitor&channel_id=7628&publishing_platform_id=5&tenant_identifier=rtv
-#EXTINF:-1 tvg-id="barbie-friends-rakuten-tv" tvg-name="Barbie & Friends [Mirror 2]" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Kids",Barbie & Friends [Mirror 2] [1080p]
+#EXTINF:-1 tvg-id="baby-shark-tv" tvg-name="BABY SHARK TV [Mirror 3]" tvg-logo="" tvg-country="US" tvg-language="English" group-title="Kids",BABY SHARK TV [Mirror 3] [720p]
+https://c0c65b821b3542c3a4dca92702f59944.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BabySharkTV/playlist.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_categories=IAB1&ads.content_genre=animation%2Cchildren&ads.content_livestream=0&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_type=web&ads.device_year&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=213.202.208.199&ads.market=de&ads.network_name=RakutenTV&ads.nonce&ads.os_language&ads.placement=1&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=6&ads.rtv_channel_name=baby-shark-tv_de&ads.rtv_content_id=3622&ads.rtv_content_language=en&ads.rtvid=271862&ads.streaming_id=be207cf9-b289-42aa-b528-902fad901175&ads.tivo_devcountry&ads.tivo_devmakedate&ads.tivo_mvpd&ads.tivo_platform&ads.tivo_usid&ads.tivo_uxloc&ads.user_type=visitor&ads.wurl_channel_id=696
+#EXTINF:-1 tvg-id="barbie-friends-rakuten-tv" tvg-name="Barbie & Friends" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Kids",Barbie & Friends [1080p]
 https://barbie-friends-rakuten-tv-pt.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-7636-playout/master.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_livestream=0&ads.content_url=rakuten.tv&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_year&ads.did&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.google_ad_manager_nonce&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=31.129.22.73&ads.market=pt&ads.network_name=RakutenTV&ads.os_language&ads.placement=1&ads.platform=web&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=6&ads.rtv_channel_id=7636&ads.rtv_channel_name=barbie-friends-rakuten-tv_pt&ads.rtv_content_id=7636&ads.rtv_content_language=pt&ads.rtv_language=pt&ads.rtvid=271863&ads.streaming_id=1bf83355-d6d4-47aa-b07e-23874661f7fd&ads.tivo_devcountry&ads.tivo_devmakedate&ads.tivo_mvpd&ads.tivo_platform&ads.tivo_usid&ads.tivo_uxloc&ads.user_type=visitor&channel_id=7636&publishing_platform_id=5&tenant_identifier=rtv
-#EXTINF:-1 tvg-id="barbie-friends-rakuten-tv" tvg-name="Barbie & Friends [Mirror 3]" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Kids",Barbie & Friends [Mirror 3] [1080p]
+#EXTINF:-1 tvg-id="barbie-friends-rakuten-tv" tvg-name="Barbie & Friends [Mirror 2]" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Kids",Barbie & Friends [Mirror 2] [1080p]
 https://barbie-friends-rakuten-tv-de.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-7631-playout/master.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_livestream=0&ads.content_url=rakuten.tv&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_year&ads.did&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.google_ad_manager_nonce&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=213.202.208.199&ads.market=de&ads.network_name=RakutenTV&ads.os_language&ads.placement=1&ads.platform=web&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=6&ads.rtv_channel_id=7631&ads.rtv_channel_name=barbie-friends-rakuten-tv_de&ads.rtv_content_id=7631&ads.rtv_content_language=de&ads.rtv_language=de&ads.rtvid=271862&ads.streaming_id=8d3deec0-560f-4016-8ecb-3346695ea3a7&ads.tivo_devcountry&ads.tivo_devmakedate&ads.tivo_mvpd&ads.tivo_platform&ads.tivo_usid&ads.tivo_uxloc&ads.user_type=visitor&channel_id=7631&publishing_platform_id=5&tenant_identifier=rtv
-#EXTINF:-1 tvg-id="BeninTVJunior.bj@SD" tvg-name="Benin TV Junior" tvg-logo="https://i.imgur.com/bWxjtuJ.png" tvg-country="BJ" tvg-language="English" group-title="Kids",Benin TV Junior [720p]
-https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="barbie-friends-rakuten-tv" tvg-name="Barbie & Friends [Mirror 3]" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Kids",Barbie & Friends [Mirror 3] [1080p]
+https://barbie-friends-rakuten-tv-nl.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-7635-playout/master.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_livestream=0&ads.content_url=rakuten.tv&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_year&ads.did&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.google_ad_manager_nonce&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=193.29.139.147&ads.market=nl&ads.network_name=RakutenTV&ads.os_language&ads.placement=1&ads.platform=web&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=9&ads.rtv_channel_id=7635&ads.rtv_channel_name=barbie-friends-rakuten-tv_nl&ads.rtv_content_id=7635&ads.rtv_content_language=nl&ads.rtv_language=nl&ads.rtvid=271863&ads.streaming_id=a61c5616-c668-4e59-bc2b-5bde8e112f5b&ads.tivo_devcountry&ads.tivo_devmakedate&ads.tivo_mvpd&ads.tivo_platform&ads.tivo_usid&ads.tivo_uxloc&ads.user_type=visitor&channel_id=7635&publishing_platform_id=5&tenant_identifier=rtv
 #EXTINF:-1 tvg-id="BobEsponja.de@ES" tvg-name="Bob Esponja [Mirror 2]" tvg-logo="https://images.pluto.tv/channels/5f1aca0b4e448e00075e7c5e/colorLogoPNG.png" tvg-country="DE" tvg-language="English" group-title="Kids",Bob Esponja [Mirror 2]
 https://jmp2.uk/plu-5f1aca0b4e448e00075e7c5e.m3u8
 #EXTINF:-1 tvg-id="BobEsponjaCalcaQuadrada.us@BR" tvg-name="Bob Esponja Calca Quadrada" tvg-logo="https://images.pluto.tv/channels/62545c0b002f4b0007688b61/colorLogoPNG.png" tvg-country="US" tvg-language="English" group-title="Kids",Bob Esponja Calca Quadrada
 https://jmp2.uk/plu-62545c0b002f4b0007688b61.m3u8
 #EXTINF:-1 tvg-id="BobEsponjaPantalonesCuadrados.us@LatAm" tvg-name="Bob Esponja Pantalones Cuadrados" tvg-logo="https://images.pluto.tv/channels/6254598f5083f800076d8563/colorLogoPNG_1781042617821.png" tvg-country="US" tvg-language="English" group-title="Kids",Bob Esponja Pantalones Cuadrados
 https://jmp2.uk/plu-6254598f5083f800076d8563.m3u8
-#EXTINF:-1 tvg-id="Boomerang.us@SD" tvg-name="Boomerang HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png" tvg-country="CA" tvg-language="English" group-title="Kids",Boomerang HD [1080p]
-http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
+#EXTINF:-1 tvg-id="Boing.it@HD" tvg-name="Boing HD" tvg-logo="https://i.imgur.com/rabKj9i.png" tvg-country="ES" tvg-language="English" group-title="Kids",Boing HD [720p]
+https://boing.akamaized.net/6380392800112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDM5MjgwMDExMiJ9.0RWQ0yZrauU0cHSnbpBYhgyRPeq1Lyw6nOn_fo7_cg0/playlist-hls.m3u8
+#EXTINF:-1 tvg-id="Boomerang.fr@HD" tvg-name="Boomerang HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png" tvg-country="CA" tvg-language="English" group-title="Kids",Boomerang HD [720p]
+https://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8
 #EXTINF:-1 tvg-id="Boomerang.fr@HD" tvg-name="Boomerang HD [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png" tvg-country="CA" tvg-language="English" group-title="Kids",Boomerang HD [Mirror 2] [480p]
 http://41.205.93.154/BOOMERANG/index.m3u8
-#EXTINF:-1 tvg-id="CampSpoopy.us@SD" tvg-name="Camp Spoopy" tvg-logo="https://img2.static-ottera.com/prod/tg/linear_channel/logo/640x360/camp-spoopy-2021_1920-x-1080_option-5.jpg" tvg-country="US" tvg-language="English" group-title="Kids",Camp Spoopy [720p]
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=269
+#EXTINF:-1 tvg-id="BratTV.us@SD" tvg-name="Brat TV" tvg-logo="https://i.imgur.com/Kkcp9Bk.png" tvg-country="US" tvg-language="English" group-title="Kids",Brat TV [1080p]
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/04072b68-dc6a-4d5e-98af-f356ba8d5063/playlist.m3u8
+#EXTINF:-1 tvg-id="DisneyChannel.jp@SD" tvg-name="BS24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" tvg-country="United States" tvg-language="English" group-title="Kids",BS24
+http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun
+#EXTINF:-1 tvg-id="car-city-adventures-de" tvg-name="Car City Adventures" tvg-logo="" tvg-country="PL" tvg-language="English" group-title="Kids",Car City Adventures [720p]
+https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads._fw_app_bundle=&ads._fw_app_store_url=rakuten.tv&ads._fw_content_category=IAB1&ads._fw_content_genre=animation%2Cchildren&ads._fw_content_language=de&ads._fw_content_rating=tv-g&ads._fw_deviceMake&ads._fw_device_model&ads._fw_devicetype=3-connected_tv&ads._fw_gdpr=1&ads._fw_gdpr_consent&ads._fw_is_lat=1&ads._ifa_type&ads.amznbrmid&ads.amznregion&ads.amznslots&ads.appName=RakutenTV&ads.app_version&ads.brand_name&ads.caid=CarCityAdventures&ads.content_livestream=0&ads.csid=zeus_de_carcityadventures_ssai&ads.extra_eids&ads.gam_correlator&ads.google_ad_manager_nonce&ads.inv_partner_domain=rakuten.tv&ads.network_name=RakutenTV&ads.os_language&ads.placement=1&ads.prodq=1&ads.rakuten_content_type=live_channels&ads.rakuten_device_type=web&ads.rakuten_device_year&ads.rakuten_env=prod&ads.rakuten_market=ch&ads.rakuten_pod_type=playerpage_midroll&ads.rakuten_rtv_content_id=6269&ads.rakuten_streaming_id=19cdf92a-708d-4ba2-9790-ec49119c9ee7&ads.rakuten_user_type=visitor&ads.rtv_channel_name=car-city-adventures-de_ch&ads.tivo_devcountry&ads.tivo_devmakedate&ads.tivo_mvpd&ads.tivo_platform&ads.tivo_usid&ads.tivo_uxloc&ads.xumo_channelId=88883092&ads.xumo_channel_id=88883092&ads.xumo_contentId=4059&ads.xumo_contentName=AmuseGerman&ads.xumo_ifa&ads.xumo_ifaType=ppid&ads.xumo_providerId=4059&ads.xumo_providerName=car-city-adventures-deu-rakutentv&ads.xumo_streamId=88883092
+#EXTINF:-1 tvg-id="car-city-adventures-de" tvg-name="Car City Adventures [Mirror 2]" tvg-logo="" tvg-country="PL" tvg-language="English" group-title="Kids",Car City Adventures [Mirror 2] [720p]
+https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads._fw_app_bundle=&ads._fw_app_store_url=rakuten.tv&ads._fw_content_category=IAB1&ads._fw_content_genre=animation%2Cchildren&ads._fw_content_language=de&ads._fw_content_rating=tv-g&ads._fw_deviceMake&ads._fw_device_model&ads._fw_devicetype=3-connected_tv&ads._fw_gdpr=1&ads._fw_gdpr_consent&ads._fw_is_lat=1&ads._ifa_type&ads.amznbrmid&ads.amznregion&ads.amznslots&ads.appName=RakutenTV&ads.app_version&ads.brand_name&ads.caid=CarCityAdventures&ads.content_livestream=0&ads.csid=zeus_de_carcityadventures_ssai&ads.extra_eids&ads.gam_correlator&ads.google_ad_manager_nonce&ads.inv_partner_domain=rakuten.tv&ads.network_name=RakutenTV&ads.os_language&ads.placement=1&ads.prodq=1&ads.rakuten_content_type=live_channels&ads.rakuten_device_type=web&ads.rakuten_device_year&ads.rakuten_env=prod&ads.rakuten_market=de&ads.rakuten_pod_type=playerpage_midroll&ads.rakuten_rtv_content_id=6247&ads.rakuten_streaming_id=7df3bd38-868a-406a-ae42-ef7c75186455&ads.rakuten_user_type=visitor&ads.rtv_channel_name=car-city-adventures-de_de&ads.tivo_devcountry&ads.tivo_devmakedate&ads.tivo_mvpd&ads.tivo_platform&ads.tivo_usid&ads.tivo_uxloc&ads.xumo_channelId=88883092&ads.xumo_channel_id=88883092&ads.xumo_contentId=4059&ads.xumo_contentName=AmuseGerman&ads.xumo_ifa&ads.xumo_ifaType=ppid&ads.xumo_providerId=4059&ads.xumo_providerName=car-city-adventures-deu-rakutentv&ads.xumo_streamId=88883092
+#EXTINF:-1 tvg-id="car-city-adventures-nl" tvg-name="Car City Adventures [Mirror 3]" tvg-logo="" tvg-country="PL" tvg-language="English" group-title="Kids",Car City Adventures [Mirror 3] [720p]
+https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads._fw_app_bundle=&ads._fw_app_store_url=rakuten.tv&ads._fw_content_category=IAB1&ads._fw_content_genre=animation%2Cchildren&ads._fw_content_language=nl&ads._fw_content_rating=tv-g&ads._fw_deviceMake&ads._fw_device_model&ads._fw_devicetype=3-connected_tv&ads._fw_gdpr=1&ads._fw_gdpr_consent&ads._fw_is_lat=1&ads._ifa_type&ads.amznbrmid&ads.amznregion&ads.amznslots&ads.appName=RakutenTV&ads.app_version&ads.brand_name&ads.caid=CarCityAdventures&ads.content_livestream=0&ads.csid=zeus_nl_carcityadventures_ssai&ads.extra_eids&ads.gam_correlator&ads.google_ad_manager_nonce&ads.inv_partner_domain=rakuten.tv&ads.network_name=RakutenTV&ads.os_language&ads.placement=1&ads.prodq=1&ads.rakuten_content_type=live_channels&ads.rakuten_device_type=web&ads.rakuten_device_year&ads.rakuten_env=prod&ads.rakuten_market=nl&ads.rakuten_pod_type=playerpage_midroll&ads.rakuten_rtv_content_id=6245&ads.rakuten_streaming_id=e2d94cd3-f6f4-4b2d-8b7d-3eec4a1f240d&ads.rakuten_user_type=visitor&ads.rtv_channel_name=car-city-adventures-nl_nl&ads.tivo_devcountry&ads.tivo_devmakedate&ads.tivo_mvpd&ads.tivo_platform&ads.tivo_usid&ads.tivo_uxloc&ads.xumo_channelId=88883093&ads.xumo_channel_id=88883093&ads.xumo_contentId=4060&ads.xumo_contentName=AmuseDutch&ads.xumo_ifa&ads.xumo_ifaType=ppid&ads.xumo_providerId=4060&ads.xumo_providerName=car-city-adventures-nld-rakutentv&ads.xumo_streamId=88883093
 #EXTINF:-1 tvg-id="Carousel.ru@SD" tvg-name="Carousel" tvg-logo="https://i.imgur.com/4wmnx1W.png" tvg-country="RU" tvg-language="English" group-title="Kids",Carousel
 https://stream.russian-tv.com/stream?channel=karusel
 #EXTINF:-1 tvg-id="Carousel.ru@Plus4" tvg-name="Carousel +4" tvg-logo="https://i.imgur.com/4wmnx1W.png" tvg-country="United States" tvg-language="English" group-title="Kids",Carousel +4 [480p]
 http://185.37.150.46/Karusel/index.m3u8
-#EXTINF:-1 tvg-id="CartoonitoCEE.uk@Czechia" tvg-name="Cartoonito CEE Czechia" tvg-logo="https://i.imgur.com/9MrzLb1.png" tvg-country="Spain" tvg-language="Spanish" group-title="Kids",Cartoonito CEE Czechia
+#EXTINF:-1 tvg-id="CARTOON CLASSICS" tvg-name="Cartoon Classics" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/cartoon-classic-1731713240549.webp" tvg-country="India" tvg-language="English" group-title="Kids",Cartoon Classics [1080p]
+https://streams2.sofast.tv/ptnr-khabriya/title-CARTOON-TV-CLASSICS-ENG_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/ffbfa4cb-733b-4cd4-93c5-c7423e70f218/manifest.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
+#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@Ukraine" tvg-name="Cartoon Network [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-country="IN" tvg-language="Hindi" group-title="Kids",Cartoon Network [Mirror 2] [480p]
+http://45.132.87.69:8080/cartoon_network/index.m3u8
+#EXTINF:-1 tvg-id="CartoonitoCEE.uk@Czechia" tvg-name="Cartoonito CEE Czechia" tvg-logo="https://i.imgur.com/9MrzLb1.png" tvg-country="United States" tvg-language="English" group-title="Kids",Cartoonito CEE Czechia
 http://88.212.7.14/live/test_boomerang_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="EpicKids.in@Digital" tvg-name="Cc T8lqe1o99pszu" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GUBBARE/images/LOGO_HD/image.png" tvg-country="United States" tvg-language="English" group-title="Kids",Cc T8lqe1o99pszu [1080p]
-https://cc-t8lqe1o99pszu.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/playlist.m3u8
+#EXTINF:-1 tvg-id="CartoonitoCEE.uk@Romania" tvg-name="Cartoonito CEE Romania" tvg-logo="https://i.imgur.com/9MrzLb1.png" tvg-country="Spain" tvg-language="Spanish" group-title="Kids",Cartoonito CEE Romania
+https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/bomer/usergenrx2c86jey.m3u8
+#EXTINF:-1 tvg-id="CBeebies.pl@SD" tvg-name="CBeebies" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/1/16/CBeebies.svg/960px-CBeebies.svg.png" tvg-country="AU" tvg-language="English" group-title="Kids",CBeebies
+http://92.114.85.87:8017/play/a004/index.m3u8
 #EXTINF:-1 tvg-id="CCTV14.cn@HD" tvg-name="CCTV-14 HD" tvg-logo="https://i.imgur.com/c5SXW7i.png" tvg-country="CN" tvg-language="English" group-title="Kids",CCTV-14 HD
 http://74.91.26.218:82/live/cctv14hd.m3u8
-#EXTINF:-1 tvg-id="IuniorTV.it@SD" tvg-name="Chunklist W774879328" tvg-logo="https://i.imgur.com/FBOJnfT.png" tvg-country="United States" tvg-language="English" group-title="Kids",Chunklist W774879328
-https://5f22d76e220e1.streamlock.net/iuniortv/iuniortv/chunklist_w774879328.m3u8
-#EXTINF:-1 tvg-id="clan.int.main.1080" tvg-name="Clan Int Main 1080" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Kids",Clan Int Main 1080
-https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/clan_int_main_1080.m3u8
+#EXTINF:-1 tvg-id="Chikitoonz.pe@SD" tvg-name="Chikitoonz" tvg-logo="https://chikitoonz.com/site/wp-content/uploads/2024/08/logochikitoonz2.png" tvg-country="PE" tvg-language="English" group-title="Kids",Chikitoonz
+http://45.70.201.81:8000/play/a00p/index.m3u8
+#EXTINF:-1 tvg-id="Chithiram.in@SD" tvg-name="Chithiram" tvg-logo="https://i.imgur.com/xv9cWSh.png" tvg-country="IN" tvg-language="Hindi" group-title="Kids",Chithiram [480p]
+https://cdn.pishow.tv/ott/live/1243/master.m3u8
+#EXTINF:-1 tvg-id="CartoonNetwork.jp@HD" tvg-name="CS25" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-country="United States" tvg-language="English" group-title="Kids",CS25
+http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
 #EXTINF:-1 tvg-id="CTDecko.cz@SD" tvg-name="Ct Art Avc 25p" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/%C4%8CT-D_logo.svg/960px-%C4%8CT-D_logo.svg.png" tvg-country="United States" tvg-language="English" group-title="Kids",Ct Art Avc 25p
 http://88.212.15.50/live/ct_art_avc_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="Detskiy.ru@SD" tvg-name="Detskiy" tvg-logo="https://mt.media/upload/iblock/c22/pndw8yi2jwgppdrjikm3eusqp8087kr3.png" tvg-country="RU" tvg-language="English" group-title="Kids",Detskiy [1080p]
 https://stream8.cinerama.uz/1033/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="DiosTeVeKids.hn@SD" tvg-name="Diostevekids" tvg-logo="https://i.imgur.com/GnZicVH.png" tvg-country="HN" tvg-language="English" group-title="Kids",Diostevekids [720p]
+#EXTINF:-1 tvg-id="DiosTeVeKids.hn@SD" tvg-name="Diostevekids" tvg-logo="https://i.imgur.com/GnZicVH.png" tvg-country="HN" tvg-language="English" group-title="Kids",Diostevekids [1080p]
 https://s.emisoras.tv:8081/diostevekids/index.m3u8
 #EXTINF:-1 tvg-id="Minimax.pk@SD" tvg-name="Disckids 157 1" tvg-logo="https://i.imgur.com/TJvf8vd.png" tvg-country="United States" tvg-language="English" group-title="Kids",Disckids 157 1
 https://vodzong.mjunoon.tv:8087/streamtest/disckids-157-1/playlist.m3u8
-#EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us@Chile" tvg-name="Discovery Kids Latin America Chile" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png" tvg-country="United States" tvg-language="English" group-title="Kids",Discovery Kids Latin America Chile
-http://38.224.231.176:8000/play/a01j/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us@Panregional" tvg-name="Discovery Kids Latin America" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png" tvg-country="US" tvg-language="English" group-title="Kids",Discovery Kids Latin America
+http://181.224.200.5:2277/play/a00o/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us@Brazil" tvg-name="Discovery Kids Latin America Brazil" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png" tvg-country="United States" tvg-language="English" group-title="Kids",Discovery Kids Latin America Brazil [1080p]
+http://15.204.246.24:8080/DiscoveryKidsHD/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us@Colombia" tvg-name="Discovery Kids Latin America Colombia" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png" tvg-country="United States" tvg-language="English" group-title="Kids",Discovery Kids Latin America Colombia
 http://38.134.250.110:8000/play/a003/index.m3u8
-#EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us@Brazil" tvg-name="Discoverykidshd" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png" tvg-country="United States" tvg-language="English" group-title="Kids",Discoverykidshd [1080p]
-http://15.204.246.24:8080/DiscoveryKidsHD/index.m3u8
 #EXTINF:-1 tvg-id="DisneyChannelEMEA.uk@SD" tvg-name="Disney Channel EMEA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" tvg-country="UK" tvg-language="English" group-title="Kids",Disney Channel EMEA [480p]
 http://5.57.74.130/Disney/index.m3u8
-#EXTINF:-1 tvg-id="DisneyChannel.pl@HD" tvg-name="Disney Channel HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" tvg-country="IN" tvg-language="Hindi" group-title="Kids",Disney Channel HD [1080p]
+#EXTINF:-1 tvg-id="DisneyChannel.pl@HD" tvg-name="Disney Channel Hd" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" tvg-country="IN" tvg-language="Hindi" group-title="Kids",Disney Channel Hd [1080p]
 http://185.227.34.179:8080/disney-channel-hd/index.m3u8
-#EXTINF:-1 tvg-id="DisneyJunior.pl@SD" tvg-name="Disney Junior" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" tvg-country="IN" tvg-language="Hindi" group-title="Kids",Disney Junior
+#EXTINF:-1 tvg-id="DisneyJunior.ro@SD" tvg-name="Disney Junior" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" tvg-country="IN" tvg-language="Hindi" group-title="Kids",Disney Junior
+https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/disjr/usergendxvoq4rnd.m3u8
+#EXTINF:-1 tvg-id="DisneyJunior.pl@SD" tvg-name="Disney Junior [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" tvg-country="IN" tvg-language="Hindi" group-title="Kids",Disney Junior [Mirror 2]
 http://111.88.7.92:8000/play/a00o/index.m3u8
-#EXTINF:-1 tvg-id="DisneyXD.pl@SD" tvg-name="Disney XD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg" tvg-country="IN" tvg-language="Hindi" group-title="Kids",Disney XD [480p]
+#EXTINF:-1 tvg-id="DisneyXD.pl@SD" tvg-name="Disney Xd" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg" tvg-country="IN" tvg-language="Hindi" group-title="Kids",Disney Xd [480p]
 http://185.227.34.179:8080/disney-xd/index.m3u8
-#EXTINF:-1 tvg-id="DisneyChannel.us@East" tvg-name="Disneychannel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/2024_Disney_Channel_text_logo.svg/960px-2024_Disney_Channel_text_logo.svg.png" tvg-country="United States" tvg-language="English" group-title="Kids",Disneychannel [720p]
-http://4.30.180.36:8420/disneychannel/index.m3u8?token=test
-#EXTINF:-1 tvg-id="DIY ART" tvg-name="Diy Art" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/DIY-1796406742833.webp" tvg-country="India" tvg-language="Spanish" group-title="Kids",Diy Art [1080p]
-https://streams2.sofast.tv/ptnr-khabriya/title-DIY-ART_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e5f1af3f-5a32-4725-be55-208aa53aa09d/manifest.m3u8
-#EXTINF:-1 tvg-id="DrakeJosh.de@DACH" tvg-name="Drake & Josh" tvg-logo="https://images.pluto.tv/channels/65a67c494a10d800085cab06/colorLogoPNG.png" tvg-country="DE" tvg-language="English" group-title="Kids",Drake & Josh
-https://jmp2.uk/plu-65a67c494a10d800085cab06.m3u8
-#EXTINF:-1 tvg-id="ducktv.sk@HD" tvg-name="ducktv HD [Mirror 3]" tvg-logo="https://i.imgur.com/gRFQ35W.png" tvg-country="RU" tvg-language="English" group-title="Kids",ducktv HD [Mirror 3]
-https://dash3.antik.sk/live/duck_tv/index.m3u8
 #EXTINF:-1 tvg-id="ducktvPLUS.sk@SD" tvg-name="ducktv PLUS" tvg-logo="https://i.imgur.com/RFhxfOx.png" tvg-country="SK" tvg-language="English" group-title="Kids",ducktv PLUS
 https://dash3.antik.sk/live/test_duck_plus/playlist.m3u8
-#EXTINF:-1 tvg-id="ElChavoTV.mx@HD" tvg-name="El Chavo TV" tvg-logo="https://gia.tv/streams/pptv/211465.png" tvg-country="MX" tvg-language="English" group-title="Kids",El Chavo TV [720p]
+#EXTINF:-1 tvg-id="ducktvhdsams.stream" tvg-name="Ducktvhdsams.stream" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Kids",Ducktvhdsams.stream [720p]
+https://mmm-dk.otteravision.com/DexaYJdJXkLqFxTK_DuckTVHDSAMS/DuckTVHDSAMS.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="DumDum.br@SD" tvg-name="DumDum" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c0/DumDum_logo.svg" tvg-country="BR" tvg-language="English" group-title="Kids",DumDum [480p]
+http://186.219.52.187/zoomoo/index.m3u8
+#EXTINF:-1 tvg-id="ElChavoTV.mx@HD" tvg-name="El Chavo TV" tvg-logo="https://gia.tv/streams/pptv/211465.png" tvg-country="MX" tvg-language="English" group-title="Kids",El Chavo TV [480p]
 https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
-#EXTINF:-1 tvg-id="PBSKids.us@SD" tvg-name="EST" tvg-logo="https://i.imgur.com/fg8c9WK.png" tvg-country="United States" tvg-language="English" group-title="Kids",EST [720p]
-https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
-#EXTINF:-1 tvg-id="ETV2.ee@SD" tvg-name="ETV2" tvg-logo="https://i.imgur.com/fUjGHDa.png" tvg-country="EE" tvg-language="English" group-title="Kids",ETV2
-https://sb.err.ee/live/etv2.m3u8
-#EXTINF:-1 tvg-id="ForeverKids.us@SD" tvg-name="Forever Kids" tvg-logo="https://i.imgur.com/deeQqYZ.png" tvg-country="US" tvg-language="English" group-title="Kids",Forever Kids
-https://jmp2.uk/plu-56171fafada51f8004c4b40f.m3u8
-#EXTINF:-1 tvg-id="France4.fr@SD" tvg-name="France 4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/France_4_2018.svg/960px-France_4_2018.svg.png" tvg-country="FR" tvg-language="English" group-title="Kids",France 4 [1080p]
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="GiggleMug.us@SD" tvg-name="Giggle Mug" tvg-logo="https://i.imgur.com/NbNHJXo.png" tvg-country="US" tvg-language="English" group-title="Kids",Giggle Mug
-https://tvsen3.aynaott.com/uYpFg3RV/index.m3u8
+#EXTINF:-1 tvg-id="EpicKids.in@Digital" tvg-name="Epic Kids Digital" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GUBBARE/images/LOGO_HD/image.png" tvg-country="United States" tvg-language="English" group-title="Kids",Epic Kids Digital [1080p]
+https://cc-t8lqe1o99pszu.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/playlist.m3u8
+#EXTINF:-1 tvg-id="FujianChildrensChannel.cn@SD" tvg-name="Fujian Children's Channel" tvg-logo="https://i.imgur.com/0lhiBNa.png" tvg-country="CN" tvg-language="English" group-title="Kids",Fujian Children's Channel
+http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
 #EXTINF:-1 tvg-id="Gulli.fr@SD" tvg-name="Gulli" tvg-logo="https://i.imgur.com/kqYssbW.png" tvg-country="FR" tvg-language="English" group-title="Kids",Gulli [1080p]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 #EXTKODIPROP:http://99.27.51.147:8080/Gulli/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F149.0.0.0%20Safari%2F537.3
 http://99.27.51.147:8080/Gulli/index.m3u8
-#EXTINF:-1 tvg-id="PBSKidsHawaii.us@SD" tvg-name="HAST" tvg-logo="https://i.imgur.com/ambc9le.png" tvg-country="United States" tvg-language="English" group-title="Kids",HAST [720p]
-https://livestream.pbskids.org/out/v1/aa31792fee094b24b09045483f04d150/hast.m3u8
+#EXTINF:-1 tvg-id="TVSHiTops.us@SD" tvg-name="Gusa Hitops" tvg-logo="https://i.imgur.com/RiWg1IA.png" tvg-country="United States" tvg-language="English" group-title="Kids",Gusa Hitops [480p]
+https://rpn.bozztv.com/gusa/gusa-hitops/index.m3u8
+#EXTINF:-1 tvg-id="HappyKids.us@SD" tvg-name="HappyKids" tvg-logo="https://i.imgur.com/cPrUCFw.png" tvg-country="United States" tvg-language="English" group-title="Kids",HappyKids [1080p]
+https://dil9xdvretp0f.cloudfront.net/index.m3u8
 #EXTINF:-1 tvg-id="IRIBOmid.ir@SD" tvg-name="IRIB Omid" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/IRIB_Omid.svg/500px-IRIB_Omid.svg.png" tvg-country="IR" tvg-language="English" group-title="Kids",IRIB Omid [1080p]
 https://ncdn.telewebion.ir/omid/live/playlist.m3u8
-#EXTINF:-1 tvg-id="IuniorTV.it" tvg-name="Iuniortv" tvg-logo="https://i.imgur.com/9jeNlLE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Kids",Iuniortv [720p]
-https://5f22d76e220e1.streamlock.net/iuniortv/iuniortv/playlist.m3u8
-#EXTINF:-1 tvg-id="JimJam.hu@SD" tvg-name="JimJam" tvg-logo="https://i.imgur.com/ODhkYyx.png" tvg-country="HU" tvg-language="English" group-title="Kids",JimJam
+#EXTINF:-1 tvg-id="PolsatJimJam.pl" tvg-name="JimJam" tvg-logo="https://i.imgur.com/GjppUlg.png" tvg-country="HU" tvg-language="English" group-title="Kids",JimJam [480p]
+http://185.227.34.179:8080/jimjam/index.m3u8
+#EXTINF:-1 tvg-id="JimJam.hu@SD" tvg-name="JimJam [Mirror 2]" tvg-logo="https://i.imgur.com/ODhkYyx.png" tvg-country="HU" tvg-language="English" group-title="Kids",JimJam [Mirror 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTKODIPROP:http://88.212.7.14/live/jim_jam_hun/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F120.0.0.0%20Safari%2F537.36
 http://88.212.7.14/live/jim_jam_hun/index.m3u8
-#EXTINF:-1 tvg-id="kanuca.tv.brasil" tvg-name="Kanuca TV Brasil" tvg-logo="https://redeitv.com.br/wp-content/uploads/jet-engine-forms/84/2024/07/Kanuca-TV-800x450-1.png" tvg-country="United States" tvg-language="English" group-title="Kids",Kanuca TV Brasil [720p]
-https://video08.logicahost.com.br/kanucatv/kanucatv/playlist.m3u8
+#EXTINF:-1 tvg-id="JimJamEurope.uk@SD" tvg-name="JimJam Europe" tvg-logo="https://i.imgur.com/ODhkYyx.png" tvg-country="UK" tvg-language="English" group-title="Kids",JimJam Europe [1080p]
+http://212.5.144.156:8080/jimjam/index.m3u8
 #EXTINF:-1 tvg-id="KapitanFantastika.ru@SD" tvg-name="Kapitan Fantastika" tvg-logo="https://i.imgur.com/K3PSHiT.png" tvg-country="RU" tvg-language="English" group-title="Kids",Kapitan Fantastika [1080p]
 https://stream8.cinerama.uz/1406/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="KartoonChannel.us@SD" tvg-name="Kartoon Channel!" tvg-logo="https://i.imgur.com/1luzP3T.png" tvg-country="US" tvg-language="English" group-title="Kids",Kartoon Channel! [1080p]
-https://lightning-fnf-samsungaus.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="KnowledgeNetwork.ca@SD" tvg-name="Knowledge Network" tvg-logo="https://i.imgur.com/VfofmZZ.png" tvg-country="United States" tvg-language="English" group-title="Kids",Knowledge Network [720p]
-https://d1wal6k3d7ssin.cloudfront.net/out/v1/ea91db0906c847a4931b46a9ec36e77b/index.m3u8
+#EXTINF:-1 tvg-id="kids.hd.high" tvg-name="Kids Hd High" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Kids",Kids Hd High
+https://stream.4fun.tv:8889/hd/kids_hd_high.m3u8
+#EXTINF:-1 tvg-id="KiKA.de@HD" tvg-name="KiKA HD" tvg-logo="https://i.imgur.com/vZdNp5S.png" tvg-country="DE" tvg-language="English" group-title="Kids",KiKA HD
+https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="Kolyokklub.hu@SD" tvg-name="Kolyokklub" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/K%C3%B6ly%C3%B6kklub_II.svg/1920px-K%C3%B6ly%C3%B6kklub_II.svg.png" tvg-country="HU" tvg-language="English" group-title="Kids",Kolyokklub
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTKODIPROP:http://88.212.7.14/live/kolyokklub_atk/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F120.0.0.0%20Safari%2F537.36
 http://88.212.7.14/live/kolyokklub_atk/index.m3u8
+#EXTINF:-1 tvg-id="LegoChannel.us@SD" tvg-name="Lego Channel" tvg-logo="https://i.imgur.com/xePwW13.png" tvg-country="United States" tvg-language="English" group-title="Kids",Lego Channel [1080p]
+https://dltiqboxjw21d.cloudfront.net/index.m3u8
 #EXTINF:-1 tvg-id="LEGOKidsTV.us@SD" tvg-name="LEGO Kids TV" tvg-logo="https://i.imgur.com/tMfEsVr.png" tvg-country="US" tvg-language="English" group-title="Kids",LEGO Kids TV
 https://jmp2.uk/plu-60fb01a24795a6000762fe83.m3u8
-#EXTINF:-1 tvg-id="Kika.de" tvg-name="Livetvkika De" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/kika.png" tvg-country="India" tvg-language="Telugu" group-title="Kids",Livetvkika De [1080p]
-https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8
-#EXTINF:-1 tvg-id="LogosTVKids.es@SD" tvg-name="Logoskidsh" tvg-logo="https://i.imgur.com/Kr3U3Ub.png" tvg-country="United States" tvg-language="English" group-title="Kids",Logoskidsh [720p]
-https://streamer1.streamhost.org/salive/logoskidsH/playlist.m3u8
+#EXTINF:-1 tvg-id="13Kids.cl@SD" tvg-name="Lhhrvtyeqkkz Ye Xeu75g" tvg-logo="https://i.imgur.com/8WJUbSD.png" tvg-country="United States" tvg-language="English" group-title="Kids",Lhhrvtyeqkkz Ye Xeu75g [1080p]
+https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8
 #EXTINF:-1 tvg-id="looloo-kids-deu" tvg-name="LooLoo Kids TV" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Kids",LooLoo Kids TV [1080p]
-https://amg02757-amg02757c3-rakuten-de-6135.playouts.now.amagi.tv/playlist/amg02757-loolookids-llkdefast-rakutende/playlist.m3u8?ads_amagi_channel_id=983&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=animation%2Cchildren&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=51.241.209.4&ads_market=at&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=looloo-kids-deu_at&ads_rtv_content_id=6669&ads_rtv_content_language=de&ads_rtvid=271863&ads_streaming_id=0805bb0d-3718-4f85-9c06-d4cdf91d110e&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
+https://amg02757-amg02757c3-rakuten-de-6135.playouts.now.amagi.tv/playlist/amg02757-loolookids-llkdefast-rakutende/playlist.m3u8?ads_amagi_channel_id=983&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=animation%2Cchildren&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=45.90.59.15&ads_market=ch&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=looloo-kids-deu_ch&ads_rtv_content_id=6668&ads_rtv_content_language=de&ads_rtvid=271863&ads_streaming_id=2d0d036b-6119-42b8-8153-b75a0938d268&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
 #EXTINF:-1 tvg-id="MBC3USA.us@SD" tvg-name="MBC 3 USA" tvg-logo="https://i.imgur.com/PVt8OPN.png" tvg-country="US" tvg-language="English" group-title="Kids",MBC 3 USA [1080p]
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8
 #EXTINF:-1 tvg-id="MinikaCocuk.tr@SD" tvg-name="Minika Cocuk" tvg-logo="https://i.imgur.com/VCywMTv.png" tvg-country="TR" tvg-language="English" group-title="Kids",Minika Cocuk [720p]
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
 #EXTINF:-1 tvg-id="MinikaGo.tr@SD" tvg-name="Minika Go" tvg-logo="https://i.imgur.com/qIoipDq.png" tvg-country="TR" tvg-language="English" group-title="Kids",Minika Go [720p]
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
-#EXTINF:-1 tvg-id="Minimax.hu@SD" tvg-name="Minimax" tvg-logo="https://i.imgur.com/WWOlm1x.png" tvg-country="HU" tvg-language="English" group-title="Kids",Minimax
+#EXTINF:-1 tvg-id="Minimax.hu@SD" tvg-name="Minimax [Mirror 2]" tvg-logo="https://i.imgur.com/WWOlm1x.png" tvg-country="HU" tvg-language="English" group-title="Kids",Minimax [Mirror 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTKODIPROP:http://88.212.7.14/live/minimax_hun/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F120.0.0.0%20Safari%2F537.36
 http://88.212.7.14/live/minimax_hun/index.m3u8
-#EXTINF:-1 tvg-id="mojitv" tvg-name="Mojitv" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Kids",Mojitv [720p]
-https://73117ada0d1f4c3991fdfd79826b7e26.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-nl_MojiTV/playlist.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_categories=IAB1&ads.content_genre=family%2Cchildren&ads.content_livestream=0&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_type=web&ads.device_year&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=193.29.139.147&ads.market=nl&ads.network_name=RakutenTV&ads.nonce&ads.os_language&ads.placement=1&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=0&ads.rtv_channel_name=mojitv_nl&ads.rtv_content_id=5013&ads.rtv_content_language=nl&ads.rtvid=271863&ads.streaming_id=341d9e09-9447-4dbb-9223-b5b41fe2e4bf&ads.tivo_devcountry&ads.tivo_devmakedate&ads.tivo_mvpd&ads.tivo_platform&ads.tivo_usid&ads.tivo_uxloc&ads.user_type=visitor&ads.wurl_channel_id=1088
-#EXTINF:-1 tvg-id="GulliGirl.ru@SD" tvg-name="MONO [Mirror 3]" tvg-logo="https://i.imgur.com/lbViDuC.png" tvg-country="United States" tvg-language="English" group-title="Kids",MONO [Mirror 3] [1080p]
-https://stream8.cinerama.uz/1445/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="MoonbugKids.uk@SD" tvg-name="Moonbug Kids" tvg-logo="https://i.imgur.com/vZHtxQb.png" tvg-country="UK" tvg-language="English" group-title="Kids",Moonbug Kids [1080p]
+#EXTINF:-1 tvg-id="MoonbugKids.uk@SD" tvg-name="Moonbugkids" tvg-logo="https://i.imgur.com/vZHtxQb.png" tvg-country="UK" tvg-language="English" group-title="Kids",Moonbugkids [1080p]
 https://moonbug-rokuus.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="moonbugkids.mirror.2" tvg-name="Moonbugkids [Mirror 2]" tvg-logo="" tvg-country="UK" tvg-language="English" group-title="Kids",Moonbugkids [Mirror 2]
+https://tvsen6.aynaott.com/MoonbugKids/index.m3u8
 #EXTINF:-1 tvg-id="moviedome-family" tvg-name="MovieDome Family" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Kids",MovieDome Family [1080p]
-https://amg00771-amg00771c3-rakuten-de-10615.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00771-kochfilmsfast-moviedomefmaily-rakutende/playlist.m3u8?ads_amagi_channel_id=1076&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=action%2Ccomedy%2Cfamily&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=45.90.59.15&ads_market=ch&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=moviedome-family_ch&ads_rtv_content_id=7383&ads_rtv_content_language=de&ads_rtvid=271863&ads_streaming_id=f129e07c-3403-4efe-a948-100eb895c120&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
-#EXTINF:-1 tvg-id="moviedome-family" tvg-name="MovieDome Family [Mirror 2]" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Kids",MovieDome Family [Mirror 2] [1080p]
 https://amg00771-amg00771c3-rakuten-de-10615.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00771-kochfilmsfast-moviedomefmaily-rakutende/playlist.m3u8?ads_amagi_channel_id=1076&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=action%2Ccomedy%2Cfamily&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=51.241.209.4&ads_market=at&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=moviedome-family_at&ads_rtv_content_id=7385&ads_rtv_content_language=de&ads_rtvid=271863&ads_streaming_id=1b013053-597a-4215-a577-bf7a814e5428&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
-#EXTINF:-1 tvg-id="moviedome-family" tvg-name="MovieDome Family [Mirror 3]" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Kids",MovieDome Family [Mirror 3] [1080p]
-https://amg00771-amg00771c3-rakuten-de-10615.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00771-kochfilmsfast-moviedomefmaily-rakutende/playlist.m3u8?ads_amagi_channel_id=1076&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=action%2Ccomedy%2Cfamily&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=213.202.208.199&ads_market=de&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=moviedome-family_de&ads_rtv_content_id=7381&ads_rtv_content_language=de&ads_rtvid=271862&ads_streaming_id=8d4f34d0-8df5-4112-a231-698e02f736d1&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
-#EXTINF:-1 tvg-id="PBSKidsMountain.us@SD" tvg-name="MST" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/PBS_Kids_logo_%282022%29.svg" tvg-country="United States" tvg-language="English" group-title="Kids",MST [720p]
-https://livestream.pbskids.org/out/v1/3fe3030a2c8045a3932f4289d9eba3e6/mst.m3u8
+#EXTINF:-1 tvg-id="Multilandia.ru@SD" tvg-name="Multilandia" tvg-logo="https://i.imgur.com/ccwijY0.png" tvg-country="RU" tvg-language="English" group-title="Kids",Multilandia [1080p]
+https://stream8.cinerama.uz/1440/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="NickJr.it@SD" tvg-name="NICK" tvg-logo="https://i.imgur.com/6p3eFgf.png" tvg-country="IN" tvg-language="Hindi" group-title="Kids",NICK [720p]
 http://102.129.186.182:81/nick/index.m3u8
+#EXTINF:-1 tvg-id="NickJr.us@East" tvg-name="Nick Jr." tvg-logo="https://i.imgur.com/KT4tdQs.png" tvg-country="IN" tvg-language="Hindi" group-title="Kids",Nick Jr. [720p]
+http://212.5.144.156:8080/nickjr/index.m3u8
+#EXTINF:-1 tvg-id="NickJr.hu@SD" tvg-name="Nick Jr. [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" tvg-country="IN" tvg-language="Hindi" group-title="Kids",Nick Jr. [Mirror 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/nick_junior_hun/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F120.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/nick_junior_hun/index.m3u8
+#EXTINF:-1 tvg-id="NickJr.ro@SD" tvg-name="Nick Jr. [Mirror 3]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" tvg-country="IN" tvg-language="Hindi" group-title="Kids",Nick Jr. [Mirror 3]
+http://91.235.165.117:8001/play/a038/index.m3u8
 #EXTINF:-1 tvg-id="NickJrClub.us@LatAm" tvg-name="Nick Jr. Club LatAm" tvg-logo="https://images.pluto.tv/channels/5f121460b73ac6000719fbaf/colorLogoPNG_1748348856602.png" tvg-country="United States" tvg-language="English" group-title="Kids",Nick Jr. Club LatAm
 https://jmp2.uk/plu-5ddd7cb2cbb9010009b4fe32.m3u8
 #EXTINF:-1 tvg-id="NickJrPlutoTV.us@US" tvg-name="Nick Jr. Pluto TV [Mirror 3]" tvg-logo="https://images.pluto.tv/channels/62bdb75c3afd1200079146a6/colorLogoPNG.png" tvg-country="US" tvg-language="English" group-title="Kids",Nick Jr. Pluto TV [Mirror 3]
 https://jmp2.uk/plu-5ca6748a37b88b269472dad9.m3u8
 #EXTINF:-1 tvg-id="NickJrPlutoTV.us@CA" tvg-name="Nick Jr. Pluto TV CA" tvg-logo="https://images.pluto.tv/channels/62bdb75c3afd1200079146a6/colorLogoPNG.png" tvg-country="United States" tvg-language="English" group-title="Kids",Nick Jr. Pluto TV CA
 https://jmp2.uk/plu-62bdb75c3afd1200079146a6.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.hu@SD" tvg-name="Nickelodeon" tvg-logo="https://i.imgur.com/fXs8f6a.png" tvg-country="IN" tvg-language="Hindi" group-title="Kids",Nickelodeon
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTKODIPROP:http://88.212.7.14/live/test_nickelodeon_hu_1200_atk/playlist.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
+http://88.212.7.14/live/test_nickelodeon_hu_1200_atk/playlist.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.ro@SD" tvg-name="Nickelodeon [Mirror 2]" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/60/Nickelodeon_Splat_2023.png/revision/latest?cb=20241009234318" tvg-country="IN" tvg-language="Hindi" group-title="Kids",Nickelodeon [Mirror 2]
+http://91.235.165.117:8001/play/a05z/index.m3u8
 #EXTINF:-1 tvg-id="NickelodeonArabia.ae@SD" tvg-name="Nickelodeon Arabia" tvg-logo="https://i.imgur.com/E84jnP8.png" tvg-country="AE" tvg-language="English" group-title="Kids",Nickelodeon Arabia [1080p]
 http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8
+#EXTINF:-1 tvg-id="NickelodeonCIS.kz@SD" tvg-name="Nickelodeon CIS" tvg-logo="https://i.imgur.com/E84jnP8.png" tvg-country="KZ" tvg-language="English" group-title="Kids",Nickelodeon CIS [1080p]
+https://stream8.cinerama.uz/1500/playlist.m3u8
 #EXTINF:-1 tvg-id="Nickelodeonenespanol.us@SD" tvg-name="Nickelodeon en espanol" tvg-logo="https://images.pluto.tv/channels/5d8d08395f39465da6fb3ec4/colorLogoPNG.png" tvg-country="US" tvg-language="English" group-title="Kids",Nickelodeon en espanol
 https://jmp2.uk/plu-5d8d08395f39465da6fb3ec4.m3u8
 #EXTINF:-1 tvg-id="NickelodeonGlobal.uk@SD" tvg-name="Nickelodeon Global" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png" tvg-country="UK" tvg-language="English" group-title="Kids",Nickelodeon Global [480p]
 http://62.210.114.45:4321/stream/nickelodeonruslithuania/master.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon.nl@HD" tvg-name="Nickelodeon HD" tvg-logo="https://i.imgur.com/E84jnP8.png" tvg-country="IN" tvg-language="Hindi" group-title="Kids",Nickelodeon HD
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071
-#EXTINF:-1 tvg-id="Nickelodeon.hu@SD" tvg-name="Nickelodeon HD [Mirror 2]" tvg-logo="https://i.imgur.com/fXs8f6a.png" tvg-country="IN" tvg-language="Hindi" group-title="Kids",Nickelodeon HD [Mirror 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-#EXTKODIPROP:http://88.212.7.14/live/test_nickelodeon_hu_1200_atk/playlist.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
-http://88.212.7.14/live/test_nickelodeon_hu_1200_atk/playlist.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon.ro@SD" tvg-name="Nickelodeon HD [Mirror 3]" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/60/Nickelodeon_Splat_2023.png/revision/latest?cb=20241009234318" tvg-country="IN" tvg-language="Hindi" group-title="Kids",Nickelodeon HD [Mirror 3]
-http://91.235.165.117:8001/play/a05z/index.m3u8
 #EXTINF:-1 tvg-id="NickelodeonJunior.fr@SD" tvg-name="Nickelodeon Junior" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Nickelodeon_Junior.png/960px-Nickelodeon_Junior.png" tvg-country="FR" tvg-language="English" group-title="Kids",Nickelodeon Junior [720p]
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon_junior/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="NickelodeonTeen.us@BR" tvg-name="Nickelodeon Teen" tvg-logo="https://images.pluto.tv/channels/60f5fabf0721880007cd50e3/colorLogoPNG_1767888207915.png" tvg-country="US" tvg-language="English" group-title="Kids",Nickelodeon Teen
 https://jmp2.uk/plu-60f5fabf0721880007cd50e3.m3u8
 #EXTINF:-1 tvg-id="NickelodeonTeen.us@LatAm" tvg-name="Nickelodeon Teen LatAm" tvg-logo="https://images.pluto.tv/channels/60f5fabf0721880007cd50e3/colorLogoPNG_1767888207915.png" tvg-country="United States" tvg-language="English" group-title="Kids",Nickelodeon Teen LatAm
 https://jmp2.uk/plu-5fab09a8749b1a00077d35d2.m3u8
-#EXTINF:-1 tvg-id="NickelodeonToons.us@BR" tvg-name="Nickelodeon Toons [Mirror 2]" tvg-logo="https://images.pluto.tv/channels/645951c0e94c38000802d2cb/colorLogoPNG_1767888119852.png" tvg-country="US" tvg-language="English" group-title="Kids",Nickelodeon Toons [Mirror 2]
+#EXTINF:-1 tvg-id="NickelodeonToons.us@BR" tvg-name="Nickelodeon Toons" tvg-logo="https://images.pluto.tv/channels/645951c0e94c38000802d2cb/colorLogoPNG_1767888119852.png" tvg-country="US" tvg-language="English" group-title="Kids",Nickelodeon Toons
 https://jmp2.uk/plu-645951c0e94c38000802d2cb.m3u8
 #EXTINF:-1 tvg-id="NickelodeonToons.us@LatAm" tvg-name="Nickelodeon Toons LatAm" tvg-logo="https://images.pluto.tv/channels/645951c0e94c38000802d2cb/colorLogoPNG_1767888119852.png" tvg-country="United States" tvg-language="English" group-title="Kids",Nickelodeon Toons LatAm
 https://jmp2.uk/plu-645952687cb4b100084ed52e.m3u8
-#EXTINF:-1 tvg-id="NickJr.hu@SD" tvg-name="Nickjr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" tvg-country="IN" tvg-language="Hindi" group-title="Kids",Nickjr [720p]
-http://4.30.180.36:8420/nickjr/index.m3u8?token=test
-#EXTINF:-1 tvg-id="NickJr.hu@SD" tvg-name="Nickjr [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" tvg-country="IN" tvg-language="Hindi" group-title="Kids",Nickjr [Mirror 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTKODIPROP:http://88.212.7.14/live/nick_junior_hun/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F120.0.0.0%20Safari%2F537.36
-http://88.212.7.14/live/nick_junior_hun/index.m3u8
-#EXTINF:-1 tvg-id="NickJr.pl@SD" tvg-name="Nickjr [Mirror 3]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" tvg-country="IN" tvg-language="Hindi" group-title="Kids",Nickjr [Mirror 3]
-http://92.114.85.87:8013/play/a004/index.m3u8
 #EXTINF:-1 tvg-id="Nicktoons.us@East" tvg-name="Nicktoons" tvg-logo="https://images.pluto.tv/channels/654ca7f92c1d3300086b608c/colorLogoPNG_1751457678592.png" tvg-country="AU" tvg-language="English" group-title="Kids",Nicktoons [1080p]
 http://41.205.93.154/NICKTOONS/index.m3u8
-#EXTINF:-1 tvg-id="NickToons90s.au@AU" tvg-name="NickToons 90s [Mirror 2]" tvg-logo="https://images.pluto.tv/channels/64805525536e0c0008a19ca8/colorLogoPNG.png" tvg-country="AU" tvg-language="English" group-title="Kids",NickToons 90s [Mirror 2]
-#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
-#EXTKODIPROP:https://i.mjh.nz/.r/10-nicktoons-90s.m3u8=User-Agent=otg%2F1.5.1%20%28AppleTv%20Apple%20TV%204%3B%20tvOS16.0%3B%20appletv.client%29%20libcurl%2F7.58.0%20OpenSSL%2F1.0.2o%20zlib%2F1.2.11%20clib%2F1.8.56
-https://i.mjh.nz/.r/10-nicktoons-90s.m3u8
 #EXTINF:-1 tvg-id="Nicktoons.fr@SD" tvg-name="Nicktoons [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/be/Nicktoons_Logo_2023.svg" tvg-country="AU" tvg-language="English" group-title="Kids",Nicktoons [Mirror 2] [720p]
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nicktoons/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="Nicktoons.us@CA" tvg-name="Nicktoons CA" tvg-logo="https://images.pluto.tv/channels/654ca7f92c1d3300086b608c/colorLogoPNG_1751457678592.png" tvg-country="United States" tvg-language="English" group-title="Kids",Nicktoons CA
-https://jmp2.uk/plu-654ca7f92c1d3300086b608c.m3u8
-#EXTINF:-1 tvg-id="NinjaKidzTV.us@SD" tvg-name="Ninja Kidz TV" tvg-logo="https://i.imgur.com/7EngqUi.png" tvg-country="US" tvg-language="English" group-title="Kids",Ninja Kidz TV [1080p]
+#EXTINF:-1 tvg-id="NicktoonsCIS.ru@SD" tvg-name="Nicktoons CIS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png" tvg-country="United States" tvg-language="English" group-title="Kids",Nicktoons CIS [1080p]
+https://stream8.cinerama.uz/1502/playlist.m3u8
+#EXTINF:-1 tvg-id="NinjaKidzTV.us@SD" tvg-name="Ninja Kidz TV [Mirror 2]" tvg-logo="https://i.imgur.com/7EngqUi.png" tvg-country="US" tvg-language="English" group-title="Kids",Ninja Kidz TV [Mirror 2] [1080p]
 https://playworksdigital-ninjakidztv-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCARiBKidsTeens.sx@SD" tvg-name="Nro19k2h" tvg-logo="https://i.imgur.com/fvGlwKo.png" tvg-country="United States" tvg-language="English" group-title="Kids",Nro19k2h [720p]
 https://cdn.mycloudstream.io/hls/live/broadcast/nro19k2h/index.m3u8
-#EXTINF:-1 tvg-id="el-reino-infantil-por" tvg-name="O Reino Infantil" tvg-logo="https://images.pluto.tv/channels/5f5c216df68f920007888315/colorLogoPNG.png" tvg-country="US" tvg-language="English" group-title="Kids",O Reino Infantil [1080p]
-https://amg17724-amg17724c3-rakuten-pt-11660.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg17724-purodigitalandstudioslu-elreinoinfantilerpor-rakutenpt/playlist.m3u8?ads_amagi_channel_id=1101&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=children&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=31.129.22.73&ads_market=pt&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=el-reino-infantil-por_pt&ads_rtv_content_id=7735&ads_rtv_content_language=pt&ads_rtvid=271863&ads_streaming_id=f29b1e34-1227-4c7c-8c3e-f4398e1a9947&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
-#EXTINF:-1 tvg-id="OReinoInfantil.us@Brazil" tvg-name="O Reino Infantil [Mirror 3]" tvg-logo="https://i.imgur.com/qoVxc13.png" tvg-country="US" tvg-language="English" group-title="Kids",O Reino Infantil [Mirror 3]
+#EXTINF:-1 tvg-id="OReinoInfantil.us@Brazil" tvg-name="O Reino Infantil [Mirror 2]" tvg-logo="https://i.imgur.com/qoVxc13.png" tvg-country="US" tvg-language="English" group-title="Kids",O Reino Infantil [Mirror 2]
 https://jmp2.uk/plu-5f5c216df68f920007888315.m3u8
 #EXTINF:-1 tvg-id="PeppaPig.us@SD" tvg-name="Peppa Pig" tvg-logo="https://images.pluto.tv/channels/5d14fb6c84dd37df3b4290c5/colorLogoPNG_1730733871298.png" tvg-country="US" tvg-language="English" group-title="Kids",Peppa Pig
 https://jmp2.uk/plu-5d14fb6c84dd37df3b4290c5.m3u8
-#EXTINF:-1 tvg-id="PequesTV.pe@SD" tvg-name="Pequestv" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/04/1767647409377/6123aa5e7fc7.png" tvg-country="United States" tvg-language="English" group-title="Kids",Pequestv [1080p]
-https://live-evg7.tv360.bitel.com.pe/bitel/pequestv/playlist.m3u8
 #EXTINF:-1 tvg-id="PersianaJunior.fr@SD" tvg-name="Persiana Junior" tvg-logo="https://i.imgur.com/zeKHZYG.png" tvg-country="United States" tvg-language="English" group-title="Kids",Persiana Junior
 https://junhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="pingu-rakuten-tv" tvg-name="Pingu [Mirror 3]" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Kids",Pingu [Mirror 3] [1080p]
+#EXTINF:-1 tvg-id="pingu-rakuten-tv" tvg-name="Pingu" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Kids",Pingu [1080p]
 https://pingu-rakuten-tv-de.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-7633-playout/master.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_livestream=0&ads.content_url=rakuten.tv&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_year&ads.did&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.google_ad_manager_nonce&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=213.202.208.199&ads.market=de&ads.network_name=RakutenTV&ads.os_language&ads.placement=1&ads.platform=web&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=0&ads.rtv_channel_id=7633&ads.rtv_channel_name=pingu-rakuten-tv_de&ads.rtv_content_id=7633&ads.rtv_content_language=de&ads.rtv_language=de&ads.rtvid=271862&ads.streaming_id=7cdba3b9-5910-4054-959b-d9ed31ee3fc7&ads.tivo_devcountry&ads.tivo_devmakedate&ads.tivo_mvpd&ads.tivo_platform&ads.tivo_usid&ads.tivo_uxloc&ads.user_type=visitor&channel_id=7633&publishing_platform_id=5&tenant_identifier=rtv
 #EXTINF:-1 tvg-id="PixelTV.ua@SD" tvg-name="Pixel.tv" tvg-logo="https://i.imgur.com/ECro8Ah.png" tvg-country="NI" tvg-language="English" group-title="Kids",Pixel.tv [720p]
 https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8
-#EXTINF:-1 tvg-id="Boing.it@HD" tvg-name="Playlist Hls [Mirror 2]" tvg-logo="https://i.imgur.com/rabKj9i.png" tvg-country="United States" tvg-language="English" group-title="Kids",Playlist Hls [Mirror 2] [720p]
-https://boing.akamaized.net/6380392800112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDM5MjgwMDExMiJ9.0RWQ0yZrauU0cHSnbpBYhgyRPeq1Lyw6nOn_fo7_cg0/playlist-hls.m3u8
-#EXTINF:-1 tvg-id="Cartoonito.it@HD" tvg-name="Playlist Hls [Mirror 3]" tvg-logo="https://i.imgur.com/6vYWCD0.png" tvg-country="United States" tvg-language="English" group-title="Kids",Playlist Hls [Mirror 3] [720p]
-https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDY3MzQzMjExMiJ9.WACYETOZxZYmZHRpxwRrATxVZQBdSoeaWdfhtLKx1kI/playlist-hls.m3u8
 #EXTINF:-1 tvg-id="PlutoTVJunior.us@LatAm" tvg-name="Pluto TV Junior LatAm" tvg-logo="https://images.pluto.tv/channels/5f12141b146d760007934ea7/colorLogoPNG.png" tvg-country="United States" tvg-language="English" group-title="Kids",Pluto TV Junior LatAm
 https://jmp2.uk/plu-5dcde2ac4bc6c500094ab45b.m3u8
 #EXTINF:-1 tvg-id="PlutoTVJuniorklubben.se@SE" tvg-name="Pluto TV Juniorklubben" tvg-logo="https://images.pluto.tv/channels/61c09a78bd194c0008decc28/colorLogoPNG_1748329348443.png" tvg-country="SE" tvg-language="English" group-title="Kids",Pluto TV Juniorklubben
@@ -281,8 +261,6 @@ https://jmp2.uk/plu-61c09a78bd194c0008decc28.m3u8
 https://jmp2.uk/plu-61c1d459fbb4b50007d24647.m3u8
 #EXTINF:-1 tvg-id="PlutoTVKidsClassics.de@ES" tvg-name="Pluto TV Kids Classics" tvg-logo="https://images.pluto.tv/channels/609e7e423e9173000706a681/colorLogoPNG_1750147033956.png" tvg-country="DE" tvg-language="English" group-title="Kids",Pluto TV Kids Classics
 https://jmp2.uk/plu-609e7e423e9173000706a681.m3u8
-#EXTINF:-1 tvg-id="PlutoTVKidsClassics.de@FR" tvg-name="Pluto TV Kids Classics FR" tvg-logo="https://images.pluto.tv/channels/609e7e423e9173000706a681/colorLogoPNG_1750147033956.png" tvg-country="United States" tvg-language="English" group-title="Kids",Pluto TV Kids Classics FR
-https://jmp2.uk/plu-654a58dbf9cc82000868f0fb.m3u8
 #EXTINF:-1 tvg-id="PlutoTVKids.us@LatAm" tvg-name="Pluto TV Kids LatAm" tvg-logo="https://images.pluto.tv/channels/5f1214a637c6fd00079c652f/colorLogoPNG.png" tvg-country="United States" tvg-language="English" group-title="Kids",Pluto TV Kids LatAm
 https://jmp2.uk/plu-5dd6dae8ce788b0009eaf77b.m3u8
 #EXTINF:-1 tvg-id="PlutoTVRetroKid.us@CA" tvg-name="Pluto TV Retro Kid" tvg-logo="https://images.pluto.tv/channels/6408b41b83f58900081d91ad/colorLogoPNG.png" tvg-country="US" tvg-language="English" group-title="Kids",Pluto TV Retro Kid
@@ -291,7 +269,7 @@ https://jmp2.uk/plu-6408b41b83f58900081d91ad.m3u8
 https://jmp2.uk/plu-652557d93fd33c000802f995.m3u8
 #EXTINF:-1 tvg-id="PlutoTVTecknat.se@SE" tvg-name="Pluto TV Tecknat" tvg-logo="https://images.pluto.tv/channels/61c0b6f028e94c000782684a/colorLogoPNG_1749627909756.png" tvg-country="SE" tvg-language="English" group-title="Kids",Pluto TV Tecknat
 https://jmp2.uk/plu-61c0b6f028e94c000782684a.m3u8
-#EXTINF:-1 tvg-id="PlutoTVTeen.de@ES" tvg-name="Pluto TV Teen [Mirror 2]" tvg-logo="https://images.pluto.tv/channels/63eb944dc111bc0008fe7021/colorLogoPNG_1761820520562.png" tvg-country="DE" tvg-language="English" group-title="Kids",Pluto TV Teen [Mirror 2]
+#EXTINF:-1 tvg-id="PlutoTVTeen.de@ES" tvg-name="Pluto TV Teen" tvg-logo="https://images.pluto.tv/channels/63eb944dc111bc0008fe7021/colorLogoPNG_1761820520562.png" tvg-country="DE" tvg-language="English" group-title="Kids",Pluto TV Teen
 https://jmp2.uk/plu-63eb944dc111bc0008fe7021.m3u8
 #EXTINF:-1 tvg-id="PlutoTVTeen.de@FR" tvg-name="Pluto TV Teen FR" tvg-logo="https://images.pluto.tv/channels/63eb944dc111bc0008fe7021/colorLogoPNG_1761820520562.png" tvg-country="United States" tvg-language="English" group-title="Kids",Pluto TV Teen FR
 https://jmp2.uk/plu-5f8eb99ff17815000784a3b0.m3u8
@@ -303,30 +281,34 @@ https://jmp2.uk/plu-61c09938e0d3a700072b68b1.m3u8
 https://jmp2.uk/plu-61c1e914bf8c520007a93ff1.m3u8
 #EXTINF:-1 tvg-id="PlutoTVToons.de@FR" tvg-name="Pluto TV Toons FR" tvg-logo="https://images.pluto.tv/channels/6880aa28164eb4890282e803/colorLogoPNG_1760522020317.png" tvg-country="United States" tvg-language="English" group-title="Kids",Pluto TV Toons FR
 https://jmp2.uk/plu-5f8eba14a4ffb8000764e950.m3u8
-#EXTINF:-1 tvg-id="PolsatJimJam.pl@SD" tvg-name="Polsat JimJam [Mirror 2]" tvg-logo="https://i.imgur.com/GjppUlg.png" tvg-country="PL" tvg-language="English" group-title="Kids",Polsat JimJam [Mirror 2]
+#EXTINF:-1 tvg-id="pocketwatch.us@SD" tvg-name="PocketWatch" tvg-logo="https://i.imgur.com/T0V90Lz.png" tvg-country="US" tvg-language="English" group-title="Kids",PocketWatch [1080p]
+https://dl74gpgmnb7i8.cloudfront.net/pocketwatch_GameOn.m3u8
+#EXTINF:-1 tvg-id="PolsatJimJam.pl@SD" tvg-name="Polsat JimJam" tvg-logo="https://i.imgur.com/GjppUlg.png" tvg-country="PL" tvg-language="English" group-title="Kids",Polsat JimJam
 http://92.114.85.87:8014/play/a00d/index.m3u8
-#EXTINF:-1 tvg-id="PooyaTV.ir@SD" tvg-name="Pooya TV" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/5/5a/POOYA_tv_2.png" tvg-country="IR" tvg-language="English" group-title="Kids",Pooya TV [1080p]
-https://ncdn.telewebion.ir/pooya/live/playlist.m3u8
+#EXTINF:-1 tvg-id="pop-kids" tvg-name="POP [Mirror 2]" tvg-logo="" tvg-country="IT" tvg-language="English" group-title="Kids",POP [Mirror 2] [1080p]
+https://narrative-popkids-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-narrative-popkids-rakuten/CDN/master.m3u8?ads_amagi_channel_id=850&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=children&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=54.229.151.97&ads_market=ie&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=pop-kids_ie&ads_rtv_content_id=6297&ads_rtv_content_language=en&ads_rtvid=271863&ads_streaming_id=997c2509-08d3-4901-b049-02e1ae4a6928&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
 #EXTINF:-1 tvg-id="Rugrats.us@LatAm" tvg-name="Rugrats" tvg-logo="https://images.pluto.tv/channels/5ea7215005d66d0007e8128a/colorLogoPNG.png" tvg-country="US" tvg-language="English" group-title="Kids",Rugrats
 https://jmp2.uk/plu-5ea7215005d66d0007e8128a.m3u8
 #EXTINF:-1 tvg-id="RyanandFriends.us@SD" tvg-name="Ryan and Friends" tvg-logo="https://i.imgur.com/jcIprmt.png" tvg-country="US" tvg-language="English" group-title="Kids",Ryan and Friends [1080p]
 https://ryanandfriends-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Ryzhiy.ru@SD" tvg-name="Ryzhiy" tvg-logo="https://i.imgur.com/acrU2IE.png" tvg-country="RU" tvg-language="English" group-title="Kids",Ryzhiy [1080p]
+https://stream8.cinerama.uz/1407/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="SkwadPlay.us@SD" tvg-name="Skwad Play" tvg-logo="https://i.imgur.com/cP56PrG.png" tvg-country="US" tvg-language="English" group-title="Kids",Skwad Play [720p]
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=71
+#EXTINF:-1 tvg-id="3ABNKids.us@SD" tvg-name="Smil:kids Live" tvg-logo="https://i.imgur.com/z3npqO1.png" tvg-country="United States" tvg-language="English" group-title="Kids",Smil:kids Live [720p]
+https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="KuriakosKids.pt@SD" tvg-name="Smil:kkids" tvg-logo="https://i.imgur.com/SRX6EPY.png" tvg-country="United States" tvg-language="English" group-title="Kids",Smil:kkids [1080p]
+https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="WOWKidz.in@Hindi" tvg-name="Smil:wowkidzhindi" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/mjvezt.png" tvg-country="India" tvg-language="Hindi" group-title="Kids",Smil:wowkidzhindi [720p]
 https://yuppparoriglin.akamaized.net/181224/smil:wowkidzhindi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-id="WOWKidz.in@Telugu" tvg-name="Smil:wowkidztelgu" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/mjvezt.png" tvg-country="United States" tvg-language="English" group-title="Kids",Smil:wowkidztelgu [720p]
-https://yuppparoriglin.akamaized.net/181224/smil:wowkidztelgu.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="Smotrim100Detskoe.ru@SD" tvg-name="Smotrim 100% Detskoe" tvg-logo="https://i.imgur.com/1hsNeTa.png" tvg-country="RU" tvg-language="English" group-title="Kids",Smotrim 100% Detskoe
 https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8
+#EXTINF:-1 tvg-id="SmurfTV.us@SD" tvg-name="Smurf TV" tvg-logo="https://img.static-ottera.com/prod/tg/linear_channel/thumbnails/widescreen/EJIyYyBMkbW5UntSCAkGp-uLla7Z8KWHvDjyEqoOf3k.jpg" tvg-country="US" tvg-language="English" group-title="Kids",Smurf TV [720p]
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4065
 #EXTINF:-1 tvg-id="SpongeBobSchwammkopf.de@DACH" tvg-name="SpongeBob Schwammkopf" tvg-logo="https://images.pluto.tv/channels/5d00e8adaab96b5635b2a005/colorLogoPNG.png" tvg-country="DE" tvg-language="English" group-title="Kids",SpongeBob Schwammkopf
 https://jmp2.uk/plu-5d00e8adaab96b5635b2a005.m3u8
 #EXTINF:-1 tvg-id="SpongeBobSquarePants.us@CA" tvg-name="SpongeBob SquarePants" tvg-logo="https://images.pluto.tv/channels/63f87d057533d80008ab9549/colorLogoPNG.png" tvg-country="US" tvg-language="English" group-title="Kids",SpongeBob SquarePants
 https://jmp2.uk/plu-63f87d057533d80008ab9549.m3u8
-#EXTINF:-1 tvg-id="Super.it@SD" tvg-name="Super Main Hbbtv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Super%21_logo_2021.svg/960px-Super%21_logo_2021.svg.png" tvg-country="United States" tvg-language="English" group-title="Kids",Super Main Hbbtv [720p]
-https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8
-#EXTINF:-1 tvg-id="SuperToons.bg@SD" tvg-name="Super Toons" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/02/SuperToons.png" tvg-country="BG" tvg-language="English" group-title="Kids",Super Toons [1080p]
-https://d3bxvshzgfq6in.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8a0c583l9gryw/feed/samsung/streams/SUPERTOONS_EN/master.m3u8?token=737aa2c3f17862a448f403cd2ac2b5ef1a0c413e1cf080a13a19cea99119221f
 #EXTINF:-1 tvg-id="SuperiCarly.us@Italy" tvg-name="Super! iCarly" tvg-logo="https://i.imgur.com/IWcQfF2.png" tvg-country="US" tvg-language="English" group-title="Kids",Super! iCarly
 https://jmp2.uk/plu-609401db8cf51c00084b592e.m3u8
 #EXTINF:-1 tvg-id="SuperPop.us@Italy" tvg-name="Super! Pop" tvg-logo="https://i.imgur.com/2FfREQE.png" tvg-country="US" tvg-language="English" group-title="Kids",Super! Pop
@@ -339,20 +321,16 @@ https://jmp2.uk/plu-61c0ba0816e2fd00086cb6b1.m3u8
 https://jmp2.uk/plu-61c09ac98a80a4000703f992.m3u8
 #EXTINF:-1 tvg-id="SvampeBobFirkant.se@NO" tvg-name="SvampeBob Firkant NO" tvg-logo="https://images.pluto.tv/channels/61c09ac98a80a4000703f992/colorLogoPNG.png" tvg-country="United States" tvg-language="English" group-title="Kids",SvampeBob Firkant NO
 https://jmp2.uk/plu-61c1d59a244e500007581861.m3u8
-#EXTINF:-1 tvg-id="Tamyr.ru@SD" tvg-name="Tamyr" tvg-logo="https://i.imgur.com/Ia3acCB.png" tvg-country="RU" tvg-language="English" group-title="Kids",Tamyr [480p]
-https://bsttv.bonus-tv.ru/cdn/tamyr/playlist.m3u8
+#EXTINF:-1 tvg-id="TahaTV.lb@SD" tvg-name="Taha TV" tvg-logo="https://i.imgur.com/hdsrxvX.png" tvg-country="LB" tvg-language="English" group-title="Kids",Taha TV [480p]
+https://stream.starmenajo.com/hls/app/live/ts:fhd.m3u8
 #EXTINF:-1 tvg-id="TeenNick.pl@SD" tvg-name="TeenNick [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/TeenNick_logo_2023_%28outline%29.svg/1280px-TeenNick_logo_2023_%28outline%29.svg.png" tvg-country="CZ" tvg-language="English" group-title="Kids",TeenNick [Mirror 2]
 http://92.114.85.87:8010/play/a009/index.m3u8
-#EXTINF:-1 tvg-id="Teletubbies.uk@SD" tvg-name="Teletubbies [Mirror 2]" tvg-logo="https://i.imgur.com/J9iWjWL.png" tvg-country="UK" tvg-language="English" group-title="Kids",Teletubbies [Mirror 2] [720p]
-https://dv8lsrd8fecw9.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="DisneyChannel.cz@SD" tvg-name="Test Disney" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" tvg-country="United States" tvg-language="English" group-title="Kids",Test Disney
 http://88.212.15.50/live/test_disney/playlist.m3u8
 #EXTINF:-1 tvg-id="DisneyJunior.cz@SD" tvg-name="Test Disney Junior" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" tvg-country="United States" tvg-language="English" group-title="Kids",Test Disney Junior
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTKODIPROP:http://88.212.15.50/live/test_disney_junior/playlist.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F120.0.0.0%20Safari%2F537.36
 http://88.212.15.50/live/test_disney_junior/playlist.m3u8
-#EXTINF:-1 tvg-id="KiKA.de@HD" tvg-name="Test Kika Tizen" tvg-logo="https://i.imgur.com/vZdNp5S.png" tvg-country="United States" tvg-language="English" group-title="Kids",Test Kika Tizen
-https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="MinimaxCEE.cz@SD" tvg-name="Test Minimax" tvg-logo="https://i.imgur.com/WWOlm1x.png" tvg-country="United States" tvg-language="English" group-title="Kids",Test Minimax
 http://88.212.15.50/live/test_minimax/playlist.m3u8
 #EXTINF:-1 tvg-id="NickJr.cz@SD" tvg-name="Test Nick Jr" tvg-logo="https://i.imgur.com/KT4tdQs.png" tvg-country="United States" tvg-language="English" group-title="Kids",Test Nick Jr
@@ -363,12 +341,16 @@ http://88.212.15.50/live/test_nick_jr/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTKODIPROP:http://88.212.15.50/live/test_nickelodeon_hevc_25p/playlist.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F120.0.0.0%20Safari%2F537.36
 http://88.212.15.50/live/test_nickelodeon_hevc_25p/playlist.m3u8
-#EXTINF:-1 tvg-id="the.jetsons" tvg-name="The JetSons" tvg-logo="https://redeitv.online/roku/imgcanais/the_jetsons.jpg?alt=media&token=654e8255-c585-4de5-89f6-3ac02a271c2c" tvg-country="United States" tvg-language="English" group-title="Kids",The JetSons
-https://stmv1.srvif.com/jetsontv/jetsontv/playlist.m3u8
-#EXTINF:-1 tvg-id="TomAndJerry.do@HD" tvg-name="Tom And Jerry" tvg-logo="https://gia.tv/streams/pptv/208314.jpg?1750373428" tvg-country="DO" tvg-language="English" group-title="Kids",Tom And Jerry [720p]
-https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8
-#EXTINF:-1 tvg-id="TooncastBrasil.br@SD" tvg-name="Tooncast Brasil" tvg-logo="https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058" tvg-country="BR" tvg-language="English" group-title="Kids",Tooncast Brasil
-https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8
+#EXTINF:-1 tvg-id="TigueritoTV.do@HD" tvg-name="Tigueritostv" tvg-logo="https://dominicanchannels.com/wp-content/uploads/tigueritos-tv.jpg" tvg-country="United States" tvg-language="English" group-title="Kids",Tigueritostv [720p]
+https://ss2.tvrdomi.com:1936/tigueritostv/tigueritostv/playlist.m3u8
+#EXTINF:-1 tvg-id="TinyPop.uk@SD" tvg-name="Tiny Pop" tvg-logo="https://i.imgur.com/zCTf71x.png" tvg-country="UK" tvg-language="English" group-title="Kids",Tiny Pop [1080p]
+https://amg01753-narrativeuk-amg01753c1-lg-gb-1830.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-tinypop-lggb/playlist.m3u8
+#EXTINF:-1 tvg-id="tiny-pop" tvg-name="Tiny Pop [Mirror 2]" tvg-logo="" tvg-country="UK" tvg-language="English" group-title="Kids",Tiny Pop [Mirror 2] [1080p]
+https://amg01753-narrativeuk-amg01753c1-rakuten-uk-2339.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-tinypop-rakutenuk/playlist.m3u8?ads_amagi_channel_id=900&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=children&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=54.229.151.97&ads_market=ie&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=tiny-pop_ie&ads_rtv_content_id=6298&ads_rtv_content_language=en&ads_rtvid=271863&ads_streaming_id=b8a6eaf0-566e-4337-ad7b-ffe158a8c1c6&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
+#EXTINF:-1 tvg-id="tiny-pop" tvg-name="Tiny Pop [Mirror 3]" tvg-logo="" tvg-country="United Kingdom" tvg-language="English" group-title="Kids",Tiny Pop [Mirror 3] [1080p]
+https://amg01753-narrativeuk-amg01753c1-rakuten-uk-2339.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-tinypop-rakutenuk/playlist.m3u8?ads_amagi_channel_id=900&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=children&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=51.89.194.151&ads_market=uk&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=tiny-pop_uk&ads_rtv_content_id=5788&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=3f3af170-a022-4c26-afb6-1ea45aa17454&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
+#EXTINF:-1 tvg-id="Tooku.ru@SD" tvg-name="Tooky" tvg-logo="https://tooku.ru/wp-content/uploads/2024/11/tooku-kanal-logo.png" tvg-country="United States" tvg-language="English" group-title="Kids",Tooky [1080p]
+http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8
 #EXTINF:-1 tvg-id="TortuesNinjaTV.us@CA" tvg-name="Tortues Ninja TV [Mirror 2]" tvg-logo="https://images.pluto.tv/channels/62e9566e27ce19000732ec85/colorLogoPNG.png" tvg-country="US" tvg-language="English" group-title="Kids",Tortues Ninja TV [Mirror 2]
 https://jmp2.uk/plu-62e9566e27ce19000732ec85.m3u8
 #EXTINF:-1 tvg-id="TotallyTurtles.us@US" tvg-name="Totally Turtles [Mirror 2]" tvg-logo="https://images.pluto.tv/channels/62e95265c9fd030007268fb9/colorLogoPNG.png" tvg-country="US" tvg-language="English" group-title="Kids",Totally Turtles [Mirror 2]
@@ -377,15 +359,7 @@ https://jmp2.uk/plu-5d0c16d686454ead733d08f8.m3u8
 https://jmp2.uk/plu-62e95265c9fd030007268fb9.m3u8
 #EXTINF:-1 tvg-id="TraLaLaDSN.ro@SD" tvg-name="TraLaLa DSN" tvg-logo="https://tralaladsn.ro/assets/identity/logo.svg" tvg-country="RO" tvg-language="English" group-title="Kids",TraLaLa DSN
 https://hls01ns.antenaplay.ro/hls/tralala-desene-animate-hd/index.m3u8
-#EXTINF:-1 tvg-id="TraLaLaTV.ro@SD" tvg-name="TraLaLa TV" tvg-logo="https://i.imgur.com/xJBMnjy.png" tvg-country="RO" tvg-language="English" group-title="Kids",TraLaLa TV
-https://hls01ns.antenaplay.ro/hls/tralala-hd/index.m3u8
-#EXTINF:-1 tvg-id="TRTCocuk.tr@SD" tvg-name="TRT Cocuk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TRT_%C3%87ocuk_logo_%282021%29.svg/960px-TRT_%C3%87ocuk_logo_%282021%29.svg.png" tvg-country="United States" tvg-language="English" group-title="Kids",TRT Cocuk [1080p]
-https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRTDiyanetCocuk.tr@SD" tvg-name="TRT Diyanet Cocuk" tvg-logo="https://i.imgur.com/8PmXz9t.png" tvg-country="United States" tvg-language="English" group-title="Kids",TRT Diyanet Cocuk [1080p]
-https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TurmadaMonica.us@Brazil" tvg-name="Turma da Monica" tvg-logo="https://i.imgur.com/nrvPPrW.png" tvg-country="US" tvg-language="English" group-title="Kids",Turma da Monica [1080p]
-https://amg00740-sofa-amg00740c9-lg-br-7304.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="TurmadaMonica.us@Brazil" tvg-name="Turma da Monica [Mirror 2]" tvg-logo="https://i.imgur.com/nrvPPrW.png" tvg-country="US" tvg-language="English" group-title="Kids",Turma da Monica [Mirror 2]
+#EXTINF:-1 tvg-id="TurmadaMonica.us@Brazil" tvg-name="Turma da Monica" tvg-logo="https://i.imgur.com/nrvPPrW.png" tvg-country="US" tvg-language="English" group-title="Kids",Turma da Monica
 https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8
 #EXTINF:-1 tvg-id="TV2Kids.hu@SD" tvg-name="TV2 Kids" tvg-logo="https://i.imgur.com/Zltlezm.png" tvg-country="HU" tvg-language="English" group-title="Kids",TV2 Kids
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
@@ -393,17 +367,19 @@ https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8
 http://88.212.7.14/live/tv2_kids/index.m3u8
 #EXTINF:-1 tvg-id="TVGCativos.es@SD" tvg-name="TVG Cativos" tvg-logo="https://i.imgur.com/rS9i9RL.png" tvg-country="ES" tvg-language="English" group-title="Kids",TVG Cativos
 https://crtvg-xabarinr2-schlive.flumotion.cloud/crtvglive/smil:channel7PRG.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TVGMocinos.es@SD" tvg-name="TVG Mocinos" tvg-logo="https://i.imgur.com/rS9i9RL.png" tvg-country="ES" tvg-language="English" group-title="Kids",TVG Mocinos
-https://crtvg-xabarinr3-schlive.flumotion.cloud/crtvglive/smil:channel8PRG.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TVSHiTops.us@SD" tvg-name="TVS Hi Tops" tvg-logo="https://i.imgur.com/RiWg1IA.png" tvg-country="US" tvg-language="English" group-title="Kids",TVS Hi Tops [480p]
-https://rpn.bozztv.com/gusa/gusa-hitops/index.m3u8
+#EXTINF:-1 tvg-id="Boomerang.us@SD" tvg-name="Usa Boomerang" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png" tvg-country="United States" tvg-language="English" group-title="Kids",Usa Boomerang [1080p]
+http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
 #EXTINF:-1 tvg-id="StarzKidsFamily.us@East" tvg-name="Usa Starz Family" tvg-logo="https://i.imgur.com/eE9FzEP.png" tvg-country="United States" tvg-language="English" group-title="Kids",Usa Starz Family [720p]
 http://23.237.104.106:8080/USA_STARZ_FAMILY/index.m3u8
 #EXTINF:-1 tvg-id="Vgostyakhuskazki.ru@SD" tvg-name="V gostyakh u skazki" tvg-logo="https://i.imgur.com/jNJkLHl.png" tvg-country="RU" tvg-language="English" group-title="Kids",V gostyakh u skazki [1080p]
 https://stream8.cinerama.uz/1270/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="WatchitKID.us@SD" tvg-name="Watchit Kid! [Mirror 3]" tvg-logo="https://i.imgur.com/YNx0j1b.png" tvg-country="US" tvg-language="English" group-title="Kids",Watchit Kid! [Mirror 3] [480p]
+#EXTINF:-1 tvg-id="ZBCartoon.in@HD" tvg-name="Video" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/zbcatun.png" tvg-country="United States" tvg-language="English" group-title="Kids",Video [1080p]
+https://server.zillarbarta.com/zbcatun/video.m3u8
+#EXTINF:-1 tvg-id="WatchitKID.us@SD" tvg-name="Watch it KID! [Mirror 3]" tvg-logo="https://i.imgur.com/YNx0j1b.png" tvg-country="US" tvg-language="English" group-title="Kids",Watch it KID! [Mirror 3] [480p]
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2245
-#EXTINF:-1 tvg-id="ytv" tvg-name="YTV" tvg-logo="" tvg-country="JP" tvg-language="English" group-title="Kids",YTV
-https://tvsen6.aynaott.com/ytv/index.m3u8
-#EXTINF:-1 tvg-id="DumDum.br@SD" tvg-name="Zoomoo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c0/DumDum_logo.svg" tvg-country="SG" tvg-language="English" group-title="Kids",Zoomoo [480p]
-http://186.219.52.187/zoomoo/index.m3u8
+#EXTINF:-1 tvg-id="winx-club-de" tvg-name="Winx Club TV" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Kids",Winx Club TV [1080p]
+https://amg27847-amg27847c1-amgplt0146.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg27847-amg27847c1-amgplt0146/playlist.m3u8?ads_amagi_channel_id=1112&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=animation%2Cchildren&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=51.241.209.4&ads_market=at&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=winx-club-de_at&ads_rtv_content_id=7964&ads_rtv_content_language=de&ads_rtvid=271863&ads_streaming_id=3b1bf2a1-69f3-49e0-9d17-1f3b284c0f7d&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
+#EXTINF:-1 tvg-id="winx-club-de" tvg-name="Winx Club TV [Mirror 2]" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Kids",Winx Club TV [Mirror 2] [1080p]
+https://amg27847-amg27847c1-amgplt0146.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg27847-amg27847c1-amgplt0146/playlist.m3u8?ads_amagi_channel_id=1112&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=animation%2Cchildren&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=213.202.208.199&ads_market=de&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=winx-club-de_de&ads_rtv_content_id=7768&ads_rtv_content_language=de&ads_rtvid=271862&ads_streaming_id=fc4fdca2-a198-4e26-bec0-1106ec441c2e&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
+#EXTINF:-1 tvg-id="winx-club-pt" tvg-name="Winx Club TV [Mirror 3]" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Kids",Winx Club TV [Mirror 3] [1080p]
+https://amg27847-amg27847c1-amgplt0171.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg27847-amg27847c1-amgplt0171/playlist.m3u8?ads_amagi_channel_id=1113&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=animation%2Cchildren&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=31.129.22.73&ads_market=pt&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=winx-club-pt_pt&ads_rtv_content_id=7766&ads_rtv_content_language=pt&ads_rtvid=271863&ads_streaming_id=630b969d-2347-48ad-9211-c1710effe4b6&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor

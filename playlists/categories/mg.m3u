@@ -1,18 +1,12 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="l.der.tv" tvg-name="Líder TV" tvg-logo="https://redeitv.com.br/wp-content/uploads/jet-engine-forms/2270/2024/07/LOGO-LIDER-EM-BAIXA-1.png" tvg-country="BR" tvg-language="English" group-title="Mg",Líder TV [1080p]
-https://video08.logicahost.com.br/lidertvssp/lidertvssp/playlist.m3u8
-#EXTINF:-1 tvg-id="rede.ultra.tv" tvg-name="REDE ULTRA TV" tvg-logo="https://s3minio.webativa.com.br/redeitv/rede-ultra-tv.png" tvg-country="United States" tvg-language="English" group-title="Mg",REDE ULTRA TV
-https://stmv8.samcast.com.br/jcbrasil7363/jcbrasil7363/playlist.m3u8
-#EXTINF:-1 tvg-id="rede.wtjminas" tvg-name="REDE WTJMINAS" tvg-logo="https://redeitv.com.br/wp-content/uploads/jet-engine-forms/114/2023/08/logo-para-a-nova-iptv.jpg" tvg-country="United States" tvg-language="English" group-title="Mg",REDE WTJMINAS [1080p]
+#EXTINF:-1 tvg-id="7tvs" tvg-name="7tvs" tvg-logo="https://s3minio.webativa.com.br/redeitv/7tvs.png" tvg-country="United States" tvg-language="English" group-title="Mg",7tvs
+https://stmv1.samcast.com.br/beatpapo/beatpapo/playlist.m3u8
+#EXTINF:-1 tvg-id="nery.tv" tvg-name="NERY TV" tvg-logo="https://s3minio.webativa.com.br/redeitv/nery-tv.png" tvg-country="United States" tvg-language="English" group-title="Mg",NERY TV
+https://stmv8.samcast.com.br/neryfm/neryfm/playlist.m3u8
+#EXTINF:-1 tvg-id="nova.rio.tv" tvg-name="Nova Rio TV" tvg-logo="https://redeitv.com.br/wp-content/uploads/jet-engine-forms/68/2023/08/Fundo-transparente-1.png" tvg-country="United States" tvg-language="English" group-title="Mg",Nova Rio TV [720p]
+https://video04.logicahost.com.br/novariotv/novariotv/playlist.m3u8
+#EXTINF:-1 tvg-id="rede.wtjminas" tvg-name="REDE WTJMINAS" tvg-logo="https://redeitv.com.br/wp-content/uploads/jet-engine-forms/114/2023/08/logo-para-a-nova-iptv.jpg" tvg-country="United States" tvg-language="English" group-title="Mg",REDE WTJMINAS [720p]
 https://video02.logicahost.com.br/wtjtvminas/wtjtvminas/playlist.m3u8
-#EXTINF:-1 tvg-id="r.dio.forr.mix" tvg-name="Rádio Forró Mix" tvg-logo="https://s3minio.webativa.com.br/redeitv/radio-forro-mix.png" tvg-country="United States" tvg-language="English" group-title="Mg",Rádio Forró Mix
-https://v01.taaqui.org/radioforromix/radioforromix/chunklist_w1050354422.m3u8
-#EXTINF:-1 tvg-id="seven.tv.mirror.2" tvg-name="Seven Tv [Mirror 2]" tvg-logo="https://redeitv.com.br/wp-content/uploads/jet-engine-forms/136/2023/09/Arte-Para-Site-Terceiros-Seven-Tv-2023.jpg" tvg-country="AU" tvg-language="English" group-title="Mg",Seven Tv [Mirror 2]
-https://stmv1.srvif.com/seventv/seventv/playlist.m3u8
-#EXTINF:-1 tvg-id="tv.banqueta" tvg-name="TV Banqueta" tvg-logo="https://s3minio.webativa.com.br/redeitv/tv-banqueta.png" tvg-country="United States" tvg-language="English" group-title="Mg",TV Banqueta [720p]
+#EXTINF:-1 tvg-id="tv.banqueta" tvg-name="TV Banqueta" tvg-logo="https://s3minio.webativa.com.br/redeitv/tv-banqueta.png" tvg-country="United States" tvg-language="English" group-title="Mg",TV Banqueta [1080p]
 https://video10.logicahost.com.br/tvbanqueta/tvbanqueta/playlist.m3u8
-#EXTINF:-1 tvg-id="tv.candid.s.mirror.2" tvg-name="TV Candidés [Mirror 2]" tvg-logo="https://i.ibb.co/QX2s7DC/016.jpg" tvg-country="BR" tvg-language="English" group-title="Mg",TV Candidés [Mirror 2] [1080p]
-https://cdn.jmvstream.com/w/LVW-8067/ngrp:LVW8067_ZffQjxn7UC_all/playlist.m3u8
-#EXTINF:-1 tvg-id="tvportalweb" tvg-name="tvportalweb" tvg-logo="https://s3minio.webativa.com.br/redeitv/tvportalweb.png" tvg-country="United States" tvg-language="English" group-title="Mg",tvportalweb
-https://stmv.webtvninjas.com.br/tvportalweb/tvportalweb/playlist.m3u8
