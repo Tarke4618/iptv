@@ -1,22 +1,32 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="A2CNN.al@SD" tvg-name="A2 CNN" tvg-logo="https://i.imgur.com/TgO3Lzi.png" tvg-country="AL" tvg-language="English" group-title="News",A2 CNN [720p]
-https://livea2cnn.digicom.al/live/smil:a2cnnweb.stream.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ADNTVPlus.fr@SD" tvg-name="ADN TV+" tvg-logo="https://i.imgur.com/HQZQyWt.png" tvg-country="AL" tvg-language="English" group-title="Animation",ADN TV+ [720p]
+https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8
 #EXTINF:-1 tvg-id="AlbKanaleMusicTV.al@HD" tvg-name="AlbKanale Music TV HD" tvg-logo="https://i.imgur.com/JdKxscs.png" tvg-country="AL" tvg-language="English" group-title="Music",AlbKanale Music TV HD [1080p]
 https://albportal.net/albkanalemusic.m3u8
-#EXTINF:-1 tvg-id="ClubTV.cl@SD" tvg-name="Club TV" tvg-logo="https://i.imgur.com/6fmQLF8.png" tvg-country="AL" tvg-language="English" group-title="Undefined",Club TV [720p]
-https://tv.arkeo.cl:1936/clubtv/clubtv/playlist.m3u8
+#EXTINF:-1 tvg-id="bang.bang" tvg-name="Bang Bang" tvg-logo="https://image-cdn.metaxplay.tv/cmsMediaImage/202409/5150_720p_f_16x9.webp?v=1725344997" tvg-country="AL" tvg-language="English" group-title="BF | Action",Bang Bang [1080p]
+https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=6629bed24b8b28d5d80979f1&AV_CHANNEL_NAME=BANG-BANG&AV_CONTENT_LANGUAGE=en&AV_CONTENT_RATING=TV-PG&cb=MX_CACHEBUSTER&AV_APPPKGNAME=MX_APP_BUNDLE&AV_APPNAME=MX_APP_NAME&AV_APPSTOREURL=MX_APP_STORE_URL&AV_WIDTH=MX_WIDTH&AV_HEIGHT=MX_HEIGHT&AV_LANGUAGE=MX_DEVICE_LANGUAGE&AV_IFA_TYPE=MX_IFA_TYPE&AV_CATEGORY=IAB1-5&AV_TITLE=BANG-BANG&AV_EPISODE=MX_CONTENT_EPISODE&AV_CONTENT_GENRE=Action&AV_GDPR=MX_GDPR&AV_CONSENT=MX_CONSENT&AV_COPPA=MX_COPPA&AV_IDFA=MX_IFA&AV_CCPA=MX_US_PRIVACY&AV_CONTENT_CHANNEL=BANG-BANG&AV_CUSTOM17=Google--520678__86__5150__0__0__0____MP&AV_CUSTOM18=MX_GIVN&AV_CUSTOM19=pn%3D2v2lTwj4%26context%3Dmid-5150
+#EXTINF:-1 tvg-id="CNA.al@SD" tvg-name="CNA [Mirror 3]" tvg-logo="https://codeit.al/wp-content/uploads/2020/08/cna.png" tvg-country="AL" tvg-language="English" group-title="News",CNA [Mirror 3]
+https://live1.mediadesk.al/cnatvlive.m3u8
 #EXTINF:-1 tvg-id="KanalDDrama.tr@SD" tvg-name="Kanal D Drama" tvg-logo="https://i.imgur.com/WIeZMKT.png" tvg-country="AL" tvg-language="English" group-title="Entertainment",Kanal D Drama [480p]
 http://190.93.224.42/KANAL-D-DRAMA/index.m3u8
+#EXTINF:-1 tvg-id="News24.al" tvg-name="News 24 Ⓢ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/News_24_%28Albania%29.svg/960px-News_24_%28Albania%29.svg.png" tvg-country="AL" tvg-language="Hindi" group-title="Albania",News 24 Ⓢ [1080p]
+https://tv.balkanweb.com/news24/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="OraNews.al@SD" tvg-name="Ora News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Ora_News_%28Albania%29.svg/960px-Ora_News_%28Albania%29.svg.png" tvg-country="AL" tvg-language="English" group-title="News",Ora News
 https://live1.mediadesk.al/oranews.m3u8
-#EXTINF:-1 tvg-id="TVSyri.xk@SD" tvg-name="Syri" tvg-logo="https://i.imgur.com/ZQuFosn.png" tvg-country="AL" tvg-language="English" group-title="Undefined",Syri [720p]
+#EXTINF:-1 tvg-id="TropojaTelevizion.al@SD" tvg-name="Tropoja Televizion" tvg-logo="https://i.imgur.com/D3hNOVS.png" tvg-country="AL" tvg-language="English" group-title="General",Tropoja Televizion [1080p]
+https://live.prostream.al/al/smil:tropojatv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TV7Albania.al" tvg-name="TV 7 Albania" tvg-logo="https://i.imgur.com/k9WqPLZ.png" tvg-country="AL" tvg-language="English" group-title="Albania",TV 7 Albania [1080p]
+https://rpn3.bozztv.com/albaniatv/Med7-TV7Tirana/index.m3u8
+#EXTINF:-1 tvg-id="TVJohaniter.al@SD" tvg-name="TV Johaniter" tvg-logo="https://i.imgur.com/Zo9lJgP.png" tvg-country="AL" tvg-language="English" group-title="General",TV Johaniter [720p]
+https://protokolldns.xyz/johaniterweb44547dsd/index.m3u8
+#EXTINF:-1 tvg-id="TV Kopliku" tvg-name="TV Kopliku" tvg-logo="https://i.imgur.com/OkPElIb.png" tvg-country="AL" tvg-language="English" group-title="ALBANIA",TV Kopliku
+https://t2.tvmak.com/tv/TVKOPLIKU.m3u8
+#EXTINF:-1 tvg-id="TVPanorama.sk@SD" tvg-name="TV Panorama" tvg-logo="https://i.imgur.com/0YtCG4Y.png" tvg-country="AL" tvg-language="English" group-title="General",TV Panorama [1080p]
+https://public.live.rebit.tv/live/20750f0b-e12d-4915-a4c3-47c5db9ccbf6/main.m3u8
+#EXTINF:-1 tvg-id="TVSyri.xk@SD" tvg-name="TV Syri" tvg-logo="https://i.imgur.com/ZQuFosn.png" tvg-country="AL" tvg-language="English" group-title="Undefined",TV Syri [720p]
 https://gjirafa-video-live.gjirafa.net/gjvideo-live/xej-xnb-ba0-kup/index.m3u8
-#EXTINF:-1 tvg-id="Syri.al@SD" tvg-name="Syri [Mirror 2]" tvg-logo="https://i.imgur.com/EEHyKdL.jpeg" tvg-country="AL" tvg-language="English" group-title="News",Syri [Mirror 2]
-https://stream.syritv.al/live/syritv/playlist.m3u8
 #EXTINF:-1 tvg-id="VizionPlus.al@SD" tvg-name="Vizion Plus" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Vizion_Plus.svg/960px-Vizion_Plus.svg.png" tvg-country="AL" tvg-language="English" group-title="General",Vizion Plus [1080p]
 https://tringliveviz.akamaized.net/delta/105/out/u/qwaszxerdfcvrtryuy.m3u8
 #EXTINF:-1 tvg-id="Vizion Plus" tvg-name="Vizion Plus [Mirror 2]" tvg-logo="https://i.imgur.com/Q2MZPab.png" tvg-country="AL" tvg-language="English" group-title="ALBANIA",Vizion Plus [Mirror 2]
 https://t2.tvmak.com/tv/VIZIONPLUS.m3u8
-#EXTINF:-1 tvg-id="ZjarrTV.al@SD" tvg-name="Zjarr TV" tvg-logo="https://i.imgur.com/hNuWZWe.png" tvg-country="AL" tvg-language="English" group-title="General",Zjarr TV
-https://zjarr.future.al/hls/playlist.m3u8

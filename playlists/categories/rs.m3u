@@ -1,20 +1,22 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="adesso.tv" tvg-name="Adesso TV" tvg-logo="https://s3minio.webativa.com.br/redeitv/adesso-tv.png" tvg-country="BR" tvg-language="English" group-title="Rs",Adesso TV [720p]
+#EXTINF:-1 tvg-id="adesso.tv.mirror.2" tvg-name="Adesso TV [Mirror 2]" tvg-logo="https://s3minio.webativa.com.br/redeitv/adesso-tv.png" tvg-country="BR" tvg-language="English" group-title="Rs",Adesso TV [Mirror 2] [720p]
 https://cdn.live.br1.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
 #EXTINF:-1 tvg-id="iju.play" tvg-name="Ijuí Play" tvg-logo="https://s3minio.webativa.com.br/redeitv/ijui-play.png" tvg-country="United States" tvg-language="English" group-title="Rs",Ijuí Play
 https://video04.logicahost.com.br/schamlztv/schamlztv/playlist.m3u8
-#EXTINF:-1 tvg-id="masper.tv" tvg-name="Masper Tv" tvg-logo="https://s3minio.webativa.com.br/redeitv/masper-tv.png" tvg-country="United States" tvg-language="English" group-title="Rs",Masper Tv [1080p]
-https://tv01.zas.media:1936/bahtv/bahtv/playlist.m3u8
+#EXTINF:-1 tvg-id="rs.play" tvg-name="RS Play" tvg-logo="https://s3minio.webativa.com.br/redeitv/rs-play.png" tvg-country="United States" tvg-language="English" group-title="Rs",RS Play [1080p]
+https://tv03.zas.media:1936/rsplay/rsplay/playlist.m3u8
 #EXTINF:-1 tvg-id="r.dio.e.tv.livre.brasil" tvg-name="Rádio e TV Livre Brasil" tvg-logo="https://s3minio.webativa.com.br/redeitv/radio-e-tv-livre-brasil.png" tvg-country="United States" tvg-language="English" group-title="Rs",Rádio e TV Livre Brasil [720p]
 https://video03.logicahost.com.br/tvlivrebrasil/tvlivrebrasil/playlist.m3u8
-#EXTINF:-1 tvg-id="tramanda.tv" tvg-name="Tramandaí TV" tvg-logo="https://s3minio.webativa.com.br/redeitv/tramandai-tv.png" tvg-country="United States" tvg-language="English" group-title="Rs",Tramandaí TV
-https://stmv2.srvif.com/redacaotrinoo/redacaotrinoo/playlist.m3u8
-#EXTINF:-1 tvg-id="tv.cidade.10" tvg-name="TV Cidade 10" tvg-logo="https://s3minio.webativa.com.br/redeitv/tv-cidade-10.png" tvg-country="United States" tvg-language="English" group-title="Rs",TV Cidade 10 [720p]
+#EXTINF:-1 tvg-id="tv.alian.a" tvg-name="TV ALIANÇA" tvg-logo="https://s3minio.webativa.com.br/redeitv/tv-alianca.png" tvg-country="United States" tvg-language="English" group-title="Rs",TV ALIANÇA [720p]
+https://video08.logicahost.com.br/alianca/alianca/playlist.m3u8
+#EXTINF:-1 tvg-id="tv.cidade.10" tvg-name="Tv Cidade 10" tvg-logo="https://s3minio.webativa.com.br/redeitv/tv-cidade-10.png" tvg-country="United States" tvg-language="English" group-title="Rs",Tv Cidade 10 [720p]
 https://video10.logicahost.com.br/tvcidade10/tvcidade10/playlist.m3u8
 #EXTINF:-1 tvg-id="tv.hist.ria" tvg-name="TV História" tvg-logo="https://s3minio.webativa.com.br/redeitv/tv-historia.png" tvg-country="ES" tvg-language="English" group-title="Rs",TV História [720p]
 https://video10.logicahost.com.br/tvhistoria/tvhistoria/playlist.m3u8
+#EXTINF:-1 tvg-id="tv.mar.rio.grande" tvg-name="TV Mar Rio Grande" tvg-logo="https://s3minio.webativa.com.br/redeitv/tv-mar-rio-grande.png" tvg-country="United States" tvg-language="English" group-title="Rs",TV Mar Rio Grande [720p]
+https://video04.logicahost.com.br/tvmarzonasul/tvmarzonasul/playlist.m3u8
 #EXTINF:-1 tvg-id="tv.mon.hd" tvg-name="TV Mon HD" tvg-logo="https://redeitv.com.br/wp-content/uploads/jet-engine-forms/84/2023/07/TV-1-JPG-3.jpg" tvg-country="BR" tvg-language="English" group-title="Rs",TV Mon HD [720p]
 https://video10.logicahost.com.br/tvmon/tvmon/playlist.m3u8
-#EXTINF:-1 tvg-id="tv.serrana.mirror.2" tvg-name="TV Serrana [Mirror 2]" tvg-logo="https://s3minio.webativa.com.br/redeitv/tv-serrana.png" tvg-country="United States" tvg-language="English" group-title="Rs",TV Serrana [Mirror 2] [720p]
+#EXTINF:-1 tvg-id="tv.serrana" tvg-name="Tv Serrana" tvg-logo="https://s3minio.webativa.com.br/redeitv/tv-serrana.png" tvg-country="United States" tvg-language="English" group-title="Rs",Tv Serrana [720p]
 https://video10.logicahost.com.br/tvserrana/tvserrana/playlist.m3u8

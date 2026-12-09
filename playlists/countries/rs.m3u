@@ -2,27 +2,57 @@
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
 #EXTINF:-1 tvg-id="BelleAmie.rs@SD" tvg-name="Belle Amie" tvg-logo="https://i.imgur.com/tOlN5Rz.png" tvg-country="RS" tvg-language="English" group-title="General",Belle Amie [1080p]
 http://93.86.254.37:52935/live/web/playlist.m3u8
-#EXTINF:-1 tvg-id="KurirTV.rs@SD" tvg-name="Kurir TV" tvg-logo="https://i.imgur.com/HBPnUD5.png" tvg-country="RS" tvg-language="English" group-title="News",Kurir TV
-https://static.am.mediaoutcast.com/storage/nQJnjJkO/nQJnjJkO/stream/O68x4o8g/720p/720p.m3u8
-#EXTINF:-1 tvg-id="RadioKarolinaTV.rs@SD" tvg-name="Radio Karolina TV" tvg-logo="https://i.imgur.com/g2HpLX1.png" tvg-country="RS" tvg-language="English" group-title="Music",Radio Karolina TV
-https://peer2.tdiradio.com/static/streaming-playlists/hls/4207de1d-52e8-4591-ad9e-218069b864d1/0.m3u8
+#EXTINF:-1 tvg-id="BlicTV.rs" tvg-name="Blic TV" tvg-logo="https://i.imgur.com/XM5Qz1i.png" tvg-country="RS" tvg-language="English" group-title="Serbia",Blic TV [1080p]
+https://edge-rs-06.maksnet.tv/blictv-secure/smil:blictv-secure.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="HappyChannel.ro@HD" tvg-name="Happy Channel HD" tvg-logo="https://i.imgur.com/kpFaiku.png" tvg-country="RS" tvg-language="English" group-title="Entertainment",Happy Channel HD
+https://live77cdn2.antenaplay.ro/live2_aws4_sdi12/live2_aws4_sdi12_5000k.m3u8
+#EXTINF:-1 tvg-id="IDJTV.rs" tvg-name="IDJ TV" tvg-logo="https://i.imgur.com/btvyrzr.png" tvg-country="RS" tvg-language="English" group-title="Serbia",IDJ TV [1080p]
+https://best-str.umn.cdn.united.cloud/stream?stream=hp1400&sp=idjtv&u=idjtv&p=In$trum300na765ta&channel=idjhd&player=m3u8
+#EXTINF:-1 tvg-id="IDJTV.rs@SD" tvg-name="IDJTV" tvg-logo="https://i.imgur.com/btvyrzr.png" tvg-country="RS" tvg-language="English" group-title="Music",IDJTV [1080p]
+https://best-str.umn.cdn.united.cloud/stream?channel=idjhd&p=In$trum300na765ta&player=m3u8&sp=idjtv&stream=hp1400&u=idjtv
+#EXTINF:-1 tvg-id="InformerTV.rs@SD" tvg-name="Informer TV" tvg-logo="https://i.imgur.com/9wdEHRf.png" tvg-country="RS" tvg-language="English" group-title="News",Informer TV [720p]
+#EXTVLCOPT:http-referrer=https://informer.rs/
+#EXTKODIPROP:https://edge-rs-01.maksnet.tv/informertv-secure/web/playlist.m3u8=Referer=https%3A%2F%2Finformer.rs%2F
+https://edge-rs-01.maksnet.tv/informertv-secure/web/playlist.m3u8
+#EXTINF:-1 tvg-id="lol.mirror.3" tvg-name="LOL! [Mirror 3]" tvg-logo="https://image-cdn.metaxplay.tv/cmsMediaImage/202306/5659_720p_f_16x9.webp" tvg-country="RS" tvg-language="English" group-title="BF | Variety Show",LOL! [Mirror 3] [1080p]
+https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=662d34b0e360a9c8b5072c48&AV_CHANNEL_NAME=LOL-TV&AV_CONTENT_LANGUAGE=en&AV_CONTENT_RATING=TV-PG&cb=MX_CACHEBUSTER&AV_APPPKGNAME=MX_APP_BUNDLE&AV_APPNAME=MX_APP_NAME&AV_APPSTOREURL=MX_APP_STORE_URL&AV_WIDTH=MX_WIDTH&AV_HEIGHT=MX_HEIGHT&AV_LANGUAGE=MX_DEVICE_LANGUAGE&AV_IFA_TYPE=MX_IFA_TYPE&AV_CATEGORY=IAB1-7&AV_TITLE=LOL-TV&AV_EPISODE=MX_CONTENT_EPISODE&AV_CONTENT_GENRE=Variety%20Show&AV_GDPR=MX_GDPR&AV_CONSENT=MX_CONSENT&AV_COPPA=MX_COPPA&AV_IDFA=MX_IFA&AV_CCPA=MX_US_PRIVACY&AV_CONTENT_CHANNEL=LOL-TV&AV_CUSTOM17=Google--520678__86__5659__0__0__0____MP&AV_CUSTOM18=MX_GIVN&AV_CUSTOM19=pn%3D2v2lTwj4%26context%3Dmid-5659
+#EXTINF:-1 tvg-id="PannonTV.rs@SD" tvg-name="Pannon TV" tvg-logo="https://i.imgur.com/xQa2idL.png" tvg-country="RS" tvg-language="English" group-title="General",Pannon TV
+https://stream.nmih.hu:4102/live.m3u8
+#EXTINF:-1 tvg-id="RadioHitFMTV.rs@SD" tvg-name="Radio Hit FM TV" tvg-logo="https://i.imgur.com/gP2OT4S.png" tvg-country="RS" tvg-language="English" group-title="Music",Radio Hit FM TV
+https://peer2.tdiradio.com/static/streaming-playlists/hls/bab99862-ec1c-474f-9a02-4f8c8677d565/0.m3u8
 #EXTINF:-1 tvg-id="RadioLolaTV.rs@SD" tvg-name="Radio Lola TV" tvg-logo="https://i.imgur.com/41eE8fl.png" tvg-country="RS" tvg-language="English" group-title="Music",Radio Lola TV
 https://peer2.tdiradio.com/static/streaming-playlists/hls/7c3ea8d3-49dc-4e1b-8b1e-dc6fab71f5cf/0.m3u8
+#EXTINF:-1 tvg-id="RTSSvet.rs@SD" tvg-name="RTS Svet" tvg-logo="https://i.imgur.com/LjunOdy.png" tvg-country="RS" tvg-language="English" group-title="General",RTS Svet [720p]
+https://webtvstream.bhtelecom.ba/rts_svet.m3u8
 #EXTINF:-1 tvg-id="RTV2.rs@SD" tvg-name="RTV 2" tvg-logo="https://i.imgur.com/skpr66t.png" tvg-country="RS" tvg-language="English" group-title="General",RTV 2 [1080p]
 http://212.200.230.50:1935/RTV/rtv2/playlist.m3u8
-#EXTINF:-1 tvg-id="RTVNoviPazar.rs@SD" tvg-name="RTV Novi Pazar" tvg-logo="https://i.imgur.com/NpyRVyC.png" tvg-country="RS" tvg-language="English" group-title="General",RTV Novi Pazar
-https://tv.rtvnp.rs/stream.m3u8
-#EXTINF:-1 tvg-id="SOSKanalPlus.rs@SD" tvg-name="SOS Kanal Plus" tvg-logo="https://i.imgur.com/9SD40uH.png" tvg-country="RS" tvg-language="English" group-title="Sports",SOS Kanal Plus [720p]
-https://edge-rs-04.maksnet.tv/soskanalplus/soskanalplus.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="SandzakTV.rs@SD" tvg-name="Sandzak TV" tvg-logo="https://i.imgur.com/lm9Fgsp.png" tvg-country="RS" tvg-language="English" group-title="General",Sandzak TV
+https://streaming.iptv.nextfiber.rs/nxt004/master.m3u8
 #EXTINF:-1 tvg-id="STV.hr@SD" tvg-name="STV" tvg-logo="https://i.imgur.com/Z3yRl17.png" tvg-country="RS" tvg-language="English" group-title="General",STV
 http://89.201.163.244:8080/hls/hdmi.m3u8
 #EXTINF:-1 tvg-id="STV.by@SD" tvg-name="STV [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%B1%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%A1%D0%A2%D0%92%C2%BB.svg/960px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%B1%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%A1%D0%A2%D0%92%C2%BB.svg.png" tvg-country="RS" tvg-language="English" group-title="General",STV [Mirror 2]
 http://86.57.147.236/HLS/ctvby/playlist.m3u8
+#EXTINF:-1 tvg-id="SuperTVSmederevo.rs@SD" tvg-name="Super TV Smederevo" tvg-logo="https://i.imgur.com/IPe4ZdL.png" tvg-country="RS" tvg-language="English" group-title="General",Super TV Smederevo
+https://183.giatvcdn.com/ssh101/ssh101/televizijasuper/playlist.m3u8
 #EXTINF:-1 tvg-id="TDIRadioTV.rs@SD" tvg-name="TDI Radio TV" tvg-logo="https://i.imgur.com/POdTmaD.png" tvg-country="RS" tvg-language="English" group-title="Music",TDI Radio TV [720p]
 https://peer2.tdiradio.com/static/streaming-playlists/hls/8f5d84ce-e8ac-4109-9975-9665f5605557/master.m3u8
 #EXTINF:-1 tvg-id="TopChannel.gr@SD" tvg-name="Top Channel" tvg-logo="https://i.imgur.com/SfV2gJg.png" tvg-country="RS" tvg-language="English" group-title="General",Top Channel [720p]
 https://fr.crystalweb.net:1936/topchannel/topchannel/playlist.m3u8
 #EXTINF:-1 tvg-id="TVDugaPlus.rs@SD" tvg-name="TV Duga+" tvg-logo="https://i.imgur.com/qZV3JW5.png" tvg-country="RS" tvg-language="English" group-title="Music",TV Duga+ [720p]
 http://135.125.238.20:8080/memfs/6c06b323-a7db-443a-a75f-b745da6ca308.m3u8
+#EXTINF:-1 tvg-id="TVHram.rs@SD" tvg-name="TV Hram" tvg-logo="https://i.imgur.com/XzAYOFK.png" tvg-country="RS" tvg-language="English" group-title="Religious",TV Hram
+https://vod1.laki.eu/live/hram/index.m3u8
+#EXTINF:-1 tvg-id="TVKragujevac.rs@SD" tvg-name="TV Kragujevac" tvg-logo="https://i.imgur.com/j0UMFNs.png" tvg-country="RS" tvg-language="English" group-title="General",TV Kragujevac [480p]
+https://edge-rs-03.maksnet.tv/rtvkg/uzivo/playlist.m3u8
+#EXTINF:-1 tvg-id="TVPanon.rs@SD" tvg-name="TV Panon" tvg-logo="https://i.imgur.com/9ZKA4Gx.png" tvg-country="RS" tvg-language="English" group-title="General",TV Panon
+https://stream2.nmih.hu:4102/live.m3u8
+#EXTINF:-1 tvg-id="TVPiKanal.rs@SD" tvg-name="TV Pi Kanal" tvg-logo="https://i.imgur.com/8ugnFa3.png" tvg-country="RS" tvg-language="English" group-title="General",TV Pi Kanal
+https://stream.pikanal.rs/pikanal/pgm.m3u8
+#EXTINF:-1 tvg-id="TVPirot.rs@SD" tvg-name="TV Pirot" tvg-logo="https://i.imgur.com/o5y1ok6.png" tvg-country="RS" tvg-language="English" group-title="General",TV Pirot [480p]
+https://edge-rs-01.maksnet.tv/tvpirot/uzivo/playlist.m3u8
 #EXTINF:-1 tvg-id="TVSE.ro@SD" tvg-name="TV SE" tvg-logo="https://i.imgur.com/r4zKU1e.png" tvg-country="RS" tvg-language="English" group-title="Undefined",TV SE
 http://91.235.165.117:8001/play/a00p/index.m3u8
+#EXTINF:-1 tvg-id="ZICOTV.rs@SD" tvg-name="Zico TV" tvg-logo="https://i.imgur.com/8wbTnNW.png" tvg-country="RS" tvg-language="English" group-title="Music",Zico TV [720p]
+https://gjirafa-video-live.gjirafa.net/gjvideo-live/j3a-n14-2pf-g3s/index.m3u8
+#EXTINF:-1 tvg-id="Zico TV" tvg-name="Zico TV [Mirror 2]" tvg-logo="https://i.imgur.com/HDADUtX.png" tvg-country="RS" tvg-language="English" group-title="ALBANIA",Zico TV [Mirror 2]
+https://t2.tvmak.com/tv/zicotv.m3u8

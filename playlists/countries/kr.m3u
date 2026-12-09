@@ -1,28 +1,56 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="ArirangRadio.kr@SD" tvg-name="Arirang Radio" tvg-logo="https://i.imgur.com/dtfiG9k.png" tvg-country="KR" tvg-language="English" group-title="General",Arirang Radio [1080p]
-http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="CJOnStylePlus.kr@SD" tvg-name="CJ OnStyle+" tvg-logo="https://i.imgur.com/OYmOL20.png" tvg-country="KR" tvg-language="English" group-title="Shop",CJ OnStyle+
-https://live-ch2.cjonstyle.net/cjosplus/live2/playlist.m3u8
-#EXTINF:-1 tvg-id="GugbangTV.kr@SD" tvg-name="Gugbang TV" tvg-logo="https://i.imgur.com/f1tz5fg.png" tvg-country="KR" tvg-language="English" group-title="News",Gugbang TV [1080p]
-http://mediaworks.dema.mil.kr:1935/live_edge/cudo.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="HLAJDTV.kr@SD" tvg-name="HLAJ-DTV" tvg-logo="https://i.imgur.com/JM4rxGU.png" tvg-country="KR" tvg-language="English" group-title="General",HLAJ-DTV
-https://wowza.jejumbc.com/live/tv_jejumbc/playlist.m3u8
-#EXTINF:-1 tvg-id="HLAODTV.kr@SD" tvg-name="HLAO-DTV" tvg-logo="https://i.imgur.com/uR0gScb.png" tvg-country="KR" tvg-language="English" group-title="General",HLAO-DTV [720p]
-http://211.33.246.4:32954/cj_live/myStream.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="ABNTVIndia.us@SD" tvg-name="ABN TV India" tvg-logo="https://i.imgur.com/VcZn60X.png" tvg-country="KR" tvg-language="English" group-title="Religious",ABN TV India
+https://mediaserver.abnvideos.com/streams/abntvindia.m3u8
+#EXTINF:-1 tvg-id="ABN.kr@SD" tvg-name="ABN TV India [Mirror 2]" tvg-logo="https://www.abn.co.kr/resources/images/logo.png" tvg-country="KR" tvg-language="English" group-title="General",ABN TV India [Mirror 2]
+https://vod2.abn.co.kr/IPHONE/abn.m3u8
+#EXTINF:-1 tvg-id="ArirangTV.kr@SD" tvg-name="Arirang TV" tvg-logo="https://i.imgur.com/Asu5pE9.png" tvg-country="KR" tvg-language="English" group-title="General;News",Arirang TV [1080p]
+http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ArirangTv.kr" tvg-name="Arirang TV [Mirror 3]" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/arirangtv.png" tvg-country="KR" tvg-language="English" group-title="International",Arirang TV [Mirror 3]
+https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b2256000_sleng.m3u8
+#EXTINF:-1 tvg-id="billiardstv" tvg-name="Billiards TV" tvg-logo="" tvg-country="KR" tvg-language="English" group-title="Uncategorized (US)",Billiards TV [1080p]
+https://api-ott.tripleb.tv/loggingmediaurlpassthrough/a.m3u8?version=12&id=179&partner=whaletv&tag_id=124325&app_name=Whale+TV%2B&app_store=Browser&ic=IAB1&url=&wtv_channel_id=0377&content_id=&content_genre=Sports&content_title=&content_series=&content_season=&content_episode=&language=&dur=&rating=12%2B&content_producer_name=OTTera_TripleBMedia_BilliardsTV&content_categories=IAB17%2CIAB19-29%2CIAB9&content_custom_1_param=OTTera&content_custom_2_param=M&content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49%2C50-54%2C55-59&tv_language=&device_make=&tv_vendor=&brand_name=&device_model=&tv_model=&gdpr=1&gdpr_consent=&did=&ua=&ip=&dnt=&lmt=&coppa=0&us_privacy=1YNN&min_dur=5&max_dur=30&cb=&h=&w=&content_livestream=1&placement=1&ap=1&mute=0&skip=0&ads.gdpr=0
+#EXTINF:-1 tvg-id="EBS 1" tvg-name="EBS 1" tvg-logo="https://i.imgur.com/s1y2zoe.png" tvg-country="KR" tvg-language="English" group-title="KOREA",EBS 1
+http://ebsonair.ebs.co.kr/groundwavefamilypc/familypc1m/chunklist_w1960240276.m3u8
+#EXTINF:-1 tvg-id="EBS1TV.kr@SD" tvg-name="EBS 1TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/EBS_1TV_Logo.svg/960px-EBS_1TV_Logo.svg.png" tvg-country="KR" tvg-language="English" group-title="Education",EBS 1TV
+https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-id="EBSEnglish.kr@SD" tvg-name="EBS English" tvg-logo="https://i.imgur.com/5wLJzb0.png" tvg-country="KR" tvg-language="English" group-title="Education",EBS English
+https://ebsonair.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-id="EBSPlus1.kr@SD" tvg-name="EBS Plus 1" tvg-logo="https://i.imgur.com/aCeuhon.png" tvg-country="KR" tvg-language="English" group-title="Education",EBS Plus 1
+https://ebsonair.ebs.co.kr/plus1familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-id="EBSPlus2.kr@SD" tvg-name="EBS Plus 2" tvg-logo="https://i.imgur.com/pllIMGi.png" tvg-country="KR" tvg-language="English" group-title="Education",EBS Plus 2
+https://ebsonair.ebs.co.kr/plus2familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-id="ENAChannel.gr@SD" tvg-name="ENA Channel" tvg-logo="https://i.imgur.com/3g3yjAq.png" tvg-country="KR" tvg-language="English" group-title="General",ENA Channel [1080p]
+https://cdn5.smart-tv-data.com/ena/ena_channel/playlist.m3u8
+#EXTINF:-1 tvg-id="FGTV.us@SD" tvg-name="FGTV" tvg-logo="https://i.imgur.com/RXFmzVY.png" tvg-country="KR" tvg-language="English" group-title="Legislative",FGTV
+https://securestream11.champds.com/LIVE/FultonCoGALIVE/FultonCoGALIVE.m3u8
+#EXTINF:-1 tvg-id="GCN" tvg-name="GCN" tvg-logo="https://i.imgur.com/QUxuHA1.png" tvg-country="KR" tvg-language="English" group-title="KOREA",GCN
+http://liveko24-manminglobal3.ktcdn.co.kr/liveko24/gcnko_high/chunklist.m3u8
+#EXTINF:-1 tvg-id="GSMyShop.kr@SD" tvg-name="GS My Shop" tvg-logo="https://i.imgur.com/ETPQwui.png" tvg-country="KR" tvg-language="English" group-title="Shop",GS My Shop [720p]
+https://gstv-myshop.gsshop.com/myshop_hd/myshop_hd.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="GSShop.kr@SD" tvg-name="GS Shop" tvg-logo="https://i.imgur.com/F7QDbEy.png" tvg-country="KR" tvg-language="English" group-title="Shop",GS Shop [720p]
+https://gstv-gsshop.gsshop.com/gsshop_hd/gsshop_hd.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="HLCTDTV.kr@SD" tvg-name="HLCT-DTV" tvg-logo="https://i.imgur.com/LlYQR8m.png" tvg-country="KR" tvg-language="English" group-title="General",HLCT-DTV [480p]
+https://5ee1ec6f32118.streamlock.net/live/livetv/playlist.m3u8
 #EXTINF:-1 tvg-id="HLDQDTV.kr@SD" tvg-name="HLDQ-DTV" tvg-logo="https://i.imgur.com/byss0Ld.png" tvg-country="KR" tvg-language="English" group-title="General",HLDQ-DTV
 http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="HLDRDTV.kr@SD" tvg-name="HLDR-DTV" tvg-logo="https://i.imgur.com/zVunmpQ.png" tvg-country="KR" tvg-language="English" group-title="General",HLDR-DTV [720p]
 http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
-#EXTINF:-1 tvg-id="JTV.id@SD" tvg-name="JTV" tvg-logo="https://i.imgur.com/mIDWIQk.png" tvg-country="KR" tvg-language="English" group-title="General",JTV [720p]
-http://122.248.43.242:1935/JTVSURABAYA/_definst_/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="HyundaiHomeShopping.kr@SD" tvg-name="Hyundai Home Shopping" tvg-logo="https://i.imgur.com/NJpECmq.png" tvg-country="KR" tvg-language="English" group-title="Shop",Hyundai Home Shopping [720p]
+https://livejj.hyundaihmall.com:8443/live/ngrp:hmall.stream_pc/playlist.m3u8
+#EXTINF:-1 tvg-id="HyundaiHomeShoppingPlusShop.kr@SD" tvg-name="Hyundai Home Shopping + Shop" tvg-logo="https://i.imgur.com/DoNOuZE.png" tvg-country="KR" tvg-language="English" group-title="Shop",Hyundai Home Shopping + Shop
+https://dtvstreaming.hyundaihmall.com/newcjp3/_definst_/newcjpstream.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="KBS LiveCam DokDo" tvg-name="KBS LiveCam DokDo" tvg-logo="https://i.imgur.com/b7uMB9T.png" tvg-country="KR" tvg-language="English" group-title="KOREA",KBS LiveCam DokDo [480p]
+http://kbs-dokdo.gscdn.com/dokdo_300/_definst_/dokdo_300.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="KBSTV.ug@SD" tvg-name="KBS TV" tvg-logo="https://i.imgur.com/yOBbuCg.png" tvg-country="KR" tvg-language="English" group-title="General",KBS TV [720p]
 https://kbstv.co.ug/live/abr/master.m3u8
-#EXTINF:-1 tvg-id="KBSWorld.kr@SD" tvg-name="KBS World" tvg-logo="https://i.imgur.com/7DqgELX.png" tvg-country="KR" tvg-language="English" group-title="General",KBS World [1080p]
-#EXTVLCOPT:http-referrer=https://cinerama.uz/
-#EXTKODIPROP:https://stream8.cinerama.uz/1448/playlist.m3u8=Referer=https%3A%2F%2Fcinerama.uz%2F
-https://stream8.cinerama.uz/1448/playlist.m3u8
 #EXTINF:-1 tvg-id="KoreanCentralTelevision.kp@HD" tvg-name="KCTV" tvg-logo="https://i.imgur.com/p02AEOF.png" tvg-country="KR" tvg-language="English" group-title="General",KCTV [1080p]
 https://stream.intchoson.com/kctv/index.m3u8
-#EXTINF:-1 tvg-id="OCNTV.us@SD" tvg-name="OCN TV" tvg-logo="https://i.imgur.com/iSB5Obl.png" tvg-country="KR" tvg-language="English" group-title="Religious",OCN TV [1080p]
-https://5d12bc59c4748.streamlock.net/redirect/ocnbroadcasting.com/ocnbroadcasting2?type=m3u8
+#EXTINF:-1 tvg-id="ShinsegaeTVShopping.kr@SD" tvg-name="Shinsegae TV Shopping" tvg-logo="https://i.imgur.com/Hq3yjqA.png" tvg-country="KR" tvg-language="English" group-title="Shop",Shinsegae TV Shopping [1080p]
+https://liveout.catenoid.net/live-02-shinsegaetvshopping/shinsegaetvshopping_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="ShoppingNT.kr@SD" tvg-name="Shopping NT" tvg-logo="https://i.imgur.com/BgbJp5X.png" tvg-country="KR" tvg-language="English" group-title="Shop",Shopping NT [720p]
+https://live.shoppingntmall.com/live/10011.m3u8
+#EXTINF:-1 tvg-id="TVChosun.kr@SD" tvg-name="TV Chosun" tvg-logo="https://i.imgur.com/62EwaCG.png" tvg-country="KR" tvg-language="English" group-title="General",TV Chosun [720p]
+#EXTVLCOPT:http-referrer=http://broadcast.tvchosun.com/onair/on.cstv
+#EXTKODIPROP:http://onair.cdn.tvchosun.com/origin1/_definst_/tvchosun_s1/playlist.m3u8=Referer=http%3A%2F%2Fbroadcast.tvchosun.com%2Fonair%2Fon.cstv
+http://onair.cdn.tvchosun.com/origin1/_definst_/tvchosun_s1/playlist.m3u8

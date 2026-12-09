@@ -1,24 +1,42 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="FujiTV.jp@JOCXDTV" tvg-name="Fuji TV" tvg-logo="https://i.imgur.com/sEWDmMD.png" tvg-country="JP" tvg-language="English" group-title="General",Fuji TV
-#EXTVLCOPT:http-referrer=https://mov3.co/
-#EXTKODIPROP:https://fujitv4.mov3.co/hls/fujitv.m3u8=Referer=https%3A%2F%2Fmov3.co%2F
-https://fujitv4.mov3.co/hls/fujitv.m3u8
-#EXTINF:-1 tvg-id="golf.network" tvg-name="Golf Network" tvg-logo="https://image-cdn.metaxplay.tv/cmsMediaImage/202603/14003_720p_f_16x9.webp?v=1772695850" tvg-country="JP" tvg-language="English" group-title="BD | Golf",Golf Network [1080p]
+#EXTINF:-1 tvg-id="BetterLifeTV.us@SD" tvg-name="Better Life TV" tvg-logo="https://i.imgur.com/OWI7Y0l.png" tvg-country="JP" tvg-language="English" group-title="Religious",Better Life TV [720p]
+https://tgn.bozztv.com/betterlife/betterlife/betterlife/index.m3u8
+#EXTINF:-1 tvg-id="CNNj.jp@SD" tvg-name="CNNj" tvg-logo="https://i.imgur.com/Ft6wEdO.png" tvg-country="JP" tvg-language="English" group-title="News",CNNj
+http://103.255.250.188:5002/cs16.m3u8?channel=zhongying&gid=cs16&token=guoziyun
+#EXTINF:-1 tvg-id="rch_108" tvg-name="FNNプライムオンライン" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/105_fnn.png" tvg-country="JP" tvg-language="Japanese" group-title="日本 / Japan",FNNプライムオンライン [1080p]
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news4-cmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="golf.network.mirror.2" tvg-name="Golf Network [Mirror 2]" tvg-logo="https://image-cdn.metaxplay.tv/cmsMediaImage/202603/14003_720p_f_16x9.webp?v=1772695850" tvg-country="JP" tvg-language="English" group-title="BD | Golf",Golf Network [Mirror 2] [1080p]
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=69a93174afc6032e2903ee86&AV_CHANNEL_NAME=GOLF-NETWORK&AV_CONTENT_LANGUAGE=en&AV_CONTENT_RATING=TV-G&cb=MX_CACHEBUSTER&AV_APPPKGNAME=MX_APP_BUNDLE&AV_APPNAME=MX_APP_NAME&AV_APPSTOREURL=MX_APP_STORE_URL&AV_WIDTH=MX_WIDTH&AV_HEIGHT=MX_HEIGHT&AV_LANGUAGE=MX_DEVICE_LANGUAGE&AV_IFA_TYPE=MX_IFA_TYPE&AV_CATEGORY=IAB17-15&AV_TITLE=GOLF-NETWORK&AV_EPISODE=MX_CONTENT_EPISODE&AV_CONTENT_GENRE=Golf&AV_GDPR=MX_GDPR&AV_CONSENT=MX_CONSENT&AV_COPPA=MX_COPPA&AV_IDFA=MX_IFA&AV_CCPA=MX_US_PRIVACY&AV_CONTENT_CHANNEL=GOLF-NETWORK&AV_CUSTOM17=Google--520678__86__14003__0__0__0____MP&AV_CUSTOM18=MX_GIVN&AV_CUSTOM19=pn%3D2v2lTwj4%26context%3Dmid-14003
-#EXTINF:-1 tvg-id="61c4a09d6c959f0007189c93" tvg-name="Mystery TV" tvg-logo="https://images.pluto.tv/channels/61c4a09d6c959f0007189c93/colorLogoPNG.png" tvg-country="JP" tvg-language="English" group-title="United Kingdom",Mystery TV
-https://jmp2.uk/plu-61c4a09d6c959f0007189c93.m3u8
-#EXTINF:-1 tvg-id="NHKWorldJapan.jp@SD" tvg-name="NHK World-Japan" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NHK_World_Japan.png" tvg-country="JP" tvg-language="English" group-title="Culture;News",NHK World-Japan [1080p]
-https://cdn.pishow.tv/ott/live/455/master.m3u8
-#EXTINF:-1 tvg-id="NipponTV.jp@JOAXDTV" tvg-name="Nippon TV" tvg-logo="https://i.imgur.com/IxD8V5X.png" tvg-country="JP" tvg-language="English" group-title="General",Nippon TV
-#EXTVLCOPT:http-referrer=https://mov3.co/
-#EXTKODIPROP:https://ntv5.mov3.co/hls/ntv.m3u8=Referer=https%3A%2F%2Fmov3.co%2F
-https://ntv5.mov3.co/hls/ntv.m3u8
+#EXTINF:-1 tvg-id="rch_115" tvg-name="MBSニュース" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/106_mbs.png" tvg-country="JP" tvg-language="English" group-title="日本 / Japan",MBSニュース [1080p]
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="mystery-tv" tvg-name="Mystery TV" tvg-logo="https://i.imgur.com/K4gwstM.png" tvg-country="JP" tvg-language="English" group-title="Crime &amp; Mystery",Mystery TV [1080p]
+https://aenetworks-mysterytv-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-aenetworks-mysterytv-rakuten/CDN/master.m3u8?ads_amagi_channel_id=864&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=mystery&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=54.229.151.97&ads_market=ie&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=12&ads_rtv_channel_name=mystery-tv_ie&ads_rtv_content_id=5226&ads_rtv_content_language=en&ads_rtvid=271863&ads_streaming_id=967f8e8e-d61d-41e8-9e60-083017d5dd9f&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
+#EXTINF:-1 tvg-id="MysteryTV.us@UK" tvg-name="Mystery TV [Mirror 3]" tvg-logo="https://i.imgur.com/K4gwstM.png" tvg-country="JP" tvg-language="English" group-title="Entertainment",Mystery TV [Mirror 3] [1080p]
+https://aenetworks-mysterytv-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="rch_47" tvg-name="News Live" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/104_ntvnews.png" tvg-country="JP" tvg-language="Hindi" group-title="日本 / Japan",News Live [1080p]
+https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news1hlscmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-name="NHK World" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/nhkworldtv.png" tvg-country="JP" tvg-language="English" group-title="International;Nachrichten;Dokumentationen",NHK World [720p]
+https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
+#EXTINF:-1 tvg-id="nhk.world.mirror.2" tvg-name="NHK World [Mirror 2]" tvg-logo="" tvg-country="JP" tvg-language="English" group-title="News",NHK World [Mirror 2] [720p]
+http://170.83.16.50/NHK_WORLD/index.m3u8
+#EXTINF:-1 tvg-id="NHKWorldPremium.jp@SD" tvg-name="NHK World Premium" tvg-logo="https://i.imgur.com/4ESi2La.png" tvg-country="JP" tvg-language="English" group-title="Entertainment",NHK World Premium [720p]
+https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
+#EXTINF:-1 tvg-id="nhk.world.japan" tvg-name="NHK World-Japan" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NHK_World_Japan.png" tvg-country="JP" tvg-language="English" group-title="News",NHK World-Japan [1080p]
+https://nhk.lls.pbs.org/index.m3u8
 #EXTINF:-1 tvg-id="NST.ru@SD" tvg-name="NST" tvg-logo="https://i.imgur.com/uv2yxa5.png" tvg-country="JP" tvg-language="English" group-title="Undefined",NST [480p]
 https://vod.tuva.ru/nst/index.m3u8
 #EXTINF:-1 tvg-id="SakuranboTV.jp@JOCYDTV" tvg-name="Sakuranbo TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a8/SAY_logo_1997.svg" tvg-country="JP" tvg-language="English" group-title="General",Sakuranbo TV [1080p]
 https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m3u8
-#EXTINF:-1 tvg-id="ShopChannel.jp@SD" tvg-name="Shop Channel" tvg-logo="https://www.shopch.jp/com/images/common/logo_2021.png" tvg-country="JP" tvg-language="English" group-title="Shop",Shop Channel
-https://stream3.shopch.jp/HLS/master.m3u8
+#EXTINF:-1 tvg-id="TVAsahi.jp@JOEXDTV" tvg-name="TV Asahi" tvg-logo="https://i.imgur.com/YCqB5Kj.png" tvg-country="JP" tvg-language="English" group-title="General",TV Asahi
+#EXTVLCOPT:http-referrer=https://mov3.co/
+#EXTKODIPROP:https://tvasahi.mov3.co/hls/tvasahi.m3u8=Referer=https%3A%2F%2Fmov3.co%2F
+https://tvasahi.mov3.co/hls/tvasahi.m3u8
+#EXTINF:-1 tvg-id="TVTokyo.jp@JOTXDTV" tvg-name="TV Tokyo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/TV_Tokyo_%28Japanese%29_2023.svg/960px-TV_Tokyo_%28Japanese%29_2023.svg.png" tvg-country="JP" tvg-language="English" group-title="General",TV Tokyo
+#EXTVLCOPT:http-referrer=https://mov3.co/
+#EXTKODIPROP:https://tvtokyo.mov3.co/hls/tvtokyo.m3u8=Referer=https%3A%2F%2Fmov3.co%2F
+https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
+#EXTINF:-1 tvg-id="TVUYamagata.jp@JOWIDTV" tvg-name="TV-U Yamagata" tvg-logo="https://i.imgur.com/9yZe76d.png" tvg-country="JP" tvg-language="English" group-title="General",TV-U Yamagata [1080p]
+https://tv-stream-test.daydreamer-json.cc/stream/1668b5a43560598b385ccf33fd2d5f43/master.m3u8
 #EXTINF:-1 tvg-id="YTSYamagataTV.jp@JOYIDTV" tvg-name="YTS Yamagata TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ec/YTS2024.svg" tvg-country="JP" tvg-language="English" group-title="General",YTS Yamagata TV [1080p]
 https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/master.m3u8
