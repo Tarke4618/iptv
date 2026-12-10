@@ -4,14 +4,12 @@
 https://stream.ecable.tv/afrobeats/index.m3u8
 #EXTINF:-1 tvg-id="afrokiddos" tvg-name="Afrokiddos" tvg-logo="https://image-cdn.metaxplay.tv/cmsMediaImage/202307/12213_720p_f_16x9.webp" tvg-country="ZA" tvg-language="English" group-title="BF | Early Education",Afrokiddos [1080p]
 https://api-ott.afrolandtv.com/loggingmediaurlpassthrough/a.m3u8?version=12&id=1485&partner=metax&content_network=MetaXTV&coppa=1&app_name=MX_APP_NAME&app_bundle=MX_APP_BUNDLE&app_store_url=MX_APP_STORE_URL&cb=MX_CACHEBUSTER&device_id=MX_DUID&gdpr=MX_GDPR&gdpr_consent=MX_CONSENT&us_privacy=MX_US_PRIVACY&device_width=MX_WIDTH&device_height=MX_HEIGHT&AV_CUSTOM18=MX_GIVN&AV_CUSTOM19=pn%3D2v2lTwj4%26context%3Dmid-12213&AV_CUSTOM17=Google--520678__151__12213__0__0__0____MP
-#EXTINF:-1 tvg-id="afrolandcrime" tvg-name="Afroland Crime" tvg-logo="https://image-cdn.metaxplay.tv/cmsMediaImage/202605/14062_720p_f_16x9.webp?v=1779686546" tvg-country="ZA" tvg-language="English" group-title="Uncategorized (US)",Afroland Crime [720p]
+#EXTINF:-1 tvg-id="afrolandcrime" tvg-name="Afroland Crime" tvg-logo="" tvg-country="ZA" tvg-language="English" group-title="Uncategorized (US)",Afroland Crime [720p]
 https://api-ott.afrolandtv.com/loggingmediaurlpassthrough/a.m3u8?version=12&id=3923&partner=whaletv&tag_id=124638&app_name=Whale+TV%2B&app_store=Browser&ic=IAB1&url=&wtv_channel_id=0387&content_id=&content_genre=Movies+and+Series&content_title=&content_series=&content_season=&content_episode=&language=&dur=&rating=12%2B&content_producer_name=OTTera_AfrolandTV_AfrolandCrime&content_categories=IAB20-2%2CIAB11-2%2CIAB1-7&content_custom_1_param=OTTera&content_custom_2_param=F%2CM&content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49%2C50-54%2C55-59&tv_language=&device_make=&tv_vendor=&brand_name=&device_model=&tv_model=&gdpr=1&gdpr_consent=&did=&ua=&ip=&dnt=&lmt=&coppa=0&us_privacy=1YNN&min_dur=5&max_dur=30&cb=&h=&w=&content_livestream=1&placement=1&ap=1&mute=0&skip=0&ads.gdpr=0
-#EXTINF:-1 tvg-id="afroland.crime.mirror.2" tvg-name="Afroland Crime [Mirror 2]" tvg-logo="https://image-cdn.metaxplay.tv/cmsMediaImage/202605/14062_720p_f_16x9.webp?v=1779686546" tvg-country="ZA" tvg-language="English" group-title="BD | Crime",Afroland Crime [Mirror 2] [720p]
-https://api-ott.afrolandtv.com/loggingmediaurlpassthrough/a.m3u8?version=12&id=3923&partner=metax&content_network=MetaXTV&app_name=MX_APP_NAME&app_bundle=MX_APP_BUNDLE&app_store_url=MX_APP_STORE_URL&cb=MX_CACHEBUSTER&device_id=MX_DUID&gdpr=MX_GDPR&gdpr_consent=MX_CONSENT&us_privacy=MX_US_PRIVACY&device_width=MX_WIDTH&device_height=MX_HEIGHT&AV_CUSTOM18=MX_GIVN&AV_CUSTOM19=pn%3D2v2lTwj4%26context%3Dmid-14062&AV_CUSTOM17=Google--520678__151__14062__0__0__0____MP
-#EXTINF:-1 tvg-id="FaithAfrica.za@SD" tvg-name="Faithafrica" tvg-logo="https://i.imgur.com/yAZE7aU.png" tvg-country="ZA" tvg-language="English" group-title="Religious",Faithafrica [1080p]
-https://faithnow-hls.secdn.net/faithnow-holland-channel/play/FaithAfrica.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="LN24SA.za@SD" tvg-name="LN24SA" tvg-logo="https://i.imgur.com/Hg5YTwu.png" tvg-country="ZA" tvg-language="English" group-title="News",LN24SA [1080p]
-https://cdnstack.internetmultimediaonline.org/ln24/ln24.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="BOKTV.za@SD" tvg-name="BOKTV" tvg-logo="https://i.imgur.com/mcNjuuO.png" tvg-country="ZA" tvg-language="English" group-title="Music",BOKTV
+https://livestream2.bokradio.co.za/hls/Bok5c.m3u8
+#EXTINF:-1 tvg-id="NuViewTV.za@SD" tvg-name="NuView TV" tvg-logo="https://i.imgur.com/dYRJ7F0.png" tvg-country="ZA" tvg-language="English" group-title="Entertainment",NuView TV
+https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_002/Stream/playlist.m3u8
 #EXTINF:-1 tvg-id="pulse" tvg-name="Pulse" tvg-logo="" tvg-country="ZA" tvg-language="English" group-title="ZA",Pulse [1080p]
 https://lightning-pulse-xiaomi.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="pulse.mirror.2" tvg-name="Pulse [Mirror 2]" tvg-logo="" tvg-country="ZA" tvg-language="English" group-title="ZA",Pulse [Mirror 2] [1080p]
@@ -20,11 +18,13 @@ https://amg01076-amg01076c8-samsung-th-5641.playouts.now.amagi.tv/playlist.m3u8
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-pulse-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-id="RTMTV.it@SD" tvg-name="RTM TV" tvg-logo="https://i.imgur.com/w9Twxsi.png" tvg-country="ZA" tvg-language="English" group-title="General",RTM TV [1080p]
 https://5f22d76e220e1.streamlock.net/rtm/rtm/playlist.m3u8
+#EXTINF:-1 tvg-id="SABCNews.gh" tvg-name="SABC News" tvg-logo="https://i.imgur.com/H9q3Q9d.png" tvg-country="ZA" tvg-language="English" group-title="News",SABC News
+https://sabconetanw.cdn.mangomolo.com/news/smil:news.stream.smil/chunklist_b250000_t64MjQwcA==.m3u8
 #EXTINF:-1 tvg-id="VIATV.sk@SD" tvg-name="VIA TV" tvg-logo="https://web02.antik.sk/assets/img/channels/247e7974b5eeaeda06744f312d2bbc51.svg" tvg-country="ZA" tvg-language="English" group-title="Undefined",VIA TV
 http://88.212.15.50/live/via_tv/index.m3u8
 #EXTINF:-1 tvg-id="WSport.za@SD" tvg-name="W-Sport" tvg-logo="https://i.imgur.com/K4GDwMp.png" tvg-country="ZA" tvg-language="English" group-title="Sports",W-Sport
 http://88.212.7.14/live/wsport_atk/index.m3u8
-#EXTINF:-1 tvg-id="WildEarth.za@SD" tvg-name="WildEarth" tvg-logo="https://i.imgur.com/Vhv5gjN.png" tvg-country="ZA" tvg-language="English" group-title="Documentary;Education;Outdoor;Relax",WildEarth [1080p]
-https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8
-#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-60d4edddb2fdec002c141135" tvg-name="WildEarth [Mirror 3]" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/wildearth_logo_dark.png" tvg-country="ZA" tvg-language="English" group-title="NZ",WildEarth [Mirror 3] [1080p]
-https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-60d4edddb2fdec002c141135/?X-Plex-Token=odmuaVDWqoJnyFjsgsi6
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-60d4edddb2fdec002c141135" tvg-name="WildEarth [Mirror 2]" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/wildearth_logo_dark.png" tvg-country="ZA" tvg-language="English" group-title="NZ",WildEarth [Mirror 2] [1080p]
+https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-60d4edddb2fdec002c141135/?X-Plex-Token=g1A7r8tsvvGvqKCsRgNd
+#EXTINF:-1 tvg-id="wildearth.mirror.3" tvg-name="WildEarth [Mirror 3]" tvg-logo="" tvg-country="ZA" tvg-language="English" group-title="ZA",WildEarth [Mirror 3] [1080p]
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01290-wildearthmediap-wildearth-samsungse/playlist.m3u8

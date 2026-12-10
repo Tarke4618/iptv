@@ -1,12 +1,18 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="red.ru@HD" tvg-name=".red HD" tvg-logo="https://i.imgur.com/GET9Qut.png" tvg-country="NI" tvg-language="English" group-title="Entertainment",.red HD [1080p]
-http://178.134.1.158:8081/red/index.m3u8
-#EXTINF:-1 tvg-id="Red TV" tvg-name=".red HD [Mirror 2]" tvg-logo="https://i.imgur.com/a0GtgvV.png" tvg-country="NI" tvg-language="English" group-title="ALBANIA",.red HD [Mirror 2]
-https://t2.tvmak.com/tv/RTVRED.m3u8
+#EXTINF:-1 tvg-id="JBNTV.hn@SD" tvg-name="JBN TV" tvg-logo="https://i.imgur.com/4EbHIvf.png" tvg-country="NI" tvg-language="English" group-title="Religious",JBN TV [1080p]
+https://tv.webmedialive.com/jbn_live/enlace/playlist.m3u8
+#EXTINF:-1 tvg-id="nica" tvg-name="NICA" tvg-logo="" tvg-country="NI" tvg-language="English" group-title="NI",NICA [720p]
+https://cdn.kift.live/live/nica/index.m3u8
 #EXTINF:-1 tvg-id="OlamMetroTV.ni@SD" tvg-name="Olammetro" tvg-logo="https://i.imgur.com/dDZnyUA.jpeg" tvg-country="NI" tvg-language="English" group-title="Religious",Olammetro [720p]
 https://netzerstreaming.com:4433/hls/olammetro/index.m3u8
 #EXTINF:-1 tvg-id="PixelTV.ua@SD" tvg-name="Pixel.tv" tvg-logo="https://i.imgur.com/ECro8Ah.png" tvg-country="NI" tvg-language="English" group-title="Kids",Pixel.tv [720p]
 https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="62790dc1c733e8000733ba4d" tvg-name="Pixel.tv [Mirror 2]" tvg-logo="https://images.pluto.tv/channels/62790dc1c733e8000733ba4d/colorLogoPNG.png" tvg-country="NI" tvg-language="English" group-title="Denmark",Pixel.tv [Mirror 2]
 https://jmp2.uk/plu-62790dc1c733e8000733ba4d.m3u8
+#EXTINF:-1 tvg-id="RedPlus.co@SD" tvg-name="Red+" tvg-logo="https://i.imgur.com/kuqkTMC.png" tvg-country="NI" tvg-language="English" group-title="Entertainment;General;News",Red+ [1080p]
+https://inforedvos.lcdn.claro.net.co/Content/HLS_HLS_DIR/Live/channel(REDMASHDWEB)/master.m3u8
+#EXTINF:-1 tvg-id="Red TV" tvg-name="Red+ [Mirror 2]" tvg-logo="https://i.imgur.com/a0GtgvV.png" tvg-country="NI" tvg-language="English" group-title="ALBANIA",Red+ [Mirror 2]
+https://t2.tvmak.com/tv/RTVRED.m3u8
+#EXTINF:-1 tvg-id="TN8.ni@SD" tvg-name="TN8" tvg-logo="https://i.imgur.com/m0Zdxiz.png" tvg-country="NI" tvg-language="English" group-title="General",TN8 [720p]
+https://streamingcws30.com/tn8/videotn8/playlist.m3u8

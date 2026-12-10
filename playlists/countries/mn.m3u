@@ -12,8 +12,6 @@ https://cdn4.skygo.mn/live/disk1/Popcorn/HLSv3-FTA/Popcorn.m3u8
 https://cdn4.skygo.mn/live/disk1/C1/HLSv3-FTA/C1.m3u8
 #EXTINF:-1 tvg-id="CentralTV.mn" tvg-name="Central HD [Mirror 2]" tvg-logo="" tvg-country="MN" tvg-language="English" group-title="Mongolia",Central HD [Mirror 2] [720p]
 https://cdn4.skygo.mn/live/disk1/Ekh_Oron/HLSv3-FTA/Ekh_Oron.m3u8
-#EXTINF:-1 tvg-id="Cinema.mn" tvg-name="Cinema" tvg-logo="" tvg-country="MN" tvg-language="English" group-title="Mongolia",Cinema [720p]
-https://cdn4.skygo.mn/live/disk1/CinemaTV/HLSv3-FTA/CinemaTV.m3u8
 #EXTINF:-1 tvg-id="CNBCMongolia.mn@SD" tvg-name="CNBC Mongolia" tvg-logo="https://cnbc.mn/_next/image?url=%2F_next%2Fstatic%2Fmedia%2F07.5c42b114.png&w=828&q=75" tvg-country="MN" tvg-language="English" group-title="Business;News",CNBC Mongolia [720p]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTKODIPROP:https://cdn4.skygo.mn/live/disk1/CNBC/HLSv3-FTA/CNBC.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F144.0.0.0%20Safari%2F537.36
@@ -22,6 +20,10 @@ https://cdn4.skygo.mn/live/disk1/CNBC/HLSv3-FTA/CNBC.m3u8
 https://cdn4.skygo.mn/live/disk1/Eagle/HLSv3-FTA/Eagle.m3u8
 #EXTINF:-1 tvg-id="GTV.mn" tvg-name="Gandan TV" tvg-logo="" tvg-country="MN" tvg-language="English" group-title="Mongolia",Gandan TV [720p]
 https://cdn4.skygo.mn/live/disk1/GTV/HLSv3-FTA/GTV.m3u8
+#EXTINF:-1 tvg-id="LuxeTVMongolia.mn@SD" tvg-name="Luxe TV Mongolia" tvg-logo="https://i.postimg.cc/N0hvnVRk/Screenshot-2026-10-19-at-09-32-28.png" tvg-country="MN" tvg-language="English" group-title="General",Luxe TV Mongolia
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.2 Safari/605.1.15
+#EXTKODIPROP:https://xykt-fix.github.io/channel/ottliv-038/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Macintosh%3B%20Intel%20Mac%20OS%20X%2010_15_7%29%20AppleWebKit%2F605.1.15%20%28KHTML%2C%20like%20Gecko%29%20Version%2F26.6.2%20Safari%2F605.1.15
+https://xykt-fix.github.io/channel/ottliv-038/index.m3u8
 #EXTINF:-1 tvg-id="MalchinTV.mn" tvg-name="Malchin TV" tvg-logo="" tvg-country="MN" tvg-language="English" group-title="Mongolia",Malchin TV [720p]
 https://cdn4.skygo.mn/live/disk1/Malchin/HLSv3-FTA/Malchin.m3u8
 #EXTINF:-1 tvg-id="TV25.mn" tvg-name="MN25" tvg-logo="" tvg-country="MN" tvg-language="English" group-title="Mongolia",MN25 [720p]
@@ -46,13 +48,13 @@ https://cdn4.skygo.mn/live/disk1/VolumePlus/HLSv3-FTA/VolumePlus.m3u8
 https://cdn4.skygo.mn/live/disk1/Moviebox/HLSv3-FTA/Moviebox.m3u8
 #EXTINF:-1 tvg-id="ONTV.mn" tvg-name="NSports [Mirror 2]" tvg-logo="" tvg-country="MN" tvg-language="English" group-title="Mongolia",NSports [Mirror 2] [720p]
 https://cdn4.skygo.mn/live/disk1/ONTV/HLSv3-FTA/ONTV.m3u8
-#EXTINF:-1 tvg-id="NTV.ru@SD" tvg-name="NTV" tvg-logo="https://i.imgur.com/9r1BKzK.png" tvg-country="MN" tvg-language="English" group-title="General",NTV [1080p]
-https://stream8.cinerama.uz/1023/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="NTV.tr@SD" tvg-name="NTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/NTV_%28Turkey%29_logo.svg/960px-NTV_%28Turkey%29_logo.svg.png" tvg-country="MN" tvg-language="English" group-title="General",NTV [1080p]
+https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
 #EXTINF:-1 tvg-id="ntv.al@SD" tvg-name="NTV [Mirror 2]" tvg-logo="https://i.imgur.com/gtZLzxq.png" tvg-country="MN" tvg-language="English" group-title="News",NTV [Mirror 2] [720p]
 https://protokolldns.xyz/ntv.l.i.v.e5547892023/index.m3u8
-#EXTINF:-1 tvg-id="NTV.mn" tvg-name="NTV [Mirror 3]" tvg-logo="" tvg-country="MN" tvg-language="English" group-title="Mongolia",NTV [Mirror 3] [720p]
-https://cdn4.skygo.mn/live/disk1/NTVHD/HLSv3-FTA/NTVHD.m3u8
-#EXTINF:-1 tvg-id="ParliamentTV.mn" tvg-name="Parliament TV" tvg-logo="https://i.imgur.com/2aHW4q7.png" tvg-country="MN" tvg-language="English" group-title="Mongolia",Parliament TV [1080p]
+#EXTINF:-1 tvg-id="NTV.br@SD" tvg-name="NTV [Mirror 3]" tvg-logo="https://i.imgur.com/n79nkVC.png" tvg-country="MN" tvg-language="English" group-title="Entertainment;General",NTV [Mirror 3] [720p]
+https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8
+#EXTINF:-1 tvg-id="ParliamentTV.mn" tvg-name="Parliament TV [Mirror 2]" tvg-logo="" tvg-country="MN" tvg-language="English" group-title="Mongolia",Parliament TV [Mirror 2] [1080p]
 https://cdn4.skygo.mn/live/disk1/Parlament/HLSv3-FTA/Parlament.m3u8
 #EXTINF:-1 tvg-id="SBN.mn" tvg-name="SBN" tvg-logo="https://i.imgur.com/XLGIz2O.png" tvg-country="MN" tvg-language="English" group-title="Mongolia",SBN [720p]
 https://cdn4.skygo.mn/live/disk1/SBN/HLSv3-FTA/SBN.m3u8
@@ -62,7 +64,7 @@ https://watch.sardius.media/channels/Ea867F3e1F56B06/site_c5402f016A/live.m3u8
 https://cdn4.skygo.mn/live/disk1/TV7/HLS-FTA/TV7.m3u8
 #EXTINF:-1 tvg-id="SoyonGegeeruulegchTV.mn" tvg-name="Soyon Geegerulch" tvg-logo="" tvg-country="MN" tvg-language="English" group-title="Mongolia",Soyon Geegerulch [480p]
 https://cdn4.skygo.mn/live/disk1/SoyonGegeeruulegch/HLSv3-FTA/SoyonGegeeruulegch.m3u8
-#EXTINF:-1 tvg-id="StarTV.mn" tvg-name="Star [Mirror 3]" tvg-logo="" tvg-country="MN" tvg-language="Hindi" group-title="Mongolia",Star [Mirror 3] [720p]
+#EXTINF:-1 tvg-id="StarTV.mn" tvg-name="Star TV [Mirror 2]" tvg-logo="" tvg-country="MN" tvg-language="Hindi" group-title="Mongolia",Star TV [Mirror 2] [720p]
 https://cdn4.skygo.mn/live/disk1/Star/HLSv3-FTA/Star.m3u8
 #EXTINF:-1 tvg-id="SuldTV.mn" tvg-name="Suld TV" tvg-logo="" tvg-country="MN" tvg-language="English" group-title="Mongolia",Suld TV [720p]
 https://cdn4.skygo.mn/live/disk1/SuldTV/HLSv3-FTA/SuldTV.m3u8
@@ -70,6 +72,8 @@ https://cdn4.skygo.mn/live/disk1/SuldTV/HLSv3-FTA/SuldTV.m3u8
 https://cdn4.skygo.mn/live/disk1/TM/HLSv3-FTA/TM.m3u8
 #EXTINF:-1 tvg-id="TenGerTV.mn" tvg-name="TenGer TV" tvg-logo="" tvg-country="MN" tvg-language="English" group-title="Mongolia",TenGer TV [720p]
 https://cdn4.skygo.mn/live/disk1/VTV/HLSv3-FTA/VTV.m3u8
+#EXTINF:-1 tvg-id="TMTV.us@SD" tvg-name="TM TV" tvg-logo="https://tmlive.tv/wp-content/uploads/2018/07/immigration-consultants-network-en-.png" tvg-country="MN" tvg-language="English" group-title="General",TM TV
+https://hls.tmtv.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="TV5.mn" tvg-name="TV5" tvg-logo="" tvg-country="MN" tvg-language="English" group-title="Mongolia",TV5 [720p]
 https://cdn4.skygo.mn/live/disk1/TV5HD/HLSv3-FTA/TV5HD.m3u8
 #EXTINF:-1 tvg-id="TV8.mn" tvg-name="TV8 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TV8_logo.svg/500px-TV8_logo.svg.png" tvg-country="MN" tvg-language="English" group-title="Mongolia",TV8 HD [720p]
