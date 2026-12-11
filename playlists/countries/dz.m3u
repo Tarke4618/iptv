@@ -2,10 +2,10 @@
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
 #EXTINF:-1 tvg-id="AL24News.dz@SD" tvg-name="AL24 News" tvg-logo="https://i.imgur.com/vyVEXYL.png" tvg-country="DZ" tvg-language="English" group-title="News",AL24 News
 https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8
+#EXTINF:-1 tvg-id="EchoroukNews.dz@SD" tvg-name="Echorouk News" tvg-logo="https://i.imgur.com/TNtjYcw.png" tvg-country="DZ" tvg-language="English" group-title="News",Echorouk News [1080p]
+http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8
 #EXTINF:-1 tvg-id="EchoroukTV.dz@SD" tvg-name="Echorouk TV" tvg-logo="https://i.imgur.com/33rf7KV.png" tvg-country="DZ" tvg-language="English" group-title="General",Echorouk TV [1080p]
 http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
-#EXTINF:-1 tvg-id="EnnaharTV.dz@SD" tvg-name="Ennahar TV" tvg-logo="https://i.imgur.com/C0TCA1s.png" tvg-country="DZ" tvg-language="English" group-title="News",Ennahar TV [1080p]
-http://edge01.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8
 #EXTINF:-1 tvg-id="TV2.my@SD" tvg-name="TV2" tvg-logo="https://i.imgur.com/LGEdeyJ.png" tvg-country="DZ" tvg-language="English" group-title="General",TV2 [1080p]
 #EXTVLCOPT:http-referrer=https://rtm-player.glueapi.io/
 #EXTKODIPROP:https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/playlist.m3u8?id=2=Referer=https%3A%2F%2Frtm-player.glueapi.io%2F
@@ -16,7 +16,5 @@ http://185.9.2.18/chid_347/index.m3u8
 https://5f1af61612fb5.streamlock.net/tv4/tv4.smil/.m3u8
 #EXTINF:-1 tvg-id="TV4.us@SD" tvg-name="TV4 [Mirror 3]" tvg-logo="https://i.imgur.com/CRvQ6sF.png" tvg-country="DZ" tvg-language="English" group-title="Legislative",TV4 [Mirror 3]
 https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/bullheadcity/G0860_002/playlist.m3u8
-#EXTINF:-1 tvg-id="TV9Nusantara.id@SD" tvg-name="TV9 [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/id/e/ed/TV9_Nusantara.png" tvg-country="DZ" tvg-language="English" group-title="Undefined",TV9 [Mirror 2] [720p]
-https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8
-#EXTINF:-1 tvg-id="TV9.sk@SD" tvg-name="TV9 [Mirror 3]" tvg-logo="https://i.imgur.com/Sco4x8t.png" tvg-country="DZ" tvg-language="English" group-title="Undefined",TV9 [Mirror 3]
+#EXTINF:-1 tvg-id="TV9.sk@SD" tvg-name="TV9 [Mirror 2]" tvg-logo="https://i.imgur.com/Sco4x8t.png" tvg-country="DZ" tvg-language="English" group-title="Undefined",TV9 [Mirror 2]
 https://dash4.antik.sk/live/test_tv9/playlist.m3u8

@@ -2,36 +2,42 @@
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
 #EXTINF:-1 tvg-id="TVRI.id@Aceh" tvg-name="ACEH" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png" tvg-country="ID" tvg-language="English" group-title="General",ACEH [1080p]
 https://ott-balancer.tvri.go.id/live/eds/Aceh/hls/Aceh.m3u8
-#EXTINF:-1 tvg-id="AhsanTV.id@SD" tvg-name="Ahsan TV" tvg-logo="https://i.imgur.com/dZdUbYd.png" tvg-country="ID" tvg-language="English" group-title="Religious",Ahsan TV [720p]
-https://5bf7b725107e5.streamlock.net/ahsantv/ahsantv/playlist.m3u8
 #EXTINF:-1 tvg-id="AlWafaTarim.id@SD" tvg-name="Ammedia" tvg-logo="https://i.ibb.co/3yfMjmf/logo-3.png" tvg-country="ID" tvg-language="English" group-title="Religious",Ammedia
 https://ammedia.siar.us/ammedia/live/playlist.m3u8
 #EXTINF:-1 tvg-id="TVRI.id@Bali" tvg-name="BALI" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png" tvg-country="ID" tvg-language="English" group-title="General",BALI [1080p]
 https://ott-balancer.tvri.go.id/live/eds/Bali/hls/Bali.m3u8
 #EXTINF:-1 tvg-id="BalikpapanTV.id@SD" tvg-name="Balikpapan TV" tvg-logo="https://i.imgur.com/P3whqna.png" tvg-country="ID" tvg-language="English" group-title="General",Balikpapan TV [1080p]
 http://122.248.43.242:1935/BALIKPAPANTV/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="BanjarTV.id@SD" tvg-name="Banjar TV" tvg-logo="https://i.imgur.com/TA76a10.png" tvg-country="ID" tvg-language="English" group-title="Undefined",Banjar TV
-https://banjartv.siar.us/banjartv/live/playlist.m3u8
-#EXTINF:-1 tvg-id="BRTV.id@SD" tvg-name="BRTV" tvg-logo="https://upload.wikimedia.org/wikipedia/id/1/1f/Logo_BRTV.png" tvg-country="ID" tvg-language="English" group-title="Undefined",BRTV [720p]
-https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8
-#EXTINF:-1 tvg-id="bTV.bg@SD" tvg-name="BTV" tvg-logo="https://i.imgur.com/l47z7gw.png" tvg-country="ID" tvg-language="English" group-title="General",BTV [480p]
+#EXTINF:-1 tvg-id="BatamTV.id@SD" tvg-name="Batam TV" tvg-logo="https://i.imgur.com/lo7YXnW.png" tvg-country="ID" tvg-language="English" group-title="General",Batam TV [720p]
+http://122.248.43.242:1935/BATAMTV/_definst_/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="BTV.id@SD" tvg-name="BTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/BTV_%28Indonesia%29_logo_%282025%29.svg/960px-BTV_%28Indonesia%29_logo_%282025%29.svg.png" tvg-country="ID" tvg-language="English" group-title="News",BTV [1080p]
+https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8
+#EXTINF:-1 tvg-id="bTV.bg@SD" tvg-name="BTV [Mirror 2]" tvg-logo="https://i.imgur.com/l47z7gw.png" tvg-country="ID" tvg-language="English" group-title="General",BTV [Mirror 2] [480p]
 http://85.11.189.178:8080/bTV/index.m3u8
-#EXTINF:-1 tvg-id="BTV.ug@SD" tvg-name="BTV [Mirror 2]" tvg-logo="https://i.imgur.com/rcHZ1al.png" tvg-country="ID" tvg-language="English" group-title="Entertainment",BTV [Mirror 2]
+#EXTINF:-1 tvg-id="BTV.ug@SD" tvg-name="BTV [Mirror 3]" tvg-logo="https://i.imgur.com/rcHZ1al.png" tvg-country="ID" tvg-language="English" group-title="Entertainment",BTV [Mirror 3]
 https://streamfi-alphadgtl1.zettawiseroutes.com:8181/hls/stream.m3u8
-#EXTINF:-1 tvg-id="DAAITV.id@SD" tvg-name="DAAI TV" tvg-logo="https://i.imgur.com/YC7JCHo.png" tvg-country="ID" tvg-language="English" group-title="Religious",DAAI TV
-https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
-#EXTINF:-1 tvg-id="GMSTV.sn@SD" tvg-name="GMS TV" tvg-logo="https://i.imgur.com/Ue02CIH.png" tvg-country="ID" tvg-language="English" group-title="General",GMS TV [1080p]
-https://acasmedia6.acangroup.org/gmstv/gmstv_output/playlist.m3u8
+#EXTINF:-1 tvg-id="CNNIndonesia.id@SD" tvg-name="CNN Indonesia" tvg-logo="https://i.imgur.com/l0JyOrm.png" tvg-country="ID" tvg-language="English" group-title="News",CNN Indonesia
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTKODIPROP:https://video.detik.com/livecnn/smil:cnntv/chunklist_w268557525_b384000_sleng.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F156.0.0.0%20Safari%2F537.36
+https://video.detik.com/livecnn/smil:cnntv/chunklist_w268557525_b384000_sleng.m3u8
+#EXTINF:-1 tvg-id="FajarTV.id@SD" tvg-name="Fajar TV" tvg-logo="https://i.imgur.com/mkuXxRK.png" tvg-country="ID" tvg-language="English" group-title="Religious",Fajar TV [720p]
+http://122.248.43.242:1935/FAJARTV/_definst_/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="IndonesianaTV.id@SD" tvg-name="Indonesiana" tvg-logo="https://i.imgur.com/192wiS1.png" tvg-country="ID" tvg-language="English" group-title="Entertainment",Indonesiana
+#EXTVLCOPT:http-referrer=https://indonesiana.tv/
+#EXTKODIPROP:https://tvstreamcast.com/indonesiana.m3u8=Referer=https%3A%2F%2Findonesiana.tv%2F
+https://tvstreamcast.com/indonesiana.m3u8
 #EXTINF:-1 tvg-id="TVRI.id@Jambi" tvg-name="Jambi" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png" tvg-country="ID" tvg-language="English" group-title="General",Jambi [1080p]
 https://ott-balancer.tvri.go.id/live/eds/Jambi/hls/Jambi.m3u8
-#EXTINF:-1 tvg-id="k-drama-plus" tvg-name="K-Drama+" tvg-logo="https://images.vizio.com/v4/btv/1/6950819879555597594/1/267/150/0.jpg" tvg-country="ID" tvg-language="English" group-title="Series",K-Drama+ [720p]
+#EXTINF:-1 tvg-id="JambiTV.id@SD" tvg-name="Jambi [Mirror 2]" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/15/Jambi_TV.png" tvg-country="ID" tvg-language="English" group-title="General",Jambi [Mirror 2]
+https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8
+#EXTINF:-1 tvg-id="JekTV.id@SD" tvg-name="Jek TV" tvg-logo="https://i.imgur.com/wh75d1f.png" tvg-country="ID" tvg-language="English" group-title="General",Jek TV [720p]
+#EXTVLCOPT:http-referrer=http://jektv.co.id/livestreaming/
+#EXTKODIPROP:http://27.124.81.245:1935/jektv/myStream/playlist.m3u8=Referer=http%3A%2F%2Fjektv.co.id%2Flivestreaming%2F
+http://27.124.81.245:1935/jektv/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="k-drama-plus" tvg-name="K-Drama+" tvg-logo="" tvg-country="ID" tvg-language="English" group-title="Series",K-Drama+ [720p]
 https://ca7c8b78.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX0tEcmFtYV9ITFM/manifest.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_categories=IAB1&ads.content_genre=romance%2Csoap-opera&ads.content_livestream=0&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_type=web&ads.device_year&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=46.28.71.247&ads.market=es&ads.network_name=RakutenTV&ads.nonce&ads.os_language&ads.placement=1&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=0&ads.rtv_channel_name=k-drama-plus_es&ads.rtv_content_id=7693&ads.rtv_content_language=es&ads.rtvid=271859&ads.streaming_id=499c139b-826e-44be-aa41-8b30c345245e&ads.tivo_devcountry&ads.tivo_devmakedate&ads.tivo_mvpd&ads.tivo_platform&ads.tivo_usid&ads.tivo_uxloc&ads.user_type=visitor&ads.wurl_channel_id=2225
-#EXTINF:-1 tvg-id="KilisuciTV.id@SD" tvg-name="KSTV" tvg-logo="https://upload.wikimedia.org/wikipedia/id/e/e4/Kilisuci_TV_NEW_LOGO_2016.png" tvg-country="ID" tvg-language="English" group-title="General",KSTV
-https://5bf7b725107e5.streamlock.net/kstv/kstv/playlist.m3u8
-#EXTINF:-1 tvg-id="RCTV.id@SD" tvg-name="RCTV" tvg-logo="https://i.imgur.com/CyIlt0y.png" tvg-country="ID" tvg-language="English" group-title="Undefined",RCTV
-#EXTVLCOPT:http-referrer=https://www.radarcirebon.tv/livestreaming/
-#EXTKODIPROP:https://v10.siar.us/rctv/live/playlist.m3u8=Referer=https%3A%2F%2Fwww.radarcirebon.tv%2Flivestreaming%2F
-https://v10.siar.us/rctv/live/playlist.m3u8
+#EXTINF:-1 tvg-id="RCTV.us@SD" tvg-name="RCTV" tvg-logo="https://i.imgur.com/DWwequ0.png" tvg-country="ID" tvg-language="English" group-title="Undefined",RCTV [1080p]
+https://livestream.telvue.com/riflecmttv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="TVRI.id@Riau" tvg-name="RIAU" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png" tvg-country="ID" tvg-language="English" group-title="General",RIAU [1080p]
 https://ott-balancer.tvri.go.id/live/eds/Riau/hls/Riau.m3u8
 #EXTINF:-1 tvg-id="SampitTV.id@SD" tvg-name="Sampit TV" tvg-logo="https://i.imgur.com/8cFJa8G.png" tvg-country="ID" tvg-language="English" group-title="General",Sampit TV
@@ -42,12 +48,14 @@ https://sampit-tv.siar.us/live/sampit-tv.m3u8
 https://cdn.adyadigitalteknologi.com:8090/vod/relay.m3u8
 #EXTINF:-1 tvg-id="SantaMariaTelevision.cl@SD" tvg-name="SMTV" tvg-logo="https://i.imgur.com/SnbGpoK.png" tvg-country="ID" tvg-language="English" group-title="Undefined",SMTV [720p]
 https://pantera1-100gb-cl-movistar.dps.live/smtv/smtv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="SMTV.id@SD" tvg-name="SMTV [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/id/6/6e/Logo_SMTV_Sumedang.png" tvg-country="ID" tvg-language="English" group-title="Undefined",SMTV [Mirror 2]
+#EXTVLCOPT:http-referrer=https://smtv.digital/
+#EXTKODIPROP:https://e.siar.us/live/smtv.m3u8=Referer=https%3A%2F%2Fsmtv.digital%2F
+https://e.siar.us/live/smtv.m3u8
 #EXTINF:-1 tvg-id="TVRI.id@SoutheastSulawesi" tvg-name="Sultra" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png" tvg-country="ID" tvg-language="English" group-title="General",Sultra [1080p]
 https://ott-balancer.tvri.go.id/live/eds/Sultra/hls/Sultra.m3u8
-#EXTINF:-1 tvg-id="TVRI.id@NorthSumatra" tvg-name="Sumut" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png" tvg-country="ID" tvg-language="English" group-title="General",Sumut [1080p]
-https://ott-balancer.tvri.go.id/live/eds/Sumut/hls/Sumut.m3u8
-#EXTINF:-1 tvg-id="TheIndonesiaChannel.id@SD" tvg-name="The Indonesia Channel" tvg-logo="https://i.imgur.com/jAAPgpV.png" tvg-country="ID" tvg-language="English" group-title="Culture;Education",The Indonesia Channel [720p]
-https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221.m3u8
+#EXTINF:-1 tvg-id="SultraTV.id@SD" tvg-name="Sultra [Mirror 2]" tvg-logo="https://i.imgur.com/cmpbNJz.png" tvg-country="ID" tvg-language="English" group-title="Undefined",Sultra [Mirror 2] [720p]
+http://122.248.43.242:1935/SULTRATV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="TransTV.id@HD" tvg-name="Trans TV HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/6/62/Trans_TV_2013.svg/960px-Trans_TV_2013.svg.png" tvg-country="ID" tvg-language="English" group-title="General",Trans TV HD [720p]
 https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Trans7.id@HD" tvg-name="Trans7 HD" tvg-logo="https://i.imgur.com/fAbGImS.png" tvg-country="ID" tvg-language="English" group-title="General",Trans7 HD [720p]
