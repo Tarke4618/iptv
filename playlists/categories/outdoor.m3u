@@ -1,40 +1,50 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="AgriculturaTV.cl@SD" tvg-name="921tv" tvg-logo="https://i.imgur.com/sxrYc3Q.png" tvg-country="United States" tvg-language="English" group-title="Outdoor",921tv [1080p]
+#EXTINF:-1 tvg-id="AgriculturaTV.cl@SD" tvg-name="Agricultura TV" tvg-logo="https://i.imgur.com/sxrYc3Q.png" tvg-country="CL" tvg-language="English" group-title="Outdoor",Agricultura TV [1080p]
 https://redirector.rudo.video/hls-video/ey6283je82983je9823je8jowowiekldk9838274/921tv/921tv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="AgroTV.pe@SD" tvg-name="Agro TV" tvg-logo="https://i.imgur.com/1uLGa3w.png" tvg-country="BG" tvg-language="English" group-title="Outdoor",Agro TV [720p]
+#EXTINF:-1 tvg-id="AgroTV.pe@SD" tvg-name="Agro TV [Mirror 2]" tvg-logo="https://i.imgur.com/1uLGa3w.png" tvg-country="BG" tvg-language="English" group-title="Outdoor",Agro TV [Mirror 2] [720p]
 https://live-evg8.tv360.bitel.com.pe/bitel/agroSRT/playlist.m3u8
-#EXTINF:-1 tvg-id="AgroTV.ro@SD" tvg-name="Agro TV [Mirror 2]" tvg-logo="https://i.imgur.com/S7X1PiC.png" tvg-country="BG" tvg-language="English" group-title="Outdoor",Agro TV [Mirror 2]
+#EXTINF:-1 tvg-id="AgroTV.ro@SD" tvg-name="Agro TV [Mirror 3]" tvg-logo="https://i.imgur.com/S7X1PiC.png" tvg-country="BG" tvg-language="English" group-title="Outdoor",Agro TV [Mirror 3]
 https://agrotv.streamnet.ro/mobile_tv/agrotv.m3u8
-#EXTINF:-1 tvg-id="AgroTV.bg@SD" tvg-name="Agro TV [Mirror 3]" tvg-logo="https://i.imgur.com/tPMNDtD.png" tvg-country="BG" tvg-language="English" group-title="Outdoor",Agro TV [Mirror 3]
-https://restr2.bgtv.bg/agro/hls/agro.m3u8
 #EXTINF:-1 tvg-id="AgroTVMoldova.md@SD" tvg-name="Agro TV Moldova" tvg-logo="https://i.imgur.com/yY2RhEB.png" tvg-country="MD" tvg-language="English" group-title="Outdoor",Agro TV Moldova [720p]
 https://live.agrotv.md/hls/agrotv/index.m3u8
+#EXTINF:-1 tvg-id="AgrotendenciaTV.cr@SD" tvg-name="Agrotendencia" tvg-logo="https://i.imgur.com/frd60hR.png" tvg-country="CR" tvg-language="English" group-title="Outdoor",Agrotendencia [1080p]
+https://5fc584f3f19c9.streamlock.net/agrotendencia/videoagrotendencia_hls1/playlist.m3u8
+#EXTINF:-1 tvg-id="AKCTV.us@SD" tvg-name="AKC TV" tvg-logo="https://i.imgur.com/XRTfoSp.png" tvg-country="US" tvg-language="English" group-title="Outdoor",AKC TV [1080p]
+https://broadcast.blivenyc.com/speed/broadcast/22/desktop-playlist.m3u8
+#EXTINF:-1 tvg-id="AKCTVMeettheBreeds.us@SD" tvg-name="AKC TV Meet the Breeds" tvg-logo="https://i.imgur.com/66avgdk.png" tvg-country="US" tvg-language="English" group-title="Outdoor",AKC TV Meet the Breeds [1080p]
+https://install.akctvcontrol.com/speed/broadcast/139/desktop-playlist.m3u8
 #EXTINF:-1 tvg-id="ARDBTV.kh@SD" tvg-name="ARDB TV" tvg-logo="https://i.imgur.com/yOncWla.png" tvg-country="KH" tvg-language="English" group-title="Outdoor",ARDB TV
 https://ardbtv.ardb.com.kh:8443/tv-live/tv-online.m3u8
 #EXTINF:-1 tvg-id="CacciaePesca.it@SD" tvg-name="Caccia e Pesca" tvg-logo="https://i.imgur.com/uZr0cXB.png" tvg-country="IT" tvg-language="English" group-title="Outdoor",Caccia e Pesca [720p]
 http://102.129.186.182:81/cacciapesca/index.m3u8
 #EXTINF:-1 tvg-id="ChacraTV.ar@SD" tvg-name="Chacra TV" tvg-logo="https://i.imgur.com/gy7AEfO.png" tvg-country="AR" tvg-language="English" group-title="Outdoor",Chacra TV
 https://media.cdnvid.com/public/1tgsjc7hs1kv.m3u8
-#EXTINF:-1 tvg-id="ChassePeche.fr@SD" tvg-name="Chasse & Peche" tvg-logo="https://i.imgur.com/ZIS2ZQ1.png" tvg-country="FR" tvg-language="English" group-title="Outdoor",Chasse & Peche [480p]
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="ElMundodelCampo.co@SD" tvg-name="Elmundodelcampo" tvg-logo="https://i.imgur.com/xG2apUG.jpeg" tvg-country="CO" tvg-language="English" group-title="Outdoor",Elmundodelcampo
-https://movil.ejeserver.com/live/elmundodelcampo.m3u8
-#EXTINF:-1 tvg-id="ElMundodelCampo.co@SD" tvg-name="Elmundodelcampo [Mirror 2]" tvg-logo="https://i.imgur.com/xG2apUG.jpeg" tvg-country="CO" tvg-language="English" group-title="Outdoor",Elmundodelcampo [Mirror 2]
+#EXTINF:-1 tvg-id="DuckHuntingTV.us@SD" tvg-name="Duck Hunting TV" tvg-logo="https://image.roku.com/developer_channels/prod/b2a80f0a20fc338f22a8289f23d20d19d958470ff1b8df3845c57cbc54ec1245.png" tvg-country="US" tvg-language="English" group-title="Outdoor",Duck Hunting TV [1080p]
+https://main.duckhunting.playout.vju.tv/duckhuntingtv/main.m3u8
+#EXTINF:-1 tvg-id="ElMundodelCampo.co@SD" tvg-name="El Mundo del Campo" tvg-logo="https://i.imgur.com/xG2apUG.jpeg" tvg-country="CO" tvg-language="English" group-title="Outdoor",El Mundo del Campo
 http://181.78.21.38:8000/play/a040/index.m3u8
 #EXTINF:-1 tvg-id="ItalianFishingTV.it@SD" tvg-name="Fishingtv" tvg-logo="https://i.imgur.com/qrn6tUO.png" tvg-country="United States" tvg-language="English" group-title="Outdoor",Fishingtv [1080p]
 https://fms.premio.link/fishingtv/playlist.m3u8
+#EXTINF:-1 tvg-id="HorseCountryTV.uk@SD" tvg-name="Horse & Country" tvg-logo="https://i.imgur.com/1x6zYZr.png" tvg-country="UK" tvg-language="English" group-title="Outdoor",Horse & Country [1080p]
+https://hnc-free-viewlift.amagi.tv/HNC_AUSTRALIA.m3u8
 #EXTINF:-1 tvg-id="LoveNature.ca@4K" tvg-name="Love Nature 4k" tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png" tvg-country="CA" tvg-language="English" group-title="Outdoor",Love Nature 4k [1080p]
 https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
+#EXTINF:-1 tvg-id="LoveNature.ca@HD" tvg-name="Love Nature 4k [Mirror 2]" tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png" tvg-country="CA" tvg-language="English" group-title="Outdoor",Love Nature 4k [Mirror 2] [1080p]
+https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
 #EXTINF:-1 tvg-id="Okhotairybalka.ru@SD" tvg-name="Okhota i rybalka" tvg-logo="https://i.imgur.com/nZwBaeW.png" tvg-country="RU" tvg-language="English" group-title="Outdoor",Okhota i rybalka [480p]
 http://185.121.1.163:8083/OhotaRybalka/index.m3u8
-#EXTINF:-1 tvg-id="OutdoorAmerica.us@SD" tvg-name="Outdoor America [Mirror 3]" tvg-logo="https://i.imgur.com/UKfimFD.png" tvg-country="United States" tvg-language="English" group-title="Outdoor",Outdoor America [Mirror 3] [1080p]
+#EXTINF:-1 tvg-id="OutdoorAmerica.us@SD" tvg-name="Outdoor America [Mirror 2]" tvg-logo="https://i.imgur.com/UKfimFD.png" tvg-country="US" tvg-language="English" group-title="Outdoor",Outdoor America [Mirror 2] [1080p]
 https://d1e354daam8g5r.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="OutdoorChannel.us@HD" tvg-name="Outdoor Channel HD" tvg-logo="https://i.imgur.com/Kh4MWaY.png" tvg-country="US" tvg-language="English" group-title="Outdoor",Outdoor Channel HD [1080p]
 http://23.237.104.106:8080/USA_OUTDOOR/index.m3u8
+#EXTINF:-1 tvg-id="OutdoorChannel.us@Vietnam" tvg-name="Outdoor Channel Vietnam" tvg-logo="https://i.imgur.com/Kh4MWaY.png" tvg-country="United States" tvg-language="English" group-title="Outdoor",Outdoor Channel Vietnam [1080p]
+https://freem3u.xyz/api/live/play.m3u8?vid=216
+#EXTINF:-1 tvg-id="OutsideTV.us@SD" tvg-name="Outside TV" tvg-logo="https://www.cynopsis.com/wp-content/uploads/2018/02/outside-tv.png" tvg-country="US" tvg-language="English" group-title="Outdoor",Outside TV [1080p]
+https://outsidetv-firetv.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="PescaeCaccia.it@SD" tvg-name="Pesca e Caccia" tvg-logo="https://i.imgur.com/nW5dJBl.png" tvg-country="IT" tvg-language="English" group-title="Outdoor",Pesca e Caccia [720p]
 http://102.129.186.182:81/pescacaccia/index.m3u8
-#EXTINF:-1 tvg-id="PursuitUP.us@SD" tvg-name="PursuitUP" tvg-logo="https://i.imgur.com/5Vzwqts.png" tvg-country="US" tvg-language="English" group-title="Outdoor",PursuitUP [1080p]
+#EXTINF:-1 tvg-id="PursuitUP.us@SD" tvg-name="PursuitUP [Mirror 3]" tvg-logo="https://i.imgur.com/5Vzwqts.png" tvg-country="US" tvg-language="English" group-title="Outdoor",PursuitUP [Mirror 3] [1080p]
 https://d1p1siomv3cm7b.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="Rybalka.ua@SD" tvg-name="Rybalka" tvg-logo="https://i.imgur.com/NafW0xT.png" tvg-country="UA" tvg-language="English" group-title="Outdoor",Rybalka
 https://dash2.antik.sk/live/test_rybalka_tv_atktv/playlist.m3u8
@@ -44,8 +54,6 @@ https://stream.swamiji.tv/YogaIPTV/smil:YogaStream.smil/playlist.m3u8
 https://stream.swamiji.tv/YogaIPTV/smil:YogaStreamAU.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="SwamijiTVAmerican.at@SD" tvg-name="Smil:yogastreamus" tvg-logo="https://i.imgur.com/nrLcuzs.png" tvg-country="United States" tvg-language="English" group-title="Outdoor",Smil:yogastreamus [1080p]
 https://stream.swamiji.tv/YogaIPTV/smil:YogaStreamUS.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="SpikeOutdoors.us@SD" tvg-name="Spike Outdoors [Mirror 2]" tvg-logo="https://i.imgur.com/cdCD2A2.png" tvg-country="US" tvg-language="English" group-title="Outdoor",Spike Outdoors [Mirror 2]
-https://jmp2.uk/plu-5c393cad2de254456f7ef8c2.m3u8
 #EXTINF:-1 tvg-id="LoveNature.ca@4KCzechia" tvg-name="Test Love Nature Uhd Atktv" tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png" tvg-country="United States" tvg-language="English" group-title="Outdoor",Test Love Nature Uhd Atktv
 http://88.212.15.50/live/test_love_nature_uhd_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="LoveNature.ca@Czechia" tvg-name="Test Lovenature" tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png" tvg-country="United States" tvg-language="English" group-title="Outdoor",Test Lovenature
@@ -56,5 +64,7 @@ http://88.212.15.50/live/test_lovenature/playlist.m3u8
 http://88.212.7.14/live/fishing_hun/index.m3u8
 #EXTINF:-1 tvg-id="TheFishingHuntingChannel.hu@SD" tvg-name="The Fishing & Hunting Channel HD [Mirror 2]" tvg-logo="https://i.imgur.com/KcTTnUA.png" tvg-country="HU" tvg-language="English" group-title="Outdoor",The Fishing & Hunting Channel HD [Mirror 2]
 http://88.212.7.14/live/test_fishing_hunting/playlist.m3u8
-#EXTINF:-1 tvg-id="WaypointTV.us@SD" tvg-name="WayPoint [Mirror 3]" tvg-logo="https://i.imgur.com/9vvlJN9.png" tvg-country="US" tvg-language="English" group-title="Outdoor",WayPoint [Mirror 3] [1080p]
+#EXTINF:-1 tvg-id="UMCTV.co@SD" tvg-name="Unamirad" tvg-logo="https://i.imgur.com/YQUK4wO.png" tvg-country="United States" tvg-language="English" group-title="Outdoor",Unamirad [720p]
+https://streaming5.globalhostla.com/rtplive/unamirad/playlist.m3u8
+#EXTINF:-1 tvg-id="WaypointTV.us@SD" tvg-name="WayPoint [Mirror 2]" tvg-logo="https://i.imgur.com/9vvlJN9.png" tvg-country="US" tvg-language="English" group-title="Outdoor",WayPoint [Mirror 2] [1080p]
 https://waypoint-waypointtv-firetv.amagi.tv/playlist.m3u8

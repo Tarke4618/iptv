@@ -1,79 +1,63 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="AgroTV.pe@SD" tvg-name="Agro TV" tvg-logo="https://i.imgur.com/1uLGa3w.png" tvg-country="BG" tvg-language="English" group-title="Outdoor",Agro TV [720p]
+#EXTINF:-1 tvg-id="AgroTV.tr@SD" tvg-name="Agro TV" tvg-logo="https://i.imgur.com/ls9NLa4.png" tvg-country="BG" tvg-language="English" group-title="Education;Outdoor",Agro TV [1080p]
+https://agro.fatihdemirsoy.com:8181/memfs/master.m3u8
+#EXTINF:-1 tvg-id="AgroTV.pe@SD" tvg-name="Agro TV [Mirror 2]" tvg-logo="https://i.imgur.com/1uLGa3w.png" tvg-country="BG" tvg-language="English" group-title="Outdoor",Agro TV [Mirror 2] [720p]
 https://live-evg8.tv360.bitel.com.pe/bitel/agroSRT/playlist.m3u8
-#EXTINF:-1 tvg-id="AgroTV.ro@SD" tvg-name="Agro TV [Mirror 2]" tvg-logo="https://i.imgur.com/S7X1PiC.png" tvg-country="BG" tvg-language="English" group-title="Outdoor",Agro TV [Mirror 2]
+#EXTINF:-1 tvg-id="AgroTV.ro@SD" tvg-name="Agro TV [Mirror 3]" tvg-logo="https://i.imgur.com/S7X1PiC.png" tvg-country="BG" tvg-language="English" group-title="Outdoor",Agro TV [Mirror 3]
 https://agrotv.streamnet.ro/mobile_tv/agrotv.m3u8
-#EXTINF:-1 tvg-id="AgroTV.bg@SD" tvg-name="Agro TV [Mirror 3]" tvg-logo="https://i.imgur.com/tPMNDtD.png" tvg-country="BG" tvg-language="English" group-title="Outdoor",Agro TV [Mirror 3]
-https://restr2.bgtv.bg/agro/hls/agro.m3u8
-#EXTINF:-1 tvg-id="BNT1.bg@SD" tvg-name="BNT 1" tvg-logo="https://i.imgur.com/7JU9b5j.png" tvg-country="BG" tvg-language="English" group-title="General",BNT 1 [1080p]
-https://shift03.isp.bg/BNT1_HD/index.m3u8
 #EXTINF:-1 tvg-id="BNT3.bg@SD" tvg-name="BNT 3" tvg-logo="https://i.imgur.com/pPpSJ4u.png" tvg-country="BG" tvg-language="English" group-title="General",BNT 3 [1080p]
 https://shift03.isp.bg/BNT3_HD/index.m3u8
 #EXTINF:-1 tvg-id="BNT4.bg@SD" tvg-name="BNT 4" tvg-logo="https://i.imgur.com/Lw8b3yu.png" tvg-country="BG" tvg-language="English" group-title="General",BNT 4 [1080p]
 https://shift03.isp.bg/BNT4_HD/index.m3u8
 #EXTINF:-1 tvg-id="DiemaSport.bg@SD" tvg-name="Diema Sport" tvg-logo="https://i.imgur.com/NFsWTVp.png" tvg-country="BG" tvg-language="English" group-title="Sports",Diema Sport [1080p]
 https://cdn.bulgariatv.workers.dev/diemasport.m3u8
-#EXTINF:-1 tvg-id="ETV.mn" tvg-name="ETV" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_msPtG6zfPKIJIIdvG4dehXLoVoXcHM2-2HL9YxsNYzGQ=s512-c-k-c0x00ffffff-no-rj" tvg-country="BG" tvg-language="English" group-title="News",ETV [720p]
-https://cdn4.skygo.mn/live/disk1/ETV/HLSv3-FTA/ETV.m3u8
-#EXTINF:-1 tvg-id="ETVKayseri.tr@SD" tvg-name="ETV [Mirror 2]" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_msPtG6zfPKIJIIdvG4dehXLoVoXcHM2-2HL9YxsNYzGQ=s512-c-k-c0x00ffffff-no-rj" tvg-country="BG" tvg-language="English" group-title="General",ETV [Mirror 2] [720p]
+#EXTINF:-1 tvg-id="ETVKayseri.tr@SD" tvg-name="ETV" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_msPtG6zfPKIJIIdvG4dehXLoVoXcHM2-2HL9YxsNYzGQ=s512-c-k-c0x00ffffff-no-rj" tvg-country="BG" tvg-language="English" group-title="General",ETV [720p]
 https://live.artidijitalmedya.com/artidijital_etv/etv/playlist.m3u8
-#EXTINF:-1 tvg-id="ETV.ee@SD" tvg-name="ETV [Mirror 3]" tvg-logo="https://i.imgur.com/5URjPgG.png" tvg-country="BG" tvg-language="English" group-title="General",ETV [Mirror 3]
+#EXTINF:-1 tvg-id="ETV.ee@SD" tvg-name="ETV [Mirror 2]" tvg-logo="https://i.imgur.com/5URjPgG.png" tvg-country="BG" tvg-language="English" group-title="General",ETV [Mirror 2]
 https://sb.err.ee/live/etv.m3u8
 #EXTINF:-1 tvg-id="mjh-h2-fast" tvg-name="H2" tvg-logo="https://imageresizer.static9.net.au/OxADVUkSO8Xp2ATCSJmMsa0gcDE=/768x0/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2025%2F04%2F684622%2Fh2_squircle.png" tvg-country="BG" tvg-language="English" group-title="Au",H2 [1080p]
 #EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
 #EXTVLCOPT:http-referrer=
 #EXTKODIPROP:https://i.mjh.nz/.r/h2-fast.m3u8=User-Agent=otg%2F1.5.1%20%28AppleTv%20Apple%20TV%204%3B%20tvOS16.0%3B%20appletv.client%29%20libcurl%2F7.58.0%20OpenSSL%2F1.0.2o%20zlib%2F1.2.11%20clib%2F1.8.56|Referer=
 https://i.mjh.nz/.r/h2-fast.m3u8
-#EXTINF:-1 tvg-id="History2.cz@SD" tvg-name="History2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/960px-History2_logo_%282022%29.svg.png" tvg-country="BG" tvg-language="English" group-title="Documentary",History2 [1080p]
+#EXTINF:-1 tvg-id="history.2" tvg-name="History 2" tvg-logo="" tvg-country="BG" tvg-language="English" group-title="Documentary",History 2 [1080p]
 https://cdnbarinas.tvzamora.com/history2/index.m3u8
-#EXTINF:-1 tvg-id="History2.cz@SD" tvg-name="History2 [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/960px-History2_logo_%282022%29.svg.png" tvg-country="BG" tvg-language="English" group-title="Undefined",History2 [Mirror 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTKODIPROP:http://88.212.15.50/live/test_h2/playlist.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F120.0.0.0%20Safari%2F537.36
-http://88.212.15.50/live/test_h2/playlist.m3u8
+#EXTINF:-1 tvg-id="history.2.mirror.2" tvg-name="History 2 [Mirror 2]" tvg-logo="" tvg-country="BG" tvg-language="English" group-title="Documentary",History 2 [Mirror 2] [480p]
+http://190.93.224.42/HISTORY-2/index.m3u8
 #EXTINF:-1 tvg-id="HopeChannelBulgaria.bg@SD" tvg-name="Hope Channel Bulgaria" tvg-logo="https://i.imgur.com/bxzeEML.png" tvg-country="BG" tvg-language="English" group-title="Religious",Hope Channel Bulgaria [1080p]
 https://hc1.hopetv.bg/live/hopetv_all.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="LightChannel.bg@SD" tvg-name="Light Channel" tvg-logo="https://i.imgur.com/S3Fbf8T.png" tvg-country="BG" tvg-language="English" group-title="Religious",Light Channel [480p]
-https://streamer1.streamhost.org/salive/GMIlcbgM/playlist.m3u8
+#EXTINF:-1 tvg-id="LightChannel.ro@SD" tvg-name="Light Channel" tvg-logo="https://i.imgur.com/S3Fbf8T.png" tvg-country="BG" tvg-language="English" group-title="Undefined",Light Channel [480p]
+http://streamer1.streamhost.org:1935/salive/GMIlcbgM/playlist.m3u8
 #EXTINF:-1 tvg-id="MovieStar.bg@SD" tvg-name="Movie Star" tvg-logo="https://i.imgur.com/DdZH49P.png" tvg-country="BG" tvg-language="English" group-title="Movies",Movie Star [1080p]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTKODIPROP:https://shift03.isp.bg/MovieStar/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F149.0.0.0%20Safari%2F537.36
 https://shift03.isp.bg/MovieStar/index.m3u8
-#EXTINF:-1 tvg-id="ThisisBulgariaHD.bg@SD" tvg-name="Thisisbulgaria" tvg-logo="https://i.imgur.com/062jkXw.png" tvg-country="BG" tvg-language="English" group-title="Entertainment",Thisisbulgaria [1080p]
-https://streamer103.neterra.tv/thisisbulgaria/live.m3u8
-#EXTINF:-1 tvg-id="TiankovFolk.bg@SD" tvg-name="Tiankov Folk" tvg-logo="https://i.imgur.com/VKY4q64.png" tvg-country="BG" tvg-language="English" group-title="Music",Tiankov Folk [480p]
-https://streamer103.neterra.tv/tiankov-folk/live.m3u8
-#EXTINF:-1 tvg-id="TiankovOrientFolk.bg@SD" tvg-name="Tiankov Orient Folk" tvg-logo="https://i.imgur.com/33LexyP.png" tvg-country="BG" tvg-language="English" group-title="Music",Tiankov Orient Folk
-https://streamer103.neterra.tv/tiankov-orient/live.m3u8
+#EXTINF:-1 tvg-id="NostalgiaTV.ro@HD" tvg-name="Nostalgia TV" tvg-logo="https://assets.antenaplay.ro/2026/03/10/fX5tvuPLymvvR8lQmwO7.png" tvg-country="BG" tvg-language="English" group-title="Movies",Nostalgia TV
+https://hls02ns.antenaplay.ro/hls/nostalgia-hd/index.m3u8
+#EXTINF:-1 tvg-id="PlanetaChannel.ec@SD" tvg-name="Planeta Channel" tvg-logo="https://i.imgur.com/XyBKaXI.png" tvg-country="BG" tvg-language="English" group-title="General",Planeta Channel
+https://vs20.live.opencaster.com/planetachannel_089eff6d/index.m3u8
+#EXTINF:-1 tvg-id="SuperToons.bg@SD" tvg-name="Super Toons" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/02/SuperToons.png" tvg-country="BG" tvg-language="English" group-title="Kids",Super Toons [1080p]
+https://d3bxvshzgfq6in.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8a0c583l9gryw/feed/samsung/streams/SUPERTOONS_EN/master.m3u8?token=737aa2c3f17862a448f403cd2ac2b5ef1a0c413e1cf080a13a19cea99119221f
 #EXTINF:-1 tvg-id="TVRodina.bg@SD" tvg-name="TV Rodina" tvg-logo="" tvg-country="BG" tvg-language="English" group-title="Music",TV Rodina [1080p]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTKODIPROP:https://shift03.isp.bg/RodinaTV/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F149.0.0.0%20Safari%2F537.36
 https://shift03.isp.bg/RodinaTV/index.m3u8
 #EXTINF:-1 tvg-id="TVShumen.bg@SD" tvg-name="TV Shumen" tvg-logo="" tvg-country="BG" tvg-language="English" group-title="General",TV Shumen
 http://109.104.223.124/hls/stream1.m3u8
+#EXTINF:-1 tvg-id="TVSpravedlivaBulgariya.bg@SD" tvg-name="TV Spravedliva Bulgariya" tvg-logo="https://tvsb.bg/theme/images/logo.png" tvg-country="BG" tvg-language="English" group-title="General",TV Spravedliva Bulgariya
+https://tv.tvsb.bg/112.m3u8
 #EXTINF:-1 tvg-id="TVZagora.bg@SD" tvg-name="TV Zagora" tvg-logo="https://i.imgur.com/DvBboqe.png" tvg-country="BG" tvg-language="English" group-title="General",TV Zagora
 http://zagoratv.ddns.net:8080/tvzagora.m3u8
 #EXTINF:-1 tvg-id="ViasatExplore.bg@SD" tvg-name="Viasat Explore" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/71/Viasat_Explore_2026.svg" tvg-country="BG" tvg-language="English" group-title="Documentary",Viasat Explore [1080p]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTKODIPROP:https://shift03.isp.bg/ViasatExplorer_HD/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F149.0.0.0%20Safari%2F537.36
 https://shift03.isp.bg/ViasatExplorer_HD/index.m3u8
-#EXTINF:-1 tvg-id="ViasatExplore.cz@SD" tvg-name="Viasat Explore [Mirror 3]" tvg-logo="https://i.imgur.com/DyT5pKB.png" tvg-country="BG" tvg-language="English" group-title="Documentary",Viasat Explore [Mirror 3]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTKODIPROP:http://88.212.15.50/live/test_viasat_explore_atk_tv/playlist.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F120.0.0.0%20Safari%2F537.36
-http://88.212.15.50/live/test_viasat_explore_atk_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ViasatHistory.bg@SD" tvg-name="Viasat History" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9e/Viasat_History_2026.svg" tvg-country="BG" tvg-language="English" group-title="Documentary",Viasat History [1080p]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTKODIPROP:https://shift03.isp.bg/ViasatHistory_HD/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F149.0.0.0%20Safari%2F537.36
 https://shift03.isp.bg/ViasatHistory_HD/index.m3u8
-#EXTINF:-1 tvg-id="ViasatHistory.cz@SD" tvg-name="Viasat History [Mirror 3]" tvg-logo="https://i.imgur.com/wRP9XA7.png" tvg-country="BG" tvg-language="English" group-title="Documentary",Viasat History [Mirror 3]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTKODIPROP:http://88.212.15.50/live/test_viasat_history_atk_tv/playlist.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F120.0.0.0%20Safari%2F537.36
-http://88.212.15.50/live/test_viasat_history_atk_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ViasatNature.bg@SD" tvg-name="Viasat Nature" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Cropped-viasat-nature.png" tvg-country="BG" tvg-language="English" group-title="Documentary",Viasat Nature [1080p]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTKODIPROP:https://shift03.isp.bg/ViasatNature_HD/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F149.0.0.0%20Safari%2F537.36
 https://shift03.isp.bg/ViasatNature_HD/index.m3u8
-#EXTINF:-1 tvg-id="ViasatNature.cz@SD" tvg-name="Viasat Nature [Mirror 3]" tvg-logo="https://i.imgur.com/ousRqqD.png" tvg-country="BG" tvg-language="English" group-title="Documentary",Viasat Nature [Mirror 3]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTKODIPROP:http://88.212.15.50/live/test_viasat_nature_atk_tv/playlist.m3u8=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F120.0.0.0%20Safari%2F537.36
-http://88.212.15.50/live/test_viasat_nature_atk_tv/playlist.m3u8

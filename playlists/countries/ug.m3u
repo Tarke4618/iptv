@@ -1,16 +1,10 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="AlphaDigital.ug@SD" tvg-name="Alpha Digital" tvg-logo="https://i.imgur.com/sLt242H.png" tvg-country="UG" tvg-language="English" group-title="Religious",Alpha Digital
-https://streamfi-alphatvdgtl1.zettawiseroutes.com:8181/hls/stream.m3u8
-#EXTINF:-1 tvg-id="ArkTV.ug@SD" tvg-name="Ark TV" tvg-logo="https://i.imgur.com/yCHNZXD.png" tvg-country="UG" tvg-language="English" group-title="Religious",Ark TV [1080p]
-https://stream.hydeinnovations.com/arktv-international/index.fmp4.m3u8
-#EXTINF:-1 tvg-id="FORTTV.ug@SD" tvg-name="FORT TV" tvg-logo="https://i.ibb.co/4KN5zW9/fort-tv-logo-GENE.png" tvg-country="UG" tvg-language="English" group-title="Entertainment",FORT TV [720p]
-https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8
-#EXTINF:-1 tvg-id="KRCTV.ug@SD" tvg-name="KRC TV" tvg-logo="https://i.imgur.com/8c9Uqks.jpeg" tvg-country="UG" tvg-language="English" group-title="General",KRC TV
-https://channels.ad-ug.com/live/ch03/index.m3u8
+#EXTINF:-1 tvg-id="BukeddeTV1.ug@SD" tvg-name="Bukedde TV 1" tvg-logo="https://i.imgur.com/HFq5QlJ.png" tvg-country="UG" tvg-language="English" group-title="General",Bukedde TV 1 [1080p]
+https://stream.hydeinnovations.com/bukedde1flussonic/index.m3u8
+#EXTINF:-1 tvg-id="GloriousTimesTV.ug@SD" tvg-name="Glorious Times TV" tvg-logo="https://i.imgur.com/F3sH2Zt.jpeg" tvg-country="UG" tvg-language="English" group-title="Religious",Glorious Times TV [1080p]
+https://gttv-cdn.cybercdn.live/GTTV/Live/playlist.m3u8
 #EXTINF:-1 tvg-id="SparkTV.uk@SD" tvg-name="Spark TV" tvg-logo="https://i.imgur.com/svc98Kg.png" tvg-country="UG" tvg-language="English" group-title="Undefined",Spark TV [1080p]
 https://candlelightmedia-sparklightlove-4-us.roku.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="SparkTV.ug@SD" tvg-name="Spark TV [Mirror 2]" tvg-logo="https://i.imgur.com/c4pthr9.png" tvg-country="UG" tvg-language="English" group-title="Entertainment",Spark TV [Mirror 2] [480p]
+#EXTINF:-1 tvg-id="SparkTV.ug@SD" tvg-name="Spark TV [Mirror 3]" tvg-logo="https://i.imgur.com/c4pthr9.png" tvg-country="UG" tvg-language="English" group-title="Entertainment",Spark TV [Mirror 3] [480p]
 https://ams-2629.antmedia.cloud/LiveApp/streams/spark2026_adaptive.m3u8
-#EXTINF:-1 tvg-id="TooroTV.ug@SD" tvg-name="Tooro TV" tvg-logo="https://i.imgur.com/2bwPHgZ.png" tvg-country="UG" tvg-language="English" group-title="General",Tooro TV [1080p]
-https://media.hydeinnovations.com/Tooro_TV-srt/index.m3u8

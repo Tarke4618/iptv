@@ -1,29 +1,27 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="ToonTime.us@SD" tvg-name="1080p" tvg-logo="https://static.wikia.nocookie.net/logofanon2/images/8/8c/ToonTime_%28Europe%29_%282004-2007%29.png/revision/latest?cb=20240424122956" tvg-country="United States" tvg-language="English" group-title="Animation",1080p
-https://playout.vidiyo.com/api/v1/streams/m9a4ueygv2dtetpxmjicauwey8mn3e0c/playlist/1080p.m3u8
 #EXTINF:-1 tvg-id="205510.3094608.1" tvg-name="205510 3094608 1" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Animation",205510 3094608 1 [720p]
 https://2-fss-2.streamhoster.com/pl_138/205510-3094608-1/playlist.m3u8
-#EXTINF:-1 tvg-id="TeletoonPlus.pl@HD" tvg-name="A006" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/T%C3%A9l%C3%A9toon%2B_Logo.png/960px-T%C3%A9l%C3%A9toon%2B_Logo.png" tvg-country="United States" tvg-language="English" group-title="Animation",A006
-http://92.114.85.87:8009/play/a006/index.m3u8
-#EXTINF:-1 tvg-id="CartoonNetwork.tr@SD" tvg-name="A013" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-country="United States" tvg-language="English" group-title="Animation",A013
-http://176.65.153.40:6002/play/a013/index.m3u8
+#EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar@South" tvg-name="A016" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" tvg-country="United States" tvg-language="English" group-title="Animation",A016
+http://45.185.163.75:8000/play/a016/index.m3u8
 #EXTINF:-1 tvg-id="a01t" tvg-name="A01T" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Animation",A01T
 http://38.134.250.110:8000/play/a01t/index.m3u8
 #EXTINF:-1 tvg-id="PlimPlim.ar@SD" tvg-name="A02A" tvg-logo="https://i.imgur.com/MYc8srh.png" tvg-country="United States" tvg-language="English" group-title="Animation",A02A
 http://45.70.168.162:1503/play/a02a/index.m3u8
-#EXTINF:-1 tvg-id="a03h" tvg-name="A03H" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Animation",A03H
-http://38.250.174.39:8199/play/a03h/index.m3u8
-#EXTINF:-1 tvg-id="a03l" tvg-name="A03L" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Animation",A03L
-http://38.250.174.39:8199/play/a03l/index.m3u8
+#EXTINF:-1 tvg-id="a02j" tvg-name="A02J" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Animation",A02J
+http://45.185.163.75:8000/play/a02j/index.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@SouthAtlantic" tvg-name="A03A" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-country="United States" tvg-language="English" group-title="Animation",A03A
+http://158.172.217.18:8000/play/a03a/index.m3u8
 #EXTINF:-1 tvg-id="CartoonNetworkArabic.ae@SD" tvg-name="A056" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Cartoon_Network_Arabic_logo.png/960px-Cartoon_Network_Arabic_logo.png" tvg-country="United States" tvg-language="English" group-title="Animation",A056
 http://149.100.11.252:8000/play/a056/index.m3u8
 #EXTINF:-1 tvg-id="a06i" tvg-name="A06I" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Animation",A06I
 http://190.61.42.218:9000/play/a06i/index.m3u8
+#EXTINF:-1 tvg-id="a06z" tvg-name="A06Z" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Animation",A06Z
+http://190.14.10.19:16000/play/a06z/index.m3u8
+#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Mexico" tvg-name="A0F3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" tvg-country="United States" tvg-language="English" group-title="Animation",A0F3
+http://45.166.93.156:9999/play/a0f3/index.m3u8
 #EXTINF:-1 tvg-id="a0ou" tvg-name="A0OU" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Animation",A0OU
 http://181.224.255.210:8001/play/a0ou/index.m3u8?hls
-#EXTINF:-1 tvg-id="ADNTVPlus.fr@SD" tvg-name="ADN TV+" tvg-logo="https://i.imgur.com/HQZQyWt.png" tvg-country="AL" tvg-language="English" group-title="Animation",ADN TV+ [720p]
-https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8
 #EXTINF:-1 tvg-id="AdultSwimAquaTeenHungerForce.us@SD" tvg-name="Adult Swim Aqua Teen Hunger Force" tvg-logo="https://i.imgur.com/cvnniFH.png" tvg-country="US" tvg-language="English" group-title="Animation",Adult Swim Aqua Teen Hunger Force [1080p]
 https://adultswim-vodlive.cdn.turner.com/live/aqua-teen/stream.m3u8
 #EXTINF:-1 tvg-id="AdultSwimPrimal.us@SD" tvg-name="Adult Swim Primal" tvg-logo="https://i.imgur.com/fRysIrL.png" tvg-country="US" tvg-language="English" group-title="Animation",Adult Swim Primal [1080p]
@@ -36,45 +34,41 @@ https://adultswim-vodlive.cdn.turner.com/live/robot-chicken/stream.m3u8
 https://adultswim-vodlive.cdn.turner.com/live/samurai-jack/stream.m3u8
 #EXTINF:-1 tvg-id="AdultSwimTheVentureBros.us@SD" tvg-name="Adult Swim The Venture Bros" tvg-logo="https://i.imgur.com/ZwNmt8Y.png" tvg-country="US" tvg-language="English" group-title="Animation",Adult Swim The Venture Bros [1080p]
 https://adultswim-vodlive.cdn.turner.com/live/venture-bros/stream.m3u8
-#EXTINF:-1 tvg-id="YuGiOh.us@SD" tvg-name="Amg01796 Fastmediafast Yugioh2en Rakutengb" tvg-logo="https://i.imgur.com/Tl6aW2u.png" tvg-country="United States" tvg-language="English" group-title="Animation",Amg01796 Fastmediafast Yugioh2en Rakutengb [1080p]
-https://amg01796-amg01796c19-rakuten-gb-7486.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugioh2en-rakutengb/playlist.m3u8
 #EXTINF:-1 tvg-id="AnimationPlus.us@SD" tvg-name="Animation+" tvg-logo="https://i.imgur.com/OIFK6JB.png" tvg-country="US" tvg-language="English" group-title="Animation",Animation+ [1080p]
 https://pb-ioe9d0fpkd6pp.akamaized.net/playlist.m3u8
 #EXTINF:-1 tvg-id="AniplusAsia.sg@SD" tvg-name="Aniplus Asia" tvg-logo="https://i.imgur.com/Im3MePy.png" tvg-country="SG" tvg-language="English" group-title="Animation",Aniplus Asia [1080p]
 https://amg18481-amg18481c1-amgplt0352.playout.now3.amagi.tv/playlist/amg18481-amg18481c1-amgplt0352/playlist.m3u8
 #EXTINF:-1 tvg-id="ANTENNAAnime.ru@HD" tvg-name="ANTENNA Anime" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/anime/picon.png" tvg-country="RU" tvg-language="English" group-title="Animation",ANTENNA Anime
 https://live.antenna-tv.com/anime/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNACartoons.ru@HD" tvg-name="ANTENNA Cartoons" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/multfilmy/picon.png" tvg-country="RU" tvg-language="English" group-title="Animation",ANTENNA Cartoons
-https://live.antenna-tv.com/multfilmy/index.m3u8
 #EXTINF:-1 tvg-id="ca091" tvg-name="Ca091" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Animation",Ca091
 http://200.115.120.1:8000/play/ca091/index.m3u8
+#EXTINF:-1 tvg-id="CartoonCartoons.us@SD" tvg-name="Cartoon Cartoons" tvg-logo="https://cartooncartoons.thatsoretro.com/logo" tvg-country="United States" tvg-language="English" group-title="Animation",Cartoon Cartoons [1080p]
+https://cartooncartoons.thatsoretro.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@SouthPacific" tvg-name="Cartoon Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-country="IN" tvg-language="Hindi" group-title="Animation",Cartoon Network [720p]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTKODIPROP:https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8=User-Agent=Mozilla%2F5.0%20%28Linux%3B%20Android%2016%3B%20Pixel%2010%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F158.0.0.0%20Mobile%20Safari%2F537.36
 https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8
-#EXTINF:-1 tvg-id="cartoonito.hd.mirror.2" tvg-name="Cartoonito HD [Mirror 2]" tvg-logo="" tvg-country="IT" tvg-language="English" group-title="Animation",Cartoonito HD [Mirror 2] [720p]
+#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@Ukraine" tvg-name="Cartoon Network [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-country="IN" tvg-language="Hindi" group-title="Animation",Cartoon Network [Mirror 2] [480p]
+http://45.132.87.69:8080/cartoon_network/index.m3u8
+#EXTINF:-1 tvg-id="cartoonito" tvg-name="Cartoonito" tvg-logo="" tvg-country="IT" tvg-language="English" group-title="Animation",Cartoonito [720p]
 https://cdnbarinas.tvzamora.com/cartoonito/index.m3u8
 #EXTINF:-1 tvg-id="cartoonnetworkhd" tvg-name="Cartoonnetworkhd" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Animation",Cartoonnetworkhd [1080p]
 http://15.204.246.24:8080/CartoonNetworkHD/index.m3u8
 #EXTINF:-1 tvg-id="Crunchyroll.us@SD" tvg-name="Crunchyroll" tvg-logo="https://i.imgur.com/2FlIQUO.png" tvg-country="US" tvg-language="English" group-title="Animation",Crunchyroll
 https://jmp2.uk/plu-65652f7fc0fc88000883537a.m3u8
-#EXTINF:-1 tvg-id="DisneyChannel.us@East" tvg-name="Disneychannel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/2024_Disney_Channel_text_logo.svg/960px-2024_Disney_Channel_text_logo.svg.png" tvg-country="United States" tvg-language="English" group-title="Animation",Disneychannel [1080p]
-https://cdnbarinas.tvzamora.com/disneychannel/index.m3u8
-#EXTINF:-1 tvg-id="disneyjr" tvg-name="Disneyjr" tvg-logo="" tvg-country="TR" tvg-language="English" group-title="Animation",Disneyjr [1080p]
-https://cdnbarinas.tvzamora.com/disneyjr/index.m3u8
+#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@North" tvg-name="Disney Channel Hd [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" tvg-country="IN" tvg-language="Hindi" group-title="Animation",Disney Channel Hd [Mirror 2] [1080p]
+http://138.121.15.230:9002/DISNEY-CHANNEL/index.m3u8
+#EXTINF:-1 tvg-id="disney.channel.hd.mirror.3" tvg-name="Disney Channel Hd [Mirror 3]" tvg-logo="" tvg-country="IN" tvg-language="Hindi" group-title="Animation",Disney Channel Hd [Mirror 3] [1080p]
+http://45.171.108.253:8888/DISNEY_CHANNEL/index.m3u8
+#EXTINF:-1 tvg-id="disney.jr" tvg-name="Disney Jr" tvg-logo="" tvg-country="TR" tvg-language="English" group-title="Animation",Disney Jr [480p]
+http://190.93.224.42/DISNEY-JR/index.m3u8
+#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-name="Disneyhd" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" tvg-country="United States" tvg-language="English" group-title="Animation",Disneyhd [1080p]
+http://15.204.246.24:8080/DisneyHD/index.m3u8
 #EXTINF:-1 tvg-id="dreamworks" tvg-name="Dreamworks" tvg-logo="" tvg-country="FR" tvg-language="English" group-title="Animation",Dreamworks [1080p]
 http://138.121.15.230:9002/DREAMWORKS/index.m3u8
 #EXTINF:-1 tvg-id="DreikoTV.pa@SD" tvg-name="Dreiko TV" tvg-logo="https://i.imgur.com/k8U0e0b.png" tvg-country="PA" tvg-language="English" group-title="Animation",Dreiko TV [720p]
 https://cloudvideo.servers10.com:8081/8020/index.m3u8
-#EXTINF:-1 tvg-id="EnerGeek.cl@HD" tvg-name="EnerGeek" tvg-logo="https://cdn.energeek.cl/logos/EG-Retro-2025_pfp.png" tvg-country="CL" tvg-language="English" group-title="Animation",EnerGeek [1080p]
-https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=IPTVgh26
-#EXTINF:-1 tvg-id="EnerGeekFAN.cl@SD" tvg-name="EnerGeek Fan HD [Mirror 2]" tvg-logo="https://cdn.energeek.cl/logos/EG-Fan-2025_pfp.png" tvg-country="CL" tvg-language="English" group-title="Animation",EnerGeek Fan HD [Mirror 2] [720p]
-https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=IPTVgh26
-#EXTINF:-1 tvg-id="eSportsMaxTV.ve@SD" tvg-name="eSports Max TV" tvg-logo="https://i.imgur.com/OprRgQN.png" tvg-country="VE" tvg-language="English" group-title="Animation",eSports Max TV [1080p]
-https://cdnlive.klicgo.net/esportsmax/live/playlist_dvr.m3u8
-#EXTINF:-1 tvg-id="ToonamiAftermath.us@East" tvg-name="EST [Mirror 2]" tvg-logo="https://i.imgur.com/aSjhZK7.png" tvg-country="United States" tvg-language="English" group-title="Animation",EST [Mirror 2]
-http://api.toonamiaftermath.com:3000/est/playlist.m3u8
-#EXTINF:-1 tvg-id="FreeStuff.us@SD" tvg-name="Free Stuff" tvg-logo="https://31u.duckdns.org/logo" tvg-country="United States" tvg-language="English" group-title="Animation",Free Stuff [480p]
+#EXTINF:-1 tvg-id="FreeStuff.us@SD" tvg-name="Free Stuff" tvg-logo="https://31u.duckdns.org/logo" tvg-country="US" tvg-language="English" group-title="Animation",Free Stuff [480p]
 https://31u.duckdns.org/hls/stream.m3u8
 #EXTINF:-1 tvg-id="Gong.fr@SD" tvg-name="Gong" tvg-logo="https://i.imgur.com/lA9UFMG.png" tvg-country="FR" tvg-language="English" group-title="Animation",Gong
 https://amg01596-gongnetworks-gong-ono-vh5f2.amagi.tv/1080p-vtt/index.m3u8
@@ -84,7 +78,11 @@ https://amg01596-gongnetworks-gong-ono-vh5f2.amagi.tv/1080p-vtt/index.m3u8
 https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
 #EXTINF:-1 tvg-id="LasTortugasNinja.us@LatAm" tvg-name="Las Tortugas Ninja" tvg-logo="https://i.imgur.com/urJdNc9.png" tvg-country="US" tvg-language="English" group-title="Animation",Las Tortugas Ninja
 https://jmp2.uk/plu-63dd5d7a4e83e700088fbca8.m3u8
-#EXTINF:-1 tvg-id="TLPlusSantaAna.sv@HD" tvg-name="Mono.ts" tvg-logo="https://www.image2url.com/r2/default/images/1795924796022-1a18d099-da37-471c-b2ab-0f6da5e1a222.png" tvg-country="United States" tvg-language="English" group-title="Animation",Mono.ts
+#EXTINF:-1 tvg-id="Mangas.fr@SD" tvg-name="Mangas" tvg-logo="https://i.imgur.com/wmmEOza.png" tvg-country="FR" tvg-language="English" group-title="Animation",Mangas [720p]
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mangas/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="MAXAnime.ve@SD" tvg-name="Maxanime" tvg-logo="https://i.imgur.com/Oj3hEBh.jpg" tvg-country="VE" tvg-language="English" group-title="Animation",Maxanime [1080p]
+https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8
+#EXTINF:-1 tvg-id="TLPlusSantaAna.sv@HD" tvg-name="Mono.ts [Mirror 2]" tvg-logo="https://www.image2url.com/r2/default/images/1795924796022-1a18d099-da37-471c-b2ab-0f6da5e1a222.png" tvg-country="United States" tvg-language="English" group-title="Animation",Mono.ts [Mirror 2]
 https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/mono.ts.m3u8
 #EXTINF:-1 tvg-id="Naruto.us@US" tvg-name="Naruto [Mirror 2]" tvg-logo="https://i.imgur.com/M8X3Kvc.png" tvg-country="US" tvg-language="English" group-title="Animation",Naruto [Mirror 2] [1080p]
 https://d21vn5eki5qsdi.cloudfront.net/playlist.m3u8
@@ -92,7 +90,9 @@ https://d21vn5eki5qsdi.cloudfront.net/playlist.m3u8
 https://jmp2.uk/plu-5f6df5a173d7340007c559f7.m3u8
 #EXTINF:-1 tvg-id="Narutoenespanol.us@SD" tvg-name="Naruto en espanol" tvg-logo="https://i.imgur.com/hG8F0RY.png" tvg-country="US" tvg-language="English" group-title="Animation",Naruto en espanol
 https://jmp2.uk/plu-5ee92e72fb286e0007285fec.m3u8
-#EXTINF:-1 tvg-id="NarutoShippuden.us@LatAm" tvg-name="Naruto Shippuden [Mirror 2]" tvg-logo="https://images.pluto.tv/channels/64c92fea3c3344000869e8a9/colorLogoPNG.png" tvg-country="US" tvg-language="English" group-title="Animation",Naruto Shippuden [Mirror 2]
+#EXTINF:-1 tvg-id="Naruto.us@Germany" tvg-name="Naruto Germany" tvg-logo="https://i.imgur.com/M8X3Kvc.png" tvg-country="Germany" tvg-language="German" group-title="Animation",Naruto Germany
+https://jmp2.uk/plu-65d5fc39a25d5e00082895c4.m3u8
+#EXTINF:-1 tvg-id="NarutoShippuden.us@LatAm" tvg-name="Naruto Shippuden" tvg-logo="https://images.pluto.tv/channels/64c92fea3c3344000869e8a9/colorLogoPNG.png" tvg-country="US" tvg-language="English" group-title="Animation",Naruto Shippuden
 https://jmp2.uk/plu-64c92f965580090008084968.m3u8
 #EXTINF:-1 tvg-id="OnePiece.us@BR" tvg-name="One Piece BR" tvg-logo="https://i.imgur.com/XsvbAWR.png" tvg-country="United States" tvg-language="English" group-title="Animation",One Piece BR
 https://jmp2.uk/plu-624b1c8d4321e200073ee421.m3u8
@@ -104,20 +104,24 @@ https://jmp2.uk/plu-6380c94947c72b0007ee9a13.m3u8
 https://jmp2.uk/plu-5ff4b9ccf938f8000779eb99.m3u8
 #EXTINF:-1 tvg-id="Placid.us@EastHD" tvg-name="Placid" tvg-logo="https://static.wikitide.net/indietvwiki/0/03/Placid_(2026).svg" tvg-country="US" tvg-language="English" group-title="Animation",Placid [1080p]
 https://toy.vcdn.fyi/placid/index.m3u8
+#EXTINF:-1 tvg-id="eSportsMaxTV.ve@SD" tvg-name="Playlist Dvr [Mirror 2]" tvg-logo="https://i.imgur.com/OprRgQN.png" tvg-country="United States" tvg-language="English" group-title="Animation",Playlist Dvr [Mirror 2] [1080p]
+https://cdnlive.klicgo.net/esportsmax/live/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="PlutoTVAnimeAcao.us@BR" tvg-name="Pluto TV Anime Acao" tvg-logo="https://images.pluto.tv/channels/604b79c558393100078faeef/colorLogoPNG.png" tvg-country="US" tvg-language="English" group-title="Animation",Pluto TV Anime Acao
 https://jmp2.uk/plu-604b79c558393100078faeef.m3u8
 #EXTINF:-1 tvg-id="PlutoTVAnime.us@BR" tvg-name="Pluto TV Anime BR" tvg-logo="https://images.pluto.tv/channels/5f12136385bccc00070142ed/colorLogoPNG_1777595293242.png" tvg-country="United States" tvg-language="English" group-title="Animation",Pluto TV Anime BR
 https://jmp2.uk/plu-5f12136385bccc00070142ed.m3u8
 #EXTINF:-1 tvg-id="PlutoTVAnime.us@LatAm" tvg-name="Pluto TV Anime LatAm" tvg-logo="https://images.pluto.tv/channels/5f12136385bccc00070142ed/colorLogoPNG_1777595293242.png" tvg-country="United States" tvg-language="English" group-title="Animation",Pluto TV Anime LatAm
 https://jmp2.uk/plu-5dcde17bf6591d0009839e02.m3u8
-#EXTINF:-1 tvg-id="TLPlus.sv@HD" tvg-name="Sa Live Hls Enc [Mirror 2]" tvg-logo="https://tlmas.elektamedia.com/assets/imgs/logo.png" tvg-country="United States" tvg-language="English" group-title="Animation",Sa Live Hls Enc [Mirror 2] [1080p]
-https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 tvg-id="solnce" tvg-name="Solnce" tvg-logo="" tvg-country="RU" tvg-language="English" group-title="Animation",Solnce [480p]
-http://217.114.191.150/Solnce/index.m3u8
-#EXTINF:-1 tvg-id="SonicTV.us@SD" tvg-name="Sonic TV [Mirror 3]" tvg-logo="https://i.imgur.com/TKhRlrR.png" tvg-country="IN" tvg-language="Hindi" group-title="Animation",Sonic TV [Mirror 3] [480p]
+#EXTINF:-1 tvg-id="ToonamiAftermath.us@West" tvg-name="PST [Mirror 2]" tvg-logo="https://i.imgur.com/aSjhZK7.png" tvg-country="United States" tvg-language="English" group-title="Animation",PST [Mirror 2]
+http://api.toonamiaftermath.com:3000/pst/playlist.m3u8
+#EXTINF:-1 tvg-id="SonicTV.us@SD" tvg-name="Sonic TV [Mirror 2]" tvg-logo="https://i.imgur.com/TKhRlrR.png" tvg-country="IN" tvg-language="Hindi" group-title="Animation",Sonic TV [Mirror 2] [480p]
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2260
 #EXTINF:-1 tvg-id="Tokusato.us@Brazil" tvg-name="Tokusato" tvg-logo="https://i.imgur.com/tWpjXtl.png" tvg-country="US" tvg-language="English" group-title="Animation",Tokusato
 https://jmp2.uk/plu-5ff609de50ab210008025c1b.m3u8
+#EXTINF:-1 tvg-id="ToonamiAftermath.us@East" tvg-name="Toonami Aftermath" tvg-logo="https://i.imgur.com/aSjhZK7.png" tvg-country="US" tvg-language="English" group-title="Animation",Toonami Aftermath
+http://api.toonamiaftermath.com:3000/est/playlist.m3u8
+#EXTINF:-1 tvg-id="Tooncast.us@Brazil" tvg-name="Tooncast" tvg-logo="https://i.imgur.com/3yXRbQy.png" tvg-country="US" tvg-language="English" group-title="Animation",Tooncast [720p]
+https://streaming.onnethn.com/TOONCAST/playlist.m3u8
 #EXTINF:-1 tvg-id="tooncast.mirror.2" tvg-name="Tooncast [Mirror 2]" tvg-logo="" tvg-country="US" tvg-language="English" group-title="Animation",Tooncast [Mirror 2] [720p]
 https://cdnbarinas.tvzamora.com/tooncast/index.m3u8
 #EXTINF:-1 tvg-id="Tooncast.us@Brazil" tvg-name="Tooncast [Mirror 3]" tvg-logo="https://i.imgur.com/3yXRbQy.png" tvg-country="US" tvg-language="English" group-title="Animation",Tooncast [Mirror 3] [720p]

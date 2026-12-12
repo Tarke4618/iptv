@@ -1,43 +1,49 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="ANCTelevision.co@SD" tvg-name="ANC Television" tvg-logo="https://i.imgur.com/xjTU14t.jpg" tvg-country="CO" tvg-language="English" group-title="Entertainment",ANC Television [720p]
-https://live.amelbatv.co:81/anctvlive/index.m3u8
-#EXTINF:-1 tvg-id="BethelColombia.co@SD" tvg-name="Bethel Colombia" tvg-logo="https://i.imgur.com/BYdMsLL.png" tvg-country="CO" tvg-language="English" group-title="Religious",Bethel Colombia [1080p]
-http://138.121.15.230:9002/BETHEL/index.m3u8
-#EXTINF:-1 tvg-id="CaliTV.co@SD" tvg-name="Calitv" tvg-logo="https://i.imgur.com/2312Luq.png" tvg-country="CO" tvg-language="English" group-title="General",Calitv [720p]
-https://tdcdigital-streams.github.io/iptv/CaliTV.m3u8
-#EXTINF:-1 tvg-id="Canal55TelemoriscoTV.co@SD" tvg-name="Canal 55 Telemorisco TV" tvg-logo="https://i.imgur.com/9BwZyhM.jpg" tvg-country="CO" tvg-language="English" group-title="General",Canal 55 Telemorisco TV
-https://canal.mediaserver.com.co/live/telemorisco.m3u8
 #EXTINF:-1 tvg-id="Canal9Cosespu.co@SD" tvg-name="Canal 9 Cosespu" tvg-logo="https://i.imgur.com/w5e1d8k.png" tvg-country="CO" tvg-language="English" group-title="General",Canal 9 Cosespu
 https://video2.lhdserver.es/canal9cosespu/live.m3u8
+#EXTINF:-1 tvg-id="CanalCalimaTV.co@SD" tvg-name="Canal Calima TV" tvg-logo="https://i.imgur.com/6YxtyUR.jpeg" tvg-country="CO" tvg-language="English" group-title="General",Canal Calima TV
+https://movil.ejeserver.com/live/calimatv.m3u8
 #EXTINF:-1 tvg-id="CanalCapital.co@SD" tvg-name="Canal Capital" tvg-logo="https://i.imgur.com/zAYtbYi.png" tvg-country="CO" tvg-language="English" group-title="General",Canal Capital [480p]
 http://138.121.15.230:9002/CANAL-CAPITAL/index.m3u8
-#EXTINF:-1 tvg-id="CanalCineDios.co@SD" tvg-name="Canal Cine Dios" tvg-logo="https://i.imgur.com/S4xqZgV.png" tvg-country="CO" tvg-language="English" group-title="Movies",Canal Cine Dios
-https://canal.mediaserver.com.co/live/cinedios.m3u8
 #EXTINF:-1 tvg-id="CanalCongreso.co@SD" tvg-name="Canal Congreso" tvg-logo="https://i.imgur.com/erJDwtY.jpeg" tvg-country="CO" tvg-language="English" group-title="Legislative",Canal Congreso [480p]
 http://138.121.15.230:9002/CANAL-CONGRESO/index.m3u8
+#EXTINF:-1 tvg-id="canal.institucional" tvg-name="Canal Institucional" tvg-logo="" tvg-country="CO" tvg-language="English" group-title="CO",Canal Institucional [480p]
+http://138.121.15.230:9002/CANAL-INSTITUCIONAL/index.m3u8
+#EXTINF:-1 tvg-id="CanalTV3.co@SD" tvg-name="Canal TV3" tvg-logo="https://i.imgur.com/pyeBDpg.jpeg" tvg-country="CO" tvg-language="English" group-title="General",Canal TV3
+https://streaming.telenetdigital.net.co:8086/canal3tv/stream.m3u8
 #EXTINF:-1 tvg-id="canal.uno" tvg-name="Canal Uno" tvg-logo="" tvg-country="CO" tvg-language="English" group-title="CO",Canal Uno [480p]
 http://138.121.15.230:9002/CANAL-UNO/index.m3u8
-#EXTINF:-1 tvg-id="CaracolHD2.co@SD" tvg-name="Caracol HD2" tvg-logo="https://i.imgur.com/Fww94l9.png" tvg-country="CO" tvg-language="English" group-title="General",Caracol HD2
-http://181.78.14.26:4000/play/a00d/index.m3u8
-#EXTINF:-1 tvg-id="caracol.internacional" tvg-name="Caracol Internacional" tvg-logo="" tvg-country="CO" tvg-language="English" group-title="CO",Caracol Internacional [480p]
+#EXTINF:-1 tvg-id="CanalWomtv.co@SD" tvg-name="Canal Womtv" tvg-logo="https://i.imgur.com/Nr4muMP.jpeg" tvg-country="CO" tvg-language="English" group-title="Entertainment",Canal Womtv [1080p]
+https://live.amelbatv.co:81/womtvlive/index.m3u8
+#EXTINF:-1 tvg-id="CanalCosta.TV" tvg-name="CanalCosta" tvg-logo="https://graph.facebook.com/canalcosta/picture?width=200&height=200" tvg-country="CO" tvg-language="English" group-title="Andalucía",CanalCosta [1080p]
+https://5f71743aa95e4.streamlock.net:1936/CanalcostaTV/endirecto/playlist.m3u8
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-name="Caracol" tvg-logo="https://i.imgur.com/WbfdJbk.png" tvg-country="CO" tvg-language="English" group-title="General",Caracol [1080p]
+http://138.121.15.230:9002/CARACOL/index.m3u8
+#EXTINF:-1 tvg-id="caracol.mirror.2" tvg-name="Caracol [Mirror 2]" tvg-logo="" tvg-country="CO" tvg-language="English" group-title="CO",Caracol [Mirror 2] [720p]
+http://190.121.140.222:8081/CARACOL/index.m3u8
+#EXTINF:-1 tvg-id="CaracolTV.co@SD" tvg-name="Caracol [Mirror 3]" tvg-logo="https://i.imgur.com/WbfdJbk.png" tvg-country="CO" tvg-language="English" group-title="General",Caracol [Mirror 3]
+http://38.211.118.56:50002/play/a0gq/index.m3u8
+#EXTINF:-1 tvg-id="CaracolInternacional.co@SD" tvg-name="Caracol Internacional" tvg-logo="https://i.imgur.com/h7LWbt5.png" tvg-country="CO" tvg-language="English" group-title="General",Caracol Internacional [480p]
 https://streaming.onnethn.com/CARACOL_INTERNACIONAL/playlist.m3u8
+#EXTINF:-1 tvg-id="CaracolInternacional.co@SD" tvg-name="Caracol Internacional [Mirror 2]" tvg-logo="https://i.imgur.com/h7LWbt5.png" tvg-country="CO" tvg-language="English" group-title="General",Caracol Internacional [Mirror 2]
+http://45.5.117.57:8200/play/a0e9/index.m3u8
 #EXTINF:-1 tvg-id="caracol.mix" tvg-name="Caracol Mix" tvg-logo="https://image-cdn.metaxplay.tv/cmsMediaImage/202604/14033_720p_f_16x9.webp?v=1777542861" tvg-country="CO" tvg-language="English" group-title="BD | Variety Show",Caracol Mix [1080p]
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=69f32f71a3aed61901014a04&AV_CHANNEL_NAME=Caracol-Mix&AV_CONTENT_LANGUAGE=es&AV_CONTENT_RATING=TV-G&cb=MX_CACHEBUSTER&AV_APPPKGNAME=MX_APP_BUNDLE&AV_APPNAME=MX_APP_NAME&AV_APPSTOREURL=MX_APP_STORE_URL&AV_WIDTH=MX_WIDTH&AV_HEIGHT=MX_HEIGHT&AV_LANGUAGE=MX_DEVICE_LANGUAGE&AV_IFA_TYPE=MX_IFA_TYPE&AV_CATEGORY=IAB1-7&AV_TITLE=Caracol-Mix&AV_EPISODE=MX_CONTENT_EPISODE&AV_CONTENT_GENRE=Variety%20Show&AV_GDPR=MX_GDPR&AV_CONSENT=MX_CONSENT&AV_COPPA=MX_COPPA&AV_IDFA=MX_IFA&AV_CCPA=MX_US_PRIVACY&AV_CONTENT_CHANNEL=Caracol-Mix&AV_CUSTOM17=Google--520678__203__14033__0__0__0____MP&AV_CUSTOM18=MX_GIVN&AV_CUSTOM19=pn%3D2v2lTwj4%26context%3Dmid-14033
 #EXTINF:-1 tvg-id="CitytvBogota.co@SD" tvg-name="Citytv Bogota" tvg-logo="https://i.imgur.com/h7K9EW9.png" tvg-country="CO" tvg-language="English" group-title="General",Citytv Bogota [480p]
 http://138.121.15.230:9002/CITY-TV/index.m3u8
 #EXTINF:-1 tvg-id="CMBTelevision.co@SD" tvg-name="CMB Television" tvg-logo="https://i.imgur.com/akGKPsk.png" tvg-country="CO" tvg-language="English" group-title="Religious",CMB Television [1080p]
 https://cdn1.cmbcolombia.tv/bethesda/video.m3u8
+#EXTINF:-1 tvg-id="CNCPereira.co@SD" tvg-name="CNC Pereira" tvg-logo="https://i.imgur.com/5vJ0aXH.png" tvg-country="CO" tvg-language="English" group-title="General",CNC Pereira [720p]
+https://cloudvideo.servers10.com:8081/latinchaneltv/index.m3u8
 #EXTINF:-1 tvg-id="CNCTulua.co@SD" tvg-name="CNC Tulua" tvg-logo="https://i.imgur.com/NCzpcqm.png" tvg-country="CO" tvg-language="English" group-title="General",CNC Tulua [720p]
 https://live.amelbatv.co:81/cnctulualive/index.fmp4.m3u8
-#EXTINF:-1 tvg-id="ElMundodelCampo.co@SD" tvg-name="Elmundodelcampo" tvg-logo="https://i.imgur.com/xG2apUG.jpeg" tvg-country="CO" tvg-language="English" group-title="Outdoor",Elmundodelcampo
-https://movil.ejeserver.com/live/elmundodelcampo.m3u8
-#EXTINF:-1 tvg-id="ElMundodelCampo.co@SD" tvg-name="Elmundodelcampo [Mirror 2]" tvg-logo="https://i.imgur.com/xG2apUG.jpeg" tvg-country="CO" tvg-language="English" group-title="Outdoor",Elmundodelcampo [Mirror 2]
+#EXTINF:-1 tvg-id="ElMundodelCampo.co@SD" tvg-name="El Mundo del Campo" tvg-logo="https://i.imgur.com/xG2apUG.jpeg" tvg-country="CO" tvg-language="English" group-title="Outdoor",El Mundo del Campo
 http://181.78.21.38:8000/play/a040/index.m3u8
-#EXTINF:-1 tvg-id="EnlaceTelevision.co@SD" tvg-name="Enlace Television" tvg-logo="https://cdn.colombia.com/canales/enlace-television-3301.jpg" tvg-country="CO" tvg-language="English" group-title="General",Enlace Television
-http://181.78.12.119:16123/play/ch33/index.m3u8
-#EXTINF:-1 tvg-id="HuilaTV.co@SD" tvg-name="Huila TV" tvg-logo="https://i.imgur.com/hFlGHNZ.png" tvg-country="CO" tvg-language="English" group-title="General",Huila TV
-https://server.asilivehd.com:3333/live/huilatvlive.m3u8
+#EXTINF:-1 tvg-id="KaluTV.co@SD" tvg-name="Kalu TV" tvg-logo="https://i.imgur.com/MO4w3OT.jpeg" tvg-country="CO" tvg-language="English" group-title="General",Kalu TV [720p]
+https://tv.kaludecolombia.com/memfs/d71c0104-4752-4690-bdbf-19aa849da6c4.m3u8
+#EXTINF:-1 tvg-id="MarsellaTV.co@SD" tvg-name="Marsella TV" tvg-logo="https://i.imgur.com/wwYOa00.png" tvg-country="CO" tvg-language="English" group-title="General",Marsella TV
+https://stmv2.voxtvhd.com.br/marsella/marsella/playlist.m3u8
 #EXTINF:-1 tvg-id="MemoriasdelCorazon.co@SD" tvg-name="Memorias del Corazon" tvg-logo="https://i.imgur.com/sVLDzzM.png" tvg-country="CO" tvg-language="English" group-title="Music",Memorias del Corazon
 http://190.60.41.52:25000/play/a051/index.m3u8
 #EXTINF:-1 tvg-id="MemoriasTVClassic.co@SD" tvg-name="Memorias TV Classic" tvg-logo="https://i.imgur.com/tLTQLnv.png" tvg-country="CO" tvg-language="English" group-title="Music",Memorias TV Classic
@@ -54,48 +60,66 @@ http://190.60.41.52:25000/play/a055/index.m3u8
 https://livetr.teleromagna.it/mia/live/playlist.m3u8
 #EXTINF:-1 tvg-id="Momento24.co@SD" tvg-name="Momento24" tvg-logo="https://i.imgur.com/kLy6w9e.jpeg" tvg-country="CO" tvg-language="English" group-title="News",Momento24
 https://backupmaxmedia.hvmultiplay.com/hls/stream2/momento24.m3u8
-#EXTINF:-1 tvg-id="ParrandaVallenata.co@SD" tvg-name="Parrandavallenata" tvg-logo="https://i.imgur.com/BzBX7Qx.jpeg" tvg-country="CO" tvg-language="English" group-title="Music",Parrandavallenata
-https://backupmaxmedia.hvmultiplay.com/hls/stream3/parrandavallenata.m3u8
+#EXTINF:-1 tvg-id="NTN24.co@SD" tvg-name="Ntn24" tvg-logo="https://i.imgur.com/UoKmSAP.png" tvg-country="CO" tvg-language="English" group-title="News",Ntn24 [1080p]
+https://stream1.bitred.cl/ntn24/index.m3u8
+#EXTINF:-1 tvg-id="nuestra.tele" tvg-name="Nuestra Tele" tvg-logo="" tvg-country="CO" tvg-language="English" group-title="CO",Nuestra Tele [1080p]
+http://170.238.200.199/nuestra-tele/index.m3u8
+#EXTINF:-1 tvg-id="OasisTV.py@SD" tvg-name="Oasis TV" tvg-logo="https://i.imgur.com/u9umNKp.jpeg" tvg-country="CO" tvg-language="English" group-title="Entertainment",Oasis TV
+https://video.hostingcaaguazu.com:19360/oasistv/oasistv.m3u8
 #EXTINF:-1 tvg-id="RNE.TV" tvg-name="Radio Nacional" tvg-logo="https://graph.facebook.com/radionacionalrne/picture?width=200&height=200" tvg-country="CO" tvg-language="English" group-title="Informativos",Radio Nacional [720p]
 https://ztnr.rtve.es/ztnr/6982891.m3u8
-#EXTINF:-1 tvg-id="RadiolaTV.co@SD" tvg-name="Radiola TV" tvg-logo="https://i.imgur.com/3AXjotA.jpg" tvg-country="CO" tvg-language="English" group-title="Music",Radiola TV
-http://158.172.217.18:8000/play/a01k/index.m3u8
 #EXTINF:-1 tvg-id="RaizalTV.co@SD" tvg-name="Raizal TV" tvg-logo="https://i.imgur.com/qWNSxq8.png" tvg-country="CO" tvg-language="English" group-title="Culture",Raizal TV
 http://190.60.41.52:25000/play/a03f/index.m3u8
 #EXTINF:-1 tvg-id="RanchenatoTV.co@SD" tvg-name="Ranchenato TV" tvg-logo="https://i.imgur.com/TCv5NqN.png" tvg-country="CO" tvg-language="English" group-title="Music",Ranchenato TV
 http://181.78.12.119:16123/play/ch15/index.m3u8
+#EXTINF:-1 tvg-id="rcm" tvg-name="RCM" tvg-logo="" tvg-country="CO" tvg-language="English" group-title="VIDAA",RCM [1080p]
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/samsungau-rialtosamsungaustralia/playlist.m3u8
+#EXTINF:-1 tvg-id="rcm.mirror.2" tvg-name="RCM [Mirror 2]" tvg-logo="" tvg-country="CO" tvg-language="English" group-title="CO",RCM [Mirror 2] [1080p]
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-rialto-samsungnz/playlist.m3u8
 #EXTINF:-1 tvg-id="RCNHD2.co@SD" tvg-name="RCN HD2" tvg-logo="https://i.imgur.com/SrMPTfc.png" tvg-country="CO" tvg-language="English" group-title="General",RCN HD2
 http://181.78.14.26:4000/play/a07m/index.m3u8
 #EXTINF:-1 tvg-id="RCNMas.co@SD" tvg-name="RCN Mas" tvg-logo="https://i.imgur.com/MJzuRAN.png" tvg-country="CO" tvg-language="English" group-title="Entertainment",RCN Mas [1080p]
 https://rcntv-rcnmas-1-eu.xiaomi.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="RCNMas.co@SD" tvg-name="RCN Mas [Mirror 2]" tvg-logo="https://i.imgur.com/MJzuRAN.png" tvg-country="CO" tvg-language="English" group-title="Entertainment",RCN Mas [Mirror 2]
 http://45.224.96.220:18000/play/a098/index.m3u8
-#EXTINF:-1 tvg-id="rcn.novelas" tvg-name="Rcn Novelas" tvg-logo="" tvg-country="CO" tvg-language="English" group-title="CO",Rcn Novelas [720p]
+#EXTINF:-1 tvg-id="RCNNovelas.co@SD" tvg-name="Rcn Novelas" tvg-logo="https://i.imgur.com/9wxdWNQ.png" tvg-country="CO" tvg-language="English" group-title="Entertainment",Rcn Novelas [1080p]
+https://cdnlive.klicgo.net/rcnnovelas/live/playlist.m3u8
+#EXTINF:-1 tvg-id="rcn.novelas.mirror.2" tvg-name="Rcn Novelas [Mirror 2]" tvg-logo="" tvg-country="CO" tvg-language="English" group-title="CO",Rcn Novelas [Mirror 2] [1080p]
+http://170.238.200.199/rcn-novelas/index.m3u8
+#EXTINF:-1 tvg-id="rcn.novelas.mirror.3" tvg-name="Rcn Novelas [Mirror 3]" tvg-logo="" tvg-country="CO" tvg-language="English" group-title="CO",Rcn Novelas [Mirror 3] [720p]
 https://streaming.onnethn.com/RCN_NOVELAS/playlist.m3u8
 #EXTINF:-1 tvg-id="SalsaLatinaFM.co@SD" tvg-name="Salsa Latina FM" tvg-logo="https://i.imgur.com/uDJPCju.png" tvg-country="CO" tvg-language="English" group-title="Music",Salsa Latina FM [720p]
 https://tv.streamingmedia.com.co/live/salsa-latina-fm/index.m3u8
-#EXTINF:-1 tvg-id="SantelTV.co@SD" tvg-name="Santel TV" tvg-logo="https://i.imgur.com/jmJx0jo.png" tvg-country="CO" tvg-language="English" group-title="Religious",Santel TV
-https://tv3.bitstreaming.net:3540/live/santeltvlive.m3u8
+#EXTINF:-1 tvg-id="SatelCanal4.co@SD" tvg-name="Satel Canal 4" tvg-logo="https://i.imgur.com/DCBjzd6.png" tvg-country="CO" tvg-language="English" group-title="General",Satel Canal 4
+https://server.asilivehd.com/live/canal4tv.m3u8
 #EXTINF:-1 tvg-id="SenalColombia.co@SD" tvg-name="Senal Colombia" tvg-logo="https://i.imgur.com/Y9x16vl.png" tvg-country="CO" tvg-language="English" group-title="General",Senal Colombia [480p]
 http://138.121.15.230:9002/SENAL-COLOMBIA/index.m3u8
 #EXTINF:-1 tvg-id="se.al.colombia" tvg-name="Señal Colombia" tvg-logo="https://graph.facebook.com/senalcolombiapaginaoficial/picture?width=200&height=200" tvg-country="CO" tvg-language="English" group-title="Int. América",Señal Colombia
 https://streaming.rtvc.gov.co/TV_Senal_Colombia_live/smil:live.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="SoonaTV.co@SD" tvg-name="Soona TV" tvg-logo="https://i.imgur.com/Pk8zzTL.jpeg" tvg-country="CO" tvg-language="English" group-title="General",Soona TV
+https://vs20.live.opencaster.com/soonatv_a1a564a9/index.m3u8
+#EXTINF:-1 tvg-id="SupermusicaTV.co@SD" tvg-name="Supermusica" tvg-logo="https://i.imgur.com/MiVs42N.jpeg" tvg-country="CO" tvg-language="English" group-title="Music",Supermusica
+https://backupmaxmedia.hvmultiplay.com/hls/stream4/supermusica.m3u8
+#EXTINF:-1 tvg-id="TDIColombia.co@SD" tvg-name="TDI Colombia" tvg-logo="https://i.imgur.com/svNeBNv.png" tvg-country="CO" tvg-language="English" group-title="General",TDI Colombia [1080p]
+https://live.amelbatv.co:81/tdicolombiatv/index.m3u8
 #EXTINF:-1 tvg-id="TeleMocoaCanal10.co@SD" tvg-name="Tele Mocoa Canal 10" tvg-logo="https://i.imgur.com/XHtpEfu.png" tvg-country="CO" tvg-language="English" group-title="General",Tele Mocoa Canal 10 [720p]
 https://live.amelbatv.co:81/telemocoalive/index.m3u8
+#EXTINF:-1 tvg-id="TeleSanJacinto.co@SD" tvg-name="Tele San Jacinto" tvg-logo="https://i.imgur.com/t8aT4eT.png" tvg-country="CO" tvg-language="English" group-title="General",Tele San Jacinto
+https://vs20.live.opencaster.com/sjradio_4c916ece/index.m3u8
+#EXTINF:-1 tvg-id="TeleAndes.co@SD" tvg-name="TeleAndes" tvg-logo="https://i.imgur.com/0kZrwD3.png" tvg-country="CO" tvg-language="English" group-title="General",TeleAndes [720p]
+https://eu1.servers10.com:8081/teleandes/index.m3u8
 #EXTINF:-1 tvg-id="Teleantioquia.co@SD" tvg-name="Teleantioquia" tvg-logo="https://i.imgur.com/6WMV2Az.png" tvg-country="CO" tvg-language="English" group-title="General",Teleantioquia [480p]
 http://138.121.15.230:9002/TELEANTIOQUIA/index.m3u8
+#EXTINF:-1 tvg-id="Telebolivar.co@SD" tvg-name="Telebolivar" tvg-logo="https://i.imgur.com/dYhnVoV.png" tvg-country="CO" tvg-language="English" group-title="General",Telebolivar [720p]
+https://tvstreaming.albpo.com/memfs/18dd99fc-d98e-41ad-b5e8-03f2d7f98bdb.m3u8
 #EXTINF:-1 tvg-id="Telecafe.co@SD" tvg-name="Telecafe" tvg-logo="https://i.imgur.com/28XmS1J.png" tvg-country="CO" tvg-language="English" group-title="General",Telecafe [480p]
 http://138.121.15.230:9002/TELECAFE/index.m3u8
 #EXTINF:-1 tvg-id="Telecaribe.co@SD" tvg-name="Telecaribe" tvg-logo="https://i.imgur.com/E35cXHt.png" tvg-country="CO" tvg-language="English" group-title="General",Telecaribe [480p]
 http://138.121.15.230:9002/TELECARIBE/index.m3u8
-#EXTINF:-1 tvg-id="teleislas" tvg-name="Teleislas" tvg-logo="" tvg-country="CO" tvg-language="English" group-title="CO",Teleislas
-https://5ab772334c39c.streamlock.net/live-teleislas/teleislas/playlist.m3u8
-#EXTINF:-1 tvg-id="telenostalgia" tvg-name="Telenostalgia" tvg-logo="" tvg-country="CO" tvg-language="English" group-title="Classic",Telenostalgia [720p]
-http://190.124.20.69/TeleNostalgia/index.m3u8
+#EXTINF:-1 tvg-id="Telemar.ec@SD" tvg-name="Telemar" tvg-logo="https://i.imgur.com/0vX9oJF.png" tvg-country="CO" tvg-language="English" group-title="General",Telemar [720p]
+https://cloudpro.servidoresdestream.com:8081/8020/index.m3u8
 #EXTINF:-1 tvg-id="Telepacifico.co@SD" tvg-name="Telepacifico" tvg-logo="https://i.imgur.com/39hy97J.png" tvg-country="CO" tvg-language="English" group-title="General",Telepacifico [480p]
 http://138.121.15.230:9002/TELEPACIFICO/index.m3u8
-#EXTINF:-1 tvg-id="TeveColombia.co@SD" tvg-name="TeveColombia" tvg-logo="https://i.imgur.com/vPwiJTw.png" tvg-country="CO" tvg-language="English" group-title="Entertainment",TeveColombia
-https://cloud6.livescast.com:3900/live/tevecolombialive.m3u8
 #EXTINF:-1 tvg-id="13.TV" tvg-name="Trece" tvg-logo="https://graph.facebook.com/TRECEtves/picture?width=200&height=200" tvg-country="CO" tvg-language="English" group-title="Generalistas",Trece [1080p]
 https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/021/playlist.m3u8
 #EXTINF:-1 tvg-id="Trece.co@SD" tvg-name="Trece [Mirror 2]" tvg-logo="https://i.imgur.com/jsuXXIg.png" tvg-country="CO" tvg-language="English" group-title="General",Trece [Mirror 2]
@@ -104,9 +128,13 @@ http://190.60.46.228:8888/play/a030/index.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/82.m3u8
 #EXTINF:-1 tvg-id="TVIpiales.co@SD" tvg-name="TV Ipiales" tvg-logo="https://i.imgur.com/ONkLzdn.jpg" tvg-country="CO" tvg-language="English" group-title="Religious",TV Ipiales
 https://server.asilivehd.com/live/tvipiale.m3u8
-#EXTINF:-1 tvg-id="tv.tropical" tvg-name="TV TROPICAL" tvg-logo="" tvg-country="CO" tvg-language="English" group-title="CO",TV TROPICAL [1080p]
+#EXTINF:-1 tvg-id="tv.tropical" tvg-name="TV TROPICAL" tvg-logo="" tvg-country="CO" tvg-language="English" group-title="CO",TV TROPICAL [720p]
 https://video08.logicahost.com.br/portaldatropical02/portaldatropical02/playlist.m3u8
 #EXTINF:-1 tvg-id="TV3LaPlata.co@SD" tvg-name="TV3 La Plata" tvg-logo="https://i.imgur.com/uRMq5HC.jpeg" tvg-country="CO" tvg-language="English" group-title="General",TV3 La Plata [480p]
 https://live.amelbatv.co:81/teleopita/index.fmp4.m3u8
+#EXTINF:-1 tvg-id="TVGracia.co@SD" tvg-name="TVGracia" tvg-logo="https://i.imgur.com/tMl4ISO.png" tvg-country="CO" tvg-language="English" group-title="Religious",TVGracia
+https://vs20.live.opencaster.com/diego_57244803/index.m3u8
+#EXTINF:-1 tvg-id="WinSports.co@SD" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" tvg-country="CO" tvg-language="English" group-title="Sports",Win Sports [1080p]
+http://138.121.15.230:9002/WIN-SPORT/index.m3u8
 #EXTINF:-1 tvg-id="WinPlusFutbol.co@SD" tvg-name="Win+ Futbol" tvg-logo="https://i.imgur.com/0UN87vB.png" tvg-country="CO" tvg-language="English" group-title="Sports",Win+ Futbol
 http://190.61.42.218:9000/play/a01s/index.m3u8

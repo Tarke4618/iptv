@@ -1,59 +1,77 @@
 #EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="AmazonicaTV.pe@SD" tvg-name="Amazonica TV" tvg-logo="https://i.imgur.com/22ebHAX.jpeg" tvg-country="PE" tvg-language="English" group-title="General",Amazonica TV [480p]
-https://live-evg8.tv360.bitel.com.pe/bitel/amazonicatvSRT/playlist.m3u8
-#EXTINF:-1 tvg-id="AmericaTelevision.pe@SD" tvg-name="America Television" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Am%C3%A9rica_HD.svg/960px-Am%C3%A9rica_HD.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-country="PE" tvg-language="English" group-title="General",America Television [1080p]
-http://190.93.224.42/AMERICA-TV/index.m3u8
-#EXTINF:-1 tvg-id="AndesTelevision.pe@SD" tvg-name="Andes Television" tvg-logo="https://i.imgur.com/CsW4Op8.png" tvg-country="PE" tvg-language="English" group-title="Religious",Andes Television [1080p]
-https://live-evg7.tv360.bitel.com.pe/bitel/andestvSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="AsiriTV.pe@SD" tvg-name="Asiritv" tvg-logo="https://i.imgur.com/7bGVFBa.png" tvg-country="PE" tvg-language="English" group-title="Culture",Asiritv
 https://video2.lhdserver.es/asiritv/live.m3u8
 #EXTINF:-1 tvg-id="ATVSur.pe@SD" tvg-name="Atv Sur" tvg-logo="https://i.imgur.com/LnyVa5H.png" tvg-country="PE" tvg-language="English" group-title="General",Atv Sur [1080p]
 http://190.93.224.42/ATV-SUR/index.m3u8
-#EXTINF:-1 tvg-id="Canal21Huancayo.pe@HD" tvg-name="Canal 21 Huancayo" tvg-logo="https://i.imgur.com/Kfdkm06.png" tvg-country="PE" tvg-language="English" group-title="General",Canal 21 Huancayo
-https://play.agenciastreaming.com:8081/tvwanka/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 tvg-id="BicolorPlusPremium2.pe@SD" tvg-name="Bicolor+ Premium 2" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/03/1790194132371/1e57475a9a6b_640_360.png" tvg-country="PE" tvg-language="English" group-title="Sports",Bicolor+ Premium 2 [1080p]
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium2_abr/playlist.m3u8
+#EXTINF:-1 tvg-id="BicolorPlusPremium3.pe@SD" tvg-name="Bicolor+ Premium 3" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/03/1790194198636/d91910da3254_640_360.png" tvg-country="PE" tvg-language="English" group-title="Sports",Bicolor+ Premium 3 [1080p]
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium3_abr/playlist.m3u8
+#EXTINF:-1 tvg-id="BNBDigital.pe@SD" tvg-name="BNB Digital" tvg-logo="https://i.imgur.com/MgEN1F8.png" tvg-country="PE" tvg-language="English" group-title="General",BNB Digital [1080p]
+https://live-evg8.tv360.bitel.com.pe/bitel/bnbSRT/playlist.m3u8
+#EXTINF:-1 tvg-id="CadenaTV.pe@SD" tvg-name="Cadena TV SD" tvg-logo="https://i.imgur.com/stvzqzd.png" tvg-country="PE" tvg-language="English" group-title="Undefined",Cadena TV SD [720p]
+https://live-evg10.tv360.bitel.com.pe/bitel/cadenatv/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal8Catacaos.pe@SD" tvg-name="Canal 8 Catacaos" tvg-logo="https://i.imgur.com/O5MrFjY.png" tvg-country="PE" tvg-language="English" group-title="General",Canal 8 Catacaos [720p]
+https://live.obslivestream.com/canal8/index.m3u8
 #EXTINF:-1 tvg-id="CanalIPe.pe@SD" tvg-name="Canal IPe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Logo_Canal_IPe_2024.png/960px-Logo_Canal_IPe_2024.png" tvg-country="PE" tvg-language="English" group-title="Family",Canal IPe [720p]
 http://187.102.210.46/IPE/index.m3u8
 #EXTINF:-1 tvg-id="CANALMTelevision.pe@SD" tvg-name="CANAL M Television" tvg-logo="https://i.imgur.com/EcdNFuJ.png" tvg-country="PE" tvg-language="English" group-title="General",CANAL M Television [1080p]
 https://live-evg10.tv360.bitel.com.pe/bitel/anqaratv/playlist.m3u8
+#EXTINF:-1 tvg-id="CanalN.pe@SD" tvg-name="Canal N" tvg-logo="https://i.imgur.com/Xytvw3J.png" tvg-country="PE" tvg-language="English" group-title="News",Canal N
+http://38.250.174.39:8199/play/a03o/index.m3u8
+#EXTINF:-1 tvg-id="CasmaTV.pe@SD" tvg-name="Casma TV" tvg-logo="https://i.imgur.com/42aE0nm.jpeg" tvg-country="PE" tvg-language="English" group-title="General",Casma TV
+https://micanal.ovh/livestreams/349.MH2YEGDCHBVR.m3u8
 #EXTINF:-1 tvg-id="CharapaTV.pe@SD" tvg-name="Charapa TV" tvg-logo="https://i.imgur.com/tFRmMkf.png" tvg-country="PE" tvg-language="English" group-title="General",Charapa TV [1080p]
 https://live-evg10.tv360.bitel.com.pe/bitel/charapatvSRT/playlist.m3u8
-#EXTINF:-1 tvg-id="Chikitoonz.pe@SD" tvg-name="Chikitoonz" tvg-logo="https://chikitoonz.com/site/wp-content/uploads/2024/08/logochikitoonz2.png" tvg-country="PE" tvg-language="English" group-title="Kids",Chikitoonz
-http://45.70.201.81:8000/play/a00p/index.m3u8
+#EXTINF:-1 tvg-id="CNCCajamarca.pe@SD" tvg-name="CNC Cajamarca" tvg-logo="https://i.imgur.com/l9OJjoT.png" tvg-country="PE" tvg-language="English" group-title="General",CNC Cajamarca
+https://7.innovatestream.pe:19360/cnctv/cnctv.m3u8
+#EXTINF:-1 tvg-id="Conecta2TV.pe@SD" tvg-name="Conecta2TV" tvg-logo="https://i.imgur.com/W6FDUwt.png" tvg-country="PE" tvg-language="English" group-title="News",Conecta2TV [720p]
+https://live.obslivestream.com/conecta2/index.m3u8
+#EXTINF:-1 tvg-id="CRTelevision.pe@SD" tvg-name="CR Television" tvg-logo="https://i.imgur.com/oxycMeA.png" tvg-country="PE" tvg-language="English" group-title="General",CR Television [720p]
+https://live.obslivestream.com/crtvmux/index.m3u8
 #EXTINF:-1 tvg-id="CVNTV.pe@SD" tvg-name="CVN TV" tvg-logo="https://i.imgur.com/QF5VUcy.png" tvg-country="PE" tvg-language="English" group-title="General",CVN TV
 https://7.innovatestream.pe:19360/cvntumbes/cvntumbes.m3u8
-#EXTINF:-1 tvg-id="DacTV.pe@SD" tvg-name="Dac TV" tvg-logo="https://i.imgur.com/g4pZ3ZW.jpeg" tvg-country="PE" tvg-language="English" group-title="General",Dac TV [720p]
-https://live-evg8.tv360.bitel.com.pe/bitel/dactvSRT/playlist.m3u8
-#EXTINF:-1 tvg-id="DeltaTV.pe@SD" tvg-name="DeltaTV" tvg-logo="https://i.imgur.com/crttwAR.png" tvg-country="PE" tvg-language="English" group-title="Undefined",DeltaTV
-https://tv2.bitstreaming.net:3539/live/deltanetlive.m3u8
-#EXTINF:-1 tvg-id="ExitosaTV.pe@SD" tvg-name="Exitosa TV" tvg-logo="https://i.imgur.com/pu0BSB7.png" tvg-country="PE" tvg-language="English" group-title="News",Exitosa TV [1080p]
-http://190.93.224.42/EXITOSA/index.m3u8
+#EXTINF:-1 tvg-id="ForoTV.pe@SD" tvg-name="Foro TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTarTiQHz2Pl0Bpx9g7JV_eaz4V4f61wtGyRw&s" tvg-country="PE" tvg-language="English" group-title="Undefined",Foro TV [720p]
+https://mc.servidor.stream:19360/8274/8274.m3u8
+#EXTINF:-1 tvg-id="GeniosTV.pe@SD" tvg-name="Genios TV" tvg-logo="https://i.imgur.com/iH2Lx6E.png" tvg-country="PE" tvg-language="English" group-title="General",Genios TV [1080p]
+https://sc3.wasidata.com/Genios2_1902/video.m3u8
 #EXTINF:-1 tvg-id="ImperialTelevision.pe@SD" tvg-name="Imperial Television" tvg-logo="https://i.imgur.com/eYXqkyN.png" tvg-country="PE" tvg-language="English" group-title="Undefined",Imperial Television [1080p]
 https://live-evg5.tv360.bitel.com.pe/bitel/imperialSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="Karibena.pe@SD" tvg-name="Karibena" tvg-logo="https://i.imgur.com/cgHjg1e.png" tvg-country="PE" tvg-language="English" group-title="Music",Karibena [720p]
 http://187.102.210.46/KARIBENA/index.m3u8
 #EXTINF:-1 tvg-id="Korça +" tvg-name="Korça +" tvg-logo="https://i.imgur.com/TNkme0A.jpg" tvg-country="PE" tvg-language="English" group-title="ALBANIA",Korça + [720p]
 http://32.shqiptv.org/korca/albplus/index.m3u8
-#EXTINF:-1 tvg-id="L1TV.nl@SD" tvg-name="L1" tvg-logo="https://i.imgur.com/SDD5KS5.png" tvg-country="PE" tvg-language="English" group-title="General",L1 [720p]
+#EXTINF:-1 tvg-id="L1TV.nl@SD" tvg-name="L1 TV" tvg-logo="https://i.imgur.com/SDD5KS5.png" tvg-country="PE" tvg-language="English" group-title="General",L1 TV [720p]
 https://d34pj260kw1xmk.cloudfront.net/live/l1/tv/index.m3u8
-#EXTINF:-1 tvg-id="L1Max.pe@SD" tvg-name="L1 Max" tvg-logo="https://i.imgur.com/2fziU2B.png" tvg-country="PE" tvg-language="English" group-title="Sports",L1 Max [1080p]
-http://190.93.224.42/LIGA-1-MAX/index.m3u8
-#EXTINF:-1 tvg-id="Latina.pe@SD" tvg-name="Latina" tvg-logo="https://i.imgur.com/MOsWriY.png" tvg-country="PE" tvg-language="English" group-title="General",Latina [1080p]
+#EXTINF:-1 tvg-id="Latina.pe" tvg-name="Latina" tvg-logo="https://graph.facebook.com/Latina.pe/picture?width=200&height=200" tvg-country="PE" tvg-language="English" group-title="Peru",Latina [1080p]
+https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina/latina.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVLatina.bo@SD" tvg-name="Latina [Mirror 2]" tvg-logo="https://i.imgur.com/V6wxEdh.png" tvg-country="PE" tvg-language="English" group-title="Undefined",Latina [Mirror 2] [1080p]
+https://castv10.plugstreaming.com:19360/redtv/redtv.m3u8
+#EXTINF:-1 tvg-id="Latina.pe@SD" tvg-name="Latina [Mirror 3]" tvg-logo="https://i.imgur.com/MOsWriY.png" tvg-country="PE" tvg-language="English" group-title="General",Latina [Mirror 3] [1080p]
 http://190.93.224.42/LATINA/index.m3u8
-#EXTINF:-1 tvg-id="LatinaClasicos.pe@SD" tvg-name="Latina Clasicos" tvg-logo="https://i.imgur.com/q0dAWyj.png" tvg-country="PE" tvg-language="English" group-title="Series",Latina Clasicos [1080p]
-http://45.171.108.253:8888/LATINA/index.m3u8
-#EXTINF:-1 tvg-id="LatinaNoticias247.pe@SD" tvg-name="Latina Noticias 24/7" tvg-logo="https://assets.rudo.video/assets/latina/live/logoApi_4b43aad719f5bbf7aa2813c2199e6e3e1755620584.png" tvg-country="PE" tvg-language="English" group-title="News",Latina Noticias 24/7 [1080p]
-https://dai.google.com/linear/hls/event/oYQGDqEGTmGdHE_fz9oLlg/master.m3u8
+#EXTINF:-1 tvg-id="MasterTV.pe@SD" tvg-name="Master TV" tvg-logo="https://i.imgur.com/K2ZimRv.png" tvg-country="PE" tvg-language="English" group-title="General",Master TV [720p]
+https://live-evg5.tv360.bitel.com.pe/bitel/mastertvSRT/playlist.m3u8
+#EXTINF:-1 tvg-id="MegaTVJaen.pe@SD" tvg-name="Mega TV Jaen" tvg-logo="https://i.imgur.com/zK1YcpJ.png" tvg-country="PE" tvg-language="English" group-title="General",Mega TV Jaen [1080p]
+https://live-evg5.tv360.bitel.com.pe/bitel/megatv/playlist.m3u8
 #EXTINF:-1 tvg-id="MilenialTV.pe@SD" tvg-name="Milenial TV" tvg-logo="https://i.imgur.com/8ZiNoEa.png" tvg-country="PE" tvg-language="English" group-title="General",Milenial TV
 https://www.milenial.news/salida/milenial.m3u8
+#EXTINF:-1 tvg-id="Nativa.pe@SD" tvg-name="Nativa" tvg-logo="https://i.imgur.com/Y9k9XSO.png" tvg-country="PE" tvg-language="English" group-title="General",Nativa [720p]
+http://187.102.210.46/NATIVATV/index.m3u8
+#EXTINF:-1 tvg-id="NativaTVSatipo.pe@SD" tvg-name="Nativa TV Satipo" tvg-logo="https://i.imgur.com/ScCAgGB.png" tvg-country="PE" tvg-language="English" group-title="General",Nativa TV Satipo [1080p]
+https://live-evg7.tv360.bitel.com.pe/bitel/nativachanchamayoSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="ONDADIGITAL.pe@SD" tvg-name="Ondadigital" tvg-logo="https://i.imgur.com/3R2emx7.jpg" tvg-country="PE" tvg-language="English" group-title="General",Ondadigital [1080p]
 https://tv.ondadigital.pe/ondadigital/index.m3u8
 #EXTINF:-1 tvg-id="OzonoTV.pe@SD" tvg-name="Ozono TV" tvg-logo="https://i.imgur.com/Wkdibpv.png" tvg-country="PE" tvg-language="English" group-title="General",Ozono TV [1080p]
 https://live-evg8.tv360.bitel.com.pe/bitel/ozonotv/playlist.m3u8
-#EXTINF:-1 tvg-id="PanamericanaTV.pe@SD" tvg-name="Panamericana TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Logo_Panamericana_2020.png/1280px-Logo_Panamericana_2020.png" tvg-country="PE" tvg-language="English" group-title="General",Panamericana TV [1080p]
+#EXTINF:-1 tvg-id="PanamericanaTV.pe@SD" tvg-name="Panamericana" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Logo_Panamericana_2020.png/1280px-Logo_Panamericana_2020.png" tvg-country="PE" tvg-language="English" group-title="General",Panamericana [1080p]
 http://45.171.108.253:8888/PANAMERICANA/index.m3u8
+#EXTINF:-1 tvg-id="panamericana.mirror.2" tvg-name="Panamericana [Mirror 2]" tvg-logo="" tvg-country="PE" tvg-language="English" group-title="PE",Panamericana [Mirror 2] [1080p]
+http://190.93.224.42/PANAMERICANA/index.m3u8
 #EXTINF:-1 tvg-id="PBO.pe@SD" tvg-name="PBO" tvg-logo="https://i.imgur.com/vBpxX4S.png" tvg-country="PE" tvg-language="English" group-title="News",PBO [720p]
 http://190.93.224.42/PBO/index.m3u8
+#EXTINF:-1 tvg-id="PiuraTV.pe@SD" tvg-name="PiuraTV" tvg-logo="https://i.imgur.com/KnJAqbd.png" tvg-country="PE" tvg-language="English" group-title="General",PiuraTV [720p]
+https://live-evg7.tv360.bitel.com.pe/bitel/piuratvSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="PlaneaTV.pe@SD" tvg-name="Planea TV" tvg-logo="https://i.imgur.com/EoLhvBN.png" tvg-country="PE" tvg-language="English" group-title="Undefined",Planea TV [1080p]
 https://live-evg8.tv360.bitel.com.pe/bitel/planeatvSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="QollasuyoTV.pe@SD" tvg-name="Qollasuyo TV" tvg-logo="https://i.imgur.com/6bi7fGB.jpeg" tvg-country="PE" tvg-language="English" group-title="General",Qollasuyo TV
@@ -72,12 +90,12 @@ https://live-evg10.tv360.bitel.com.pe/bitel/realtv/playlist.m3u8
 https://live-evg7.tv360.bitel.com.pe/bitel/regiontvSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="RPPTV.pe@SD" tvg-name="RPP TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/36/RPP_logo.png" tvg-country="PE" tvg-language="English" group-title="News",RPP TV [1080p]
 http://190.93.224.42/RPP/index.m3u8
-#EXTINF:-1 tvg-id="RSelvaTV.pe@SD" tvg-name="RSelvaTV" tvg-logo="https://i.imgur.com/DAK5ZnD.png" tvg-country="PE" tvg-language="English" group-title="News",RSelvaTV [720p]
-https://live-evg11.tv360.bitel.com.pe/bitel/selvaticaSRT/playlist.m3u8
-#EXTINF:-1 tvg-id="RumbaMixTV.pe@SD" tvg-name="RumbaMix TV" tvg-logo="https://i.imgur.com/rwA3HIp.png" tvg-country="PE" tvg-language="English" group-title="Music",RumbaMix TV [1080p]
-https://live-evg5.tv360.bitel.com.pe/bitel/mixtvSRT/playlist.m3u8
-#EXTINF:-1 tvg-id="SiscomTV.pe@SD" tvg-name="Siscom TV" tvg-logo="https://i.imgur.com/0JUlFZ4.png" tvg-country="PE" tvg-language="English" group-title="General",Siscom TV
-https://video2.lhdserver.es/siscomtv/live.m3u8
+#EXTINF:-1 tvg-id="SanjuaneraTV.pe@SD" tvg-name="SanjuaneraTV" tvg-logo="https://i.imgur.com/QB3tz0d.png" tvg-country="PE" tvg-language="English" group-title="Music",SanjuaneraTV [720p]
+https://live.obslivestream.com/sanjuanera/index.m3u8
+#EXTINF:-1 tvg-id="SelvaTV.pe@SD" tvg-name="SelvaTV" tvg-logo="https://i.imgur.com/CVgix1C.png" tvg-country="PE" tvg-language="English" group-title="Undefined",SelvaTV
+https://videoserver.tmcreativos.com:2020/hls/selvatv/selvatv.m3u8
+#EXTINF:-1 tvg-id="SolarTelevision.pe@SD" tvg-name="Solar Television" tvg-logo="https://i.imgur.com/ufnWpUf.png" tvg-country="PE" tvg-language="English" group-title="Undefined",Solar Television [720p]
+https://live-evg11.tv360.bitel.com.pe/bitel/solartvSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="StudioPascoTV.pe@SD" tvg-name="Studio Pasco TV" tvg-logo="https://i.imgur.com/zgyNuVE.jpeg" tvg-country="PE" tvg-language="English" group-title="General",Studio Pasco TV [1080p]
 https://live-evg7.tv360.bitel.com.pe/bitel/studiopasco/playlist.m3u8
 #EXTINF:-1 tvg-id="SullanaTV.pe@SD" tvg-name="Sullana TV" tvg-logo="https://i.imgur.com/BOqtK0a.png" tvg-country="PE" tvg-language="English" group-title="General",Sullana TV [720p]
@@ -92,29 +110,25 @@ https://live-evg5.tv360.bitel.com.pe/bitel/telesystemSRT/playlist.m3u8
 http://45.5.57.58:8000/play/a038/index.m3u8
 #EXTINF:-1 tvg-id="TeveEmpresa.pe@SD" tvg-name="Teve Empresa" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/04/07/02/1775503150878/c34840061c94_480_270.png" tvg-country="PE" tvg-language="English" group-title="General",Teve Empresa [1080p]
 https://live-evg8.tv360.bitel.com.pe/bitel/tvempresaSRT/playlist.m3u8
-#EXTINF:-1 tvg-id="Tevesur.pe@SD" tvg-name="Tevesur" tvg-logo="https://i.imgur.com/LcZ2Hhd.jpeg" tvg-country="PE" tvg-language="English" group-title="General",Tevesur [1080p]
-https://live-evg11.tv360.bitel.com.pe/bitel/tevesurSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="Trivu.pe@SD" tvg-name="Trivu" tvg-logo="https://i.imgur.com/QrUYjOS.png" tvg-country="PE" tvg-language="English" group-title="General",Trivu [1080p]
 http://190.93.224.42/TRIVU-TV/index.m3u8
 #EXTINF:-1 tvg-id="TVNorteChiclayo.pe@SD" tvg-name="TV Norte Chiclayo" tvg-logo="https://i.imgur.com/0fg6m2L.png" tvg-country="PE" tvg-language="English" group-title="Undefined",TV Norte Chiclayo [720p]
 https://live-evg5.tv360.bitel.com.pe/bitel/tvnorte/playlist.m3u8
-#EXTINF:-1 tvg-id="TVPeruNoticias.pe@SD" tvg-name="TV Peru Noticias" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/TV_Per%C3%BA_Noticias_-_2019_logo.png/960px-TV_Per%C3%BA_Noticias_-_2019_logo.png" tvg-country="PE" tvg-language="English" group-title="News",TV Peru Noticias [1080p]
+#EXTINF:-1 tvg-id="TVPeruNoticias.pe@SD" tvg-name="Tv Peru Noticias" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/TV_Per%C3%BA_Noticias_-_2019_logo.png/960px-TV_Per%C3%BA_Noticias_-_2019_logo.png" tvg-country="PE" tvg-language="English" group-title="News",Tv Peru Noticias [1080p]
 http://190.93.224.42/TV-PERU-NOTICIAS/index.m3u8
-#EXTINF:-1 tvg-id="TVPeruanisima.pe@SD" tvg-name="TV Peruanisima" tvg-logo="https://i.imgur.com/m50qAVY.png" tvg-country="PE" tvg-language="English" group-title="Music",TV Peruanisima [720p]
-https://k20.usastreams.com:8081/tvperuanisima/index.m3u8
-#EXTINF:-1 tvg-id="UcayalinadeTelevision.pe@SD" tvg-name="Ucayalina de Television" tvg-logo="https://i.imgur.com/jBhfcqy.png" tvg-country="PE" tvg-language="English" group-title="Undefined",Ucayalina de Television [1080p]
-https://live-evg11.tv360.bitel.com.pe/bitel/utv/playlist.m3u8
+#EXTINF:-1 tvg-id="TVPlusChincha.pe@SD" tvg-name="TV+ Chincha" tvg-logo="https://i.imgur.com/bjQpQsu.jpeg" tvg-country="PE" tvg-language="English" group-title="General",TV+ Chincha [720p]
+https://live-evg11.tv360.bitel.com.pe/bitel/tvchincha/playlist.m3u8
+#EXTINF:-1 tvg-id="TeleUno.cr@SD" tvg-name="Tvuno" tvg-logo="https://i.imgur.com/eRwYxc2.png" tvg-country="PE" tvg-language="English" group-title="Undefined",Tvuno [1080p]
+http://tv.teleunotv.cr:1935/TVUNO/TVUNO/playlist.m3u8
 #EXTINF:-1 tvg-id="UranioTV.pe@SD" tvg-name="Uranio TV" tvg-logo="https://i.imgur.com/EeNpfIr.png" tvg-country="PE" tvg-language="English" group-title="Undefined",Uranio TV [720p]
 https://live-evg8.tv360.bitel.com.pe/bitel/uranioyurimaguasSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="ViaAltomayo.pe@SD" tvg-name="Via Altomayo" tvg-logo="https://i.imgur.com/aJ4XExn.png" tvg-country="PE" tvg-language="English" group-title="General",Via Altomayo [720p]
 https://live.obslivestream.com/viaaltomayomux/index.m3u8
+#EXTINF:-1 tvg-id="VisionSur.pe@SD" tvg-name="Vision Sur" tvg-logo="https://i.imgur.com/AbZYWEQ.png" tvg-country="PE" tvg-language="English" group-title="General",Vision Sur [1080p]
+https://live-evg8.tv360.bitel.com.pe/bitel/visionsur/playlist.m3u8
 #EXTINF:-1 tvg-id="VivaTVYurimaguas.pe@SD" tvg-name="Viva TV Yurimaguas" tvg-logo="https://i.imgur.com/GkSoxhx.png" tvg-country="PE" tvg-language="English" group-title="Undefined",Viva TV Yurimaguas [720p]
 https://live.obslivestream.com/vivatv/index.m3u8
-#EXTINF:-1 tvg-id="WillaxTV.pe@SD" tvg-name="Willax" tvg-logo="https://i.imgur.com/bZnDDPH.png" tvg-country="PE" tvg-language="English" group-title="General",Willax [1080p]
-http://190.93.224.42/WILLAX/index.m3u8
 #EXTINF:-1 tvg-id="YurimaguasTV.pe@SD" tvg-name="Yurimaguas TV" tvg-logo="https://i.imgur.com/VWC6Pt1.png" tvg-country="PE" tvg-language="English" group-title="General",Yurimaguas TV [720p]
 https://live-evg7.tv360.bitel.com.pe/bitel/yurimaguastvSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="Yurivision.pe@SD" tvg-name="Yurivision" tvg-logo="https://i.imgur.com/VhWuaER.jpeg" tvg-country="PE" tvg-language="English" group-title="General",Yurivision [1080p]
 https://live-evg5.tv360.bitel.com.pe/bitel/yurivisionSRT/playlist.m3u8
-#EXTINF:-1 tvg-id="ZeleveTV.pe@SD" tvg-name="Zeleve" tvg-logo="https://i.imgur.com/CGWaunJ.jpeg" tvg-country="PE" tvg-language="English" group-title="General",Zeleve [720p]
-https://live-evg11.tv360.bitel.com.pe/bitel/zeleve/playlist.m3u8

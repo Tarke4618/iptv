@@ -3,31 +3,51 @@
 #EXTINF:-1 tvg-id="TeleNostalgia.co@SD" tvg-name="A01Q" tvg-logo="https://i.imgur.com/WZeMZNy.png" tvg-country="United States" tvg-language="English" group-title="Classic",A01Q
 http://38.134.250.110:8000/play/a01q/index.m3u8
 #EXTINF:-1 tvg-id="a06y" tvg-name="A06Y" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Classic",A06Y
+http://168.196.127.137:6001/play/a06y/index.m3u8
+#EXTINF:-1 tvg-id="a06y.mirror.2" tvg-name="A06Y [Mirror 2]" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Classic",A06Y [Mirror 2]
 http://181.78.211.244:8005/play/a06y/index.m3u8
 #EXTINF:-1 tvg-id="Westerns4U.us@SD" tvg-name="A0RQ" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Classic",A0RQ
 http://181.224.255.210:8001/play/a0rq/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNA70sMovies.ru@HD" tvg-name="ANTENNA 70s Movies" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/70s/picon.png" tvg-country="RU" tvg-language="English" group-title="Classic",ANTENNA 70s Movies
 https://live.antenna-tv.com/70s/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNA80sMovies.ru@HD" tvg-name="ANTENNA 80s Movies" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/80s/picon.png" tvg-country="RU" tvg-language="English" group-title="Classic",ANTENNA 80s Movies
+https://live.antenna-tv.com/80s/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAHollywoodClassics.ru@HD" tvg-name="ANTENNA Hollywood Classics" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/gollivud-klassika/picon.png" tvg-country="RU" tvg-language="English" group-title="Classic",ANTENNA Hollywood Classics
 https://live.antenna-tv.com/gollivud-klassika/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNANoir.ru@HD" tvg-name="ANTENNA Noir" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/noir/picon.png" tvg-country="RU" tvg-language="English" group-title="Classic",ANTENNA Noir
+https://live.antenna-tv.com/noir/index.m3u8
+#EXTINF:-1 tvg-id="AWTV.br@HD" tvg-name="AWTV" tvg-logo="https://i.imgur.com/2tdMyef.png" tvg-country="United States" tvg-language="English" group-title="Classic",AWTV
+#EXTVLCOPT:http-referrer=https://awtv.com.br
+#EXTKODIPROP:https://awtv.nuvemplay.live/hls/stream.m3u8=Referer=https%3A%2F%2Fawtv.com.br
+https://awtv.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="BeverlyHillbillies.us@US" tvg-name="Beverly Hillbillies [Mirror 3]" tvg-logo="https://i.imgur.com/OV9hT93.png" tvg-country="US" tvg-language="English" group-title="Classic",Beverly Hillbillies [Mirror 3]
 https://jmp2.uk/plu-5f7796e470510900070d4e3d.m3u8
+#EXTINF:-1 tvg-id="ThikrayatTV.sa@SD" tvg-name="Bitmovin Thikrayat" tvg-logo="https://i.imgur.com/AKa1X9d.png" tvg-country="United States" tvg-language="English" group-title="Classic",Bitmovin Thikrayat [1080p]
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thikrayat/8cfa8fe0c96275735745b89c683b27e3/index.m3u8
+#EXTINF:-1 tvg-id="3CatPlatsbruts.es@SD" tvg-name="Ccma Channel2" tvg-logo="https://i.imgur.com/49ZENis.png" tvg-country="United States" tvg-language="English" group-title="Classic",Ccma Channel2 [1080p]
+https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8
 #EXTINF:-1 tvg-id="CCTVNostalgiaTheater.cn@HD" tvg-name="CCTV-Nostalgia Theater" tvg-logo="https://i.imgur.com/TVs9PBc.png" tvg-country="CN" tvg-language="English" group-title="Classic",CCTV-Nostalgia Theater
 http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CinevaultWesterns.us@SD" tvg-name="Cinevault Westerns" tvg-logo="https://i.imgur.com/K1W137J.png" tvg-country="United States" tvg-language="English" group-title="Classic",Cinevault Westerns [480p]
-https://gsn-cinevault-westerns-2-us.roku.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="ClassicTV.ir@SD" tvg-name="Classic TV" tvg-logo="" tvg-country="United States" tvg-language="English" group-title="Classic",Classic TV
-https://clshls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="XtremaCineClasico.ar@SD" tvg-name="Cineclasico" tvg-logo="https://i.imgur.com/j91M4Yf.png" tvg-country="United States" tvg-language="English" group-title="Classic",Cineclasico
+#EXTVLCOPT:http-referrer=https://xtrematv.com/?p=1460
+#EXTKODIPROP:https://stmv6.voxtvhd.com.br/cineclasico/cineclasico/playlist.m3u8=Referer=https%3A%2F%2Fxtrematv.com%2F%3Fp%3D1460
+https://stmv6.voxtvhd.com.br/cineclasico/cineclasico/playlist.m3u8
 #EXTINF:-1 tvg-id="ClassicTVCrimeDrama.us@SD" tvg-name="Classic TV Crime Drama" tvg-logo="https://images.pluto.tv/channels/61325c4f982acd000723287e/colorLogoPNG.png" tvg-country="US" tvg-language="English" group-title="Classic",Classic TV Crime Drama
 https://jmp2.uk/plu-61325c4f982acd000723287e.m3u8
 #EXTINF:-1 tvg-id="ClassicTVDrama.us@SD" tvg-name="Classic TV Drama [Mirror 2]" tvg-logo="https://i.imgur.com/XHQxv0x.png" tvg-country="US" tvg-language="English" group-title="Classic",Classic TV Drama [Mirror 2]
 https://jmp2.uk/plu-5f15e3cccf49290007053c67.m3u8
 #EXTINF:-1 tvg-id="ClassicTVFamilies.us@US" tvg-name="Classic TV: Families" tvg-logo="https://images.pluto.tv/channels/62e91af00c43540007f2bb43/colorLogoPNG.png" tvg-country="US" tvg-language="English" group-title="Classic",Classic TV: Families
 https://jmp2.uk/plu-61325d18f5166c00081b84e0.m3u8
-#EXTINF:-1 tvg-id="TVSTalkNetwork.us@SD" tvg-name="Gusa Tvstalk" tvg-logo="https://i.imgur.com/WsaVAhx.png" tvg-country="United States" tvg-language="English" group-title="Classic",Gusa Tvstalk [480p]
-https://rpn.bozztv.com/gusa/gusa-TVStalk/index.m3u8
-#EXTINF:-1 tvg-id="TVSWesternMovie.us@SD" tvg-name="Gusa Tvswesternmovies" tvg-logo="https://i.imgur.com/dwr98qb.png" tvg-country="United States" tvg-language="English" group-title="Classic",Gusa Tvswesternmovies [720p]
-https://rpn.bozztv.com/gusa/gusa-tvswesternmovies/index.m3u8
+#EXTINF:-1 tvg-id="ClassicTVFamilies.us@CA" tvg-name="Classic TV: Families CA" tvg-logo="https://images.pluto.tv/channels/62e91af00c43540007f2bb43/colorLogoPNG.png" tvg-country="United States" tvg-language="English" group-title="Classic",Classic TV: Families CA
+https://jmp2.uk/plu-62e91af00c43540007f2bb43.m3u8
+#EXTINF:-1 tvg-id="TVSClassicMovies.us@SD" tvg-name="Gusa Tvsclassicmovies" tvg-logo="https://i.imgur.com/st1xMsw.png" tvg-country="United States" tvg-language="English" group-title="Classic",Gusa Tvsclassicmovies
+https://rpn.bozztv.com/gusa/gusa-tvsclassicmovies/index.m3u8
+#EXTINF:-1 tvg-id="TVSMainstreet.us@SD" tvg-name="Gusa Tvsmainst" tvg-logo="https://i.imgur.com/N9nQpnP.png" tvg-country="United States" tvg-language="English" group-title="Classic",Gusa Tvsmainst [720p]
+https://rpn.bozztv.com/gusa/gusa-tvsmainst/index.m3u8
+#EXTINF:-1 tvg-id="TVSCipherNetwork.us@SD" tvg-name="Gusa Tvsmystery" tvg-logo="https://i.imgur.com/yyz1S2W.png" tvg-country="United States" tvg-language="English" group-title="Classic",Gusa Tvsmystery
+https://rpn.bozztv.com/gusa/gusa-tvsmystery/index.m3u8
+#EXTINF:-1 tvg-id="TVSNostalgiaMovies.us@SD" tvg-name="Gusa Tvsnostalgiamovies" tvg-logo="https://i.imgur.com/w4fxiKi.png" tvg-country="United States" tvg-language="English" group-title="Classic",Gusa Tvsnostalgiamovies [480p]
+https://rpn.bozztv.com/gusa/gusa-tvsNostalgiaMovies/index.m3u8
 #EXTINF:-1 tvg-id="MacGyver.us@BR" tvg-name="MacGyver" tvg-logo="https://images.pluto.tv/channels/63eb9dc84e83e70008abea92/colorLogoPNG.png" tvg-country="US" tvg-language="English" group-title="Classic",MacGyver
 https://jmp2.uk/plu-63eb9dc84e83e70008abea92.m3u8
 #EXTINF:-1 tvg-id="MacGyver.us@LatAm" tvg-name="MacGyver LatAm" tvg-logo="https://images.pluto.tv/channels/63eb9dc84e83e70008abea92/colorLogoPNG.png" tvg-country="United States" tvg-language="English" group-title="Classic",MacGyver LatAm
@@ -36,20 +56,14 @@ https://jmp2.uk/plu-63eb95baa99571000898a078.m3u8
 https://tv.patefona.com/tv/live.m3u8
 #EXTINF:-1 tvg-id="PlutoTVClassicTV.de@GB" tvg-name="Pluto TV Classic TV [Mirror 2]" tvg-logo="https://images.pluto.tv/channels/5d134a74ca91eedee1630faa/colorLogoPNG.png" tvg-country="DE" tvg-language="English" group-title="Classic",Pluto TV Classic TV [Mirror 2]
 https://jmp2.uk/plu-5d134a74ca91eedee1630faa.m3u8
+#EXTINF:-1 tvg-id="PlutoTVDesenhosClassicos.us@BR" tvg-name="Pluto TV Desenhos Classicos" tvg-logo="https://images.pluto.tv/channels/655e5c4d2c46f3000877a54b/colorLogoPNG.png" tvg-country="US" tvg-language="English" group-title="Classic",Pluto TV Desenhos Classicos
+https://jmp2.uk/plu-655e5c4d2c46f3000877a54b.m3u8
 #EXTINF:-1 tvg-id="PlutoTVRetroCrimeDrama.us@CA" tvg-name="Pluto TV Retro Crime Drama" tvg-logo="https://images.pluto.tv/channels/630f1e6073bd1800082107f0/colorLogoPNG.png" tvg-country="US" tvg-language="English" group-title="Classic",Pluto TV Retro Crime Drama
 https://jmp2.uk/plu-630f1e6073bd1800082107f0.m3u8
-#EXTINF:-1 tvg-id="PlutoTVSeriesRetro.us@LatAm" tvg-name="Pluto TV Series Retro [Mirror 2]" tvg-logo="https://images.pluto.tv/channels/5de802659167b10009e7deba/colorLogoPNG.png" tvg-country="US" tvg-language="English" group-title="Classic",Pluto TV Series Retro [Mirror 2]
+#EXTINF:-1 tvg-id="PlutoTVSeriesRetro.us@LatAm" tvg-name="Pluto TV Series Retro" tvg-logo="https://images.pluto.tv/channels/5de802659167b10009e7deba/colorLogoPNG.png" tvg-country="US" tvg-language="English" group-title="Classic",Pluto TV Series Retro
 https://jmp2.uk/plu-5de802659167b10009e7deba.m3u8
 #EXTINF:-1 tvg-id="PlutoTVSherlock.de@GB" tvg-name="Pluto TV Sherlock" tvg-logo="https://images.pluto.tv/channels/5dc2c00abfed110009d97243/colorLogoPNG.png" tvg-country="DE" tvg-language="English" group-title="Classic",Pluto TV Sherlock
 https://jmp2.uk/plu-5dc2c00abfed110009d97243.m3u8
-#EXTINF:-1 tvg-id="RetroTV.us@East" tvg-name="Retro TV" tvg-logo="https://i.imgur.com/ofairB5.png" tvg-country="RU" tvg-language="English" group-title="Classic",Retro TV [720p]
-https://freecast-lukentvlive.vgcdn.net/out/v1/665e9f91614b43b0a0654e9317f1d9f3/index.m3u8
-#EXTINF:-1 tvg-id="RiahTV.us@HD" tvg-name="Riah TV" tvg-logo="https://riahstudio.github.io/riah-tv/logo-512.png" tvg-country="United States" tvg-language="English" group-title="Classic",Riah TV [720p]
-https://tv.riahstudio.com/live.m3u8
-#EXTINF:-1 tvg-id="RotanaClassic.sa@SD" tvg-name="Rotana Classic" tvg-logo="https://i.imgur.com/pMMUvkt.png" tvg-country="SA" tvg-language="English" group-title="Classic",Rotana Classic [480p]
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="telenostalgia" tvg-name="Telenostalgia" tvg-logo="" tvg-country="CO" tvg-language="English" group-title="Classic",Telenostalgia [720p]
-http://190.124.20.69/TeleNostalgia/index.m3u8
 #EXTINF:-1 tvg-id="TheAndyGriffithShow.us@SD" tvg-name="The Andy Griffith Show" tvg-logo="https://images.pluto.tv/channels/62e9145ec07f2a00070e68dc/colorLogoPNG.png" tvg-country="US" tvg-language="English" group-title="Classic",The Andy Griffith Show
 https://jmp2.uk/plu-60f75178e7f8aa0007e9c259.m3u8
 #EXTINF:-1 tvg-id="TheAndyGriffithShow.us@CA" tvg-name="The Andy Griffith Show CA" tvg-logo="https://images.pluto.tv/channels/62e9145ec07f2a00070e68dc/colorLogoPNG.png" tvg-country="United States" tvg-language="English" group-title="Classic",The Andy Griffith Show CA
@@ -58,11 +72,19 @@ https://jmp2.uk/plu-62e9145ec07f2a00070e68dc.m3u8
 https://linear-1080.frequency.stream/dist/cineverse/1080/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="TheLoveBoat.us@SD" tvg-name="The Love Boat [Mirror 2]" tvg-logo="https://images.pluto.tv/channels/62e91563ce7ce300076f917e/colorLogoPNG.png" tvg-country="US" tvg-language="English" group-title="Classic",The Love Boat [Mirror 2]
 https://jmp2.uk/plu-5f7794a788d29000079d2f07.m3u8
-#EXTINF:-1 tvg-id="ThikrayatTV.sa@SD" tvg-name="Thikrayat TV" tvg-logo="https://i.imgur.com/AKa1X9d.png" tvg-country="SA" tvg-language="English" group-title="Classic",Thikrayat TV [1080p]
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thikrayat/8cfa8fe0c96275735745b89c683b27e3/index.m3u8
+#EXTINF:-1 tvg-id="TimelessTV.us@SD" tvg-name="Timelesstv" tvg-logo="https://i.imgur.com/bjcpeVH.png" tvg-country="United States" tvg-language="English" group-title="Classic",Timelesstv
+https://timelesstv1.b-cdn.net/hls/TimelessTV.m3u8
+#EXTINF:-1 tvg-id="TVSPetParadeNetwork.us@SD" tvg-name="TVS Pet Parade Network" tvg-logo="https://i.imgur.com/oGE1MOP.png" tvg-country="US" tvg-language="English" group-title="Classic",TVS Pet Parade Network [480p]
+https://rpn.bozztv.com/gusa/gusa-petparadenetwork/index.m3u8
+#EXTINF:-1 tvg-id="TVSTalkNetwork.us@SD" tvg-name="TVS Talk Network" tvg-logo="https://i.imgur.com/WsaVAhx.png" tvg-country="US" tvg-language="English" group-title="Classic",TVS Talk Network [720p]
+https://rpn.bozztv.com/gusa/gusa-TVStalk/index.m3u8
+#EXTINF:-1 tvg-id="TVSTallyHo.us@SD" tvg-name="TVS Tally Ho" tvg-logo="https://i.imgur.com/JlFwnDD.png" tvg-country="US" tvg-language="English" group-title="Classic",TVS Tally Ho [480p]
+https://rpn.bozztv.com/gusa/gusa-tvstallyho/index.m3u8
+#EXTINF:-1 tvg-id="TVSTavern.us@SD" tvg-name="TVS Tavern" tvg-logo="https://i.imgur.com/3GTIs4j.png" tvg-country="US" tvg-language="English" group-title="Classic",TVS Tavern [720p]
+https://rpn.bozztv.com/gusa/gusa-tavern/index.m3u8
+#EXTINF:-1 tvg-id="TVSWesternMovie.us@SD" tvg-name="TVS Western Movie" tvg-logo="https://i.imgur.com/dwr98qb.png" tvg-country="US" tvg-language="English" group-title="Classic",TVS Western Movie
+https://rpn.bozztv.com/gusa/gusa-tvswesternmovies/index.m3u8
 #EXTINF:-1 tvg-id="WesternTV.us@SD" tvg-name="Western TV [Mirror 2]" tvg-logo="https://i.imgur.com/nNy9oTx.png" tvg-country="US" tvg-language="English" group-title="Classic",Western TV [Mirror 2]
 https://jmp2.uk/plu-5e8df4bc16e34700077e77d3.m3u8
-#EXTINF:-1 tvg-id="ZBCinema.in@HD" tvg-name="Zbcinema" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ZBCINEMA.png" tvg-country="IN" tvg-language="Hindi" group-title="Classic",Zbcinema [1080p]
-https://server.zillarbarta.com/ZBCINEMA/index.m3u8
 #EXTINF:-1 tvg-id="zeeclassic" tvg-name="Zeeclassic" tvg-logo="" tvg-country="IN" tvg-language="Hindi" group-title="Classic",Zeeclassic [480p]
 http://107.167.16.138/zeeclassic/index.m3u8?token=test
