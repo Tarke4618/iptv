@@ -1,6 +1,39 @@
-#EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="NHKGeneralTV.jp@JOJGDTV" tvg-name="NHK General TV JOJG-DTV" tvg-logo="https://i.imgur.com/fAZ2BEZ.png" tvg-country="Japan" tvg-language="Japanese" group-title="General",NHK General TV JOJG-DTV [1080p]
-https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8
-#EXTINF:-1 tvg-id="nhk.world.jap.n.en" tvg-name="NHK World Japón EN" tvg-logo="https://graph.facebook.com/nhkworld/picture?width=200&height=200" tvg-country="Japan" tvg-language="Japanese" group-title="Int. Asia",NHK World Japón EN [720p]
+#EXTINF:-1 tvg-id="nhk.world.japón.en" tvg-name="NHK World Japón EN" tvg-logo="https://graph.facebook.com/nhkworld/picture?width=200&height=200" tvg-country="Japan" tvg-language="Japanese" group-title="Int. Asia",NHK World Japón EN [720p]
 https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
+#EXTINF:-1 tvg-id="TBSTV.kr@SD" tvg-name="Tbs Tv Web" tvg-logo="https://i.imgur.com/iOnWS6V.png" tvg-country="Japan" tvg-language="Japanese" group-title="Undefined",Tbs Tv Web [1080p]
+https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="kids" tvg-name="アニメ" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/kids/channel_logo" tvg-country="Japan" tvg-language="Japanese" group-title="Japan",アニメ [1080p]
+https://livetv.fastv.jp/channel_assembly/69608FB2725E0FA3B972/master.m3u8
+#EXTINF:-1 tvg-id="camng" tvg-name="キャンプ" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/camng/channel_logo" tvg-country="Japan" tvg-language="Japanese" group-title="Japan",キャンプ [1080p]
+https://livetv.fastv.jp/channel_assembly/69607E1D725E0FB5AC23/master.m3u8
+#EXTINF:-1 tvg-id="17live" tvg-name="ニュース" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/17live/channel_logo" tvg-country="Japan" tvg-language="Japanese" group-title="Japan",ニュース [1080p]
+https://ssai.gumgum.com/gs/stream/master/bbm/content.m3u8?stream_url=https%3A%2F%2Flivetv.fastv.jp%2Fchannel_assembly%2F699989FA00007532CED8%2Fmaster.m3u8&gg.ads.publisher_app_name=FASTV&gg.ads.publisher_app_bundle=jp.fastv.gtv.tvapp&gg.ads.publisher_app_url=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Djp.fastv.gtv.tvapp&gg.ads.content_channel=17news
+#EXTINF:-1 tvg-id="comdy" tvg-name="バラエティ" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/comdy/channel_logo" tvg-country="Japan" tvg-language="Japanese" group-title="Japan",バラエティ [1080p]
+https://livetv.fastv.jp/channel_assembly/696082290000105F1525/master.m3u8
+#EXTINF:-1 tvg-id="busns" tvg-name="ビジネス" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/busns/channel_logo" tvg-country="Japan" tvg-language="Japanese" group-title="Japan",ビジネス [1080p]
+https://ssai.gumgum.com/gs/stream/master/bbm/content.m3u8?stream_url=https%3A%2F%2Flivetv.fastv.jp%2Fchannel_assembly%2F69607EBD725E0F65BEE4%2Fmaster.m3u8&gg.ads.publisher_app_name=FASTV&gg.ads.publisher_app_bundle=jp.fastv.gtv.tvapp&gg.ads.publisher_app_url=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Djp.fastv.gtv.tvapp&gg.ads.content_channel=business
+#EXTINF:-1 tvg-id="news1" tvg-name="九州" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/news1/channel_logo" tvg-country="Japan" tvg-language="Japanese" group-title="Japan",九州 [1080p]
+https://livetv.fastv.jp/channel_assembly/696090F573F51039B31F/master.m3u8
+#EXTINF:-1 tvg-id="hokkaido" tvg-name="北海道" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/hokkaido/channel_logo" tvg-country="Japan" tvg-language="Japanese" group-title="Japan",北海道 [1080p]
+https://livetv.fastv.jp/channel_assembly/69998D0964B83951E552/master.m3u8
+#EXTINF:-1 tvg-id="goshogi" tvg-name="囲碁・将棋" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/goshogi/channel_logo" tvg-country="Japan" tvg-language="Japanese" group-title="Japan",囲碁・将棋 [1080p]
+https://livetv.fastv.jp/channel_assembly/69998C7B725E30DA4170/master.m3u8
+#EXTINF:-1 tvg-id="travl" tvg-name="料理" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/travl/channel_logo" tvg-country="Japan" tvg-language="Japanese" group-title="Japan",料理 [1080p]
+https://livetv.fastv.jp/channel_assembly/696095BC725E0FE5F3E9/master.m3u8
+#EXTINF:-1 tvg-id="recip" tvg-name="旅行" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/recip/channel_logo" tvg-country="Japan" tvg-language="Japanese" group-title="Japan",旅行 [1080p]
+https://livetv.fastv.jp/channel_assembly/6960965C64B80F2C027D/master.m3u8
+#EXTINF:-1 tvg-id="samri" tvg-name="時代劇" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/samri/channel_logo" tvg-country="Japan" tvg-language="Japanese" group-title="Japan",時代劇 [1080p]
+https://livetv.fastv.jp/channel_assembly/696074B664B80F46A876/master.m3u8
+#EXTINF:-1 tvg-id="tokai" tvg-name="東海" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/tokai/channel_logo" tvg-country="Japan" tvg-language="Japanese" group-title="Japan",東海 [1080p]
+https://livetv.fastv.jp/channel_assembly/69998DB5725E30535DA6/master.m3u8
+#EXTINF:-1 tvg-id="jpthp" tvg-name="落語" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/jpthp/channel_logo" tvg-country="Japan" tvg-language="Japanese" group-title="Japan",落語 [1080p]
+https://livetv.fastv.jp/channel_assembly/69608EE9725E0F73BF30/master.m3u8
+#EXTINF:-1 tvg-id="krdrm" tvg-name="韓流" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/krdrm/channel_logo" tvg-country="Japan" tvg-language="Japanese" group-title="Japan",韓流 [1080p]
+https://livetv.fastv.jp/channel_assembly/6960905473F5101B6A17/master.m3u8
+#EXTINF:-1 tvg-id="asdrm" tvg-name="ｱｼﾞｱﾄﾞﾗﾏ" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/asdrm/channel_logo" tvg-country="Japan" tvg-language="Japanese" group-title="Japan",ｱｼﾞｱﾄﾞﾗﾏ [1080p]
+https://livetv.fastv.jp/channel_assembly/696078CF64B81069221E/master.m3u8
+#EXTINF:-1 tvg-id="entns" tvg-name="ｴﾝﾀﾒﾆｭｰｽ" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/entns/channel_logo" tvg-country="Japan" tvg-language="Japanese" group-title="Japan",ｴﾝﾀﾒﾆｭｰｽ [1080p]
+https://livetv.fastv.jp/channel_assembly/6960899D64B80F9C740C/master.m3u8
+#EXTINF:-1 tvg-id="snyon" tvg-name="ﾌｧｯｼｮﾝ" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/snyon/channel_logo" tvg-country="Japan" tvg-language="Japanese" group-title="Japan",ﾌｧｯｼｮﾝ [1080p]
+https://livetv.fastv.jp/channel_assembly/69609952725E0FA3B987/master.m3u8

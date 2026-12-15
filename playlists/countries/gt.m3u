@@ -1,12 +1,17 @@
-#EXTM3U
 #EXTM3U url-tvg="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://iptv-org.github.io/epg.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="Guatevision.gt@SD" tvg-name="Guatevision" tvg-logo="https://i.imgur.com/mbmHPnO.png" tvg-country="GT" tvg-language="English" group-title="News",Guatevision
-http://200.115.120.1:8000/play/ca066/index.m3u8
-#EXTINF:-1 tvg-id="NimTV.gt@SD" tvg-name="Nim TV" tvg-logo="https://i.imgur.com/mBNOSzl.png" tvg-country="GT" tvg-language="English" group-title="General",Nim TV
-https://cdn.streamhispanatv.net:3210/live/nimtvgtlive.m3u8
-#EXTINF:-1 tvg-id="PenielTVBibliaAbierta.gt@SD" tvg-name="Penielbibliaabierta" tvg-logo="https://i.ibb.co/j3gGwYk/D64575438be2a3a54fdf64d4035ade48.png" tvg-country="GT" tvg-language="English" group-title="Religious",Penielbibliaabierta [480p]
-https://s.emisoras.tv:8081/penielbibliaabierta/index.m3u8
-#EXTINF:-1 tvg-id="PenielMusical.gt@SD" tvg-name="Penielmusical" tvg-logo="https://i.imgur.com/IFQbGEf.png" tvg-country="GT" tvg-language="English" group-title="Religious",Penielmusical [480p]
+#EXTINF:-1 tvg-id="BarbeTV.gt@SD" tvg-name="Barbe TV" tvg-logo="https://i.imgur.com/2Sekew2.png" tvg-country="GT" tvg-language="Spanish" group-title="General",Barbe TV
+https://cdn.streamhispanatv.net:3549/live/barbetvlive.m3u8
+#EXTINF:-1 tvg-id="Canal13.gt@SD" tvg-name="Canal 13" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f2/Canal_13_Guatemala_Logo.svg" tvg-country="GT" tvg-language="Spanish" group-title="General",Canal 13
+http://168.196.127.137:6001/play/a064/index.m3u8
+#EXTINF:-1 tvg-id="PenielKY.gt@SD" tvg-name="Peniel K&Y" tvg-logo="https://i.imgur.com/YtPRKmS.png" tvg-country="GT" tvg-language="Spanish" group-title="Religious",Peniel K&Y [480p]
+https://s.emisoras.tv:8081/penielkids/index.m3u8
+#EXTINF:-1 tvg-id="PenielMusical.gt@SD" tvg-name="Peniel Musical" tvg-logo="https://i.imgur.com/IFQbGEf.png" tvg-country="GT" tvg-language="Spanish" group-title="Religious",Peniel Musical [480p]
 https://s.emisoras.tv:8081/penielmusical/index.m3u8
-#EXTINF:-1 tvg-id="VeaCanal.gt@SD" tvg-name="Vea Canal" tvg-logo="https://i.imgur.com/oPJlbNf.png" tvg-country="GT" tvg-language="English" group-title="Undefined",Vea Canal
+#EXTINF:-1 tvg-id="PenielTVBibliaAbierta.gt@SD" tvg-name="Peniel TV Biblia Abierta" tvg-logo="https://i.ibb.co/j3gGwYk/D64575438be2a3a54fdf64d4035ade48.png" tvg-country="GT" tvg-language="Spanish" group-title="Religious",Peniel TV Biblia Abierta [480p]
+https://s.emisoras.tv:8081/penielbibliaabierta/index.m3u8
+#EXTINF:-1 tvg-id="SolTV.gt@SD" tvg-name="Sol TV" tvg-logo="https://i.ibb.co/YXYv8sf/logo-soltv2.png" tvg-country="GT" tvg-language="Spanish" group-title="General",Sol TV
+https://cdn.streamhispanatv.net:3409/live/soltvlive.m3u8
+#EXTINF:-1 tvg-id="Telecosta.gt@SD" tvg-name="Telecosta" tvg-logo="https://www.telecostaescuintla.com/gallery_gen/f57408fa00aca6d969248be4b56b48e6.png" tvg-country="GT" tvg-language="Spanish" group-title="Undefined",Telecosta
+https://tv91.hostingnuclear.com:19360/telecosta/telecosta.m3u8
+#EXTINF:-1 tvg-id="VeaCanal.gt@SD" tvg-name="Vea Canal" tvg-logo="https://i.imgur.com/oPJlbNf.png" tvg-country="GT" tvg-language="Spanish" group-title="Undefined",Vea Canal
 http://181.78.106.127:5000/play/ca090/index.m3u8
