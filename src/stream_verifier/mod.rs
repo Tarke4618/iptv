@@ -83,7 +83,7 @@ impl StreamVerifier {
         );
 
         // Previously published URLs are a scheduling hint, never a substitute for a fresh check.
-        let previous: HashSet<String> =
+        let mut previous: HashSet<String> =
             match tokio::fs::read_to_string(&self.previous_playlist).await {
                 Ok(text) => text
                     .lines()
@@ -96,6 +96,13 @@ impl StreamVerifier {
                     HashSet::new()
                 }
             };
+        // Include backups and recently recovered stations, even after a run
+        // from a region where some of them were unavailable.
+        for ch in &channels {
+            if !previous.contains(&ch.stream_url) && health_cache.recently_live(&ch.stream_url) {
+                previous.insert(ch.stream_url.clone());
+            }
+        }
         let mut schedule = schedule::Schedule::new(channels, &previous);
         drop(previous);
         let pb = indicatif::ProgressBar::new(total as u64);

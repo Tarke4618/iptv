@@ -75,20 +75,38 @@ def download(url):
         print(f"::warning::Guide unavailable: {url} ({error})")
 
 
+def timeline(items):
+    # Some providers interleave several regional schedules under a single
+    # XMLTV ID. Prefer a continuous sequence of real slots over overlapping
+    # listings and multi-day filler. Earliest finish keeps the most full slots.
+    result = []
+    for event in sorted(set(items), key=lambda item: (item[1], item[0], item[2])):
+        start, stop, _ = event
+        if stop - start > 86400 or (result and start < result[-1][1]):
+            continue
+        result.append(event)
+    return result
+
+
 def match(stations, sources):
     ids, names = {}, defaultdict(set)
     for labels, events in sources:
         for tvg, items in events.items():
             if not tvg:
                 continue
-            key = tvg.casefold().split("@")[0]
-            if key not in ids or len(items) > len(ids[key]):
-                ids[key] = sorted(set(items))
+            key = tvg.casefold()
+            listings = timeline(items)
+            if not listings:
+                continue
+            if key not in ids or len(listings) > len(ids[key]):
+                ids[key] = listings
             alias = name_key(labels.get(tvg, ""))
             if len(alias) >= 4:
                 names[alias].add(key)
     for station in stations:
-        key = station["tvg"].casefold().split("@")[0]
+        key = station["tvg"].casefold()
+        if key not in ids:
+            key = key.split("@")[0]
         if key not in ids:
             options = names.get(name_key(station["name"]), set())
             country = station["country"].lower()

@@ -67,6 +67,8 @@ def validate(root, prune):
                     key, items = json.loads(line)
                     if key not in ids or key in seen or not all(a < b and t for a, b, t in items):
                         raise ValueError("Invalid channel or program in TV guide")
+                    if not items or any(a[1] > b[0] for a, b in zip(items, items[1:])):
+                        raise ValueError("Empty or overlapping TV guide listings")
                     seen.add(key)
                     programs += len(items)
             if programs != guide["programs"] or len(seen) != guide["channels"]:
