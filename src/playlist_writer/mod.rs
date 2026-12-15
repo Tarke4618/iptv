@@ -76,11 +76,10 @@ fn add<'a>(groups: &mut Groups<'a>, name: &str, ch: &'a Channel, extra: bool) {
         return;
     }
     let group = groups.entry(safe_filename(name)).or_default();
-    let title = if name.eq_ignore_ascii_case("news") {
-        "News"
-    } else {
-        name
-    };
+    let title = ["News", "Movies", "Music", "Sports"]
+        .into_iter()
+        .find(|title| name.eq_ignore_ascii_case(title))
+        .unwrap_or(name);
     if group.title.is_empty() || title < group.title.as_str() {
         group.title = title.into();
     }

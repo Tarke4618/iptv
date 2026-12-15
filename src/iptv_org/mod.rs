@@ -12,6 +12,7 @@ use crate::models::{CatalogEntry, Channel, RawIPTVChannel, RawIPTVLogo, normaliz
 pub struct IPTVOrgCatalog {
     pub channels: HashMap<String, CatalogEntry>,
     pub logos: HashMap<String, String>,
+    pub(crate) languages: HashMap<String, String>,
     // Ambiguous names must not silently inherit a different station's metadata.
     names: HashMap<String, Option<String>>,
 }
@@ -21,6 +22,12 @@ struct Feed {
     channel: String,
     languages: Vec<String>,
     is_main: bool,
+}
+
+#[derive(Deserialize)]
+struct Language {
+    code: String,
+    name: String,
 }
 
 async fn fetch_table<T: DeserializeOwned>(client: &Client, table: &str) -> Result<Vec<T>> {
@@ -39,10 +46,11 @@ impl IPTVOrgCatalog {
             .user_agent(concat!("IPTV-Aggregator/", env!("CARGO_PKG_VERSION")))
             .timeout(Duration::from_secs(30))
             .build()?;
-        let (channels, logos, feeds) = tokio::join!(
+        let (channels, logos, feeds, languages) = tokio::join!(
             fetch_table(&client, "channels"),
             fetch_table(&client, "logos"),
-            fetch_table(&client, "feeds")
+            fetch_table(&client, "feeds"),
+            fetch_table(&client, "languages")
         );
         let catalog = Self::index(
             channels.unwrap_or_else(|e| {
@@ -55,6 +63,10 @@ impl IPTVOrgCatalog {
             }),
             feeds.unwrap_or_else(|e| {
                 warn!("IPTV-org feeds: {e}");
+                vec![]
+            }),
+            languages.unwrap_or_else(|e| {
+                warn!("IPTV-org languages: {e}");
                 vec![]
             }),
         );
@@ -71,8 +83,21 @@ impl IPTVOrgCatalog {
         Ok(catalog)
     }
 
-    fn index(channels: Vec<RawIPTVChannel>, logos: Vec<RawIPTVLogo>, feeds: Vec<Feed>) -> Self {
+    fn index(
+        channels: Vec<RawIPTVChannel>,
+        logos: Vec<RawIPTVLogo>,
+        feeds: Vec<Feed>,
+        languages: Vec<Language>,
+    ) -> Self {
         let mut catalog = Self::default();
+        // Only consider codes used by the provider. ISO 639-3 also contains thousands
+        // of codes that overlap with country abbreviations and ordinary words.
+        let used: std::collections::HashSet<_> = feeds.iter().flat_map(|f| &f.languages).collect();
+        for Language { code, name } in languages {
+            if used.contains(&code) && !matches!(code.as_str(), "und" | "mul" | "mis" | "zxx") {
+                catalog.languages.insert(code, name);
+            }
+        }
         for logo in logos {
             if logo.channel.is_empty() || logo.url.is_empty() {
                 continue;
@@ -178,7 +203,8 @@ mod tests {
         let catalog = IPTVOrgCatalog::index(
             serde_json::from_str(r#"[{"id":"Hello.in","name":"Hello","alt_names":[],"categories":["news"],"country":"IN"},{"id":"Hello.de","name":"Hello","alt_names":[],"categories":[],"country":"DE"}]"#).unwrap(),
             serde_json::from_str(r#"[{"channel":"Hello.in","url":"https://img.test/logo.svg","format":null},{"channel":"Hello.in","url":"https://img.test/logo.png","format":"PNG"}]"#).unwrap(),
-            serde_json::from_str(r#"[{"channel":"Hello.in","languages":["tel","eng"],"is_main":true}]"#).unwrap()
+            serde_json::from_str(r#"[{"channel":"Hello.in","languages":["tel","eng","amh"],"is_main":true}]"#).unwrap(),
+            serde_json::from_str(r#"[{"code":"amh","name":"Amharic"},{"code":"tel","name":"Telugu"}]"#).unwrap(),
         );
         assert!(catalog.lookup("", "Hello", "").is_none());
         let classifier = LanguageClassifier::from_catalog(catalog);
@@ -193,5 +219,6 @@ mod tests {
         ch.language = "eng;tel".into();
         classifier.classify_channel(&mut ch);
         assert_eq!(ch.language, "English");
+        assert_eq!(classifier.classify("Example", "amh", "", "").0, "Amharic");
     }
 }

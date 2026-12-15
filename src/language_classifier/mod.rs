@@ -24,11 +24,26 @@ impl LanguageClassifier {
         Self::from_catalog(catalog.clone())
     }
 
-    pub fn from_catalog(catalog: IPTVOrgCatalog) -> Self {
-        let iso_codes = Self::build_iso_codes();
+    pub fn from_catalog(mut catalog: IPTVOrgCatalog) -> Self {
+        let mut iso_codes = Self::build_iso_codes();
         let mut iso_to_name = HashMap::new();
         for (name, code) in &iso_codes {
             iso_to_name.insert(code.clone(), name.clone());
+        }
+        for (code, name) in catalog.languages.drain() {
+            if iso_to_name.contains_key(&code) {
+                continue;
+            }
+            let name = name
+                .trim_end_matches(" (macrolanguage)")
+                .trim()
+                .to_lowercase();
+            if !name.is_empty() {
+                iso_codes
+                    .entry(name.clone())
+                    .or_insert_with(|| code.clone());
+                iso_to_name.insert(code, name);
+            }
         }
         let mut classifier = Self {
             language_patterns: HashMap::new(),
@@ -675,14 +690,25 @@ impl LanguageClassifier {
             };
             (lang, region)
         };
-        // Prefer the first recognized language from the source, then the main feed.
+        // Prefer the source languages, then the main feed. For a multilingual
+        // listing like "Al Jazeera English" (ara, eng), the title selects the edition.
         // A station's country is not a language, especially for multilingual markets.
         for value in [explicit_lang, entry.map_or("", |e| e.language.as_str())] {
+            let mut first = None;
             for part in value.split([';', ',', '|']) {
                 let lang = self.normalize_language(part);
                 if self.is_valid_language(&lang) {
-                    return finish(lang);
+                    if name_lower
+                        .split(|c: char| !c.is_alphanumeric())
+                        .any(|word| word.eq_ignore_ascii_case(&lang))
+                    {
+                        return finish(lang);
+                    }
+                    first.get_or_insert(lang);
                 }
+            }
+            if let Some(lang) = first {
+                return finish(lang);
             }
         }
         let country_lower = country.to_lowercase();
@@ -692,7 +718,7 @@ impl LanguageClassifier {
         for (lang, patterns) in &self.language_patterns {
             let mut score = 0;
             for pattern in patterns {
-                if name_lower.contains(pattern) || cat_lower.contains(pattern) {
+                if keyword(&name_lower, pattern) || keyword(&cat_lower, pattern) {
                     score += 10;
                 }
             }
@@ -728,14 +754,15 @@ impl LanguageClassifier {
         finish(self.infer_language_from_country(&country_lower))
     }
 
-    fn normalize_language(&self, lang: &str) -> String {
-        let lower = lang.to_lowercase().trim().to_string();
-
-        if let Some(language) = self.iso_to_name.get(&lower) {
-            return title_case(language);
-        }
-
-        match lower.as_str() {
+    pub(crate) fn normalize_language(&self, lang: &str) -> String {
+        let lower = lang.trim().to_lowercase();
+        let tag = match lower.split_once(['-', '_']) {
+            Some((code, _)) if (2..=3).contains(&code.len()) => code,
+            _ => &lower,
+        };
+        // Keep aliases ahead of the expanded catalog to avoid parallel groups
+        // such as Tagalog/Filipino or Norwegian Bokmål/Norwegian.
+        match tag {
             "en" => "English".into(),
             "hi" => "Hindi".into(),
             "te" => "Telugu".into(),
@@ -745,24 +772,50 @@ impl LanguageClassifier {
             "bn" | "bangla" => "Bengali".into(),
             "mr" => "Marathi".into(),
             "gu" => "Gujarati".into(),
-            "pa" => "Punjabi".into(),
+            "pa" | "panjabi" => "Punjabi".into(),
             "ur" => "Urdu".into(),
-            "or" | "oriya" => "Odia".into(),
+            "or" | "oriya" | "ory" => "Odia".into(),
             "as" => "Assamese".into(),
             "es" | "esp" => "Spanish".into(),
             "fr" | "fre" => "French".into(),
             "de" | "ger" => "German".into(),
-            "ar" => "Arabic".into(),
+            "ar" | "arb" => "Arabic".into(),
             "ru" => "Russian".into(),
             "pt" => "Portuguese".into(),
             "it" => "Italian".into(),
-            "ja" => "Japanese".into(),
+            "ja" | "jap" => "Japanese".into(),
             "ko" => "Korean".into(),
-            "zh" | "chi" | "cmn" => "Chinese".into(),
+            "zh" | "chi" | "cmn" | "mandarin" => "Chinese".into(),
             "tr" => "Turkish".into(),
-            "nl" => "Dutch".into(),
-            "tgl" => "Filipino".into(),
-            _ => title_case(&lower),
+            "nl" | "dut" => "Dutch".into(),
+            "tl" | "tgl" | "tagalog" => "Filipino".into(),
+            "fa" | "per" | "farsi" => "Persian".into(),
+            "uk" => "Ukrainian".into(),
+            "pl" => "Polish".into(),
+            "el" | "gre" => "Greek".into(),
+            "he" | "iw" => "Hebrew".into(),
+            "sv" => "Swedish".into(),
+            "no" | "nb" | "nn" | "nob" | "nno" => "Norwegian".into(),
+            "da" => "Danish".into(),
+            "fi" => "Finnish".into(),
+            "ro" | "rum" => "Romanian".into(),
+            "cs" | "cze" => "Czech".into(),
+            "hu" => "Hungarian".into(),
+            "sk" | "slo" => "Slovak".into(),
+            "sl" => "Slovenian".into(),
+            "bg" => "Bulgarian".into(),
+            "hr" => "Croatian".into(),
+            "sr" => "Serbian".into(),
+            "et" => "Estonian".into(),
+            "lv" => "Latvian".into(),
+            "lt" => "Lithuanian".into(),
+            "th" => "Thai".into(),
+            "vi" => "Vietnamese".into(),
+            "id" => "Indonesian".into(),
+            "ms" | "may" => "Malay".into(),
+            "ne" => "Nepali".into(),
+            "si" => "Sinhala".into(),
+            _ => title_case(self.iso_to_name.get(tag).map_or(tag, String::as_str)),
         }
     }
 
@@ -883,13 +936,23 @@ impl LanguageClassifier {
         langs
     }
 
-    #[allow(dead_code)]
     pub fn get_iso_code(&self, language: &str) -> String {
         self.iso_codes
             .get(&language.to_lowercase())
             .cloned()
             .unwrap_or_else(|| "und".to_string())
     }
+}
+
+fn keyword(text: &str, pattern: &str) -> bool {
+    // Short station names such as RT and ETV must not match "sports" and "NetVision".
+    if pattern.len() > 3 {
+        return text.contains(pattern);
+    }
+    text.match_indices(pattern).any(|(i, _)| {
+        !text[..i].ends_with(char::is_alphanumeric)
+            && !text[i + pattern.len()..].starts_with(char::is_alphanumeric)
+    })
 }
 
 fn title_case(s: &str) -> String {
@@ -905,4 +968,31 @@ fn title_case(s: &str) -> String {
         })
         .collect::<Vec<_>>()
         .join(" ")
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn regional_aliases_share_a_group_and_station_codes_use_word_boundaries() {
+        let classifier = LanguageClassifier::from_catalog(Default::default());
+        assert_eq!(
+            classifier
+                .classify("Al Jazeera English", "ara;eng", "", "QA")
+                .0,
+            "English"
+        );
+        for lang in ["te", "te-IN", "tel", "Telugu"] {
+            assert_eq!(classifier.classify("TV News", lang, "", "").0, "Telugu");
+        }
+        for lang in ["tl", "tgl", "fil", "fil_PH", "Tagalog"] {
+            assert_eq!(classifier.classify("TV News", lang, "", "").0, "Filipino");
+        }
+        assert_eq!(
+            classifier.classify("NetVision", "", "Sports", "IT").0,
+            "Italian"
+        );
+        assert_eq!(classifier.classify("ETV", "", "News", "IN").0, "Telugu");
+    }
 }

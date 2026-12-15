@@ -157,7 +157,7 @@ function render() {
   } else if (tab === "featured") {
     results = ["special/sports_live", "categories/News", "special/fast_movies_tv", "categories/Music",
       "special/hd_1080p", "special/multi_audio", "categories/Movies", "special/with_backups"]
-      .map(key => entries.find(item => item.id === key)).filter(Boolean);
+      .map(key => entries.find(item => item.id.toLowerCase() === key.toLowerCase())).filter(Boolean);
   } else if (tab === "saved") {
     results = entries.filter(item => saved.has(item.key));
   } else if (tab === "sources" && discovered) {

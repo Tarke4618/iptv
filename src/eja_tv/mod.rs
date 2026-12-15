@@ -41,8 +41,8 @@ impl EjaTvCrawler {
     pub async fn crawl_all(&self) -> Result<Vec<Channel>> {
         // Every search uses this same endpoint. Reuse its first page for the global
         // feed and avoid hundreds of requests to an unavailable directory.
-        let mut first_page = match fetch_page(&self.client, BASE_URL).await {
-            Ok(page) => Some(page),
+        let first_page = match fetch_page(&self.client, BASE_URL).await {
+            Ok(page) => page,
             Err(e) => {
                 warn!("Skipping EJA.tv this refresh: {e}");
                 return Ok(Vec::new());
@@ -93,15 +93,22 @@ impl EjaTvCrawler {
             });
         }
 
-        // Categories
+        // Match the publisher's exact option values (most are lower case, "Kids" is not).
+        // Unrecognized filters can silently return the global feed.
+        let categories = category_options(&first_page.1);
         for cat in &self.config.categories {
+            let value = match categories.get(&cat.to_lowercase()) {
+                Some(value) => value,
+                None if categories.is_empty() => cat,
+                None => continue,
+            };
             tasks.push(CrawlTask {
                 bucket: "categories",
                 label: cat.clone(),
                 max_pages: self.config.max_pages_per_query,
                 country: None,
                 language: None,
-                category: Some(cat.clone()),
+                category: Some(value.clone()),
                 query: None,
             });
         }
@@ -146,6 +153,7 @@ impl EjaTvCrawler {
         // Execute with semaphore for concurrency control
         let semaphore = Arc::new(tokio::sync::Semaphore::new(20));
         let mut handles = Vec::new();
+        let mut first_page = Some(first_page);
 
         for task in tasks {
             let sem = semaphore.clone();
@@ -315,32 +323,25 @@ impl EjaTvCrawler {
     }
 
     fn resolve_language(&self, input: &str) -> (String, String) {
-        let lower = input.to_lowercase().trim().to_string();
-        match lower.as_str() {
-            "english" | "eng" => ("eng".to_string(), "English".to_string()),
-            "hindi" | "hin" => ("hin".to_string(), "Hindi".to_string()),
-            "telugu" | "tel" => ("tel".to_string(), "Telugu".to_string()),
-            "tamil" | "tam" => ("tam".to_string(), "Tamil".to_string()),
-            "spanish" | "spa" => ("spa".to_string(), "Spanish".to_string()),
-            "french" | "fra" => ("fra".to_string(), "French".to_string()),
-            "german" | "deu" => ("deu".to_string(), "German".to_string()),
-            "arabic" | "ara" => ("ara".to_string(), "Arabic".to_string()),
-            "russian" | "rus" => ("rus".to_string(), "Russian".to_string()),
-            "portuguese" | "por" => ("por".to_string(), "Portuguese".to_string()),
-            "italian" | "ita" => ("ita".to_string(), "Italian".to_string()),
-            "japanese" | "jpn" => ("jpn".to_string(), "Japanese".to_string()),
-            "korean" | "kor" => ("kor".to_string(), "Korean".to_string()),
-            "chinese" | "zho" => ("zho".to_string(), "Chinese".to_string()),
-            "bengali" | "ben" | "bangla" => ("ben".to_string(), "Bengali".to_string()),
-            "marathi" | "mar" => ("mar".to_string(), "Marathi".to_string()),
-            "gujarati" | "guj" => ("guj".to_string(), "Gujarati".to_string()),
-            "punjabi" | "pan" => ("pan".to_string(), "Punjabi".to_string()),
-            "malayalam" | "mal" => ("mal".to_string(), "Malayalam".to_string()),
-            "kannada" | "kan" => ("kan".to_string(), "Kannada".to_string()),
-            "urdu" | "urd" => ("urd".to_string(), "Urdu".to_string()),
-            _ => (lower.clone(), title_case(&lower)),
-        }
+        let label = self.lang_classifier.normalize_language(input);
+        let code = self.lang_classifier.get_iso_code(&label);
+        let code = if code == "und" {
+            input.trim().to_lowercase()
+        } else {
+            code
+        };
+        (code, label)
     }
+}
+
+fn category_options(body: &str) -> HashMap<String, String> {
+    let html = Html::parse_document(body);
+    let selector = Selector::parse("select[name=category] option[value]").unwrap();
+    html.select(&selector)
+        .filter_map(|opt| opt.attr("value"))
+        .filter(|v| !v.is_empty())
+        .map(|v| (v.to_lowercase(), v.to_owned()))
+        .collect()
 }
 
 struct CrawlTask {
@@ -448,47 +449,27 @@ async fn crawl_task(
         let document = Html::parse_document(&html_text);
         let previous_count = items.len();
 
-        // Extract M3U8 URLs from page
-        let m3u8_urls = extract_m3u8_from_text(&html_text, &document, &final_url);
-        for m3u8 in &m3u8_urls {
-            if items.contains_key(m3u8) {
-                continue;
-            }
-            let name = humanize_url(m3u8);
-            let (language, country) = lang_classifier.classify(&name, "", "", "");
-            items.insert(
-                m3u8.clone(),
-                Channel {
-                    stream_url: m3u8.clone(),
-                    name,
-                    tvg_id: String::new(),
-                    logo: String::new(),
-                    country,
-                    language,
-                    category: task.category.clone().unwrap_or_default(),
-                    extra_headers: Default::default(),
-                    source_name: "eja.tv".to_string(),
-                    is_external: false,
-                    is_fast: false,
-                    explicit_telugu: false,
-                    height: 0,
-                    quality_tag: String::new(),
-                    latency_ms: 0,
-                    watch_url: String::new(),
-                    is_master_m3u8: true,
-                    audio_tracks: Vec::new(),
-                    logo_url: None,
-                    group: None,
-                    is_drm: None,
-                    channel_number: None,
-                    epg_id: None,
-                    categories: None,
-                    quality: None,
-                    last_updated: None,
-                    verified_at: None,
-                    verification_error: None,
-                },
-            );
+        let category = task
+            .category
+            .as_ref()
+            .map(|_| task.label.as_str())
+            .unwrap_or_default();
+        for ch in station_cards(&document, &final_url, category, lang_classifier) {
+            items.insert(ch.stream_url.clone(), ch);
+        }
+        // Also keep standalone playlist links and script-embedded manifests.
+        for m3u8 in extract_m3u8_from_text(&html_text, &document, &final_url) {
+            items.entry(m3u8).or_insert_with_key(|url| {
+                let mut ch = Channel::new(url.clone(), humanize_url(url), "eja.tv".into());
+                ch.category = category.to_owned();
+                (ch.language, ch.country) = lang_classifier.classify(
+                    &ch.name,
+                    task.language.as_deref().unwrap_or(""),
+                    category,
+                    task.country.as_deref().unwrap_or(""),
+                );
+                ch
+            });
         }
 
         // Extract links to channel pages
@@ -584,7 +565,7 @@ async fn crawl_task(
             let (language, country) = lang_classifier.classify(
                 &name,
                 task.language.as_deref().unwrap_or(""),
-                task.category.as_deref().unwrap_or(""),
+                category,
                 task.country.as_deref().unwrap_or(""),
             );
 
@@ -597,7 +578,7 @@ async fn crawl_task(
                     logo,
                     country,
                     language,
-                    category: task.category.clone().unwrap_or_default(),
+                    category: category.to_owned(),
                     extra_headers: Default::default(),
                     source_name: "eja.tv".to_string(),
                     is_external: false,
@@ -643,19 +624,78 @@ async fn crawl_task(
     items.into_values().collect()
 }
 
+fn manifest_url(base: &Url, raw: &str) -> Option<Url> {
+    let mut url = base.join(raw.trim()).ok()?;
+    if !matches!(url.scheme(), "http" | "https")
+        || !url.path().to_ascii_lowercase().ends_with(".m3u8")
+    {
+        return None;
+    }
+    url.set_fragment(None);
+    Some(url)
+}
+
+// EJA publishes station metadata on each card, alongside the video element.
+// The same signed CDN URL may turn up in several country and language searches.
+fn station_cards(
+    document: &Html,
+    base: &Url,
+    category: &str,
+    classifier: &LanguageClassifier,
+) -> Vec<Channel> {
+    static CARDS: LazyLock<Selector> = LazyLock::new(|| Selector::parse(".card").unwrap());
+    static TITLE: LazyLock<Selector> = LazyLock::new(|| Selector::parse(".card-title").unwrap());
+    static FILTERS: LazyLock<Selector> = LazyLock::new(|| Selector::parse("a[href^='?']").unwrap());
+    static MEDIA: LazyLock<Selector> =
+        LazyLock::new(|| Selector::parse("video[src], video source[src]").unwrap());
+    let mut stations = Vec::new();
+    for card in document.select(&CARDS) {
+        let Some(title) = card.select(&TITLE).next() else {
+            continue;
+        };
+        let name = clean_text(&title.text().collect::<Vec<_>>().join(" "));
+        if !crate::m3u_parser::valid_name(&name) {
+            continue;
+        }
+        let mut country = String::new();
+        let mut languages = Vec::new();
+        for link in card.select(&FILTERS) {
+            let Some(query) = link.attr("href").and_then(|href| href.strip_prefix('?')) else {
+                continue;
+            };
+            for (key, value) in url::form_urlencoded::parse(query.as_bytes()) {
+                match key.as_ref() {
+                    "country" if value.len() == 2 => country = value.to_ascii_uppercase(),
+                    "language" if value.len() == 3 => languages.push(value.into_owned()),
+                    _ => {}
+                }
+            }
+        }
+        let (language, country) =
+            classifier.classify(&name, &languages.join(";"), category, &country);
+        for url in card
+            .select(&MEDIA)
+            .filter_map(|el| manifest_url(base, el.attr("src")?))
+        {
+            let mut ch = Channel::new(url.into(), name.clone(), "eja.tv".into());
+            ch.language.clone_from(&language);
+            ch.country.clone_from(&country);
+            ch.category = category.to_owned();
+            stations.push(ch);
+        }
+    }
+    stations
+}
+
 fn extract_m3u8_from_text(text: &str, document: &Html, base: &Url) -> Vec<String> {
     let mut seen = HashSet::new();
     let mut out = Vec::new();
 
     let mut add = |u: &str| {
-        if let Ok(mut url) = base.join(u.trim())
-            && matches!(url.scheme(), "http" | "https")
-            && url.path().to_ascii_lowercase().ends_with(".m3u8")
+        if let Some(url) = manifest_url(base, u)
+            && seen.insert(url.clone())
         {
-            url.set_fragment(None);
-            if seen.insert(url.clone()) {
-                out.push(url.into());
-            }
+            out.push(url.into());
         }
     };
 
@@ -782,6 +822,40 @@ fn title_case(s: &str) -> String {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn station_cards_keep_the_publishers_title_and_one_language_per_stream() {
+        let page = Html::parse_document(
+            r#"
+            <div class="card">
+                <h5 class="card-title"><span>World Sports</span></h5>
+                <a href="?country=it">Italy</a>
+                <a href="?language=ita">Italian</a>
+                <a href="?language=slv">Slovenian</a>
+                <video><source src="https://cdn.test/live/playlist.m3u8?key=a&amp;b=c#poster"></video>
+            </div>
+            <div class="card">
+                <h5 class="card-title">తెలుగు వార్తలు</h5>
+                <a href="?country=in">India</a>
+                <a href="?language=tel">Telugu</a>
+                <video src="/live.m3u8"></video>
+            </div>"#,
+        );
+        let classifier = LanguageClassifier::from_catalog(Default::default());
+        let cards = station_cards(&page, &Url::parse(BASE_URL).unwrap(), "News", &classifier);
+        assert_eq!(cards.len(), 2);
+        assert_eq!(cards[0].name, "World Sports");
+        assert_eq!(
+            cards[0].stream_url,
+            "https://cdn.test/live/playlist.m3u8?key=a&b=c"
+        );
+        assert_eq!(cards[0].language, "Italian");
+        assert_eq!(cards[0].country, "IT");
+        assert_eq!(cards[1].name, "తెలుగు వార్తలు");
+        assert_eq!(cards[1].language, "Telugu");
+        assert_eq!(cards[1].country, "IN");
+        assert_eq!(cards[1].category, "News");
+    }
 
     #[test]
     fn extracts_published_manifests_once_and_preserves_the_query() {

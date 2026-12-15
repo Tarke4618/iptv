@@ -8,7 +8,7 @@
   "skip_raw_ip_streams": false,
   "only_matching_external_languages": true,
   "epg_urls": [
-    "https://iptv-org.github.io/epg.xml.gz",
+    "https://dearbulut.github.io/iptv/epg/guide.xml.gz",
     "https://i.mjh.nz/all/epg.xml.gz",
     "https://dearbulut.github.io/iptv/epg/in.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz",
@@ -18,7 +18,7 @@
     "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz",
-    "https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz",
+    "https://dearbulut.github.io/iptv/epg/ca.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
@@ -1479,6 +1479,149 @@
       "default_language": "English"
     },
     {
+      "name": "AKASH Go Bangladesh",
+      "url": "https://raw.githubusercontent.com/amazeyourself/m3u/main/akashgo.m3u",
+      "always_keep": true,
+      "default_country": "BD",
+      "default_language": "Bengali"
+    },
+    {
+      "name": "AmigoFX",
+      "url": "https://raw.githubusercontent.com/amazeyourself/m3u/main/amigofx.m3u",
+      "always_keep": true
+    },
+    {
+      "name": "Ashoka Digital India",
+      "url": "https://raw.githubusercontent.com/amazeyourself/m3u/main/ashokadigital.m3u",
+      "always_keep": true,
+      "default_country": "IN"
+    },
+    {
+      "name": "DistroTV International",
+      "url": "https://raw.githubusercontent.com/amazeyourself/m3u/main/distrotv.m3u",
+      "always_keep": true,
+      "is_fast": true
+    },
+    {
+      "name": "EKTV India",
+      "url": "https://raw.githubusercontent.com/amazeyourself/m3u/main/ektv.m3u",
+      "always_keep": true,
+      "default_country": "IN"
+    },
+    {
+      "name": "Elekta Media",
+      "url": "https://raw.githubusercontent.com/amazeyourself/m3u/main/elektamedia.m3u",
+      "always_keep": true,
+      "default_language": "Spanish"
+    },
+    {
+      "name": "Jayam OTT",
+      "url": "https://raw.githubusercontent.com/amazeyourself/m3u/main/jayamott.m3u",
+      "always_keep": true,
+      "default_country": "IN",
+      "default_language": "Tamil"
+    },
+    {
+      "name": "Joshua OTT",
+      "url": "https://raw.githubusercontent.com/amazeyourself/m3u/main/joshuaott.m3u",
+      "always_keep": true,
+      "default_country": "IN",
+      "default_language": "Tamil"
+    },
+    {
+      "name": "Livebox",
+      "url": "https://raw.githubusercontent.com/amazeyourself/m3u/main/livebox.m3u",
+      "always_keep": true,
+      "default_country": "IN",
+      "default_language": "Tamil"
+    },
+    {
+      "name": "Madurai IPTV",
+      "url": "https://raw.githubusercontent.com/amazeyourself/m3u/main/maduraiiptv.m3u",
+      "always_keep": true,
+      "default_country": "IN",
+      "default_language": "Tamil"
+    },
+    {
+      "name": "Max Digital TV Nepal",
+      "url": "https://raw.githubusercontent.com/amazeyourself/m3u/main/maxdigitaltv.m3u",
+      "always_keep": true,
+      "default_country": "NP",
+      "default_language": "Nepali"
+    },
+    {
+      "name": "Nellai IPTV",
+      "url": "https://raw.githubusercontent.com/amazeyourself/m3u/main/nellaiiptv.m3u",
+      "always_keep": true,
+      "default_country": "IN",
+      "default_language": "Tamil"
+    },
+    {
+      "name": "PiShow India",
+      "url": "https://raw.githubusercontent.com/amazeyourself/m3u/main/pishow.m3u",
+      "always_keep": true,
+      "default_country": "IN"
+    },
+    {
+      "name": "Ratchagar OTT",
+      "url": "https://raw.githubusercontent.com/amazeyourself/m3u/main/ratchagarott.m3u",
+      "always_keep": true,
+      "default_country": "IN",
+      "default_language": "Tamil"
+    },
+    {
+      "name": "Ridsys IPTV",
+      "url": "https://raw.githubusercontent.com/amazeyourself/m3u/main/riptv.m3u",
+      "always_keep": true,
+      "default_country": "IN",
+      "default_language": "Tamil"
+    },
+    {
+      "name": "SmartPlay India",
+      "url": "https://raw.githubusercontent.com/amazeyourself/m3u/main/smartplay.m3u",
+      "always_keep": true,
+      "default_country": "IN"
+    },
+    {
+      "name": "Tango TV India",
+      "url": "https://raw.githubusercontent.com/amazeyourself/m3u/main/tangotv.m3u",
+      "always_keep": true,
+      "default_country": "IN"
+    },
+    {
+      "name": "Vinayaga OTT",
+      "url": "https://raw.githubusercontent.com/amazeyourself/m3u/main/vinayagaott.m3u",
+      "always_keep": true,
+      "default_country": "IN",
+      "default_language": "Tamil"
+    },
+    {
+      "name": "VV Solutions",
+      "url": "https://raw.githubusercontent.com/amazeyourself/m3u/main/vvsolutions.m3u",
+      "always_keep": true,
+      "default_country": "IN"
+    },
+    {
+      "name": "WebChnl",
+      "url": "https://raw.githubusercontent.com/amazeyourself/m3u/main/webchnl.m3u",
+      "always_keep": true
+    },
+    {
+      "name": "FreeCastHub Education",
+      "url": "https://raw.githubusercontent.com/freecasthub/public-iptv/main/education.m3u",
+      "always_keep": true
+    },
+    {
+      "name": "FreeCastHub Sports",
+      "url": "https://raw.githubusercontent.com/freecasthub/public-iptv/main/sports.m3u",
+      "always_keep": true
+    },
+    {
+      "name": "FreeCastHub Weather",
+      "url": "https://raw.githubusercontent.com/freecasthub/public-iptv/main/weather.m3u",
+      "always_keep": true
+    },
+    {
       "name": "RunnTV India",
       "url": "https://raw.githubusercontent.com/amazeyourself/m3u/main/runntv.m3u",
       "telugu_only": false,
@@ -1714,8 +1857,8 @@
     }
   ],
   "countries": ["in", "us", "gb", "ca", "au", "de", "fr", "es", "it", "jp", "kr", "cn", "br", "mx", "ru", "sa", "ae", "sg", "my", "th", "vn", "id", "ph", "pk", "bd", "lk", "np", "nl", "be", "ch", "at", "pl", "tr", "il", "za", "eg", "ng", "ke", "ma", "ar", "cl", "co", "pe", "ve", "uy", "cr", "pa", "do", "pr", "cu", "jm", "tt", "bb", "bs", "kn", "lc", "vc", "gd", "ag", "dm", "ht", "ni", "hn", "sv", "gt", "bz", "gy", "sr", "gf", "fk", "ai", "vg", "ky", "tc", "ms", "pm", "bl", "mf", "sx", "bq", "cw", "aw", "an"],
-  "languages": ["English", "Hindi", "Telugu", "Tamil", "Malayalam", "Kannada", "Bengali", "Marathi", "Gujarati", "Punjabi", "Urdu", "Odia", "Assamese", "Spanish", "French", "German", "Arabic", "Russian", "Portuguese", "Italian", "Japanese", "Korean", "Chinese", "Turkish", "Dutch", "Polish", "Swedish", "Norwegian", "Danish", "Finnish", "Greek", "Hebrew", "Thai", "Vietnamese", "Indonesian", "Malay", "Filipino", "Persian", "Ukrainian", "Czech", "Hungarian", "Romanian", "Bulgarian", "Croatian", "Serbian", "Slovak", "Slovenian", "Estonian", "Latvian", "Lithuanian", "Georgian", "Armenian", "Azerbaijani", "Kazakh", "Uzbek", "Kyrgyz", "Tajik", "Turkmen", "Mongolian", "Tibetan", "Burmese", "Khmer", "Lao", "Sinhala", "Dhivehi", "Nepali", "Bengali", "Gujarati", "Marathi", "Punjabi", "Tamil", "Telugu", "Kannada", "Malayalam", "Odia", "Assamese", "Urdu", "Sanskrit", "Konkani", "Manipuri", "Bodo", "Dogri", "Kashmiri", "Maithili", "Santali", "Sindhi"],
-  "categories": ["News", "Sports", "Movie", "Entertainment", "Documentary", "Music", "Kids", "Lifestyle", "Religious", "Education", "Business", "Science", "Technology", "Travel", "Food", "Home", "Fashion", "Auto", "Weather", "Shopping", "Gaming", "Anime", "Classic", "Comedy", "Drama", "Reality", "Talk", "Game Show", "Soap", "Telenovela", "Cartoon", "Animation", "Horror", "Thriller", "Action", "Adventure", "Sci-Fi", "Fantasy", "Mystery", "Crime", "Western", "War", "Historical", "Biography", "Nature", "Wildlife", "Space", "Ocean", "Archaeology", "Medicine", "Health", "Fitness", "Cooking", "Baking", "Wine", "Beer", "Cocktail", "Bar", "Restaurant", "Hotel", "Cruise", "Airline", "Train", "Bus", "Car", "Motorcycle", "Bicycle", "Boat", "Plane", "Rocket", "Satellite", "Moon", "Mars", "Physics", "Chemistry", "Biology", "Astronomy", "Geology", "Meteorology", "Oceanography", "Ecology", "Environment", "Climate", "Energy", "Solar", "Wind", "Nuclear", "Fusion", "Hydro", "Geothermal", "Biomass"],
+  "languages": ["English", "Hindi", "Telugu", "Tamil", "Malayalam", "Kannada", "Bengali", "Marathi", "Gujarati", "Punjabi", "Urdu", "Odia", "Assamese", "Spanish", "French", "German", "Arabic", "Russian", "Portuguese", "Italian", "Japanese", "Korean", "Chinese", "Turkish", "Dutch", "Polish", "Swedish", "Norwegian", "Danish", "Finnish", "Greek", "Hebrew", "Thai", "Vietnamese", "Indonesian", "Malay", "Filipino", "Persian", "Ukrainian", "Czech", "Hungarian", "Romanian", "Bulgarian", "Croatian", "Serbian", "Slovak", "Slovenian", "Estonian", "Latvian", "Lithuanian", "Georgian", "Armenian", "Azerbaijani", "Kazakh", "Uzbek", "Kyrgyz", "Tajik", "Turkmen", "Mongolian", "Tibetan", "Burmese", "Khmer", "Lao", "Sinhala", "Dhivehi", "Nepali", "Sanskrit", "Konkani", "Manipuri", "Bodo", "Dogri", "Kashmiri", "Maithili", "Santali", "Sindhi"],
+  "categories": ["News", "Sports", "Movies", "Entertainment", "Documentary", "Music", "Kids", "Lifestyle", "Religious", "Education", "Business", "Science", "Travel", "Auto", "Weather", "Shop", "Classic", "Comedy", "Animation", "Cooking", "Culture", "Family", "General", "Interactive", "Legislative", "Outdoor", "Public", "Relax", "Series"],
   "telugu_hub_searches": [
     "telugu", "etv", "gemini", "maa", "zee telugu", "zee cinemalu", "star maa",
     "tv9 telugu", "ntv telugu", "tv5 telugu", "sakshi", "abn andhra",
