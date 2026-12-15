@@ -1,5 +1,6 @@
 use serde::{Deserialize, Serialize};
 use std::collections::HashMap;
+use std::sync::LazyLock;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Channel {
@@ -166,6 +167,8 @@ pub struct CatalogEntry {
     pub name: String,
     pub logo: String,
     pub country_code: String,
+    #[serde(default)]
+    pub language: String,
     pub category: String,
 }
 
@@ -198,34 +201,27 @@ pub struct RawIPTVChannel {
 pub struct RawIPTVLogo {
     pub channel: String,
     pub url: String,
-    pub format: String,
+    pub format: Option<String>,
 }
 
 pub fn normalize_channel_key(name: &str) -> String {
-    let mut key = name.to_lowercase();
-
-    // Remove bracket content
-    let re_bracket = regex::Regex::new(r"\[[^\]]*\]|\([^\)]*\)").unwrap();
-    key = re_bracket.replace_all(&key, "").to_string();
-
-    // Remove quality/resolution words but PRESERVE distinguishing tokens
-    // DO NOT strip: News, Movies, Cinema, Music, Kids, Sports, Gold, Plus, Bhakti, language names
-    let re_strip = regex::Regex::new(r"\b(hd|fhd|uhd|sd|4k|tv|live|channel|india)\b").unwrap();
-    key = re_strip.replace_all(&key, "").to_string();
-
-    // Remove non-alphanumeric (keep unicode for Indian languages)
-    let re_norm = regex::Regex::new(r"[^a-z0-9\u{0900}-\u{0D7F}]+").unwrap();
-    key = re_norm.replace_all(&key, "").to_string();
-
+    // Keep letters and combining marks from all scripts, including Indic vowel signs.
+    static BRACKETS: LazyLock<regex::Regex> =
+        LazyLock::new(|| regex::Regex::new(r"\[[^\]]*\]|\([^)]*\)").unwrap());
+    static NOISE: LazyLock<regex::Regex> = LazyLock::new(|| {
+        regex::Regex::new(r"\b(hd|fhd|uhd|sd|4k|tv|live|channel|india)\b").unwrap()
+    });
+    static SYMBOLS: LazyLock<regex::Regex> =
+        LazyLock::new(|| regex::Regex::new(r"[^\pL\pN\pM]+").unwrap());
+    let lower = name.to_lowercase();
+    let title = BRACKETS.replace_all(&lower, "");
+    let title = NOISE.replace_all(&title, "");
+    let key = SYMBOLS.replace_all(&title, "");
     if key.is_empty() {
-        // Fallback: just alphanumeric + unicode
-        let re_fallback = regex::Regex::new(r"[^a-z0-9\u{0900}-\u{0D7F}]+").unwrap();
-        key = re_fallback
-            .replace_all(&name.to_lowercase(), "")
-            .to_string();
+        SYMBOLS.replace_all(&lower, "").into_owned()
+    } else {
+        key.into_owned()
     }
-
-    key
 }
 
 pub fn name_quality_score(name: &str) -> i32 {

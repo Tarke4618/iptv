@@ -1,39 +1,30 @@
 {
-  "$schema": "https://tauri.app/schema/tauri.conf.json/2.0.0",
-  "package": {
-    "productName": "IPTV Aggregator",
-    "version": "1.0.0",
-    "description": "Automated Multi-Source Global IPTV Aggregator for IPTVnator, VLC, MPV, Kodi",
-    "authors": ["IPTV Aggregator Contributors"]
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "IPTV Aggregator",
+  "identifier": "io.github.tarke4618.iptv",
+  "build": {
+    "frontendDist": "../dist"
   },
-  "tauri": {
-    "allowlist": {
-      "all": true
-    },
-    "macOS": {
-      "entitlements": null,
-      "exceptionDomain": "localhost"
-    },
-    "windows": {
-      "compatibility": "6.1PT"
-    },
-    "linux": {
-      "distributor": "debian",
-      "frozen_attributes": true
-    },
-    "android": {
-      "allowlist": {
-        "all": true
-      },
-      "packaging": {
-        "activityConfig": {
-          "android:exported": true
-        }
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "title": "IPTV Aggregator",
+        "width": 1100,
+        "height": 800,
+        "minWidth": 360,
+        "minHeight": 480,
+        "backgroundColor": "#0b1017"
       }
+    ],
+    "security": {
+      "csp": "default-src 'self'; connect-src 'self' ipc: http://ipc.localhost; img-src 'self' data:; object-src 'none'; base-uri 'none'"
     }
   },
-  "build": {
-    "distDir": "../dist",
-    "devPath": "http://localhost:5173"
+  "bundle": {
+    "icon": ["icons/icon.png", "icons/icon.ico"],
+    "android": {
+      "minSdkVersion": 24
+    }
   }
 }

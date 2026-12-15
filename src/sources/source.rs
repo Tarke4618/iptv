@@ -3,7 +3,7 @@
 use anyhow::Result;
 use async_trait::async_trait;
 use serde::{Deserialize, Serialize};
-use std::collections::HashMap;
+use std::collections::BTreeMap;
 use std::sync::{Arc, Mutex};
 use tracing::{debug, info};
 
@@ -117,26 +117,49 @@ pub trait ChannelSource: Send + Sync {
     async fn is_alive(&self) -> bool;
 }
 
-/// Registry for managing multiple sources
+impl SourceQuery {
+    fn matches(&self, meta: &SourceMeta) -> bool {
+        self.region
+            .as_ref()
+            .is_none_or(|v| meta.region.as_ref() == Some(v))
+            && self
+                .language
+                .as_ref()
+                .is_none_or(|v| meta.language.as_ref() == Some(v))
+            && (self.categories.is_empty() || self.categories.contains(&meta.category))
+            && self
+                .min_channels
+                .is_none_or(|n| meta.channel_count.unwrap_or(0) >= n)
+            && !self.exclude_tags.iter().any(|t| meta.tags.contains(t))
+            && (self.search_terms.is_empty() || {
+                let text = format!("{} {} {}", meta.name, meta.description, meta.tags.join(" "))
+                    .to_lowercase();
+                self.search_terms
+                    .iter()
+                    .any(|term| text.contains(&term.to_lowercase()))
+            })
+    }
+}
+
+/// Snapshot the registry before invoking a source; network I/O never holds the lock.
+#[derive(Default)]
 pub struct SourceRegistry {
-    sources: Arc<Mutex<HashMap<String, Box<dyn ChannelSource>>>>,
-    source_metadata: Arc<Mutex<Vec<SourceMeta>>>,
+    sources: Mutex<BTreeMap<String, Arc<dyn ChannelSource>>>,
 }
 
 impl SourceRegistry {
     pub fn new() -> Self {
-        Self {
-            sources: Arc::new(Mutex::new(HashMap::new())),
-            source_metadata: Arc::new(Mutex::new(Vec::new())),
-        }
+        Self::default()
+    }
+
+    fn snapshot(&self) -> Vec<Arc<dyn ChannelSource>> {
+        self.sources.lock().unwrap().values().cloned().collect()
     }
 
     pub fn register(&self, source: Box<dyn ChannelSource>) {
         let id = source.id().to_string();
-        let meta = source.metadata();
         info!("Registering source: {}", id);
-        self.sources.lock().unwrap().insert(id, source);
-        self.source_metadata.lock().unwrap().push(meta);
+        self.sources.lock().unwrap().insert(id, source.into());
     }
 
     pub fn unregister(&self, id: &str) {
@@ -144,56 +167,30 @@ impl SourceRegistry {
     }
 
     pub fn get_by_category(&self, category: SourceCategory) -> Vec<SourceMeta> {
-        self.source_metadata
-            .lock()
-            .unwrap()
-            .iter()
+        self.get_metadata()
+            .into_iter()
             .filter(|m| m.category == category)
-            .cloned()
             .collect()
     }
 
     pub fn query(&self, filters: SourceQuery) -> Vec<SourceMeta> {
-        let metadata = self.source_metadata.lock().unwrap();
-        metadata
-            .iter()
-            .filter(|m| {
-                // Check region
-                if let Some(ref region) = filters.region
-                    && m.region.as_ref().map(|r| r != region).unwrap_or(true)
-                {
-                    return false;
-                }
-                // Check language
-                if let Some(ref language) = filters.language
-                    && m.language.as_ref().map(|l| l != language).unwrap_or(true)
-                {
-                    return false;
-                }
-                // Check categories
-                if !filters.categories.is_empty() && !filters.categories.contains(&m.category) {
-                    return false;
-                }
-                // Check min channels
-                if let Some(min) = filters.min_channels
-                    && m.channel_count.unwrap_or(0) < min
-                {
-                    return false;
-                }
-                // Check exclude tags - exclude if any matching tag is found
-                !(filters.exclude_tags.is_empty()
-                    || !filters.exclude_tags.iter().any(|t| m.tags.contains(t)))
-            })
-            .cloned()
+        self.get_metadata()
+            .into_iter()
+            .filter(|m| filters.matches(m))
             .collect()
     }
 
-    #[allow(clippy::await_holding_lock)]
-    pub async fn fetch_all_channels(&self, _filters: Option<SourceQuery>) -> Result<Vec<Channel>> {
+    pub async fn fetch_all_channels(&self, filters: Option<SourceQuery>) -> Result<Vec<Channel>> {
         let mut all_channels = Vec::new();
 
-        let sources = self.sources.lock().unwrap();
-        for (id, source) in sources.iter() {
+        for source in self.snapshot() {
+            if filters
+                .as_ref()
+                .is_some_and(|query| !query.matches(&source.metadata()))
+            {
+                continue;
+            }
+            let id = source.id();
             debug!("Fetching from source: {}", id);
             match source.fetch_channels().await {
                 Ok(channels) => {
@@ -210,13 +207,14 @@ impl SourceRegistry {
     }
 
     /// Refresh health of sources
-    #[allow(clippy::await_holding_lock)]
     pub async fn refresh_health(&self) -> Result<()> {
-        let sources = self.sources.lock().unwrap();
-
-        for (id, source) in sources.iter() {
+        for source in self.snapshot() {
             let alive = source.is_alive().await;
-            debug!("Source {} is {}", id, if alive { "alive" } else { "dead" });
+            debug!(
+                "Source {} is {}",
+                source.id(),
+                if alive { "alive" } else { "dead" }
+            );
         }
 
         Ok(())
@@ -224,12 +222,38 @@ impl SourceRegistry {
 
     /// Get metadata for all sources
     pub fn get_metadata(&self) -> Vec<SourceMeta> {
-        self.source_metadata.lock().unwrap().clone()
+        self.snapshot().iter().map(|s| s.metadata()).collect()
     }
 }
 
-impl Default for SourceRegistry {
-    fn default() -> Self {
-        Self::new()
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::HttpSource;
+
+    #[test]
+    fn queries_track_replacements_and_exclude_tagged_sources() {
+        let registry = SourceRegistry::new();
+        for desc in ["Sports", "Regional News"] {
+            registry.register(Box::new(HttpSource::new(
+                "https://example.org/",
+                "Test",
+                desc,
+            )));
+        }
+        assert_eq!(registry.query(SourceQuery::new()).len(), 1);
+        assert_eq!(
+            registry
+                .query(SourceQuery::new().with_search(vec!["news".into()]))
+                .len(),
+            1
+        );
+        assert!(
+            registry
+                .query(SourceQuery::new().excludes_tags(vec!["public".into()]))
+                .is_empty()
+        );
+        registry.unregister("test");
+        assert!(registry.get_metadata().is_empty());
     }
 }

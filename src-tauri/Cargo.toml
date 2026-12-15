@@ -1,0 +1,27 @@
+[package]
+name = "iptv-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "IPTV Aggregator playlist library and builder"
+publish = false
+
+[lib]
+name = "iptv_app_lib"
+crate-type = ["cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = "2.8"
+
+[dependencies]
+iptv-aggregator = { path = "..", default-features = false }
+tauri = "2.13"
+tauri-plugin-dialog = "2.9"
+tauri-plugin-fs = "2.8"
+reqwest = "0.13"
+serde_json = "1"
+tokio = { version = "1.54", features = ["sync"] }
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]

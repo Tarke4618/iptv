@@ -1,0 +1,90 @@
+"""Check the files a player will receive before publishing a refresh."""
+
+import argparse
+import json
+import os
+from pathlib import Path
+
+
+PUBLIC_ROOT = "https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/"
+GROUPS = ("languages", "countries", "categories", "special", "geoblocked", "searches")
+
+
+def read_playlist(path, expected):
+    with path.open(encoding="utf-8") as file:
+        if not file.readline().startswith("#EXTM3U"):
+            raise ValueError(f"{path}: missing header")
+        streams = set()
+        pending = False
+        for number, line in enumerate(file, 2):
+            line = line.strip()
+            if not line:
+                continue
+            if line.startswith("#EXTINF:") and not pending:
+                pending = True
+            elif line.startswith("#") and not line.startswith(("#EXTM3U", "#EXTINF:")):
+                continue
+            elif pending and line.lower().startswith(("http://", "https://")) and line not in streams:
+                streams.add(line)
+                pending = False
+            else:
+                raise ValueError(f"{path}:{number}: duplicate URL, invalid entry or missing stream")
+        if pending or len(streams) != expected:
+            raise ValueError(f"{path}: expected {expected} complete streams, found {len(streams)}")
+    return streams
+
+
+def validate(root, prune):
+    data = json.loads((root / "index.json").read_text(encoding="utf-8"))
+    if data["verified"] is not True or not data["languages"] or not data["sources"]:
+        raise ValueError("Refusing to publish an unverified or incomplete index")
+    main = read_playlist(root / "all.m3u", data["total_channels"])
+    backups = read_playlist(root / "special/with_backups.m3u", data["special"]["with_backups"]["count"])
+    if not main or not main <= backups:
+        raise ValueError("Backup playlist must contain every published stream")
+    files = set()
+    languages = set()
+    for group in GROUPS:
+        for key, row in data[group].items():
+            path = row["path"]
+            folder = Path(path).parent.as_posix()
+            if path in files or row["url"] != PUBLIC_ROOT + path:
+                raise ValueError(f"{path}: duplicate file or incorrect URL")
+            if folder != group and not (group == "special" and key == "all" and path == "all.m3u"):
+                raise ValueError(f"Unexpected {group} path: {path}")
+            files.add(path)
+            streams = read_playlist(root / path, row["count"])
+            if group != "geoblocked" and not streams <= backups:
+                raise ValueError(f"{path}: found streams that were not verified")
+            if group == "languages":
+                if languages & streams:
+                    raise ValueError(f"{path}: stream assigned to multiple language groups")
+                languages.update(streams)
+                backup = path.removesuffix(".m3u") + "_backups.m3u"
+                if row["backups_url"] != PUBLIC_ROOT + backup or backup in files:
+                    raise ValueError(f"{backup}: invalid backup URL")
+                files.add(backup)
+                if not streams <= read_playlist(root / backup, row["backups_count"]) <= backups:
+                    raise ValueError(f"{backup}: inconsistent backup set")
+    if languages != main:
+        raise ValueError("Language groups do not cover the main playlist")
+    # Only CI owns these generated directories. Local CLI runs keep user files intact.
+    if prune:
+        for group in GROUPS:
+            for path in (root / group).glob("*.m3u"):
+                if path.relative_to(root).as_posix() not in files:
+                    path.unlink()
+    print(f"Validated {len(files)} playlists, {len(main)} main URLs, {len(backups - main)} additional mirrors")
+    if summary := os.environ.get("GITHUB_STEP_SUMMARY"):
+        with open(summary, "a", encoding="utf-8") as out:
+            print(f"## IPTV Aggregator {data['version']}\n", file=out)
+            print(f"{len(main):,} verified streams · {len(backups - main):,} extra mirrors · {len(files):,} playlists\n", file=out)
+            print("| Language | Streams | With backups |\n| --- | ---: | ---: |", file=out)
+            for lang, row in data["languages"].items():
+                print(f"| {lang} | {row['count']} | {row['backups_count']} |", file=out)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--prune", action="store_true", help="Remove obsolete generated M3Us after validation")
+    validate(Path("playlists"), parser.parse_args().prune)

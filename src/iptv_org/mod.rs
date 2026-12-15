@@ -1,139 +1,197 @@
 use anyhow::Result;
 use reqwest::Client;
+use serde::{Deserialize, de::DeserializeOwned};
 use std::collections::HashMap;
-use tracing::info;
+use std::time::Duration;
+use tracing::{info, warn};
 
-use crate::models::{CatalogEntry, RawIPTVChannel, RawIPTVLogo};
+use crate::m3u_parser::read_text;
+use crate::models::{CatalogEntry, Channel, RawIPTVChannel, RawIPTVLogo, normalize_channel_key};
 
-#[derive(Debug, Clone)]
+#[derive(Debug, Default, Clone)]
 pub struct IPTVOrgCatalog {
     pub channels: HashMap<String, CatalogEntry>,
     pub logos: HashMap<String, String>,
+    // Ambiguous names must not silently inherit a different station's metadata.
+    names: HashMap<String, Option<String>>,
+}
+
+#[derive(Deserialize)]
+struct Feed {
+    channel: String,
+    languages: Vec<String>,
+    is_main: bool,
+}
+
+async fn fetch_table<T: DeserializeOwned>(client: &Client, table: &str) -> Result<Vec<T>> {
+    let response = client
+        .get(format!("https://iptv-org.github.io/api/{table}.json"))
+        .send()
+        .await?
+        .error_for_status()?;
+    let body = read_text(response, 32 * 1024 * 1024).await?;
+    Ok(serde_json::from_str(&body)?)
 }
 
 impl IPTVOrgCatalog {
     pub async fn fetch() -> Result<Self> {
-        let client = Client::builder()
-            .user_agent("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36")
-            .timeout(std::time::Duration::from_secs(30))
+        let client = crate::http_client()
+            .user_agent(concat!("IPTV-Aggregator/", env!("CARGO_PKG_VERSION")))
+            .timeout(Duration::from_secs(30))
             .build()?;
-
-        // Fetch channels and logos in parallel
-        let (channels_resp, logos_resp) = tokio::join!(
-            client
-                .get("https://iptv-org.github.io/api/channels.json")
-                .send(),
-            client
-                .get("https://iptv-org.github.io/api/logos.json")
-                .send()
+        let (channels, logos, feeds) = tokio::join!(
+            fetch_table(&client, "channels"),
+            fetch_table(&client, "logos"),
+            fetch_table(&client, "feeds")
         );
-
-        let channels_bytes = channels_resp?.bytes().await?;
-        let logos_bytes = logos_resp?.bytes().await?;
-
-        let mut logos_map: HashMap<String, String> = HashMap::new();
-        if let Ok(logos) = serde_json::from_slice::<Vec<RawIPTVLogo>>(&logos_bytes) {
-            for logo in logos {
-                if logo.channel.is_empty() || logo.url.is_empty() {
-                    continue;
-                }
-                let fmt = logo.format.to_uppercase();
-                let existing = logos_map.get(&logo.channel);
-                let should_replace = match (existing, fmt.as_str()) {
-                    (Some(ex), "PNG" | "WEBP" | "JPEG") if ex.ends_with(".svg") => true,
-                    (None, _) => true,
-                    _ => false,
-                };
-                if should_replace {
-                    logos_map.insert(logo.channel, logo.url);
-                }
-            }
-        }
-
-        let mut channels_map: HashMap<String, CatalogEntry> = HashMap::new();
-        if let Ok(channels) = serde_json::from_slice::<Vec<RawIPTVChannel>>(&channels_bytes) {
-            for ch in channels {
-                if ch.id.is_empty() || ch.name.is_empty() || ch.closed.is_some() {
-                    continue;
-                }
-                let country_code = ch.country.to_uppercase();
-                let category = ch
-                    .categories
-                    .first()
-                    .map(|c| title_case(c))
-                    .unwrap_or_default();
-                let logo = logos_map.get(&ch.id).cloned().unwrap_or_default();
-
-                let entry = CatalogEntry {
-                    id: ch.id.clone(),
-                    name: ch.name.clone(),
-                    logo,
-                    country_code: country_code.clone(),
-                    category,
-                };
-
-                // Index by normalized name and alt_names
-                let names = std::iter::once(ch.name).chain(ch.alt_names);
-                for name in names {
-                    let key = crate::models::normalize_channel_key(&name);
-                    if key.is_empty() {
-                        continue;
-                    }
-                    // Prefer Indian entries for Indian channels
-                    let should_insert = match channels_map.get(&key) {
-                        Some(existing) => country_code == "IN" && existing.country_code != "IN",
-                        None => true,
-                    };
-                    if should_insert {
-                        channels_map.insert(key, entry.clone());
-                    }
-                }
-            }
-        }
-
+        let catalog = Self::index(
+            channels.unwrap_or_else(|e| {
+                warn!("IPTV-org channels: {e}");
+                vec![]
+            }),
+            logos.unwrap_or_else(|e| {
+                warn!("IPTV-org logos: {e}");
+                vec![]
+            }),
+            feeds.unwrap_or_else(|e| {
+                warn!("IPTV-org feeds: {e}");
+                vec![]
+            }),
+        );
         info!(
-            "IPTV-org catalog: {} channels indexed, {} logos",
-            channels_map.len(),
-            logos_map.len()
+            "IPTV-org: {} channels, {} logos, {} language hints",
+            catalog.channels.len(),
+            catalog.logos.len(),
+            catalog
+                .channels
+                .values()
+                .filter(|e| !e.language.is_empty())
+                .count()
         );
-
-        Ok(Self {
-            channels: channels_map,
-            logos: logos_map,
-        })
+        Ok(catalog)
     }
 
-    #[allow(dead_code)]
-    pub fn enrich_channel(&self, channel: &mut crate::models::Channel) {
-        let key = crate::models::normalize_channel_key(&channel.name);
-        if let Some(entry) = self.channels.get(&key) {
-            if channel.tvg_id.is_empty() {
-                channel.tvg_id = entry.id.clone();
+    fn index(channels: Vec<RawIPTVChannel>, logos: Vec<RawIPTVLogo>, feeds: Vec<Feed>) -> Self {
+        let mut catalog = Self::default();
+        for logo in logos {
+            if logo.channel.is_empty() || logo.url.is_empty() {
+                continue;
             }
-            if channel.logo.is_empty() && !entry.logo.is_empty() {
-                channel.logo = entry.logo.clone();
+            let raster = matches!(logo.format.as_deref(), Some("PNG" | "WEBP" | "JPEG"));
+            let existing = catalog.logos.entry(logo.channel).or_default();
+            if existing.is_empty() || (raster && existing.ends_with(".svg")) {
+                *existing = logo.url;
             }
-            if channel.category.is_empty() && !entry.category.is_empty() {
-                channel.category = entry.category.clone();
+        }
+        let mut languages = HashMap::new();
+        for feed in feeds {
+            if feed.is_main
+                && let Some(language) = feed.languages.into_iter().next()
+            {
+                languages.insert(feed.channel, language);
             }
-            if channel.country.is_empty() && entry.country_code != "XX" {
-                channel.country = entry.country_code.clone();
+        }
+        for ch in channels {
+            if ch.id.is_empty() || ch.name.is_empty() || ch.closed.is_some() {
+                continue;
+            }
+            for name in std::iter::once(&ch.name).chain(&ch.alt_names) {
+                let key = normalize_channel_key(name);
+                if !key.is_empty() {
+                    catalog
+                        .names
+                        .entry(key)
+                        .and_modify(|id| {
+                            if id.as_ref() != Some(&ch.id) {
+                                *id = None;
+                            }
+                        })
+                        .or_insert_with(|| Some(ch.id.clone()));
+                }
+            }
+            let category = ch
+                .categories
+                .first()
+                .map(|c| {
+                    let mut text = c.clone();
+                    if let Some(first) = text.get_mut(..1) {
+                        first.make_ascii_uppercase();
+                    }
+                    text
+                })
+                .unwrap_or_default();
+            catalog.channels.insert(
+                ch.id.clone(),
+                CatalogEntry {
+                    logo: catalog.logos.get(&ch.id).cloned().unwrap_or_default(),
+                    language: languages.remove(&ch.id).unwrap_or_default(),
+                    id: ch.id,
+                    name: ch.name,
+                    country_code: ch.country.to_uppercase(),
+                    category,
+                },
+            );
+        }
+        catalog
+    }
+
+    pub(crate) fn lookup(&self, id: &str, name: &str, country: &str) -> Option<&CatalogEntry> {
+        let id = id.split('@').next().unwrap_or_default();
+        if let Some(entry) = self.channels.get(id) {
+            return Some(entry);
+        }
+        let key = normalize_channel_key(name);
+        let entry = self.channels.get(self.names.get(&key)?.as_ref()?)?;
+        (country.len() != 2 || country.eq_ignore_ascii_case(&entry.country_code)).then_some(entry)
+    }
+
+    pub fn enrich_channel(&self, ch: &mut Channel) {
+        if ch.logo.is_empty()
+            && let Some(logo) = self.logos.get(&ch.tvg_id)
+        {
+            ch.logo.clone_from(logo);
+        }
+        if let Some(entry) = self.lookup(&ch.tvg_id, &ch.name, &ch.country) {
+            if ch.tvg_id.is_empty() {
+                ch.tvg_id.clone_from(&entry.id);
+            }
+            if ch.logo.is_empty() {
+                ch.logo.clone_from(&entry.logo);
+            }
+            if ch.category.is_empty() {
+                ch.category.clone_from(&entry.category);
+            }
+            if ch.country.is_empty() && entry.country_code != "XX" {
+                ch.country.clone_from(&entry.country_code);
             }
         }
     }
 }
 
-fn title_case(s: &str) -> String {
-    s.split_whitespace()
-        .map(|w| {
-            let mut chars = w.chars();
-            match chars.next() {
-                Some(first) => {
-                    first.to_uppercase().collect::<String>() + &chars.as_str().to_lowercase()
-                }
-                None => String::new(),
-            }
-        })
-        .collect::<Vec<_>>()
-        .join(" ")
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::LanguageClassifier;
+
+    #[test]
+    fn exact_id_beats_a_name_match_and_nullable_logo_formats_are_supported() {
+        let catalog = IPTVOrgCatalog::index(
+            serde_json::from_str(r#"[{"id":"Hello.in","name":"Hello","alt_names":[],"categories":["news"],"country":"IN"},{"id":"Hello.de","name":"Hello","alt_names":[],"categories":[],"country":"DE"}]"#).unwrap(),
+            serde_json::from_str(r#"[{"channel":"Hello.in","url":"https://img.test/logo.svg","format":null},{"channel":"Hello.in","url":"https://img.test/logo.png","format":"PNG"}]"#).unwrap(),
+            serde_json::from_str(r#"[{"channel":"Hello.in","languages":["tel","eng"],"is_main":true}]"#).unwrap()
+        );
+        assert!(catalog.lookup("", "Hello", "").is_none());
+        let classifier = LanguageClassifier::from_catalog(catalog);
+        let mut ch = Channel::new(String::new(), "Hello".into(), String::new());
+        ch.tvg_id = "Hello.in@HD".into();
+        classifier.classify_channel(&mut ch);
+        classifier.enrich_channel(&mut ch);
+        assert_eq!(ch.language, "Telugu");
+        assert_eq!(ch.country, "IN");
+        assert_eq!(ch.category, "News");
+        assert_eq!(ch.logo, "https://img.test/logo.png");
+        ch.language = "eng;tel".into();
+        classifier.classify_channel(&mut ch);
+        assert_eq!(ch.language, "English");
+    }
 }

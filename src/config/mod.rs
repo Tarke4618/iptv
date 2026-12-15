@@ -45,8 +45,15 @@ impl Config {
         let content = fs::read_to_string(path)
             .await
             .with_context(|| format!("Failed to read config file: {}", path.display()))?;
-        let config: Config =
-            serde_json::from_str(&content).with_context(|| "Failed to parse config.json")?;
+        Self::parse(&content).with_context(|| format!("Invalid config: {}", path.display()))
+    }
+
+    pub fn bundled() -> Result<Self> {
+        Self::parse(include_str!("../../config.json"))
+    }
+
+    fn parse(content: &str) -> Result<Self> {
+        let config: Config = serde_json::from_str(content)?;
         Ok(config.with_defaults())
     }
 

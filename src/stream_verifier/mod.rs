@@ -4,6 +4,7 @@ use anyhow::{Result, ensure};
 use regex::Regex;
 use reqwest::{Client, RequestBuilder, StatusCode, Url};
 use std::collections::HashSet;
+use std::path::PathBuf;
 use std::sync::{Arc, LazyLock};
 use std::time::{Duration, Instant};
 use tokio::task::JoinSet;
@@ -11,6 +12,7 @@ use tracing::{debug, info, warn};
 
 use crate::geo_blocked::GeoBlockedManager;
 use crate::health_cache::HealthCache;
+use crate::m3u_parser::{humanize_url, valid_name};
 use crate::models::Channel;
 
 const DEFAULT_UA: &str = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
@@ -19,12 +21,17 @@ pub struct StreamVerifier {
     client: Client,
     max_workers: usize,
     max_verify_seconds: u64,
+    previous_playlist: PathBuf,
 }
 
 impl StreamVerifier {
     pub async fn new(max_workers: usize, max_verify_seconds: u64) -> Result<Self> {
         ensure!(max_workers > 0, "verification needs at least one worker");
-        let client = Client::builder()
+        ensure!(
+            max_verify_seconds > 0,
+            "verification needs at least one second"
+        );
+        let client = crate::http_client()
             .user_agent(DEFAULT_UA)
             .timeout(Duration::from_secs(6))
             .pool_max_idle_per_host(32)
@@ -36,7 +43,13 @@ impl StreamVerifier {
             client,
             max_workers,
             max_verify_seconds,
+            previous_playlist: "playlists/all.m3u".into(),
         })
+    }
+
+    pub fn with_previous_playlist(mut self, path: PathBuf) -> Self {
+        self.previous_playlist = path;
+        self
     }
 
     pub async fn verify_all(
@@ -52,18 +65,19 @@ impl StreamVerifier {
         );
 
         // Previously published URLs are a scheduling hint, never a substitute for a fresh check.
-        let previous: HashSet<String> = match tokio::fs::read_to_string("playlists/all.m3u").await {
-            Ok(text) => text
-                .lines()
-                .map(str::trim)
-                .filter(|s| !s.is_empty() && !s.starts_with('#'))
-                .map(str::to_owned)
-                .collect(),
-            Err(e) => {
-                info!("No previous playlist available for prioritization: {e}");
-                HashSet::new()
-            }
-        };
+        let previous: HashSet<String> =
+            match tokio::fs::read_to_string(&self.previous_playlist).await {
+                Ok(text) => text
+                    .lines()
+                    .map(str::trim)
+                    .filter(|s| !s.is_empty() && !s.starts_with('#'))
+                    .map(str::to_owned)
+                    .collect(),
+                Err(e) => {
+                    info!("No previous playlist available for prioritization: {e}");
+                    HashSet::new()
+                }
+            };
         let mut schedule = schedule::Schedule::new(channels, &previous);
         let pb = indicatif::ProgressBar::new(total as u64);
         pb.set_style(indicatif::ProgressStyle::default_bar()
@@ -170,6 +184,11 @@ async fn verify_channel(
         }
 
         if !status.is_success() {
+            // Only repeated permanent errors at the entry point enter the cooldown.
+            // A missing variant or expired segment doesn't make the master URL dead.
+            if final_url == origin && matches!(status, StatusCode::NOT_FOUND | StatusCode::GONE) {
+                health_cache.mark_dead(&original_url);
+            }
             debug!("Non-success status {} for {}", status, original_url);
             return Ok(None);
         }
@@ -227,7 +246,11 @@ async fn verify_channel(
     }
 
     let latency_ms = start.elapsed().as_millis() as u64;
-    let quality_tag = if max_height >= 1080 {
+    let quality_tag = if max_height >= 2160 {
+        "2160p"
+    } else if max_height >= 1440 {
+        "1440p"
+    } else if max_height >= 1080 {
         "1080p"
     } else if max_height >= 720 {
         "720p"
@@ -243,6 +266,7 @@ async fn verify_channel(
     channel.latency_ms = latency_ms;
     channel.is_master_m3u8 = true;
     channel.audio_tracks = audio_tracks;
+    channel.verified_at = Some(chrono::Utc::now());
 
     // Validate name
     if !valid_name(&channel.name) {
@@ -376,108 +400,6 @@ fn first_media_segment(text: &str, base: &Url) -> Option<Url> {
             matches!(url.scheme(), "http" | "https")
                 && (media_playlist || url.path().to_ascii_lowercase().ends_with(".ts"))
         })
-}
-
-fn valid_name(name: &str) -> bool {
-    if name.is_empty() {
-        return false;
-    }
-    let lower = name.to_lowercase();
-    let low = lower.trim();
-    if low.len() < 2 || low.len() > 80 {
-        return false;
-    }
-    if low.contains(['<', '>', '{', '}', '\\']) || low.contains("//") {
-        return false;
-    }
-    if low.starts_with("http:") || low.starts_with("https:") || low.starts_with("www.") {
-        return false;
-    }
-    if low.chars().all(|c| c.is_ascii_digit()) {
-        return false;
-    }
-    let re_hex = regex::Regex::new(r"^[a-f0-9]{12,}$").unwrap();
-    let re_generic =
-        regex::Regex::new(r"^(channel|stream|live|index|master|playlist|tracks)\s*\d*$").unwrap();
-    !(re_hex.is_match(low) || re_generic.is_match(low))
-}
-
-fn humanize_url(url: &str) -> String {
-    let Ok(parsed) = url::Url::parse(url) else {
-        return String::new();
-    };
-    let parts: Vec<&str> = parsed.path().split('/').collect();
-
-    let generic_parts = [
-        "hls",
-        "live",
-        "stream",
-        "streams",
-        "index",
-        "playlist",
-        "master",
-        "chunklist",
-        "manifest",
-        "tv",
-        "iptv",
-        "out",
-        "v1",
-        "v2",
-        "v3",
-        "cdn",
-        "edge",
-        "pub",
-        "app",
-        "smil",
-        "ngrp",
-        "amlst",
-        "disk1",
-        "liveevent",
-        "bpk-tv",
-        "tracks-v1a1",
-    ];
-
-    let re_hex = regex::Regex::new(r"^[a-f0-9]{12,}$").unwrap();
-
-    for part in parts.iter().rev() {
-        if part.is_empty() {
-            continue;
-        }
-        let mut stem = *part;
-        for ext in [".m3u8", ".m3u", ".mpd", ".ts", ".smil", ".sdp"] {
-            if let Some(stripped) = stem.strip_suffix(ext) {
-                stem = stripped;
-                break;
-            }
-        }
-        let low = stem.to_lowercase();
-        if generic_parts.contains(&low.as_str()) || stem.len() < 2 || re_hex.is_match(&low) {
-            continue;
-        }
-        let word = stem.replace(['_', '-'], " ").trim().to_string();
-        if word.len() >= 2 {
-            if word.len() <= 4 {
-                return word.to_uppercase();
-            }
-            return title_case(&word);
-        }
-    }
-    String::new()
-}
-
-fn title_case(s: &str) -> String {
-    s.split_whitespace()
-        .map(|w| {
-            let mut chars = w.chars();
-            match chars.next() {
-                Some(first) => {
-                    first.to_uppercase().collect::<String>() + &chars.as_str().to_lowercase()
-                }
-                None => String::new(),
-            }
-        })
-        .collect::<Vec<_>>()
-        .join(" ")
 }
 
 #[cfg(test)]

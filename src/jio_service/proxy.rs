@@ -28,6 +28,7 @@ impl JioStreamProxy {
             .timeout(STREAM_TIMEOUT)
             .send()
             .await?
+            .error_for_status()?
             .bytes()
             .await?;
 

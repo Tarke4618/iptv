@@ -2,8 +2,12 @@
 /target/
 **/target/
 
-# Cargo lock file (optional, but useful for CI)
-Cargo.lock
+# Generated Tauri platform projects, schemas and local signing material
+/src-tauri/gen/
+*.jks
+*.keystore
+*.apk
+__pycache__/
 
 # IDE specific files
 .idea/

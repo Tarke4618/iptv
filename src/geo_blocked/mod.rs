@@ -3,25 +3,18 @@
 use anyhow::Result;
 use dashmap::DashMap;
 use std::collections::HashMap;
-use std::sync::Arc;
-use tokio::fs;
+use std::path::PathBuf;
 
 pub struct GeoBlockedManager {
-    base_dir: String,
-    playlists: Arc<DashMap<String, Vec<String>>>,
+    base_dir: PathBuf,
+    playlists: DashMap<String, Vec<String>>,
 }
 
 impl GeoBlockedManager {
-    pub async fn new(base_dir: &str) -> Result<Self> {
-        let base_dir = base_dir.to_string();
-        let playlists = Arc::new(DashMap::new());
-
-        // Ensure directory exists
-        fs::create_dir_all(&base_dir).await?;
-
+    pub async fn new(base_dir: impl Into<PathBuf>) -> Result<Self> {
         Ok(Self {
-            base_dir,
-            playlists,
+            base_dir: base_dir.into(),
+            playlists: DashMap::new(),
         })
     }
 
@@ -51,19 +44,10 @@ impl GeoBlockedManager {
     }
 
     pub async fn write_playlists(&self) -> Result<()> {
-        for entry in self.playlists.iter() {
-            let country = entry.key();
-            let urls = entry.value();
-
-            if urls.is_empty() {
-                continue;
-            }
-
-            let mut unique_urls = urls.clone();
-            unique_urls.sort();
-            unique_urls.dedup();
-
-            let filename = format!("{}/{}.m3u", self.base_dir, safe_filename(country));
+        for (country, unique_urls) in self.playlists() {
+            let filename = self
+                .base_dir
+                .join(format!("{}.m3u", country.to_lowercase()));
             let mut content = String::from("#EXTM3U\n");
 
             for url in unique_urls {
@@ -71,7 +55,7 @@ impl GeoBlockedManager {
                 content.push_str(&format!("{}\n", url));
             }
 
-            fs::write(&filename, content).await?;
+            crate::atomic_write(&filename, content).await?;
         }
         Ok(())
     }
@@ -118,9 +102,4 @@ impl GeoBlockedManager {
         }
         .to_string()
     }
-}
-
-fn safe_filename(name: &str) -> String {
-    let re = regex::Regex::new(r"[^a-zA-Z0-9_-]+").unwrap();
-    re.replace_all(name, "_").to_lowercase()
 }

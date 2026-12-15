@@ -1,15 +1,94 @@
-use anyhow::Result;
-use std::collections::{HashMap, HashSet};
-use tokio::fs;
+use anyhow::{Result, ensure};
+use serde::Serialize;
+use std::cmp::Reverse;
+use std::collections::{BTreeMap, HashMap, HashSet};
+use std::fmt::Write;
+use std::path::Path;
+use std::sync::LazyLock;
+use std::time::Instant;
 
-use crate::config::Config;
-use crate::geo_blocked::GeoBlockedManager;
-use crate::language_classifier::LanguageClassifier;
-use crate::models::{Channel, SourceStat};
+use crate::{
+    BuildOptions, Channel, Config, GeoBlockedManager, LanguageClassifier, SourceStat, atomic_write,
+};
+
+pub const PUBLIC_ROOT: &str = "https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/";
 
 pub struct PlaylistWriter {
-    #[allow(dead_code)]
     config: Config,
+}
+
+#[derive(Serialize)]
+struct Playlist {
+    title: String,
+    path: String,
+    url: String,
+    count: usize,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    backups_url: Option<String>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    backups_count: Option<usize>,
+}
+
+impl Playlist {
+    fn new(title: &str, path: String, count: usize) -> Self {
+        Self {
+            title: title.to_owned(),
+            url: format!("{PUBLIC_ROOT}{path}"),
+            path,
+            count,
+            backups_url: None,
+            backups_count: None,
+        }
+    }
+}
+
+type Listings = BTreeMap<String, Playlist>;
+
+#[derive(Serialize)]
+struct Index<'a> {
+    version: &'static str,
+    generated_at: chrono::DateTime<chrono::Utc>,
+    verified: bool,
+    total_channels: usize,
+    languages: Listings,
+    countries: Listings,
+    categories: Listings,
+    searches: Listings,
+    special: Listings,
+    geoblocked: Listings,
+    sources: BTreeMap<&'a str, &'a SourceStat>,
+}
+
+// Group by the actual on-disk slug, not the publisher's capitalization or punctuation.
+// Otherwise "News" and "NEWS" overwrite one another while claiming separate counts.
+#[derive(Default)]
+struct Group<'a> {
+    title: String,
+    main: Vec<&'a Channel>,
+    extra: Vec<&'a Channel>,
+}
+
+type Groups<'a> = BTreeMap<String, Group<'a>>;
+
+fn add<'a>(groups: &mut Groups<'a>, name: &str, ch: &'a Channel, extra: bool) {
+    let name = name.trim();
+    if name.is_empty() {
+        return;
+    }
+    let group = groups.entry(safe_filename(name)).or_default();
+    let title = if name.eq_ignore_ascii_case("news") {
+        "News"
+    } else {
+        name
+    };
+    if group.title.is_empty() || title < group.title.as_str() {
+        group.title = title.into();
+    }
+    if extra {
+        group.extra.push(ch);
+    } else {
+        group.main.push(ch);
+    }
 }
 
 impl PlaylistWriter {
@@ -25,533 +104,405 @@ impl PlaylistWriter {
         geo_manager: &GeoBlockedManager,
         config: &Config,
     ) -> Result<()> {
-        // Create directories
-        fs::create_dir_all("playlists/languages").await?;
-        fs::create_dir_all("playlists/countries").await?;
-        fs::create_dir_all("playlists/categories").await?;
-        fs::create_dir_all("playlists/searches").await?;
-        fs::create_dir_all("playlists/special").await?;
-        fs::create_dir_all("playlists/geoblocked").await?;
+        let options = BuildOptions {
+            write_readme: true,
+            ..Default::default()
+        };
+        Self::new(config.clone())
+            .write_build(
+                channels,
+                &[],
+                source_stats,
+                geo_manager,
+                &options,
+                Instant::now(),
+            )
+            .await
+    }
 
-        // Group channels by language
-        let mut by_language: HashMap<String, Vec<&Channel>> = HashMap::new();
-        let mut by_country: HashMap<String, Vec<&Channel>> = HashMap::new();
-        let mut by_category: HashMap<String, Vec<&Channel>> = HashMap::new();
-        let mut fast_channels = Vec::new();
-        let mut sports_channels = Vec::new();
-        let mut hd_channels = Vec::new();
-        let mut multi_audio_channels = Vec::new();
-
-        for ch in channels {
-            // By language
-            if !ch.language.is_empty() {
-                by_language.entry(ch.language.clone()).or_default().push(ch);
+    pub(crate) async fn write_build(
+        &self,
+        channels: &[Channel],
+        extra: &[Channel],
+        source_stats: &HashMap<String, SourceStat>,
+        geo_manager: &GeoBlockedManager,
+        options: &BuildOptions,
+        start: Instant,
+    ) -> Result<()> {
+        ensure!(
+            !channels.is_empty(),
+            "Refusing to replace playlists with an empty build"
+        );
+        let root = options.output_dir.join("playlists");
+        let mut languages = Groups::new();
+        let mut countries = Groups::new();
+        let mut categories = Groups::new();
+        let mut searches = Groups::new();
+        let terms: Vec<_> = self
+            .config
+            .custom_searches
+            .iter()
+            .map(|s| s.trim().to_lowercase())
+            .filter(|s| !s.is_empty())
+            .collect();
+        let mut all: Vec<_> = channels.iter().collect();
+        all.sort_by_cached_key(|ch| (ch.name.to_lowercase(), &ch.stream_url));
+        let mut fast = Vec::new();
+        let mut sports = Vec::new();
+        let mut hd = Vec::new();
+        let mut audio = Vec::new();
+        let mut india = Vec::new();
+        let mut telugu = Vec::new();
+        let mut telugu_audio = Vec::new();
+        let mut external = Vec::new();
+        for &ch in &all {
+            add(&mut languages, &ch.language, ch, false);
+            add(&mut countries, &ch.country, ch, false);
+            add(&mut categories, &ch.category, ch, false);
+            let text = format!("{} {}", ch.name, ch.category).to_lowercase();
+            for term in &terms {
+                if text.contains(term) {
+                    add(&mut searches, term, ch, false);
+                }
             }
-
-            // By country
-            if !ch.country.is_empty() {
-                by_country.entry(ch.country.clone()).or_default().push(ch);
+            if ch.is_external {
+                external.push(ch);
             }
-
-            // By category
-            if !ch.category.is_empty() {
-                by_category.entry(ch.category.clone()).or_default().push(ch);
+            if ch.country.eq_ignore_ascii_case("IN") || ch.country.eq_ignore_ascii_case("India") {
+                india.push(ch);
             }
-
-            // Special collections
+            if ch.language == "Telugu" {
+                telugu.push(ch);
+                if ch.audio_tracks.len() > 1 {
+                    telugu_audio.push(ch);
+                }
+            }
+            // Preserve the combined URL and include each explicit subcategory too.
+            if ch.category.contains([';', ',']) {
+                for category in ch.category.split([';', ',']) {
+                    add(&mut categories, category, ch, false);
+                }
+            }
             if ch.is_fast {
-                fast_channels.push(ch);
+                fast.push(ch);
             }
             if is_sports_channel(ch) {
-                sports_channels.push(ch);
+                sports.push(ch);
             }
             if ch.height >= 720 {
-                hd_channels.push(ch);
+                hd.push(ch);
             }
-            if !ch.audio_tracks.is_empty() {
-                multi_audio_channels.push(ch);
+            if ch.audio_tracks.len() > 1 {
+                audio.push(ch);
             }
         }
-
-        // Write language playlists
-        for (lang, chs) in &by_language {
-            self.write_language_playlist(lang, chs, config).await?;
-            self.write_language_backups_playlist(lang, chs, config)
-                .await?;
+        for ch in extra {
+            add(&mut languages, &ch.language, ch, true);
         }
 
-        // Write country playlists
-        for (country, chs) in &by_country {
-            self.write_country_playlist(country, chs, config).await?;
+        let languages = self.write_groups(&root, "languages", languages).await?;
+        let countries = self.write_groups(&root, "countries", countries).await?;
+        let categories = self.write_groups(&root, "categories", categories).await?;
+        let searches = self.write_groups(&root, "searches", searches).await?;
+        let mut telugu_backups = telugu.clone();
+        telugu_backups.extend(extra.iter().filter(|ch| ch.language == "Telugu"));
+        let mut special = Listings::new();
+        for (key, title, list) in [
+            ("external_verified", "External Feeds", external),
+            ("india_all", "India", india),
+            ("telugu_hub", "Telugu Hub", telugu),
+            ("telugu_hub_backups", "Telugu Hub + Backups", telugu_backups),
+            ("telugu_multi_audio", "Telugu Multi-Audio", telugu_audio),
+            ("fast_movies_tv", "FAST Movies & Live TV", fast),
+            ("sports_live", "Live Sports", sports),
+            ("hd_1080p", "HD & 4K", hd),
+            ("multi_audio", "Multi-Audio Tracks", audio),
+        ] {
+            let path = format!("special/{key}.m3u");
+            let count = self.write_m3u(&root.join(&path), &list).await?;
+            special.insert(key.into(), Playlist::new(title, path, count));
         }
+        let total_channels = self.write_m3u(&root.join("all.m3u"), &all).await?;
+        special.insert(
+            "all".into(),
+            Playlist::new("All Channels", "all.m3u".into(), total_channels),
+        );
+        all.extend(extra);
+        let path = "special/with_backups.m3u";
+        let count = self.write_m3u(&root.join(path), &all).await?;
+        special.insert(
+            "with_backups".into(),
+            Playlist::new("All Channels + Backups", path.into(), count),
+        );
 
-        // Write category playlists
-        for (cat, chs) in &by_category {
-            self.write_category_playlist(cat, chs, config).await?;
-        }
-
-        // Write special playlists
-        self.write_playlist(
-            "playlists/special/fast_movies_tv.m3u",
-            &fast_channels,
-            config,
-            "FAST Movies & Live TV",
-        )
-        .await?;
-        self.write_playlist(
-            "playlists/special/sports_live.m3u",
-            &sports_channels,
-            config,
-            "Live Sports",
-        )
-        .await?;
-        self.write_playlist(
-            "playlists/special/hd_1080p.m3u",
-            &hd_channels,
-            config,
-            "HD 720p/1080p",
-        )
-        .await?;
-        self.write_playlist(
-            "playlists/special/multi_audio.m3u",
-            &multi_audio_channels,
-            config,
-            "Multi-Audio Tracks",
-        )
-        .await?;
-
-        // Write all channels - need to convert &[Channel] to Vec<&Channel>
-        let all_channels_ref: Vec<&Channel> = channels.iter().collect();
-        self.write_playlist(
-            "playlists/all.m3u",
-            &all_channels_ref,
-            config,
-            "All Verified Channels",
-        )
-        .await?;
-
-        // Write with backups (all channels with mirrors)
-        self.write_playlist(
-            "playlists/special/with_backups.m3u",
-            &all_channels_ref,
-            config,
-            "All Channels + Backups",
-        )
-        .await?;
-
-        // Write geo-blocked playlists
         geo_manager.write_playlists().await?;
-
-        // Write index.json for easy access
-        self.write_index_json(
-            &by_language,
-            &by_country,
-            &by_category,
-            channels,
-            source_stats,
-        )
-        .await?;
-
-        // Update README
-        self.write_readme(&by_language, &by_country, channels, source_stats)
+        let geoblocked = geo_manager
+            .playlists()
+            .into_iter()
+            .map(|(country, urls)| {
+                let path = format!("geoblocked/{}.m3u", country.to_lowercase());
+                let playlist = Playlist::new(&country, path, urls.len());
+                (country, playlist)
+            })
+            .collect();
+        let index = Index {
+            version: env!("CARGO_PKG_VERSION"),
+            generated_at: chrono::Utc::now(),
+            verified: self.config.verify_streams,
+            total_channels,
+            languages,
+            countries,
+            categories,
+            searches,
+            special,
+            geoblocked,
+            sources: source_stats
+                .iter()
+                .map(|(name, stats)| (name.as_str(), stats))
+                .collect(),
+        };
+        if options.write_readme {
+            atomic_write(&options.output_dir.join("README.md"), index.readme()?).await?;
+            // Keep the legacy health endpoint in sync with the same counts.
+            let mut totals: BTreeMap<_, _> = index
+                .special
+                .iter()
+                .map(|(k, p)| (k.as_str(), p.count))
+                .collect();
+            totals.insert("telugu_backups", index.special["telugu_hub_backups"].count);
+            let ids = channels.iter().filter(|ch| !ch.tvg_id.is_empty()).count();
+            totals.insert("epg_match_percent", ids * 100 / channels.len());
+            let health = serde_json::json!({
+                "engine": concat!("IPTV Aggregator Rust ", env!("CARGO_PKG_VERSION")),
+                "elapsed_seconds": start.elapsed().as_secs(),
+                "verified": index.verified,
+                "last_synced_ist": (index.generated_at + chrono::Duration::minutes(330)).format("%d %b %Y, %I:%M %p IST").to_string(),
+                "sources": index.sources.values().collect::<Vec<_>>(), "totals": totals
+            });
+            atomic_write(
+                &root.join("health.json"),
+                serde_json::to_string_pretty(&health)?,
+            )
             .await?;
-
-        Ok(())
-    }
-
-    async fn write_language_playlist(
-        &self,
-        lang: &str,
-        channels: &[&Channel],
-        config: &Config,
-    ) -> Result<()> {
-        let filename = format!("playlists/languages/{}.m3u", safe_filename(lang));
-        self.write_playlist(
-            &filename,
-            channels,
-            config,
-            &format!("{} Language Channels", lang),
-        )
-        .await
-    }
-
-    async fn write_language_backups_playlist(
-        &self,
-        lang: &str,
-        channels: &[&Channel],
-        config: &Config,
-    ) -> Result<()> {
-        let filename = format!("playlists/languages/{}_backups.m3u", safe_filename(lang));
-        // For backups, we include all mirrors (handled by deduplicator)
-        self.write_playlist(
-            &filename,
-            channels,
-            config,
-            &format!("{} Language Channels + Backups", lang),
-        )
-        .await
-    }
-
-    async fn write_country_playlist(
-        &self,
-        country: &str,
-        channels: &[&Channel],
-        config: &Config,
-    ) -> Result<()> {
-        let filename = format!("playlists/countries/{}.m3u", safe_filename(country));
-        self.write_playlist(
-            &filename,
-            channels,
-            config,
-            &format!("{} Channels", country),
-        )
-        .await
-    }
-
-    async fn write_category_playlist(
-        &self,
-        category: &str,
-        channels: &[&Channel],
-        config: &Config,
-    ) -> Result<()> {
-        let filename = format!("playlists/categories/{}.m3u", safe_filename(category));
-        self.write_playlist(
-            &filename,
-            channels,
-            config,
-            &format!("{} Channels", category),
-        )
-        .await
-    }
-
-    async fn write_playlist(
-        &self,
-        path: &str,
-        channels: &[&Channel],
-        config: &Config,
-        _title: &str,
-    ) -> Result<()> {
-        if channels.is_empty() {
-            return Ok(());
         }
-
-        // Sort by name
-        let mut sorted: Vec<_> = channels.to_vec();
-        sorted.sort_by_key(|a| a.name.to_lowercase());
-
-        // Deduplicate by stream URL
-        let mut seen = HashSet::new();
-        let mut unique = Vec::new();
-        for ch in sorted {
-            if seen.insert(ch.stream_url.clone()) {
-                unique.push(ch);
-            }
-        }
-
-        let mut content = String::new();
-        content.push_str("#EXTM3U\n");
-
-        // Add EPG URLs
-        if !config.epg_urls.is_empty() {
-            let epg_attr = config.epg_urls.join(",");
-            content.push_str(&format!(
-                "#EXTM3U url-tvg=\"{}\" x-tvg-url=\"{}\"\n",
-                epg_attr, epg_attr
-            ));
-        }
-
-        for ch in unique {
-            let display_name = if config.tag_stream_info && !ch.quality_tag.is_empty() {
-                format!("{} [{}]", ch.name, ch.quality_tag)
-            } else {
-                ch.name.clone()
-            };
-
-            let tvg_id = if ch.tvg_id.is_empty() {
-                generate_tvg_id(&ch.name)
-            } else {
-                ch.tvg_id.clone()
-            };
-
-            let group = if ch.category.is_empty() {
-                ch.country.clone()
-            } else {
-                ch.category.clone()
-            };
-
-            content.push_str(&format!(
-                "#EXTINF:-1 tvg-id=\"{}\" tvg-name=\"{}\" tvg-logo=\"{}\" tvg-country=\"{}\" tvg-language=\"{}\" group-title=\"{}\",{}\n",
-                escape_m3u(&tvg_id),
-                escape_m3u(&ch.name),
-                escape_m3u(&ch.logo),
-                escape_m3u(&ch.country),
-                escape_m3u(&ch.language),
-                escape_m3u(&group),
-                escape_m3u(&display_name)
-            ));
-
-            // Add VLC options for headers
-            if let Some(ua) = ch.extra_headers.get("User-Agent") {
-                content.push_str(&format!("#EXTVLCOPT:http-user-agent={}\n", ua));
-            }
-            if let Some(ref_) = ch.extra_headers.get("Referer") {
-                content.push_str(&format!("#EXTVLCOPT:http-referrer={}\n", ref_));
-            }
-            if let Some(origin) = ch.extra_headers.get("Origin") {
-                content.push_str(&format!("#EXTVLCOPT:http-origin={}\n", origin));
-            }
-            if let Some(cookie) = ch.extra_headers.get("Cookie") {
-                content.push_str(&format!("#EXTVLCOPT:http-cookie={}\n", cookie));
-            }
-
-            // Add Kodi pipe headers for compatibility
-            if !ch.extra_headers.is_empty() {
-                let mut pipes = Vec::new();
-                if let Some(ua) = ch.extra_headers.get("User-Agent") {
-                    pipes.push(format!("User-Agent={}", urlencoding::encode(ua)));
-                }
-                if let Some(ref_) = ch.extra_headers.get("Referer") {
-                    pipes.push(format!("Referer={}", urlencoding::encode(ref_)));
-                }
-                if let Some(origin) = ch.extra_headers.get("Origin") {
-                    pipes.push(format!("Origin={}", urlencoding::encode(origin)));
-                }
-                if !pipes.is_empty() {
-                    content.push_str(&format!(
-                        "#EXTKODIPROP:{}={}\n",
-                        ch.stream_url,
-                        pipes.join("|")
-                    ));
-                }
-            }
-
-            content.push_str(&format!("{}\n", ch.stream_url));
-        }
-
-        fs::write(path, content).await?;
-        Ok(())
-    }
-
-    async fn write_index_json(
-        &self,
-        by_language: &HashMap<String, Vec<&Channel>>,
-        by_country: &HashMap<String, Vec<&Channel>>,
-        by_category: &HashMap<String, Vec<&Channel>>,
-        all_channels: &[Channel],
-        source_stats: &HashMap<String, SourceStat>,
-    ) -> Result<()> {
-        use serde_json::json;
-
-        let mut index = json!({
-            "version": "5.0.0",
-            "total_channels": all_channels.len(),
-            "languages": {},
-            "countries": {},
-            "categories": {},
-            "special": {},
-            "sources": {}
-        });
-
-        for (lang, chs) in by_language {
-            index["languages"][lang] = json!({
-                "count": chs.len(),
-                "url": format!("https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/{}.m3u", safe_filename(lang)),
-                "backups_url": format!("https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/{}_backups.m3u", safe_filename(lang)),
-            });
-        }
-
-        for (country, chs) in by_country {
-            index["countries"][country] = json!({
-                "count": chs.len(),
-                "url": format!("https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/{}.m3u", safe_filename(country)),
-            });
-        }
-
-        for (cat, chs) in by_category {
-            index["categories"][cat] = json!({
-                "count": chs.len(),
-                "url": format!("https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/categories/{}.m3u", safe_filename(cat)),
-            });
-        }
-
-        index["special"]["all"] = json!({
-            "count": all_channels.len(),
-            "url": "https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/all.m3u",
-        });
-        index["special"]["with_backups"] = json!({
-            "url": "https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/with_backups.m3u",
-        });
-        index["special"]["fast_movies_tv"] = json!({
-            "url": "https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/fast_movies_tv.m3u",
-        });
-        index["special"]["sports_live"] = json!({
-            "url": "https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/sports_live.m3u",
-        });
-        index["special"]["hd_1080p"] = json!({
-            "url": "https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/hd_1080p.m3u",
-        });
-        index["special"]["multi_audio"] = json!({
-            "url": "https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/multi_audio.m3u",
-        });
-
-        for (name, stat) in source_stats {
-            index["sources"][name] = json!({
-                "alive": stat.alive,
-                "imported": stat.imported,
-                "exclusive_verified": stat.exclusive_verified,
-                "url": stat.url,
-                "verified_percent": stat.verified_percent,
-            });
-        }
-
-        fs::write(
-            "playlists/index.json",
+        atomic_write(
+            &root.join("index.json"),
             serde_json::to_string_pretty(&index)?,
         )
-        .await?;
-        Ok(())
+        .await
     }
 
-    async fn write_readme(
+    async fn write_groups(
         &self,
-        by_language: &HashMap<String, Vec<&Channel>>,
-        by_country: &HashMap<String, Vec<&Channel>>,
-        all_channels: &[Channel],
-        source_stats: &HashMap<String, SourceStat>,
-    ) -> Result<()> {
-        let mut readme = String::new();
-        readme.push_str("# Verified Multi-Source Global IPTV Playlists (Rust v5.0.0)\n\n");
-        readme.push_str(&format!(
-            "**Last Synced:** `{}` | **Total Channels:** `{}`\n\n",
-            chrono::Utc::now().format("%d %b %Y, %H:%M UTC"),
-            all_channels.len()
-        ));
-
-        readme.push_str("[Verified playlist](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/all.m3u) · [News](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/categories/news.m3u) · [Coverage across the last three scheduled refreshes](playlists/coverage.json)\n\n");
-        readme.push_str("## By Language\n\n");
-        readme.push_str("| Language | Verified Channels | Raw M3U URL | Backups |\n");
-        readme.push_str("| :--- | :---: | :--- | :--- |\n");
-        for (lang, chs) in by_language {
-            let lang_safe = safe_filename(lang);
-            readme.push_str(&format!(
-                "| **{}** | {} | `playlists/languages/{}.m3u` | `playlists/languages/{}_backups.m3u` |\n",
-                lang, chs.len(), lang_safe, lang_safe
-            ));
+        root: &Path,
+        folder: &str,
+        groups: Groups<'_>,
+    ) -> Result<Listings> {
+        let mut listings = Listings::new();
+        for (slug, mut group) in groups {
+            let path = format!("{folder}/{slug}.m3u");
+            let count = self.write_m3u(&root.join(&path), &group.main).await?;
+            let mut row = Playlist::new(&group.title, path, count);
+            if folder == "languages" {
+                let backup = format!("{folder}/{slug}_backups.m3u");
+                group.main.append(&mut group.extra);
+                row.backups_count = Some(self.write_m3u(&root.join(&backup), &group.main).await?);
+                row.backups_url = Some(format!("{PUBLIC_ROOT}{backup}"));
+            }
+            listings.insert(group.title, row);
         }
+        Ok(listings)
+    }
 
-        readme.push_str("\n## By Country\n\n");
-        readme.push_str("| Country | Verified Channels | Raw M3U URL |\n");
-        readme.push_str("| :--- | :---: | :--- |\n");
-        for (country, chs) in by_country {
-            let country_safe = safe_filename(country);
-            readme.push_str(&format!(
-                "| **{}** | {} | `playlists/countries/{}.m3u` |\n",
-                country,
-                chs.len(),
-                country_safe
-            ));
+    async fn write_m3u(&self, path: &Path, channels: &[&Channel]) -> Result<usize> {
+        let mut content = String::from("#EXTM3U");
+        if !self.config.epg_urls.is_empty() {
+            let epg = attribute(&self.config.epg_urls.join(","));
+            write!(content, " url-tvg=\"{epg}\" x-tvg-url=\"{epg}\"")?;
         }
+        content.push('\n');
+        let mut seen = HashSet::new();
+        for ch in channels {
+            if !seen.insert(&ch.stream_url) {
+                continue;
+            }
+            let id = if ch.tvg_id.is_empty() {
+                generate_tvg_id(&ch.name)
+            } else {
+                attribute(&ch.tvg_id)
+            };
+            let group = if ch.category.is_empty() {
+                &ch.country
+            } else {
+                &ch.category
+            };
+            write!(
+                content,
+                "#EXTINF:-1 tvg-id=\"{}\" tvg-name=\"{}\" tvg-logo=\"{}\" tvg-country=\"{}\" tvg-language=\"{}\" group-title=\"{}\",{}",
+                id,
+                attribute(&ch.name),
+                attribute(&ch.logo),
+                attribute(&ch.country),
+                attribute(&ch.language),
+                attribute(group),
+                ch.name.replace(['\n', '\r'], " ")
+            )?;
+            if self.config.tag_stream_info && !ch.quality_tag.is_empty() {
+                write!(content, " [{}]", attribute(&ch.quality_tag))?;
+            }
+            content.push('\n');
+            let mut kodi = Vec::new();
+            for (header, option) in [
+                ("User-Agent", "user-agent"),
+                ("Referer", "referrer"),
+                ("Origin", "origin"),
+                ("Cookie", "cookie"),
+            ] {
+                if let Some(value) = ch.extra_headers.get(header)
+                    && !value.contains(['\r', '\n'])
+                {
+                    writeln!(content, "#EXTVLCOPT:http-{option}={value}")?;
+                    kodi.push(format!("{header}={}", urlencoding::encode(value)));
+                }
+            }
+            if !kodi.is_empty() {
+                let headers = kodi.join("&");
+                writeln!(
+                    content,
+                    "#EXTKODIPROP:inputstream.adaptive.manifest_headers={headers}"
+                )?;
+                writeln!(
+                    content,
+                    "#EXTKODIPROP:inputstream.adaptive.stream_headers={headers}"
+                )?;
+            }
+            ensure!(!ch.stream_url.contains(['\r', '\n']), "Invalid stream URL");
+            writeln!(content, "{}", ch.stream_url)?;
+        }
+        atomic_write(path, content).await?;
+        Ok(seen.len())
+    }
+}
 
-        readme.push_str("\n## Special Playlists\n\n");
-        readme.push_str("| Playlist | Verified Channels | Raw M3U URL |\n");
-        readme.push_str("| :--- | :---: | :--- |\n");
-        readme.push_str(&format!(
-            "| **All Verified Channels** | {} | `playlists/all.m3u` |\n",
-            all_channels.len()
-        ));
-        readme.push_str(&format!(
-            "| **FAST Movies & Live TV** | {} | `playlists/special/fast_movies_tv.m3u` |\n",
-            0
-        )); // Will be updated
-        readme.push_str(&format!(
-            "| **Live Sports Hub** | {} | `playlists/special/sports_live.m3u` |\n",
-            0
-        ));
-        readme.push_str(&format!(
-            "| **HD 720p/1080p** | {} | `playlists/special/hd_1080p.m3u` |\n",
-            0
-        ));
-        readme.push_str(&format!(
-            "| **Multi-Audio Tracks** | {} | `playlists/special/multi_audio.m3u` |\n",
-            0
-        ));
-        readme.push_str(&format!(
-            "| **All + Backup Mirrors** | {} | `playlists/special/with_backups.m3u` |\n",
-            0
-        ));
-
-        readme.push_str("\n## Source Statistics\n\n");
-        readme.push_str("Sources are ranked first by verified URLs supplied by no other feed in this refresh, before mirror grouping. Shared URLs still count toward each source's verified yield (verified / distinct imported URLs).\n\n");
-        readme.push_str(
-            "| Source | Exclusive verified URLs | Verified / Imported | Verified yield |\n",
+impl Index<'_> {
+    fn readme(&self) -> Result<String> {
+        let label = if self.verified {
+            "Verified"
+        } else {
+            "Unverified"
+        };
+        let mut out = format!(
+            "# {label} Multi-Source Global IPTV Playlists (Rust v{})\n\n**Last synced:** `{}` · **Streams:** `{}`\n\n",
+            self.version,
+            self.generated_at.format("%d %b %Y, %H:%M UTC"),
+            self.total_channels
         );
-        readme.push_str("| :--- | :---: | :---: | :---: |\n");
-        let mut ranked: Vec<_> = source_stats.values().collect();
+        writeln!(
+            out,
+            "[All channels]({PUBLIC_ROOT}all.m3u) · [News]({PUBLIC_ROOT}categories/news.m3u) · [Coverage history](playlists/coverage.json) · [App & CLI guide](GUIDE.md) · [Downloads](https://github.com/Tarke4618/iptv/releases/latest)\n"
+        )?;
+        for (heading, listings) in [
+            ("By Language", &self.languages),
+            ("By Country", &self.countries),
+            ("Special Playlists", &self.special),
+        ] {
+            writeln!(
+                out,
+                "## {heading}\n\n| Playlist | {label} streams | Raw M3U | With backups |\n| :--- | ---: | :--- | :--- |"
+            )?;
+            for row in listings.values() {
+                let backup = match (&row.backups_url, row.backups_count) {
+                    (Some(url), Some(n)) => format!("[{n} streams]({url})"),
+                    _ => "—".into(),
+                };
+                writeln!(
+                    out,
+                    "| {} | {} | [M3U]({}) | {backup} |",
+                    row.title.replace('|', "\\|"),
+                    row.count,
+                    row.url
+                )?;
+            }
+            out.push('\n');
+        }
+        out.push_str("## Source Statistics\n\n");
+        if self.verified {
+            out.push_str("Ranked by verified URLs supplied by no other feed before mirror grouping. Shared URLs count toward each source’s yield (verified / distinct imported URLs).\n\n");
+        } else {
+            out.push_str("Stream verification was disabled for this build.\n\n");
+        }
+        out.push_str("| Source | Exclusive verified URLs | Verified / Imported | Verified yield |\n| :--- | ---: | ---: | ---: |\n");
+        let mut ranked: Vec<_> = self.sources.values().collect();
         ranked.sort_by_key(|s| {
             (
-                std::cmp::Reverse(s.exclusive_verified),
-                std::cmp::Reverse(s.verified_percent),
-                std::cmp::Reverse(s.alive),
+                Reverse(s.exclusive_verified),
+                Reverse(s.verified_percent),
+                Reverse(s.alive),
                 &s.source,
             )
         });
         for stat in ranked {
-            readme.push_str(&format!(
-                "| [{}]({}) | {} | {} / {} | {} |\n",
-                stat.source,
+            writeln!(
+                out,
+                "| [{}]({}) | {} | {} / {} | {} |",
+                stat.source.replace('|', "\\|"),
                 stat.url,
                 stat.exclusive_verified
                     .map_or_else(|| "—".into(), |n| n.to_string()),
-                stat.alive,
+                if self.verified {
+                    stat.alive.to_string()
+                } else {
+                    "—".into()
+                },
                 stat.imported,
                 stat.verified_percent
                     .map_or_else(|| "—".into(), |n| format!("{n}%"))
-            ));
+            )?;
         }
-
-        readme.push_str("\n---\n*Auto-generated by [Tarke4618/iptv](https://github.com/Tarke4618/iptv) via GitHub Actions (every 12 hours)*\n");
-
-        fs::write("README.md", readme).await?;
-        Ok(())
+        out.push_str("\n---\nGenerated by [IPTV Aggregator](https://github.com/Tarke4618/iptv). Refreshes are scheduled every 12 hours.\n");
+        Ok(out)
     }
 }
 
 fn safe_filename(name: &str) -> String {
-    let re = regex::Regex::new(r"[^a-zA-Z0-9_-]+").unwrap();
-    re.replace_all(name, "_").to_lowercase()
+    static INVALID: LazyLock<regex::Regex> =
+        LazyLock::new(|| regex::Regex::new(r"[^a-zA-Z0-9_-]+").unwrap());
+    static RESERVED: LazyLock<regex::Regex> =
+        LazyLock::new(|| regex::Regex::new(r"^(con|prn|aux|nul|com[1-9]|lpt[1-9])$").unwrap());
+    let slug = INVALID.replace_all(name, "_").to_lowercase();
+    if slug.trim_matches('_').is_empty() || slug.len() > 128 {
+        use sha2::{Digest, Sha256};
+        let hash = Sha256::digest(name.as_bytes());
+        return format!(
+            "group_{:016x}",
+            u64::from_be_bytes(hash[..8].try_into().unwrap())
+        );
+    }
+    if RESERVED.is_match(&slug) {
+        format!("_{slug}")
+    } else {
+        slug
+    }
 }
 
-fn escape_m3u(s: &str) -> String {
-    s.replace(',', "\\,").replace(['\n', '\r'], " ")
+fn attribute(s: &str) -> String {
+    s.replace(['\n', '\r'], " ").replace('"', "&quot;")
 }
 
 fn generate_tvg_id(name: &str) -> String {
-    let re = regex::Regex::new(r"[^a-zA-Z0-9]+").unwrap();
-    let lower = name.to_lowercase();
-    let id = re.replace_all(&lower, ".");
-    id.trim_matches('.').to_string()
+    static SEP: LazyLock<regex::Regex> =
+        LazyLock::new(|| regex::Regex::new(r"[^\pL\pN\pM]+").unwrap());
+    SEP.replace_all(&name.to_lowercase(), ".")
+        .trim_matches('.')
+        .to_owned()
 }
 
 fn is_sports_channel(ch: &Channel) -> bool {
     let blob = format!("{} {} {}", ch.name, ch.category, ch.source_name).to_lowercase();
-    for kw in [
-        "sport",
-        "cricket",
-        "football",
-        "soccer",
-        "tennis",
-        "f1",
-        "racing",
-        "boxing",
-        "ufc",
-        "wwe",
-        "espn",
-        "dazn",
-        "beinsport",
-    ] {
-        if blob.contains(kw) {
-            return true;
-        }
-    }
-    false
+    [
+        "sport", "cricket", "football", "soccer", "tennis", "f1", "racing", "boxing", "ufc", "wwe",
+        "espn", "dazn",
+    ]
+    .iter()
+    .any(|kw| blob.contains(kw))
 }

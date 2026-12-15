@@ -1,5 +1,5 @@
 use crate::models::{Channel, name_quality_score, normalize_channel_key};
-use std::collections::HashMap;
+use std::collections::{BTreeMap, HashSet};
 
 pub struct Deduplicator {
     enabled: bool,
@@ -15,21 +15,29 @@ impl Deduplicator {
     }
 
     pub fn deduplicate(&self, channels: Vec<Channel>) -> Vec<Channel> {
+        self.group(channels).0
+    }
+
+    /// Preserve extra working mirrors for the backup playlists without flooding all.m3u.
+    pub(crate) fn group(&self, channels: Vec<Channel>) -> (Vec<Channel>, Vec<Channel>) {
         if !self.enabled {
-            return channels;
+            return (channels, Vec::new());
         }
 
-        // Group by normalized key
-        let mut grouped: HashMap<String, Vec<Channel>> = HashMap::new();
+        let mut grouped = BTreeMap::<_, Vec<Channel>>::new();
         for ch in channels {
-            let key = normalize_channel_key(&ch.name);
+            let mut key = normalize_channel_key(&ch.name);
             if key.is_empty() {
-                continue;
+                key = ch.stream_url.clone();
             }
-            grouped.entry(key).or_default().push(ch);
+            grouped
+                .entry((key, ch.language.clone(), ch.country.clone()))
+                .or_default()
+                .push(ch);
         }
 
         let mut output = Vec::new();
+        let mut backups = Vec::new();
 
         for (_, mut mirrors) in grouped {
             if mirrors.is_empty() {
@@ -61,7 +69,9 @@ impl Deduplicator {
                     return b_score.cmp(&a_score);
                 }
                 // 5. Lower latency
-                a.latency_ms.cmp(&b.latency_ms)
+                a.latency_ms
+                    .cmp(&b.latency_ms)
+                    .then_with(|| a.stream_url.cmp(&b.stream_url))
             });
 
             // Pick best title
@@ -91,42 +101,28 @@ impl Deduplicator {
                 if best.category.is_empty() && !mirror.category.is_empty() {
                     best.category = mirror.category.clone();
                 }
-                if best.height < mirror.height {
-                    best.height = mirror.height;
-                }
-                if best.quality_tag.is_empty() && !mirror.quality_tag.is_empty() {
-                    best.quality_tag = mirror.quality_tag.clone();
-                }
-                // Merge audio tracks
-                for track in &mirror.audio_tracks {
-                    if !best.audio_tracks.iter().any(|t| t.uri == track.uri) {
-                        best.audio_tracks.push(track.clone());
-                    }
-                }
             }
 
             // Add primary
             output.push(best);
 
             // Add backup mirrors (unique URLs only)
-            let mut seen_urls = HashMap::new();
-            seen_urls.insert(mirrors[0].stream_url.clone(), true);
+            let mut seen_urls = HashSet::from([mirrors[0].stream_url.clone()]);
 
-            for (i, mirror) in mirrors.iter().skip(1).enumerate() {
-                if seen_urls.contains_key(&mirror.stream_url) {
+            for mut mirror in mirrors.into_iter().skip(1) {
+                if !seen_urls.insert(mirror.stream_url.clone()) {
                     continue;
                 }
-                if i >= self.max_mirrors - 1 {
-                    break;
+                let rank = seen_urls.len();
+                mirror.name = format!("{best_title} [Mirror {rank}]");
+                if rank <= self.max_mirrors {
+                    output.push(mirror);
+                } else {
+                    backups.push(mirror);
                 }
-                seen_urls.insert(mirror.stream_url.clone(), true);
-
-                let mut mirror_ch = mirror.clone();
-                mirror_ch.name = format!("{} [Mirror {}]", best_title, i + 2);
-                output.push(mirror_ch);
             }
         }
 
-        output
+        (output, backups)
     }
 }

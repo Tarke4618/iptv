@@ -9,7 +9,6 @@ use chrono::{DateTime, Utc};
 use reqwest::header::HeaderMap;
 use reqwest::{Client, Response, StatusCode};
 use serde::{Deserialize, Serialize};
-use std::sync::{Arc, Mutex};
 use std::time::Duration;
 use tokio::sync::RwLock;
 
@@ -55,7 +54,7 @@ impl JioTokens {
 
 impl JioTvService {
     pub fn new() -> Result<Self> {
-        let client = Client::builder()
+        let client = crate::http_client()
             .user_agent("Mozilla/5.0 (Linux; Android 10; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537")
             .timeout(DEFAULT_TIMEOUT)
             .cookie_store(true)
@@ -83,6 +82,11 @@ impl JioTvService {
 
     /// Refresh authentication tokens
     pub async fn refresh_tokens(&self) -> Result<()> {
+        // Keep lock order consistent with logout.
+        let auth = self.auth.read().await;
+        if !auth.is_authenticated().await {
+            return Err(anyhow!("Sign in to JioTV first"));
+        }
         let mut tokens = self.tokens.write().await;
 
         // Try to refresh existing token
@@ -101,13 +105,13 @@ impl JioTvService {
         {
             let json: JioTokenResponse = new_tokens.json().await?;
             tokens.access_token = Some(json.access_token);
+            tokens.refresh_token = Some(json.refresh_token);
             tokens.expires_at =
                 Some(Utc::now() + chrono::Duration::seconds(json.expires_in as i64));
             return Ok(());
         }
 
         // Try to get new channel token from existing session
-        let auth = self.auth.read().await;
         let headers = auth.get_headers().await;
         let header_map: HeaderMap = headers.into();
 
@@ -119,12 +123,14 @@ impl JioTvService {
             .await?;
 
         if channel_resp.status().is_success() {
-            if let Ok(json) = channel_resp.json::<serde_json::Value>().await
-                && let Some(token) = json.get("token").and_then(|t| t.as_str())
-            {
-                tokens.channel_token = Some(token.to_string());
-                tokens.expires_at = Some(Utc::now() + chrono::Duration::hours(2));
-            }
+            let json = channel_resp.json::<serde_json::Value>().await?;
+            let token = json
+                .get("token")
+                .and_then(|t| t.as_str())
+                .filter(|t| !t.is_empty())
+                .ok_or_else(|| anyhow!("No JioTV channel token returned"))?;
+            tokens.channel_token = Some(token.to_string());
+            tokens.expires_at = Some(Utc::now() + chrono::Duration::hours(2));
             Ok(())
         } else {
             Err(anyhow!(
@@ -136,18 +142,18 @@ impl JioTvService {
 
     /// Get valid auth headers for requests
     pub async fn get_auth_headers(&self) -> AuthHeaders {
-        let tokens = self.tokens.read().await;
-
-        // Check if we need to refresh
-        if tokens.should_refresh() {
-            drop(tokens);
-            if let Err(e) = self.refresh_tokens().await {
-                tracing::warn!("Token refresh failed: {}", e);
-            }
+        let refresh = self.tokens.read().await.should_refresh();
+        if refresh && let Err(e) = self.refresh_tokens().await {
+            tracing::warn!("Token refresh failed: {}", e);
         }
 
         let tokens = self.tokens.read().await;
-        if let Some(ref token) = tokens.access_token {
+        if !tokens.is_expired()
+            && let Some(token) = tokens
+                .access_token
+                .as_ref()
+                .or(tokens.channel_token.as_ref())
+        {
             return AuthHeaders::from_token(token);
         }
         AuthHeaders::default()
@@ -155,6 +161,9 @@ impl JioTvService {
 
     /// Fetch channels from JioTV service
     pub async fn fetch_channels(&self) -> Result<Vec<Channel>> {
+        if !self.is_authenticated().await {
+            return Err(anyhow!("Sign in to JioTV first"));
+        }
         let headers = self.get_auth_headers().await;
         let header_map: HeaderMap = headers.into();
 
@@ -274,7 +283,7 @@ impl JioTvService {
 
 impl Default for JioTvService {
     fn default() -> Self {
-        Self::new().unwrap_or_else(|_| Self::new().expect("Failed to create JioTvService"))
+        Self::new().expect("Failed to create JioTvService")
     }
 }
 
@@ -289,30 +298,44 @@ struct JioTokenResponse {
 /// Source for JioTV channels
 pub struct JioTvSource {
     service: JioTvService,
-    authenticated: Arc<Mutex<bool>>,
+    pending: tokio::sync::Mutex<Option<(String, String)>>,
 }
 
 impl JioTvSource {
     pub fn new() -> Self {
         Self {
-            service: JioTvService::new().unwrap_or_default(),
-            authenticated: Arc::new(Mutex::new(false)),
+            service: JioTvService::default(),
+            pending: Default::default(),
         }
     }
 
-    pub fn login_otp(&self, _mobile: &str, _otp: &str) -> Result<()> {
-        // In a real implementation, this would spawn a task or use interior mutability
-        // For now, we just set the flag
-        let mut auth = self
-            .authenticated
-            .lock()
-            .map_err(|e| anyhow!("Lock error: {}", e))?;
-        *auth = true;
+    pub async fn request_otp(&self, mobile: &str) -> Result<()> {
+        let session = self
+            .service
+            .auth
+            .read()
+            .await
+            .send_otp(&self.service.client, mobile)
+            .await?;
+        *self.pending.lock().await = Some((mobile.into(), session));
         Ok(())
     }
 
-    fn is_authenticated_sync(&self) -> bool {
-        self.authenticated.lock().map(|g| *g).unwrap_or(false)
+    pub async fn login_otp(&self, mobile: &str, otp: &str) -> Result<()> {
+        let (_, session) = self
+            .pending
+            .lock()
+            .await
+            .take()
+            .filter(|(number, _)| number == mobile)
+            .ok_or_else(|| anyhow!("Request an OTP for this number first"))?;
+        self.service
+            .auth
+            .write()
+            .await
+            .finish_otp(&self.service.client, mobile, &session, otp)
+            .await?;
+        self.service.refresh_tokens().await
     }
 }
 
@@ -333,9 +356,6 @@ impl ChannelSource for JioTvSource {
     }
 
     async fn fetch_channels(&self) -> Result<Vec<Channel>> {
-        if !self.is_authenticated_sync() {
-            return Err(anyhow!("Not authenticated with JioTV"));
-        }
         self.service.fetch_channels().await
     }
 

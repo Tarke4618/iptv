@@ -11,7 +11,7 @@ use url::Url;
 
 use crate::config::Config;
 use crate::language_classifier::LanguageClassifier;
-use crate::m3u_parser::read_text;
+use crate::m3u_parser::{humanize_url, read_text};
 use crate::models::Channel;
 
 const BASE_URL: &str = "https://eja.tv/";
@@ -25,7 +25,7 @@ pub struct EjaTvCrawler {
 
 impl EjaTvCrawler {
     pub fn new(config: Config, lang_classifier: Arc<LanguageClassifier>) -> Self {
-        let client = Client::builder()
+        let client = crate::http_client()
             .user_agent(DEFAULT_UA)
             .timeout(Duration::from_secs(25))
             .build()
@@ -746,107 +746,22 @@ fn is_filter_url(raw_url: &str) -> bool {
 }
 
 fn clean_text(text: &str) -> String {
-    let re_html = regex::Regex::new(r"<[^>]*>").unwrap();
-    let re_multi = regex::Regex::new(r"\s+").unwrap();
-    let re_eja = regex::Regex::new(r"(?i)^eja\.tv\s*[-|:–—]+\s*|\s*[-|:–—]+\s*eja\.tv$").unwrap();
+    static HTML: LazyLock<regex::Regex> = LazyLock::new(|| regex::Regex::new(r"<[^>]*>").unwrap());
+    static SPACE: LazyLock<regex::Regex> = LazyLock::new(|| regex::Regex::new(r"\s+").unwrap());
+    static EJA: LazyLock<regex::Regex> = LazyLock::new(|| {
+        regex::Regex::new(r"(?i)^eja\.tv\s*[-|:–—]+\s*|\s*[-|:–—]+\s*eja\.tv$").unwrap()
+    });
 
-    let mut t = re_html.replace_all(text, " ").to_string();
-    t = re_multi.replace_all(&t, " ").to_string();
-    t = re_eja.replace_all(&t, "").to_string();
+    let t = HTML.replace_all(text, " ");
+    let t = SPACE.replace_all(&t, " ");
+    let t = EJA.replace_all(&t, "");
     t.trim()
         .trim_matches(|c: char| " -|:–—/".contains(c))
         .to_string()
 }
 
-#[allow(clippy::regex_creation_in_loops)]
 fn valid_name(name: &str, noise: &HashSet<String>) -> bool {
-    if name.is_empty() {
-        return false;
-    }
-    let low = name.to_lowercase().trim().to_string();
-    if low.len() < 2 || low.len() > 80 {
-        return false;
-    }
-    if noise.contains(&low) {
-        return false;
-    }
-    if low.contains(['<', '>', '{', '}', '\\']) || low.contains("//") {
-        return false;
-    }
-    if low.starts_with("http:") || low.starts_with("https:") || low.starts_with("www.") {
-        return false;
-    }
-    if low.chars().all(|c| c.is_ascii_digit()) {
-        return false;
-    }
-    let re_hex = regex::Regex::new(r"^[a-f0-9]{12,}$").unwrap();
-    let re_generic =
-        regex::Regex::new(r"^(channel|stream|live|index|master|playlist|tracks)\s*\d*$").unwrap();
-    !(re_hex.is_match(&low) || re_generic.is_match(&low))
-}
-
-fn humanize_url(url: &str) -> String {
-    let Ok(parsed) = Url::parse(url) else {
-        return String::new();
-    };
-    let parts: Vec<&str> = parsed.path().split('/').collect();
-
-    let generic_parts = [
-        "hls",
-        "live",
-        "stream",
-        "streams",
-        "index",
-        "playlist",
-        "master",
-        "chunklist",
-        "manifest",
-        "tv",
-        "iptv",
-        "out",
-        "v1",
-        "v2",
-        "v3",
-        "cdn",
-        "edge",
-        "pub",
-        "app",
-        "smil",
-        "ngrp",
-        "amlst",
-        "disk1",
-        "liveevent",
-        "bpk-tv",
-        "tracks-v1a1",
-    ];
-
-    #[allow(clippy::regex_creation_in_loops)]
-    let re_hex = regex::Regex::new(r"^[a-f0-9]{12,}$").unwrap();
-
-    for part in parts.iter().rev() {
-        if part.is_empty() {
-            continue;
-        }
-        let mut stem = *part;
-        for ext in [".m3u8", ".m3u", ".mpd", ".ts", ".smil", ".sdp"] {
-            if let Some(stripped) = stem.strip_suffix(ext) {
-                stem = stripped;
-                break;
-            }
-        }
-        let low = stem.to_lowercase();
-        if generic_parts.contains(&low.as_str()) || stem.len() < 2 || re_hex.is_match(&low) {
-            continue;
-        }
-        let word = stem.replace(['_', '-'], " ").trim().to_string();
-        if word.len() >= 2 {
-            if word.len() <= 4 {
-                return word.to_uppercase();
-            }
-            return title_case(&word);
-        }
-    }
-    String::new()
+    crate::m3u_parser::valid_name(name) && !noise.contains(&name.trim().to_lowercase())
 }
 
 fn title_case(s: &str) -> String {

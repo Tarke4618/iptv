@@ -34,6 +34,8 @@ def main():
     index = json.loads(index_path.read_text(encoding="utf-8"))
     if len(current) != index["total_channels"]:
         raise ValueError("all.m3u and index.json disagree on the number of published URLs")
+    if len(current) < max(50, len(previous) // 2):
+        raise ValueError(f"Only {len(current)} of {len(previous)} previous total streams. Keeping the last publication.")
 
     row = {
         "run_id": run_id,

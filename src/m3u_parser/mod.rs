@@ -31,11 +31,12 @@ pub struct M3UParser {
     config: Config,
     client: Client,
     directory_cache: PathBuf,
+    write_cache: bool,
 }
 
 impl M3UParser {
     pub fn new(config: Config) -> Self {
-        let client = Client::builder()
+        let client = crate::http_client()
             .user_agent(DEFAULT_UA)
             .timeout(std::time::Duration::from_secs(30))
             .build()
@@ -45,7 +46,14 @@ impl M3UParser {
             config,
             client,
             directory_cache: PathBuf::from("cache/source_directories"),
+            write_cache: true,
         }
+    }
+
+    pub fn with_directory_cache(mut self, path: PathBuf, write: bool) -> Self {
+        self.directory_cache = path;
+        self.write_cache = write;
+        self
     }
 
     pub async fn parse_source(
@@ -67,12 +75,7 @@ impl M3UParser {
         let body = read_text(resp, 32 * 1024 * 1024).await?;
         let mut channels = parse_m3u_text(&body, &base, source, self.config.skip_raw_ip_streams)?;
         for ch in &mut channels {
-            let (language, country) =
-                lang_classifier.classify(&ch.name, &ch.language, &ch.category, &ch.country);
-            ch.language = language;
-            if ch.country.is_empty() {
-                ch.country = country;
-            }
+            lang_classifier.classify_channel(ch);
         }
 
         // Apply language filtering if configured
@@ -80,16 +83,16 @@ impl M3UParser {
             && !source.telugu_only
             && !source.always_keep
         {
-            let allowed_langs: HashMap<String, bool> = self
+            let allowed_langs: Vec<_> = self
                 .config
                 .languages
                 .iter()
-                .map(|l| (l.to_lowercase(), true))
+                .map(|l| l.to_lowercase())
                 .collect();
             channels.retain(|ch| {
                 let lang_blob =
                     format!("{} {} {}", ch.language, ch.category, ch.name).to_lowercase();
-                allowed_langs.keys().any(|l| lang_blob.contains(l))
+                allowed_langs.is_empty() || allowed_langs.iter().any(|l| lang_blob.contains(l))
             });
         }
 
@@ -227,6 +230,12 @@ pub(crate) fn parse_m3u_text(
                     "http-referrer" | "http-referer" => {
                         current_headers.insert("Referer".into(), value.trim().into());
                     }
+                    "http-origin" => {
+                        current_headers.insert("Origin".into(), value.trim().into());
+                    }
+                    "http-cookie" => {
+                        current_headers.insert("Cookie".into(), value.trim().into());
+                    }
                     _ => {}
                 }
             }
@@ -242,6 +251,8 @@ pub(crate) fn parse_m3u_text(
                     match k.to_lowercase().as_str() {
                         "user-agent" => current_headers.insert("User-Agent".to_string(), v),
                         "referer" | "referrer" => current_headers.insert("Referer".to_string(), v),
+                        "origin" => current_headers.insert("Origin".into(), v),
+                        "cookie" => current_headers.insert("Cookie".into(), v),
                         _ => None,
                     };
                 }
@@ -346,13 +357,13 @@ fn is_usable_hls_url(url: &str, skip_raw_ip: bool) -> bool {
     true
 }
 
-fn valid_name(name: &str) -> bool {
+pub(crate) fn valid_name(name: &str) -> bool {
     if name.is_empty() {
         return false;
     }
     let lower = name.to_lowercase();
     let low = lower.trim();
-    if low.len() < 2 || low.len() > 80 {
+    if !(2..=80).contains(&low.chars().count()) {
         return false;
     }
     if low.contains(['<', '>', '{', '}', '\\']) || low.contains("//") {
@@ -372,7 +383,7 @@ fn valid_name(name: &str) -> bool {
     !HEX.is_match(low) && !GENERIC.is_match(low)
 }
 
-fn humanize_url(url: &str) -> String {
+pub(crate) fn humanize_url(url: &str) -> String {
     let Ok(parsed) = url::Url::parse(url) else {
         return String::new();
     };
@@ -407,7 +418,8 @@ fn humanize_url(url: &str) -> String {
         "tracks-v1a1",
     ];
 
-    let re_hex = regex::Regex::new(r"^[a-f0-9]{12,}$").unwrap();
+    static HEX: LazyLock<regex::Regex> =
+        LazyLock::new(|| regex::Regex::new(r"^[a-f0-9]{12,}$").unwrap());
 
     for part in parts.iter().rev() {
         if part.is_empty() {
@@ -421,7 +433,7 @@ fn humanize_url(url: &str) -> String {
             }
         }
         let low = stem.to_lowercase();
-        if generic_parts.contains(&low.as_str()) || stem.len() < 2 || re_hex.is_match(&low) {
+        if generic_parts.contains(&low.as_str()) || stem.len() < 2 || HEX.is_match(&low) {
             continue;
         }
         let word = stem.replace(['_', '-'], " ").trim().to_string();

@@ -68,7 +68,9 @@ impl M3UParser {
         let path = self.directory_cache.join(format!("{cache_key}.json"));
         let listing = match self.fetch_directory(&url).await {
             Ok(listing) => {
-                if let Err(e) = listing.save(&path) {
+                if self.write_cache
+                    && let Err(e) = listing.save(&path)
+                {
                     warn!("Could not cache directory '{}': {e}", directory.name);
                 }
                 info!(
@@ -118,12 +120,8 @@ impl M3UParser {
             .collect())
     }
 
-    /// Fetch configured and discovered feeds, then merge by stream URL before verification.
-    pub async fn collect_sources(
-        &self,
-        classifier: &LanguageClassifier,
-        eja_channels: Vec<Channel>,
-    ) -> (Vec<Channel>, SourceInventory) {
+    /// Resolve the same feed inventory for the source browser and the builder.
+    pub async fn discover_feeds(&self) -> Vec<ExternalSource> {
         let mut feeds = self.config.external_m3u_sources.clone();
         for directory in &self.config.playlist_directories {
             match self.discover(directory).await {
@@ -133,7 +131,16 @@ impl M3UParser {
         }
         let mut seen = HashSet::new();
         feeds.retain(|s| seen.insert(s.url.clone()));
+        feeds
+    }
 
+    /// Fetch configured and discovered feeds, then merge by stream URL before verification.
+    pub async fn collect_sources(
+        &self,
+        classifier: &LanguageClassifier,
+        eja_channels: Vec<Channel>,
+    ) -> (Vec<Channel>, SourceInventory) {
+        let feeds = self.discover_feeds().await;
         let mut channels = HashMap::new();
         let mut inventory = SourceInventory::default();
         inventory.record(
@@ -400,10 +407,7 @@ mod tests {
         config.skip_raw_ip_streams = false;
         config.external_m3u_sources = vec![feed("One", "one.m3u"), feed("Dead", "dead.m3u")];
         config.playlist_directories = vec![feed("Directory", "index")];
-        let classifier = LanguageClassifier::new(&IPTVOrgCatalog {
-            channels: HashMap::new(),
-            logos: HashMap::new(),
-        });
+        let classifier = LanguageClassifier::new(&IPTVOrgCatalog::default());
         let cache = tempfile::tempdir().unwrap();
         let mut parser = M3UParser::new(config.clone());
         parser.directory_cache = cache.path().into();

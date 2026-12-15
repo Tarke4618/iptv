@@ -1,8 +1,8 @@
 use anyhow::Result;
 use dashmap::DashMap;
 use serde::{Deserialize, Serialize};
-use std::collections::HashMap;
-use std::path::Path;
+use std::collections::BTreeMap;
+use std::path::PathBuf;
 use std::sync::Arc;
 use std::time::{SystemTime, UNIX_EPOCH};
 use tokio::fs;
@@ -15,18 +15,18 @@ struct HealthRecord {
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 struct HealthCacheData {
-    data: HashMap<String, HealthRecord>,
+    data: BTreeMap<String, HealthRecord>,
 }
 
 pub struct HealthCache {
-    path: String,
+    path: PathBuf,
     data: Arc<DashMap<String, HealthRecord>>,
     now: u64,
 }
 
 impl HealthCache {
-    pub async fn new(path: &str) -> Result<Self> {
-        let path = path.to_string();
+    pub async fn new(path: impl Into<PathBuf>) -> Result<Self> {
+        let path = path.into();
         let data = Arc::new(DashMap::new());
         let now = SystemTime::now().duration_since(UNIX_EPOCH)?.as_secs();
 
@@ -57,12 +57,11 @@ impl HealthCache {
         self.data.remove(url);
     }
 
-    #[allow(dead_code)]
     pub fn mark_dead(&self, url: &str) {
         self.data
             .entry(url.to_string())
             .and_modify(|r| {
-                r.fails = (r.fails + 1).min(10);
+                r.fails = r.fails.saturating_add(1).min(10);
                 r.ts = self.now;
             })
             .or_insert(HealthRecord {
@@ -88,17 +87,13 @@ impl HealthCache {
     }
 
     pub async fn save(&self) -> Result<()> {
-        let mut map = HashMap::new();
+        let mut map = BTreeMap::new();
         for entry in self.data.iter() {
             map.insert(entry.key().clone(), entry.value().clone());
         }
         let cache_data = HealthCacheData { data: map };
         let content = serde_json::to_string(&cache_data)?;
-        if let Some(parent) = Path::new(&self.path).parent() {
-            fs::create_dir_all(parent).await?;
-        }
-        fs::write(&self.path, content).await?;
-        Ok(())
+        crate::atomic_write(&self.path, content).await
     }
 
     pub fn len(&self) -> usize {

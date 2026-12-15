@@ -34,130 +34,163 @@ pub use sources::{
 };
 pub use stream_verifier::StreamVerifier;
 
-use anyhow::Result;
+use anyhow::{Context, Result, ensure};
 use std::collections::HashMap;
+use std::io::Write;
+use std::path::{Path, PathBuf};
 use std::sync::Arc;
 use std::time::Duration;
 use tracing::info;
 
-/// Build a playlist from all configured sources (library entry point for Tauri app)
+/// Android's platform verifier needs a JVM bridge that is unavailable to the
+/// standalone ARM CLI. Use the Mozilla trust store for both Android entry points.
+pub fn http_client() -> reqwest::ClientBuilder {
+    let builder = reqwest::Client::builder();
+    #[cfg(target_os = "android")]
+    let builder =
+        builder.tls_certs_only(webpki_root_certs::TLS_SERVER_ROOT_CERTS.iter().map(|der| {
+            reqwest::Certificate::from_der(der.as_ref()).expect("valid bundled CA certificate")
+        }));
+    builder
+}
+
+/// Replace a complete file in one rename, including when the destination already exists.
+async fn atomic_write(path: &Path, content: String) -> Result<()> {
+    let path = path.to_owned();
+    tokio::task::spawn_blocking(move || -> Result<()> {
+        let parent = path
+            .parent()
+            .filter(|p| !p.as_os_str().is_empty())
+            .unwrap_or(Path::new("."));
+        std::fs::create_dir_all(parent)?;
+        let mut temp = tempfile::NamedTempFile::new_in(parent)?;
+        temp.write_all(content.as_bytes())?;
+        temp.persist(&path)
+            .with_context(|| format!("Cannot update {}", path.display()))?;
+        Ok(())
+    })
+    .await?
+}
+
+#[derive(Default)]
+pub struct BuildOptions {
+    /// Root containing playlists/ and cache/. Empty means the current directory.
+    pub output_dir: PathBuf,
+    pub dry_run: bool,
+    /// Only use configured feeds and directories, without external catalog or crawler requests.
+    pub feeds_only: bool,
+    pub write_readme: bool,
+}
+
+/// Backwards-compatible library entry point.
 pub async fn build_playlist(
-    config: Config,
+    mut config: Config,
     health_cache: Option<HealthCache>,
     verify_streams: bool,
     max_workers: usize,
     max_verify_seconds: Duration,
 ) -> Result<PlaylistBuildResult> {
-    let start_time = std::time::Instant::now();
-    info!("Building playlist via library API...");
+    config.verify_streams = verify_streams;
+    config.max_workers = max_workers;
+    config.max_verify_seconds = max_verify_seconds.as_secs();
+    let options = BuildOptions {
+        write_readme: true,
+        ..Default::default()
+    };
+    run_build(config, options, health_cache, |_| {}).await
+}
 
-    // Initialize health cache
+/// Shared by the CLI and native apps. Paths are per build; never change process-wide cwd.
+pub async fn run_build(
+    config: Config,
+    options: BuildOptions,
+    health_cache: Option<HealthCache>,
+    progress: impl Fn(&str) + Sync,
+) -> Result<PlaylistBuildResult> {
+    let start_time = std::time::Instant::now();
+    let root = &options.output_dir;
+    let verifier = if config.verify_streams {
+        Some(
+            StreamVerifier::new(config.max_workers, config.max_verify_seconds)
+                .await?
+                .with_previous_playlist(root.join("playlists/all.m3u")),
+        )
+    } else {
+        None
+    };
     let health_cache = match health_cache {
         Some(c) => Arc::new(c),
-        None => Arc::new(HealthCache::new("cache/health_cache.json").await?),
+        None => Arc::new(HealthCache::new(root.join("cache/health_cache.json")).await?),
     };
-    info!("Health cache loaded: {} entries", health_cache.len());
-
-    // Load IPTV-org catalog for EPG/logo enrichment
-    info!("Loading IPTV-org catalog...");
-    let catalog = match IPTVOrgCatalog::fetch().await {
-        Ok(c) => {
-            info!(
-                "Catalog loaded: {} channels, {} logos",
-                c.channels.len(),
-                c.logos.len()
-            );
-            c
-        }
-        Err(e) => {
-            tracing::warn!("Failed to load IPTV-org catalog: {}", e);
-            IPTVOrgCatalog {
-                channels: HashMap::new(),
-                logos: HashMap::new(),
-            }
-        }
-    };
-
-    // Initialize language classifier
-    let lang_classifier = LanguageClassifier::new(&catalog);
-
-    // Initialize geo-blocked manager
-    let geo_manager = Arc::new(GeoBlockedManager::new("playlists/geoblocked").await?);
-
-    // Initialize crawlers
-    let eja_crawler = EjaTvCrawler::new(config.clone(), Arc::new(lang_classifier.clone()));
-    let m3u_parser = M3UParser::new(config.clone());
-    let verifier = StreamVerifier::new(max_workers, max_verify_seconds.as_secs()).await?;
-    let deduplicator = Deduplicator::new(config.deduplicate_channels);
-    let playlist_writer = PlaylistWriter::new(config.clone());
-
-    // Step 1: Crawl EJA.tv
-    info!("Crawling EJA.tv...");
-    let eja_channels = eja_crawler.crawl_all().await?;
-    info!("EJA.tv: {} streams", eja_channels.len());
-
-    // Step 2: Parse external M3U sources
-    let (all_channels, inventory) = m3u_parser
-        .collect_sources(&lang_classifier, eja_channels)
-        .await;
-
-    // Filter by health cache and geo-blocked
-    let mut filtered_channels = Vec::new();
-    let mut skipped_cached = 0;
-    for ch in all_channels {
-        if health_cache.should_skip(&ch.stream_url) && !geo_manager.is_geo_blocked(&ch.stream_url) {
-            skipped_cached += 1;
-            continue;
-        }
-        filtered_channels.push(ch);
-    }
-    info!(
-        "Filtered {} channels ({} skipped from health cache)",
-        filtered_channels.len(),
-        skipped_cached
-    );
-
-    // Step 4: Verify streams if requested
-    let verified_channels = if verify_streams {
-        info!("Verifying {} streams...", filtered_channels.len());
-        verifier
-            .verify_all(filtered_channels, health_cache.clone(), geo_manager.clone())
-            .await?
+    let geo_manager = Arc::new(GeoBlockedManager::new(root.join("playlists/geoblocked")).await?);
+    let catalog = if options.feeds_only {
+        IPTVOrgCatalog::default()
     } else {
-        filtered_channels
+        progress("Loading channel guides and logos");
+        IPTVOrgCatalog::fetch().await.unwrap_or_else(|e| {
+            tracing::warn!("Catalog unavailable: {e}");
+            IPTVOrgCatalog::default()
+        })
     };
-    info!(
-        "Verification complete: {} live channels",
-        verified_channels.len()
+    let classifier = Arc::new(LanguageClassifier::from_catalog(catalog));
+    let eja_channels = if options.feeds_only {
+        Vec::new()
+    } else {
+        progress("Discovering stations on EJA.tv");
+        EjaTvCrawler::new(config.clone(), classifier.clone())
+            .crawl_all()
+            .await?
+    };
+    progress("Importing playlists and directories");
+    let parser = M3UParser::new(config.clone())
+        .with_directory_cache(root.join("cache/source_directories"), !options.dry_run);
+    let (mut channels, inventory) = parser.collect_sources(&classifier, eja_channels).await;
+    for channel in &mut channels {
+        classifier.enrich_channel(channel);
+    }
+    drop(classifier);
+    if let Some(verifier) = verifier {
+        channels.retain(|ch| !health_cache.should_skip(&ch.stream_url));
+        progress(&format!(
+            "Checking {} streams (up to {} seconds)",
+            channels.len(),
+            config.max_verify_seconds
+        ));
+        channels = verifier
+            .verify_all(channels, health_cache.clone(), geo_manager.clone())
+            .await?;
+    }
+    ensure!(
+        !channels.is_empty(),
+        "No usable streams found. Previous playlists were kept."
     );
-
-    let source_stats = inventory.stats(&verified_channels, verify_streams);
-
-    // Save health cache
-    health_cache.save().await?;
-
-    // Step 5: Deduplicate
-    info!("Deduplicating channels...");
-    let deduplicated = deduplicator.deduplicate(verified_channels);
-
-    // Step 6: Write playlists
-    info!("Writing playlists...");
-    playlist_writer
-        .write_all(
-            &deduplicated,
-            &source_stats,
-            &lang_classifier,
-            &geo_manager,
-            &config,
-        )
-        .await?;
-
+    let source_stats = inventory.stats(&channels, config.verify_streams);
+    progress("Grouping channels and backup streams");
+    let (deduplicated, backups) = Deduplicator::new(config.deduplicate_channels).group(channels);
+    ensure!(!deduplicated.is_empty(), "No channels to publish");
+    if !options.dry_run {
+        progress("Saving playlists");
+        if config.verify_streams {
+            health_cache.save().await?;
+        }
+        PlaylistWriter::new(config)
+            .write_build(
+                &deduplicated,
+                &backups,
+                &source_stats,
+                &geo_manager,
+                &options,
+                start_time,
+            )
+            .await?;
+    }
     let elapsed = start_time.elapsed();
     info!("Build completed in {:.2}s", elapsed.as_secs_f64());
 
     Ok(PlaylistBuildResult {
         channels: deduplicated,
         source_stats,
+        geo_blocked: geo_manager.playlists(),
         elapsed,
     })
 }
@@ -168,6 +201,7 @@ pub struct PlaylistBuildResult {
     pub channels: Vec<Channel>,
     /// Source statistics
     pub source_stats: HashMap<String, SourceStat>,
+    pub geo_blocked: HashMap<String, Vec<String>>,
     /// Build duration
     pub elapsed: Duration,
 }

@@ -94,12 +94,16 @@ impl JioAuth {
 
     /// Send OTP to mobile number
     pub async fn send_otp(&self, client: &Client, mobile: &str) -> Result<String> {
+        let secret = std::env::var("JIO_CLIENT_SECRET")
+            .ok()
+            .filter(|s| !s.is_empty())
+            .ok_or_else(|| anyhow!("JIO_CLIENT_SECRET is not configured"))?;
         let resp: Response = client
             .post(format!("{}/v2/mnp/otp/generate", JIO_AUTH_URL))
             .json(&serde_json::json!({
                 "mobile": mobile,
                 "client_id": "jio-web",
-                "client_secret": "1b8c8f3d-4a5d-4e6a-8c9d-0e1f2a3b4c5d"
+                "client_secret": secret
             }))
             .timeout(Duration::from_secs(15))
             .send()
@@ -150,29 +154,29 @@ impl JioAuth {
     /// Full OTP authentication flow
     pub async fn authenticate_otp(&self, client: &Client, mobile: &str, otp: &str) -> Result<()> {
         let session_id = self.send_otp(client, mobile).await?;
-        self.verify_otp(client, &session_id, otp).await?;
+        self.finish_otp(client, mobile, &session_id, otp).await
+    }
 
-        // Get auth headers with session cookies
-        let resp: Response = client
+    pub async fn finish_otp(
+        &self,
+        client: &Client,
+        mobile: &str,
+        session_id: &str,
+        otp: &str,
+    ) -> Result<()> {
+        self.verify_otp(client, session_id, otp).await?;
+        client
             .get(format!("{}/v3/oauth/token", JIO_AUTH_URL))
             .header("Cookie", format!("sessionId={}; JioWebLogin=1", session_id))
             .header("Referer", "https://www.jio.com/")
             .timeout(Duration::from_secs(10))
             .send()
-            .await?;
-
-        if resp.status().is_success() {
-            // Update session state
-            let mut mob = self.mobile.lock().await;
-            *mob = Some(mobile.to_string());
-            let mut sid = self.session_id.lock().await;
-            *sid = Some(session_id);
-            let mut verified = self.otp_verified.lock().await;
-            *verified = true;
-            let mut login = self.login_time.lock().await;
-            *login = Some(chrono::Utc::now());
-        }
-
+            .await?
+            .error_for_status()?;
+        *self.mobile.lock().await = Some(mobile.to_string());
+        *self.session_id.lock().await = Some(session_id.to_owned());
+        *self.otp_verified.lock().await = true;
+        *self.login_time.lock().await = Some(chrono::Utc::now());
         Ok(())
     }
 

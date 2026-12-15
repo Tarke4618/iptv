@@ -1,0 +1,51 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+tools="$ANDROID_HOME/build-tools/37.0.0"
+apk="$RUNNER_TEMP/iptv-unsigned.apk"
+if [[ "$1" == build ]]; then
+  export NDK_HOME="${ANDROID_NDK_LATEST_HOME:-$ANDROID_NDK_HOME}"
+  export ANDROID_NDK_HOME="$NDK_HOME"
+  mkdir -p artifacts
+  cargo ndk -t arm64-v8a --platform 24 build --locked --profile dist --no-default-features --bin iptv-aggregator
+  cp target/aarch64-linux-android/dist/iptv-aggregator artifacts/iptv-aggregator-android-phone-aarch64
+
+  tool=cargo-tauri-x86_64-unknown-linux-gnu.tgz
+  gh release download tauri-cli-v2.13.1 -R tauri-apps/tauri -p "$tool" -D "$RUNNER_TEMP"
+  echo "a7ce5f42f83c7c6d943b64497969a36d496ca7a10f5be1c4e231e4c29684a245  $RUNNER_TEMP/$tool" | sha256sum -c -
+  tar -xzf "$RUNNER_TEMP/$tool" -C "$HOME/.cargo/bin" cargo-tauri
+  cargo tauri android init --ci --skip-targets-install
+  cargo tauri icon src-tauri/icons/icon.png --output "$RUNNER_TEMP/icons"
+  cp -R "$RUNNER_TEMP/icons/android/." src-tauri/gen/android/app/src/main/res/
+  cargo tauri android build --ci --apk --target aarch64 --config "{\"bundle\":{\"android\":{\"versionCode\":$((5100000 + GITHUB_RUN_NUMBER))}}}"
+  git diff --exit-code -- Cargo.lock
+  unsigned=$(find src-tauri/gen/android/app/build/outputs/apk -name '*-release-unsigned.apk' -print -quit)
+  test -s "$unsigned"
+  "$tools/zipalign" -P 16 -f 4 "$unsigned" "$apk"
+  exit 0
+fi
+
+[[ "$1" == sign ]]
+store="$RUNNER_TEMP/iptv.jks"
+trap 'rm -f "$store"' EXIT
+suffix=""
+if [[ -n "$KEYSTORE" ]]; then
+  printf '%s' "$KEYSTORE" | base64 --decode > "$store"
+  : "${KEY_ALIAS:?Missing Android key alias}" "${KEY_PASSWORD:?Missing Android key password}" "${STORE_PASSWORD:?Missing Android store password}"
+else
+  echo "::notice::No release key configured. Using an ephemeral key for a preview APK."
+  suffix="-preview"
+  KEY_ALIAS=preview
+  STORE_PASSWORD=$(openssl rand -hex 24)
+  KEY_PASSWORD=$STORE_PASSWORD
+  export STORE_PASSWORD KEY_PASSWORD
+  keytool -genkeypair -keystore "$store" -storepass:env STORE_PASSWORD -alias "$KEY_ALIAS" \
+    -keyalg RSA -keysize 3072 -validity 365 -dname "CN=IPTV Aggregator Preview"
+fi
+out="artifacts/iptv-app-android-arm64${suffix}.apk"
+"$tools/apksigner" sign --ks "$store" --ks-key-alias "$KEY_ALIAS" --ks-pass env:STORE_PASSWORD \
+  --key-pass env:KEY_PASSWORD --v4-signing-enabled false --out "$out" "$apk"
+"$tools/apksigner" verify --verbose "$out"
+"$tools/zipalign" -c -P 16 4 "$out"
+unzip -Z1 "$out" > "$RUNNER_TEMP/apk-files.txt"
+grep -Fx 'lib/arm64-v8a/libiptv_app_lib.so' "$RUNNER_TEMP/apk-files.txt"

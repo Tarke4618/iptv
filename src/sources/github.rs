@@ -34,7 +34,7 @@ impl HttpSource {
                 rating: None,
                 tags: vec!["public".into()],
             },
-            client: Client::builder()
+            client: crate::http_client()
                 .timeout(Duration::from_secs(30))
                 .build()
                 .unwrap(),

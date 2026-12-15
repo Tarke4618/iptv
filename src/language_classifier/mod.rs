@@ -1,5 +1,5 @@
 use crate::iptv_org::IPTVOrgCatalog;
-use crate::models::CatalogEntry;
+use crate::models::Channel;
 use dashmap::DashSet;
 use std::collections::HashMap;
 
@@ -10,7 +10,7 @@ pub struct LanguageClassifier {
     // Exclusion patterns per language (negative keywords)
     exclusion_patterns: HashMap<String, Vec<String>>,
     // IPTV-org catalog for authoritative language mapping
-    catalog: HashMap<String, CatalogEntry>,
+    catalog: IPTVOrgCatalog,
     // Supported languages (discovered from sources) - thread-safe for concurrent classification
     supported_languages: DashSet<String>,
     // ISO 639-3 code mapping
@@ -21,6 +21,10 @@ pub struct LanguageClassifier {
 
 impl LanguageClassifier {
     pub fn new(catalog: &IPTVOrgCatalog) -> Self {
+        Self::from_catalog(catalog.clone())
+    }
+
+    pub fn from_catalog(catalog: IPTVOrgCatalog) -> Self {
         let iso_codes = Self::build_iso_codes();
         let mut iso_to_name = HashMap::new();
         for (name, code) in &iso_codes {
@@ -29,7 +33,7 @@ impl LanguageClassifier {
         let mut classifier = Self {
             language_patterns: HashMap::new(),
             exclusion_patterns: HashMap::new(),
-            catalog: catalog.channels.clone(),
+            catalog,
             supported_languages: DashSet::new(),
             iso_codes,
             iso_to_name,
@@ -80,6 +84,46 @@ impl LanguageClassifier {
         m.insert("finnish".to_string(), "fin".to_string());
         m.insert("czech".to_string(), "ces".to_string());
         m.insert("hungarian".to_string(), "hun".to_string());
+        for (name, code) in [
+            ("bhojpuri", "bho"),
+            ("nepali", "nep"),
+            ("malay", "msa"),
+            ("filipino", "fil"),
+            ("bulgarian", "bul"),
+            ("croatian", "hrv"),
+            ("serbian", "srp"),
+            ("slovak", "slk"),
+            ("slovenian", "slv"),
+            ("estonian", "est"),
+            ("latvian", "lav"),
+            ("lithuanian", "lit"),
+            ("georgian", "kat"),
+            ("armenian", "hye"),
+            ("azerbaijani", "aze"),
+            ("kazakh", "kaz"),
+            ("uzbek", "uzb"),
+            ("kyrgyz", "kir"),
+            ("tajik", "tgk"),
+            ("turkmen", "tuk"),
+            ("mongolian", "mon"),
+            ("tibetan", "bod"),
+            ("burmese", "mya"),
+            ("khmer", "khm"),
+            ("lao", "lao"),
+            ("sinhala", "sin"),
+            ("dhivehi", "div"),
+            ("sanskrit", "san"),
+            ("konkani", "kok"),
+            ("manipuri", "mni"),
+            ("bodo", "brx"),
+            ("dogri", "doi"),
+            ("kashmiri", "kas"),
+            ("maithili", "mai"),
+            ("santali", "sat"),
+            ("sindhi", "snd"),
+        ] {
+            m.insert(name.into(), code.into());
+        }
         m
     }
 
@@ -582,6 +626,20 @@ impl LanguageClassifier {
         }
     }
 
+    pub fn classify_channel(&self, channel: &mut Channel) {
+        (channel.language, channel.country) = self.classify_with_id(
+            &channel.name,
+            &channel.language,
+            &channel.category,
+            &channel.country,
+            &channel.tvg_id,
+        );
+    }
+
+    pub fn enrich_channel(&self, channel: &mut Channel) {
+        self.catalog.enrich_channel(channel);
+    }
+
     pub fn classify(
         &self,
         name: &str,
@@ -589,27 +647,45 @@ impl LanguageClassifier {
         category: &str,
         country: &str,
     ) -> (String, String) {
+        self.classify_with_id(name, explicit_lang, category, country, "")
+    }
+
+    fn classify_with_id(
+        &self,
+        name: &str,
+        explicit_lang: &str,
+        category: &str,
+        country: &str,
+        id: &str,
+    ) -> (String, String) {
         let name_lower = name.to_lowercase();
         let cat_lower = category.to_lowercase();
+        let entry = self.catalog.lookup(id, name, country);
+        let country = if country.trim().is_empty() {
+            entry.map_or("", |e| e.country_code.as_str())
+        } else {
+            country.trim()
+        };
+        let finish = |lang: String| {
+            self.supported_languages.insert(lang.clone());
+            let region = if country.is_empty() || country == "XX" {
+                self.infer_country(&name_lower, &cat_lower, &lang)
+            } else {
+                country.to_string()
+            };
+            (lang, region)
+        };
+        // Prefer the first recognized language from the source, then the main feed.
+        // A station's country is not a language, especially for multilingual markets.
+        for value in [explicit_lang, entry.map_or("", |e| e.language.as_str())] {
+            for part in value.split([';', ',', '|']) {
+                let lang = self.normalize_language(part);
+                if self.is_valid_language(&lang) {
+                    return finish(lang);
+                }
+            }
+        }
         let country_lower = country.to_lowercase();
-
-        // 1. Check explicit language from source
-        if !explicit_lang.is_empty() {
-            let lang = self.normalize_language(explicit_lang);
-            if self.is_valid_language(&lang) {
-                let c = self.infer_country(&name_lower, &cat_lower, &lang);
-                return (lang, c);
-            }
-        }
-
-        // 2. Check IPTV-org catalog for authoritative mapping
-        let norm_key = crate::models::normalize_channel_key(name);
-        if let Some(entry) = self.catalog.get(&norm_key) {
-            let lang = self.iso_to_language(&entry.country_code.to_lowercase());
-            if self.is_valid_language(&lang) {
-                return (lang, entry.country_code.clone());
-            }
-        }
 
         // 3. Score each language based on positive patterns
         let mut scores: HashMap<String, i32> = HashMap::new();
@@ -640,89 +716,52 @@ impl LanguageClassifier {
         }
 
         // 5. Pick highest scoring language
-        if let Some((best_lang_raw, _)) = scores.into_iter().max_by_key(|(_, s)| *s) {
-            let normalized = self.normalize_language(&best_lang_raw);
-            let c = self.infer_country(&name_lower, &cat_lower, &normalized);
-            self.supported_languages.insert(normalized.clone());
-            return (normalized, c);
+        if let Some((best, score)) = scores
+            .into_iter()
+            .max_by(|(a, x), (b, y)| x.cmp(y).then_with(|| b.cmp(a)))
+            && score >= 10
+        {
+            return finish(self.normalize_language(&best));
         }
 
         // 6. Fallback to country-based inference
-        let lang = self.infer_language_from_country(&country_lower);
-        let normalized = self.normalize_language(&lang);
-        let c = self.infer_country(&name_lower, &cat_lower, &normalized);
-        self.supported_languages.insert(normalized.clone());
-        (normalized, c)
+        finish(self.infer_language_from_country(&country_lower))
     }
 
     fn normalize_language(&self, lang: &str) -> String {
         let lower = lang.to_lowercase().trim().to_string();
 
-        // Handle multiple languages (e.g. "eng;hin;tam" or "English, Hindi")
-        if lower.contains(';') || lower.contains(',') || lower.contains('|') {
-            let split_chars = [';', ',', '|'];
-            let parts: Vec<&str> = lower.split(|c| split_chars.contains(&c)).collect();
-            let mut normalized_parts = Vec::new();
-            for part in parts {
-                let norm = self.normalize_language(part.trim());
-                if !norm.is_empty() && norm != "Unknown" {
-                    normalized_parts.push(norm);
-                }
-            }
-            if !normalized_parts.is_empty() {
-                // Return unique sorted parts joined by semicolon
-                let mut unique: Vec<_> = normalized_parts.into_iter().collect();
-                unique.sort();
-                unique.dedup();
-                return unique.join(";");
-            }
+        if let Some(language) = self.iso_to_name.get(&lower) {
+            return title_case(language);
         }
 
         match lower.as_str() {
-            "eng" | "english" => "English".to_string(),
-            "hin" | "hindi" => "Hindi".to_string(),
-            "tel" | "telugu" => "Telugu".to_string(),
-            "tam" | "tamil" => "Tamil".to_string(),
-            "mal" | "malayalam" => "Malayalam".to_string(),
-            "kan" | "kannada" => "Kannada".to_string(),
-            "ben" | "bengali" | "bangla" => "Bengali".to_string(),
-            "mar" | "marathi" => "Marathi".to_string(),
-            "guj" | "gujarati" => "Gujarati".to_string(),
-            "pan" | "punjabi" => "Punjabi".to_string(),
-            "urd" | "urdu" => "Urdu".to_string(),
-            "ori" | "odia" | "oriya" => "Odia".to_string(),
-            "asm" | "assamese" => "Assamese".to_string(),
-            "bho" | "bhojpuri" => "Bhojpuri".to_string(),
-            "nep" | "nepali" => "Nepali".to_string(),
-            "spa" | "spanish" | "esp" => "Spanish".to_string(),
-            "fra" | "french" | "fre" => "French".to_string(),
-            "deu" | "german" | "ger" => "German".to_string(),
-            "ara" | "arabic" => "Arabic".to_string(),
-            "rus" | "russian" => "Russian".to_string(),
-            "por" | "portuguese" => "Portuguese".to_string(),
-            "ita" | "italian" => "Italian".to_string(),
-            "jpn" | "japanese" => "Japanese".to_string(),
-            "kor" | "korean" => "Korean".to_string(),
-            "zho" | "chinese" | "chi" => "Chinese".to_string(),
-            "tur" | "turkish" => "Turkish".to_string(),
-            "fas" | "persian" => "Persian".to_string(),
-            "tha" | "thai" => "Thai".to_string(),
-            "vie" | "vietnamese" => "Vietnamese".to_string(),
-            "ind" | "indonesian" => "Indonesian".to_string(),
-            "nld" | "dutch" => "Dutch".to_string(),
-            "pol" | "polish" => "Polish".to_string(),
-            "ukr" | "ukrainian" => "Ukrainian".to_string(),
-            "ron" | "romanian" => "Romanian".to_string(),
-            "ell" | "greek" => "Greek".to_string(),
-            "heb" | "hebrew" => "Hebrew".to_string(),
-            "swe" | "swedish" => "Swedish".to_string(),
-            "nor" | "norwegian" => "Norwegian".to_string(),
-            "dan" | "danish" => "Danish".to_string(),
-            "fin" | "finnish" => "Finnish".to_string(),
-            "ces" | "czech" => "Czech".to_string(),
-            "hun" | "hungarian" => "Hungarian".to_string(),
-            "global" => "Global".to_string(),
-            "" => "".to_string(),
+            "en" => "English".into(),
+            "hi" => "Hindi".into(),
+            "te" => "Telugu".into(),
+            "ta" => "Tamil".into(),
+            "ml" => "Malayalam".into(),
+            "kn" => "Kannada".into(),
+            "bn" | "bangla" => "Bengali".into(),
+            "mr" => "Marathi".into(),
+            "gu" => "Gujarati".into(),
+            "pa" => "Punjabi".into(),
+            "ur" => "Urdu".into(),
+            "or" | "oriya" => "Odia".into(),
+            "as" => "Assamese".into(),
+            "es" | "esp" => "Spanish".into(),
+            "fr" | "fre" => "French".into(),
+            "de" | "ger" => "German".into(),
+            "ar" => "Arabic".into(),
+            "ru" => "Russian".into(),
+            "pt" => "Portuguese".into(),
+            "it" => "Italian".into(),
+            "ja" => "Japanese".into(),
+            "ko" => "Korean".into(),
+            "zh" | "chi" | "cmn" => "Chinese".into(),
+            "tr" => "Turkish".into(),
+            "nl" => "Dutch".into(),
+            "tgl" => "Filipino".into(),
             _ => title_case(&lower),
         }
     }
@@ -820,7 +859,13 @@ impl LanguageClassifier {
             "gb" | "uk" | "united kingdom" => "English".to_string(),
             "ca" | "canada" => "English".to_string(),
             "au" | "australia" => "English".to_string(),
-            "es" | "spain" | "mx" | "mexico" => "Spanish".to_string(),
+            "es" | "spain" | "mx" | "mexico" | "co" | "ar" | "ve" | "pe" | "cl" => {
+                "Spanish".to_string()
+            }
+            "it" | "italy" => "Italian".into(),
+            "br" | "brazil" | "pt" | "portugal" => "Portuguese".into(),
+            "tr" | "turkey" => "Turkish".into(),
+            "nl" | "netherlands" => "Dutch".into(),
             "fr" | "france" => "French".to_string(),
             "de" | "germany" => "German".to_string(),
             "sa" | "arabic" => "Arabic".to_string(),
@@ -828,16 +873,6 @@ impl LanguageClassifier {
             "jp" | "japan" => "Japanese".to_string(),
             "kr" | "korea" => "Korean".to_string(),
             "cn" | "china" => "Chinese".to_string(),
-            _ => "English".to_string(),
-        }
-    }
-
-    fn iso_to_language(&self, iso: &str) -> String {
-        // This is a simplified mapping - in practice we'd use the full catalog
-        match iso {
-            "in" => "Hindi".to_string(),
-            "us" => "English".to_string(),
-            "gb" => "English".to_string(),
             _ => "English".to_string(),
         }
     }
