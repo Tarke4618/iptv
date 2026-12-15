@@ -1,29 +1,17 @@
 {
   "latest": {
-    "run_id": "49497389651",
-    "event": "workflow_dispatch",
-    "compared_to": "b80292e8968ff464c88effdccf27e996c66f5b4d",
-    "previous": 17693,
-    "published": 21055,
-    "retained": 16159,
-    "added": 4896,
-    "removed": 1534,
-    "previous_news": 859,
-    "news": 1161
+    "run_id": "49511172699",
+    "event": "schedule",
+    "compared_to": "b13a2e85fc09417202d9fc2936149829b4714e3b",
+    "previous": 21055,
+    "published": 14981,
+    "retained": 13565,
+    "added": 1416,
+    "removed": 7490,
+    "previous_news": 1161,
+    "news": 845
   },
   "last_three_scheduled": [
-    {
-      "run_id": "48936381987",
-      "event": "schedule",
-      "compared_to": "99d1f00a84732200a19211825a72777efdf67c27",
-      "previous": 13770,
-      "published": 15472,
-      "retained": 10231,
-      "added": 5241,
-      "removed": 3539,
-      "previous_news": 559,
-      "news": 636
-    },
     {
       "run_id": "49064733376",
       "event": "schedule",
@@ -47,6 +35,18 @@
       "removed": 3608,
       "previous_news": 568,
       "news": 737
+    },
+    {
+      "run_id": "49511172699",
+      "event": "schedule",
+      "compared_to": "b13a2e85fc09417202d9fc2936149829b4714e3b",
+      "previous": 21055,
+      "published": 14981,
+      "retained": 13565,
+      "added": 1416,
+      "removed": 7490,
+      "previous_news": 1161,
+      "news": 845
     }
   ]
 }
