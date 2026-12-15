@@ -5,7 +5,7 @@ use tracing::info;
 use url::Url;
 
 const PER_HOST: usize = 4;
-const MAX_PER_HOST: usize = 12;
+const MAX_PER_HOST: usize = 16;
 const DISCOVERY_INTERVAL: usize = 4;
 
 struct HostQueue {
@@ -13,9 +13,39 @@ struct HostQueue {
     channels: VecDeque<Channel>,
 }
 
+#[derive(Default)]
+struct Lane {
+    bulk: VecDeque<HostQueue>,
+    regular: VecDeque<HostQueue>,
+}
+
+impl Lane {
+    fn push(&mut self, queue: HostQueue) {
+        if queue.channels.len() > 256 {
+            self.bulk.push_back(queue);
+        } else {
+            self.regular.push_back(queue);
+        }
+    }
+
+    fn next(
+        &mut self,
+        active: &mut [usize],
+        limits: &[usize],
+        prefer_bulk: bool,
+    ) -> Option<(usize, Channel)> {
+        let (first, second) = if prefer_bulk {
+            (&mut self.bulk, &mut self.regular)
+        } else {
+            (&mut self.regular, &mut self.bulk)
+        };
+        take_available(first, active, limits).or_else(|| take_available(second, active, limits))
+    }
+}
+
 pub(super) struct Schedule {
-    returning: VecDeque<HostQueue>,
-    discovery: VecDeque<HostQueue>,
+    returning: Lane,
+    discovery: Lane,
     active: Vec<usize>,
     limits: Vec<usize>,
     streak: Vec<usize>,
@@ -47,8 +77,8 @@ impl Schedule {
             hosts.len()
         );
         let mut schedule = Self {
-            returning: VecDeque::new(),
-            discovery: VecDeque::new(),
+            returning: Lane::default(),
+            discovery: Lane::default(),
             active: vec![0; hosts.len()],
             limits: vec![PER_HOST; hosts.len()],
             streak: vec![0; hosts.len()],
@@ -58,13 +88,13 @@ impl Schedule {
         queues.sort_unstable_by_key(|(r, d)| std::cmp::Reverse(r.len() + d.len()));
         for (host, (returning, discovery)) in queues.into_iter().enumerate() {
             if !returning.is_empty() {
-                schedule.returning.push_back(HostQueue {
+                schedule.returning.push(HostQueue {
                     host,
                     channels: returning,
                 });
             }
             if !discovery.is_empty() {
-                schedule.discovery.push_back(HostQueue {
+                schedule.discovery.push(HostQueue {
                     host,
                     channels: discovery,
                 });
@@ -81,8 +111,12 @@ impl Schedule {
         } else {
             (&mut self.returning, &mut self.discovery)
         };
-        let job = take_available(first, &mut self.active, &self.limits)
-            .or_else(|| take_available(second, &mut self.active, &self.limits))?;
+        // Keep high-volume CDNs busy without having to cycle through thousands
+        // of smaller hosts first. Use an interval coprime with discovery.
+        let bulk = self.started.is_multiple_of(3);
+        let job = first
+            .next(&mut self.active, &self.limits, bulk)
+            .or_else(|| second.next(&mut self.active, &self.limits, bulk))?;
         self.started += 1;
         Some(job)
     }
@@ -100,8 +134,9 @@ impl Schedule {
                 self.streak[host] = 0;
             }
         } else {
-            self.streak[host] = 0;
-            if *limit > PER_HOST {
+            if self.streak[host] > 0 {
+                self.streak[host] -= 1;
+            } else if *limit > PER_HOST {
                 *limit -= 1;
             }
         }
@@ -121,11 +156,7 @@ fn take_available(
             continue;
         }
         let channel = entry.channels.pop_front().expect("queued host has work");
-        // Start large CDNs early. Otherwise each gets just one request per
-        // rotation through thousands of single-station servers.
-        if entry.channels.len() > 128 && active[host] + 1 < limits[host] {
-            queue.push_front(entry);
-        } else if !entry.channels.is_empty() {
+        if !entry.channels.is_empty() {
             queue.push_back(entry);
         }
         active[host] += 1;

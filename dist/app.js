@@ -134,7 +134,7 @@ function row(original, searching) {
       .find(([, re]) => re.test(item.name))?.[0] || (item.group === "special" ? "tv" : "layers");
   }
   const tile = element("div", null, `tile ${symbol}`);
-  tile.append(icon(symbol));
+  tile.append(icon(symbol === "language" ? "lang-icon" : symbol));
   const info = element("div", null, "details");
   let desc = item.count == null ? "M3U playlist" : `${fmt(item.count)} stream${item.count === 1 ? "" : "s"}`;
   if (item.group === "sources") {
@@ -150,6 +150,7 @@ function row(original, searching) {
 }
 
 function render() {
+  if (watch.render()) return;
   const q = $("query").value.trim().toLowerCase();
   let results;
   if (q && tab === "featured") {
@@ -201,14 +202,19 @@ function display(data, onDevice) {
   $("status").textContent = `${local ? "On device" : "Published"} · ${data.verified === false ? "Unverified" : "Verified"} M3U`;
   $("summary").textContent = `${fmt(data.total_channels)}\u00a0streams  ·  ${Object.keys(data.languages).length}\u00a0languages  ·  ${Object.keys(data.countries).length}\u00a0regions`;
   $("hero-actions").replaceChildren(...actions(entries.find(item => item.id === "special/all"), true).children);
+  if (data.stations) {
+    $("hero-actions").prepend(button("play","Watch live", () => $("tabs").querySelector('[data-tab="channels"]').click(),"primary"));
+    $("hero-actions").querySelector('[title="Copy URL"]')?.classList.replace("primary","secondary");
+  }
   $("updated").textContent = data.generated_at ? `Updated ${new Date(data.generated_at).toLocaleString()}` : "Scheduled every 12 hours";
   $("version").textContent = `IPTV Aggregator ${data.version}`;
+  watch.catalog(data);
   render();
 }
 
-async function load(onDevice = false) {
+async function load(onDevice = false, background = false) {
   if (busy) return;
-  setBusy("Loading playlists…");
+  if (!background) setBusy("Loading playlists…");
   try {
     let data;
     if (native) {
@@ -223,12 +229,18 @@ async function load(onDevice = false) {
         data = await (await get(base + "index.json")).json();
       }
     }
-    display(data, onDevice);
+    if (background && (local || busy)) return;
+    if (!data?.special?.all || !data.total_channels) throw new Error("Empty catalog");
+    if (!onDevice) watch.store("index", { data, webRoot });
+    if (background && library?.generated_at === data.generated_at) {
+      $("status").textContent = "Published · Verified M3U";
+    } else display(data, onDevice);
   } catch (e) {
+    if (background) return;
     $("origin").value = local ? "local" : "public";
     if (!library) $("status").textContent = "Library unavailable";
     fail(onDevice ? "No local library available. Choose Build playlist to create one." : `Could not load the library. Try Refresh. ${e}`);
-  } finally { setBusy(); }
+  } finally { if (!background) setBusy(); }
 }
 
 $("refresh").onclick = () => load(local);
@@ -242,7 +254,8 @@ $("tabs").onclick = e => {
   tab = next.dataset.tab;
   for (const btn of $("tabs").children) btn.setAttribute("aria-pressed", btn === next);
   $("query").value = "";
-  $("query").placeholder = tab === "featured" ? "Search playlists and sources" : `Search ${tab}`;
+  $("query").placeholder = ({featured:"Search playlists and sources", channels:"Channel, language or source", guide:"Search programs and channels"})[tab] || `Search ${tab}`;
+  $("query").setAttribute("aria-label",$("query").placeholder);
   limit = 40;
   render();
 };
@@ -269,4 +282,13 @@ if (native) {
     finally { setBusy(); }
   };
 }
-load();
+window.addEventListener("DOMContentLoaded", () => {
+  const cache = watch.read("index", null);
+  if (cache?.data?.special?.all) {
+    webRoot = cache.webRoot;
+    display(cache.data,false);
+    $("status").textContent = "Cached · Published library";
+  }
+  load(false, Boolean(library));
+  setInterval(() => { if (!local && !document.hidden) load(false,true); }, 30*60*1000);
+});

@@ -162,7 +162,7 @@ impl StreamVerifier {
                 joined = jobs.join_next() => {
                     let Some(joined) = joined else { break };
                     let (host, result) = joined?;
-                    let fast = matches!(&result, Ok(Some(ch)) if ch.latency_ms < 1800);
+                    let fast = matches!(&result, Ok(Some(ch)) if ch.latency_ms < 2500);
                     let throttled = result.as_ref().err()
                         .and_then(|e| e.downcast_ref::<reqwest::Error>())
                         .and_then(|e| e.status())

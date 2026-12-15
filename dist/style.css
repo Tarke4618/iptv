@@ -128,3 +128,81 @@ dialog input { width: 100%; padding: 12px; border: 0; border-radius: 6px; margin
   #hero-actions button { font-size: .84rem }
   #hero-actions { flex-wrap: wrap }
 }
+
+/* Channel browser */
+.watching .hero { display: none }
+.watching .heading { margin-top: 24px }
+#filters, #showing { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 12px 0 }
+#filters select, #filters button, #showing button {
+  min-height: 34px; padding: 0 9px; font-size: .84rem; min-width: 0; max-width: 185px; font-weight: 500;
+}
+#showing { color: var(--muted); font-size: .86rem; min-height: 36px }
+#matches { margin-right: auto }
+#viewport { height: clamp(300px,calc(100dvh - 340px),940px); overflow-y: auto; overflow-anchor: none; contain: layout paint; scrollbar-width: thin }
+#stations { position: relative }
+.channel { position: absolute; width: 100%; height: 78px; padding: 12px 18px; animation: appear .11s ease-out }
+.channel .details { display: block; text-align: left; min-width: 0; font-weight: 400; font-size: 1rem;
+  background: none; padding: 0; color: inherit; flex: 1; overflow: hidden }
+.channel strong, .channel small { white-space: nowrap; text-overflow: ellipsis; overflow: hidden }
+.channel .square { min-width: 42px }
+.channel .square:last-child { color: var(--accent); border-radius: 50%; background: #183836; margin-left: 6px }
+.channel .tile { position: relative; background: #263645 }
+.channel img { width: 100%; height: 100%; object-fit: contain; border-radius: 7px; position: absolute; inset: 0 }
+.channel .tile svg { color: #a9bacc }
+#prefs, #station, #alerts, #web-player { background: #131e2a; color: inherit; border-color: var(--line); max-height: 88dvh; overflow-y: auto }
+dialog form, #mirrors, #list-editor, #alert-list { display: grid; gap: 12px; grid-template-columns: minmax(0,1fr) }
+dialog label, #mirrors .actions { display: flex; align-items: center; gap: 10px }
+dialog select { margin-left: auto }
+dialog input { background: #223040; min-width: 0 }
+dialog button { flex-shrink: 0 }
+dialog input[type=checkbox] { width: 17px; height: 17px; margin: 3px; accent-color: var(--accent) }
+dialog p { color: var(--muted); font-size: .9rem }
+dialog h2 { overflow-wrap: anywhere }
+#mirrors { max-height: 215px; overflow-y: auto; scrollbar-width: thin }
+#mirrors button.secondary { width: auto; flex: 1; font-size: .8rem; justify-content: flex-start; text-align: left; padding: 7px 10px }
+#playing-now button { margin-top: 10px }
+#list-editor { border-top: 1px solid var(--line); padding-top: 14px }
+#list-editor label { overflow-wrap: anywhere }
+#list-editor button { margin-left: auto; font-size: .76rem }
+#web-player { width: min(95vw,960px) }
+video { width: 100%; max-height: 70vh }
+:root[data-theme=amoled], [data-theme=amoled] .row, [data-theme=amoled] .search, [data-theme=amoled] header { background: #000 }
+:root[data-theme=light] { background: #f6f9fc; color: #172835; --line: #d3dfe6; --muted: #486073; --accent: #047655; color-scheme: light }
+[data-theme=light] :is(.row,.search,select,dialog#station,dialog#alerts,dialog#prefs,dialog#web-player,dialog input) { color: #142736; background: white; border-color: var(--line) }
+[data-theme=light] :is(.brand span,.search input,.square) { color: #354c5e }
+[data-theme=light] button:not(.square,.details,nav button,.primary,.hero button) { background: #e6f0f4; border-color: var(--line); color: #213845 }
+[data-theme=light] button.primary { color: #fff }
+[data-theme=light] .hero { --accent: #64e6be; color: white }
+[data-theme=light] .hero button.primary { color: #08271e }
+[data-theme=light] nav button:hover { color: #047655 }
+[data-theme=light] .channel .square:last-child, [data-theme=light] nav button[aria-pressed=true] { background: #def4ea }
+[data-theme=light] .row button[aria-pressed=true] { color: #b66200 }
+@keyframes appear { from { opacity:.6 } to { opacity:1 } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important } }
+@media (max-width: 850px) {
+  nav { gap: 18px }
+  .earth { opacity: .45 }
+  #hero-actions { flex-wrap: wrap }
+}
+@media (max-width: 610px) {
+  nav { display: flex; gap: 5px; padding: 2px 0; overflow-x: auto }
+  nav button { padding: 0 9px; min-height: 38px }
+  .bar .actions { gap: 6px }
+  #build { font-size: .8rem; padding: 0 7px }
+  .bar select { max-width: 34%; font-size: .8rem }
+  #filters { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: thin; padding: 3px 0 }
+  #filters select { max-width: 150px; flex-shrink: 0 }
+  #viewport { height: max(310px,calc(100dvh - 400px)) }
+  .channel { padding: 10px; gap: 8px }
+  .channel .square { min-width: 32px }
+  .channel .square:last-child { margin-left: 1px; min-height: 34px }
+  .channel .details { font-size: .92rem }
+  .watching .heading { margin-top: 12px }
+  .watching h2 { display: none }
+  #hero-actions button { font-size: .8rem; padding: 0 9px }
+  .hero #hero-actions button svg { width: 15px }
+  #hero-actions { gap: 6px }
+  dialog { padding: 17px }
+  dialog .actions { gap: 6px }
+  #station .actions button { font-size: .82rem; padding: 0 8px }
+}

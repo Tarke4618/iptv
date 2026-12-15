@@ -199,10 +199,13 @@ impl EjaTvCrawler {
                 .cmp(&b.logo.is_empty())
                 .then_with(|| a.watch_url.cmp(&b.watch_url))
         });
-        let mut resolved = stream::iter(pages.into_iter().take(160))
-            .map(|page| resolve_watch_page(&self.client, page))
-            .buffered(6);
-        while let Some(channels) = resolved.next().await {
+        let mut resolved = stream::iter(pages.into_iter().take(160).enumerate())
+            .map(|(i, page)| async move { (i, resolve_watch_page(&self.client, page).await) })
+            .buffer_unordered(if cfg!(target_os = "android") { 5 } else { 10 })
+            .collect::<Vec<_>>()
+            .await;
+        resolved.sort_unstable_by_key(|(i, _)| *i);
+        for (_, channels) in resolved {
             for ch in channels {
                 streams
                     .entry(ch.stream_url.clone())

@@ -49,6 +49,7 @@ async fn build_playlist_cmd(
     let mut config = Config::bundled().map_err(|e| e.to_string())?;
     // Leave headroom for the WebView and the rest of the device.
     config.max_workers = config.max_workers.min(if cfg!(mobile) { 24 } else { 96 });
+    config.max_verify_seconds = 300;
     let options = BuildOptions {
         output_dir: data_dir(&app)?,
         ..Default::default()

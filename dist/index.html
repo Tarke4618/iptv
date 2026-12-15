@@ -6,7 +6,9 @@
   <meta name="theme-color" content="#0b1017">
   <title>IPTV Aggregator</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="signal.svg">
   <script defer src="app.js"></script>
+  <script defer src="watch.js"></script>
 </head>
 <body>
   <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -25,8 +27,13 @@
     <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></symbol>
     <symbol id="source" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8" ry="3.5"/><path d="M4 5.5v13a8 3.5 0 0 0 16 0v-13M4 12a8 3.5 0 0 0 16 0"/></symbol>
     <symbol id="layers" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
-    <symbol id="language" viewBox="0 0 24 24"><path d="M2 6h13M8 3v3m5 0q-2 8-10 12M5 9q2 4 6 6m1 6 5-12 5 12m-8-4h6"/></symbol>
+    <symbol id="lang-icon" viewBox="0 0 24 24"><path d="M2 6h13M8 3v3m5 0q-2 8-10 12M5 9q2 4 6 6m1 6 5-12 5 12m-8-4h6"/></symbol>
     <symbol id="link" viewBox="0 0 24 24"><path d="M10 14l4-4m-2-3 3-3a4 4 0 0 1 6 6l-3 3m-6 4-3 3a4 4 0 0 1-6-6l3-3"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4l13 8-13 8z"/></symbol>
+    <symbol id="guide" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4m8-4v4M3 10h18M7 14h3m4 0h3M7 17h3"/></symbol>
+    <symbol id="settings" viewBox="0 0 24 24"><path d="M3 7h7m4 0h7M3 17h11m4 0h3"/><circle cx="12" cy="7" r="2.5"/><circle cx="16" cy="17" r="2.5"/></symbol>
+    <symbol id="dots" viewBox="0 0 24 24"><path stroke-width="4" d="M5 12h.1m6.9 0h.1m6.9 0h.1"/></symbol>
+    <symbol id="bell" viewBox="0 0 24 24"><path d="M5 17h14l-1-3v-4a6 6 0 0 0-12 0v4zM10 20q2 2 4 0"/></symbol>
   </svg>
   <header>
     <div class="wrap bar">
@@ -37,6 +44,7 @@
           <option value="local">On device</option>
         </select>
         <button class="square" id="refresh" aria-label="Refresh library" title="Refresh library"><svg><use href="#sync"/></svg></button>
+        <button class="square" id="preferences" aria-label="Preferences" title="Preferences"><svg><use href="#settings"/></svg></button>
         <button class="primary" id="build" hidden><svg><use href="#add"/></svg>Build playlist</button>
       </div>
     </div>
@@ -63,12 +71,38 @@
       </div>
       <nav aria-label="Library sections" id="tabs">
         <button data-tab="featured" aria-pressed="true">Featured</button>
+        <button data-tab="channels"><svg><use href="#tv"/></svg>Channels</button>
+        <button data-tab="guide"><svg><use href="#guide"/></svg>TV guide</button>
         <button data-tab="languages">Languages</button>
         <button data-tab="countries">Countries</button>
         <button data-tab="categories">Categories</button>
         <button data-tab="sources">Sources</button>
         <button data-tab="saved"><svg><use href="#star"/></svg>Saved</button>
       </nav>
+      <div id="filters" hidden>
+        <select id="list" aria-label="Channel list"></select>
+        <select id="day" aria-label="Guide day" hidden></select>
+        <select id="language" aria-label="Channel language"></select>
+        <select id="country" aria-label="Channel country"></select>
+        <select id="category" aria-label="Channel category"></select>
+        <select id="height" aria-label="Quality">
+          <option value="0">Any quality</option><option value="720">HD+</option>
+          <option value="1080">Full HD+</option><option value="2160">4K</option>
+        </select>
+        <select id="score" aria-label="Reliability">
+          <option value="0">Any reliability</option><option value="90">90%+ reliable</option>
+          <option value="99">99%+ reliable</option>
+        </select>
+        <button id="reset">Reset</button>
+      </div>
+      <div id="showing" hidden>
+        <span id="matches" role="status"></span>
+        <button id="export" hidden><svg><use href="#download"/></svg>Export list</button>
+        <button id="reminders" hidden>Reminders</button>
+      </div>
+      <div id="viewport" hidden tabindex="0" aria-label="Channel results">
+        <div id="stations"></div>
+      </div>
       <div id="options" hidden>
         <span id="results" aria-live="polite"></span>
         <label id="backups" hidden><input type="checkbox"> Include backups</label>
@@ -84,5 +118,27 @@
     <label>Copy this URL into your player<input readonly aria-label="Playlist URL"></label>
     <button class="primary">Done</button>
   </form></dialog>
+  <dialog id="prefs"><form method="dialog">
+    <h2>Preferences</h2>
+    <label>Theme<select id="theme"><option value="dark">Dark</option><option value="light">Light</option><option value="amoled">AMOLED</option></select></label>
+    <label><input type="checkbox" id="lite"> Low memory · skip logos and preloading</label>
+    <label><input type="checkbox" id="low"> Prefer low bandwidth playback</label>
+    <p>Desktop player: F fullscreen, P mini-player, A audio, S subtitles, Esc close.</p>
+    <button class="primary">Done</button>
+  </form></dialog>
+  <dialog id="station"><form method="dialog">
+    <h2 id="station-name"></h2><p id="station-info"></p>
+    <div id="playing-now"></div>
+    <div id="mirrors"></div>
+    <div id="list-editor"></div>
+    <div class="actions"><input id="list-name" maxlength="40" placeholder="New playlist name" aria-label="New playlist name">
+      <button id="new-list" type="button">Create &amp; add</button></div>
+    <button>Close</button>
+  </form></dialog>
+  <dialog id="alerts"><form method="dialog"><h2>Reminders</h2>
+    <p>Leave this app open to see program reminders.</p>
+    <div id="alert-list"></div><button>Done</button>
+  </form></dialog>
+  <dialog id="web-player"><form method="dialog"><video controls playsinline></video><button>Close</button></form></dialog>
 </body>
 </html>
