@@ -1,6 +1,7 @@
 //! Shared desktop and Android application entry point.
 
 mod catalog;
+mod logos;
 mod player;
 
 use iptv_aggregator::{BuildOptions, Config, M3UParser, playlist_writer::PUBLIC_ROOT, run_build};
@@ -171,6 +172,7 @@ pub fn run() {
             catalog::sync_catalog,
             catalog::search_catalog,
             catalog::channel_info,
+            logos::logo,
             player::play
         ])
         .run(tauri::generate_context!())

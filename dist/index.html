@@ -66,7 +66,8 @@
         <h2 id="library">Library</h2>
         <label class="search">
           <svg aria-hidden="true"><use href="#search"/></svg>
-          <input id="query" type="search" autocomplete="off" aria-label="Search playlists and sources" placeholder="Search playlists and sources">
+          <input id="query" list="suggestions" type="search" autocomplete="off" aria-label="Search playlists and sources" placeholder="Search playlists and sources">
+          <datalist id="suggestions"></datalist>
         </label>
       </div>
       <nav aria-label="Library sections" id="tabs">
@@ -139,6 +140,9 @@
     <p>Leave this app open to see program reminders.</p>
     <div id="alert-list"></div><button>Done</button>
   </form></dialog>
-  <dialog id="web-player"><form method="dialog"><video controls playsinline></video><button>Close</button></form></dialog>
+  <dialog id="web-player" aria-labelledby="web-title"><form method="dialog">
+    <h2 id="web-title"></h2><video controls playsinline></video><p id="playback-state"></p>
+    <div class="actions"><button type="button" id="open-m3u">Save M3U</button><button>Close</button></div>
+  </form></dialog>
 </body>
 </html>

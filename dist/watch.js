@@ -22,9 +22,23 @@ const watch = (() => {
   const watching = () => tab === "channels" || guide();
   const filters = ["language","country","category","height","score"];
   let generation = 0, debounce, frame, current, total = 0, lastFirst = -1;
-  let channels, programs, catalogSha, guideSha, selected, stationFilter = "";
-  let webRows, webShows;
+  let channels, programs, catalogSha, catalogLocal, guideSha, selected, stationFilter = "";
+  let webRows, webShows, previewLibrary, previewResults;
   const pages = new Map();
+  const logos = new Map();
+  const visibleLogos = new IntersectionObserver(records=>{
+    for (const {target:img,isIntersecting} of records) {
+      if (!isIntersecting || !img.isConnected) continue;
+      visibleLogos.unobserve(img);
+      const {id,url} = img.dataset;
+      if (!native) { img.src=url; continue; }
+      if (!logos.has(url)) {
+        while (logos.size >= 48) logos.delete(logos.keys().next().value);
+        logos.set(url, native.invoke("logo",{local,id}).catch(()=>null));
+      }
+      logos.get(url).then(src=>{ if (src && img.isConnected) img.src=src; });
+    }
+  }, {root:view,rootMargin:"80px"});
 
   $("preferences").onclick = () => $("prefs").showModal();
   for (const key of ["theme","lite","low"]) {
@@ -85,7 +99,9 @@ const watch = (() => {
     const meta = isGuide ? (library.guide || read("index",null)?.data?.guide) : library.stations;
     if (!meta) throw new Error(isGuide ? "No guide available. Refresh the published library." : "Refresh to get the channel catalog.");
     if (native) {
-      return native.invoke("sync_catalog",{local,guide:isGuide,sha:meta.sha256,count:isGuide ? meta.programs : meta.count});
+      const fresh=await native.invoke("sync_catalog",{local,guide:isGuide,sha:meta.sha256,count:isGuide ? meta.programs : meta.count});
+      if (!fresh) notice(isGuide ? "Using the last saved guide" : "Using the last saved channel catalog");
+      return fresh;
     }
     if (isGuide) {
       const text = await (await bundle("guide.jsonl.gz",meta)).text();
@@ -114,9 +130,13 @@ const watch = (() => {
   function catalog(data) {
     const sha = data.stations?.sha256;
     const guideHash = (data.guide || read("index",null)?.data?.guide)?.sha256;
-    if (sha !== catalogSha) {
+    if (sha !== catalogSha || catalogLocal !== local) {
       catalogSha = sha;
+      catalogLocal = local;
       channels = programs = webRows = webShows = null;
+    } else if (native) {
+      // A manual refresh retries a previously interrupted background download.
+      channels=programs=null;
     }
     if (guideHash !== guideSha) { guideSha=guideHash; programs=webShows=null; }
     for (const [group,key] of [["languages","language"],["countries","country"],["categories","category"]]) {
@@ -147,11 +167,17 @@ const watch = (() => {
     }
     if (q.stop) results.sort((a,b)=>a.start-b.start);
     else if (order) results.sort((a,b)=>order.get(a.id)-order.get(b.id));
+    else if (q.text) {
+      const phrase=q.text.trim().toLowerCase();
+      const rank=row=>row.name.toLowerCase()===phrase ? 0 : row.name.toLowerCase().startsWith(phrase) ? 1 : 2;
+      results.sort((a,b)=>rank(a)-rank(b));
+    }
     return results;
   }
   async function query(q) {
     if (native) return native.invoke("search_catalog", {local,query:q});
-    const all = webSearch(q);
+    if (!q.offset && !q.station) previewResults = webSearch(q);
+    const all = q.station ? webSearch(q) : previewResults;
     return {total:all.length,rows:all.slice(q.offset,q.offset+pageSize)};
   }
   function activeIds() {
@@ -211,8 +237,23 @@ const watch = (() => {
     recent.splice(60);
     store("recent",recent);
   }
+  // Only the browser preview needs a JS demuxer. Native packages use Media3
+  // and libmpv and neither ship nor load this optional script.
+  function loadHls() {
+    if (!previewLibrary) previewLibrary=new Promise((resolve,reject)=>{
+      const script=document.createElement("script");
+      script.src="https://cdn.jsdelivr.net/npm/hls.js@1.7.5/dist/hls.light.min.js";
+      script.integrity="sha384-/BeMujhYypqhHfF/9NoUd/mu4azOqthJxhAorPzxz/v+J/NBslwnsuXAKDjKNGMv";
+      script.crossOrigin="anonymous";
+      script.onload=()=>resolve(window.Hls);
+      script.onerror=()=>{ previewLibrary=null; reject(new Error("Could not load the browser player.")); };
+      document.head.append(script);
+    });
+    return previewLibrary;
+  }
   function play(row, mirror=0) {
     $("station").close();
+    $("error").hidden=true;
     if (native) {
       const progress = new native.Channel();
       let opened=false;
@@ -223,27 +264,50 @@ const watch = (() => {
       native.invoke("play",{local,id:row.id,mirror,low:$("low").checked,progress}).catch(fail);
       return;
     }
-    const video=$("web-player").querySelector("video");
+    const dialog=$("web-player"), video=dialog.querySelector("video");
     const streams=[...row.streams];
     streams.unshift(...streams.splice(mirror,1));
-    if (!video.canPlayType("application/vnd.apple.mpegurl")) {
-      downloadList([{...row,streams}]);
-      notice("Open the saved M3U in your player, or use the native app.");
-      return;
-    }
+    $("web-title").textContent=row.name;
+    $("open-m3u").onclick=()=>downloadList([{...row,streams}]);
+    let hls, index=0, closed=false;
+    const status=$("playback-state");
     const next=()=>{
-      if (!streams.length) { $("web-player").close(); fail("Playback unavailable in this browser."); return; }
-      video.src=streams.shift().url;
-      video.play().catch(()=>{});
+      if (closed) return;
+      hls?.destroy();
+      if (index>=streams.length) {
+        status.textContent="Browser playback unavailable. Try the native app or open this M3U in your player.";
+        return;
+      }
+      const stream=streams[index++];
+      status.textContent=`Opening stream ${index} of ${streams.length}…`;
+      if (video.canPlayType("application/vnd.apple.mpegurl")) {
+        video.onerror=next;
+        video.src=stream.url;
+        video.play().catch(()=>{});
+        return;
+      }
+      loadHls().then(Hls=>{
+        if (closed) return;
+        if (!Hls?.isSupported()) throw new Error("No HLS support");
+        hls=new Hls({maxBufferLength:12,backBufferLength:5,capLevelToPlayerSize:true});
+        hls.on(Hls.Events.ERROR,(_,data)=>{ if (data.fatal) next(); });
+        hls.on(Hls.Events.MANIFEST_PARSED,()=>{
+          if ($("low").checked) hls.currentLevel=0;
+          video.play().catch(()=>{ status.textContent="Press Play to start"; });
+        });
+        hls.loadSource(stream.url);
+        hls.attachMedia(video);
+      }).catch(()=>{ status.textContent="Use Save M3U to open this channel in your player."; });
     };
-    video.onerror=next;
-    video.onplaying=()=>remember(row);
-    $("web-player").onclose=()=>{
+    video.onplaying=()=>{ remember(row); status.textContent=`Live · Stream ${index} of ${streams.length}`; };
+    dialog.onclose=()=>{
+      closed=true;
+      hls?.destroy();
       video.onerror=video.onplaying=null;
       video.removeAttribute("src");
       video.load();
     };
-    $("web-player").showModal();
+    dialog.showModal();
     next();
   }
   function membership(item,id) {
@@ -381,7 +445,9 @@ const watch = (() => {
       img.referrerPolicy="no-referrer";
       img.onload=()=>{ tile.firstChild.remove(); img.style.opacity="1"; };
       img.style.opacity="0";
-      img.src=row.logo;
+      img.dataset.id=row.id;
+      img.dataset.url=row.logo;
+      visibleLogos.observe(img);
       tile.append(img);
     }
     const text=element("button",null,"details");
@@ -419,9 +485,13 @@ const watch = (() => {
     const end=Math.min(total, first+Math.ceil(view.clientHeight/rowHeight)+7);
     const reuse=new Map([...grid.children].map(el=>[Number(el.dataset.index),el]));
     const version=generation;
-    if (lastFirst===-1) { grid.replaceChildren(); reuse.clear(); }
+    if (lastFirst===-1) { visibleLogos.disconnect(); grid.replaceChildren(); reuse.clear(); }
     lastFirst=first;
-    for (const [idx,el] of reuse) if (idx<first || idx>=end) el.remove();
+    for (const [idx,el] of reuse) if (idx<first || idx>=end) {
+      const img=el.querySelector("img");
+      if (img) visibleLogos.unobserve(img);
+      el.remove();
+    }
     for (let index=first;index<end;index++) {
       const offset=Math.floor(index/pageSize)*pageSize;
       if (!pages.has(offset)) {
@@ -455,6 +525,10 @@ const watch = (() => {
       current=criteria();
       const result=await query(current);
       if (version!==generation) return;
+      if (current.text) {
+        const labels=[...new Set(result.rows.slice(0,8).map(row=>row.title||row.name))];
+        $("suggestions").replaceChildren(...labels.map(name=>new Option(name,name)));
+      }
       pages.clear();
       pages.set(0,result.rows);
       total=result.total;
@@ -476,16 +550,20 @@ const watch = (() => {
     const active=watching();
     const version=++generation;
     clearTimeout(debounce);
+    $("suggestions").replaceChildren();
     $("filters").hidden=$("showing").hidden=view.hidden=!active;
     document.body.classList.toggle("watching",active);
     $("rows").hidden=active;
     total=0;
+    visibleLogos.disconnect();
+    if ($("lite").checked) logos.clear();
     grid.replaceChildren();
-    if (!active) { stationFilter=""; return false; }
+    if (!active) { stationFilter=""; previewResults=null; pages.clear(); return false; }
     if (!guide()) stationFilter="";
     $("options").hidden=$("more").hidden=$("export").hidden=true;
     $("day").hidden=$("reminders").hidden=!guide();
     $("list").hidden=guide();
+    if (!library) { $("matches").textContent="Waiting for the library…"; return true; }
     debounce=setTimeout(()=>find(version),$("query").value ? 35 : 0);
     return true;
   }

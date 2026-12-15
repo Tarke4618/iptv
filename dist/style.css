@@ -136,6 +136,11 @@ dialog input { width: 100%; padding: 12px; border: 0; border-radius: 6px; margin
 #filters select, #filters button, #showing button {
   min-height: 34px; padding: 0 9px; font-size: .84rem; min-width: 0; max-width: 185px; font-weight: 500;
 }
+@media (min-width: 911px) {
+  #filters { flex-wrap: nowrap }
+  #filters select { flex: 1 1 135px }
+  #filters #height { flex-basis: 100px }
+}
 #showing { color: var(--muted); font-size: .86rem; min-height: 36px }
 #matches { margin-right: auto }
 #viewport { height: clamp(300px,calc(100dvh - 340px),940px); overflow-y: auto; overflow-anchor: none; contain: layout paint; scrollbar-width: thin }

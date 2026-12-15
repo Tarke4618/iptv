@@ -1869,6 +1869,7 @@ name = "iptv-app"
 version = "6.0.0"
 dependencies = [
  "anyhow",
+ "base64 0.23.1",
  "flate2",
  "iptv-aggregator",
  "libloading",

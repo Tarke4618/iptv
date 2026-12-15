@@ -178,7 +178,7 @@ pub(crate) async fn sync_catalog(
     guide: bool,
     sha: String,
     count: usize,
-) -> Result<(), String> {
+) -> Result<bool, String> {
     let file = path(&app, local)?;
     let (key, bundle) = if guide {
         ("guide", "guide.jsonl.gz")
@@ -187,11 +187,19 @@ pub(crate) async fn sync_catalog(
     };
     let old = blocking(move || version(&open(&file)?, key)).await?;
     if old.as_ref() == Some(&sha) {
-        return Ok(());
+        return Ok(true);
     }
-    let bytes = read_file(&app, bundle, local && !guide).await?;
-    let file = path(&app, local)?;
-    blocking(move || install(&mut open(&file)?, key, &sha, count, &bytes)).await
+    let update = async {
+        let bytes = read_file(&app, bundle, local && !guide).await?;
+        let file = path(&app, local)?;
+        blocking(move || install(&mut open(&file)?, key, &sha, count, &bytes)).await
+    }
+    .await;
+    match update {
+        Ok(()) => Ok(true),
+        Err(_) if old.is_some() && (!local || guide) => Ok(false),
+        Err(e) => Err(e),
+    }
 }
 
 #[derive(Default, Deserialize)]
