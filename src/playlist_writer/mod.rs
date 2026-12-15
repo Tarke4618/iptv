@@ -6,6 +6,7 @@ use std::fmt::Write;
 use std::path::Path;
 use std::sync::LazyLock;
 use std::time::Instant;
+mod stations;
 
 use crate::{
     BuildOptions, Channel, Config, GeoBlockedManager, LanguageClassifier, SourceStat, atomic_write,
@@ -15,6 +16,7 @@ pub const PUBLIC_ROOT: &str = "https://raw.githubusercontent.com/Tarke4618/iptv/
 
 pub struct PlaylistWriter {
     config: Config,
+    metrics: crate::BuildMetrics,
 }
 
 #[derive(Serialize)]
@@ -50,6 +52,8 @@ struct Index<'a> {
     generated_at: chrono::DateTime<chrono::Utc>,
     verified: bool,
     total_channels: usize,
+    stations: stations::Bundle,
+    metrics: &'a crate::BuildMetrics,
     languages: Listings,
     countries: Listings,
     categories: Listings,
@@ -92,7 +96,15 @@ fn add<'a>(groups: &mut Groups<'a>, name: &str, ch: &'a Channel, extra: bool) {
 
 impl PlaylistWriter {
     pub fn new(config: Config) -> Self {
-        Self { config }
+        Self {
+            config,
+            metrics: Default::default(),
+        }
+    }
+
+    pub(crate) fn with_metrics(mut self, metrics: crate::BuildMetrics) -> Self {
+        self.metrics = metrics;
+        self
     }
 
     pub async fn write_all(
@@ -249,6 +261,9 @@ impl PlaylistWriter {
             generated_at: chrono::Utc::now(),
             verified: self.config.verify_streams,
             total_channels,
+            stations: stations::write(&root, channels, extra, self.config.deduplicate_channels)
+                .await?,
+            metrics: &self.metrics,
             languages,
             countries,
             categories,
@@ -398,7 +413,7 @@ impl Index<'_> {
         );
         writeln!(
             out,
-            "[All channels]({PUBLIC_ROOT}all.m3u) · [News]({PUBLIC_ROOT}categories/news.m3u) · [Coverage history](playlists/coverage.json) · [App & CLI guide](GUIDE.md) · [Downloads](https://github.com/Tarke4618/iptv/releases/latest)\n"
+            "[All channels]({PUBLIC_ROOT}all.m3u) · [News]({PUBLIC_ROOT}categories/news.m3u) · [Performance & feed health](playlists/REPORT.md) · [Coverage history](playlists/coverage.json) · [App & CLI guide](GUIDE.md) · [Downloads](https://github.com/Tarke4618/iptv/releases/latest)\n"
         )?;
         for (heading, listings) in [
             ("By Language", &self.languages),

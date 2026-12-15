@@ -52,12 +52,22 @@ jobs:
         run: |
           cargo build --locked --release --bin iptv-aggregator
 
+      - name: Restore parsed feed metadata
+        uses: actions/cache@v6
+        with:
+          path: cache/feeds
+          key: feeds-v6-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: feeds-v6-
+
       - name: Run Rust IPTV Aggregator
         timeout-minutes: 45
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           ./target/release/iptv-aggregator --config config.json --write-readme
+
+      - name: Match and compress XMLTV listings
+        run: python3 .github/scripts/guide.py
 
       - name: Validate playlists and generate Job Summary
         run: |

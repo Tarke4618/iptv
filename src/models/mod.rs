@@ -19,6 +19,8 @@ pub struct Channel {
     pub height: u32,
     pub quality_tag: String,
     pub latency_ms: u64,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub health: Option<crate::health_cache::Score>,
     pub watch_url: String,
     pub is_master_m3u8: bool,
     pub audio_tracks: Vec<AudioTrack>,
@@ -72,6 +74,7 @@ impl Channel {
             height: 0,
             quality_tag: String::new(),
             latency_ms: 0,
+            health: None,
             watch_url: String::new(),
             is_master_m3u8: true,
             audio_tracks: Vec::new(),

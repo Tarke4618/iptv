@@ -1,6 +1,8 @@
 """Check the files a player will receive before publishing a refresh."""
 
 import argparse
+import gzip
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -42,6 +44,33 @@ def validate(root, prune):
     backups = read_playlist(root / "special/with_backups.m3u", data["special"]["with_backups"]["count"])
     if not main or not main <= backups:
         raise ValueError("Backup playlist must contain every published stream")
+    if "stations" in data:
+        def check(digest, path):
+            raw = (root / path).read_bytes()
+            if len(raw) != digest["bytes"] or hashlib.sha256(raw).hexdigest() != digest["sha256"]:
+                raise ValueError(f"Corrupt bundle: {path}")
+        check(data["stations"], "channels.json.gz")
+        with gzip.open(root / "channels.json.gz") as f:
+            rows = json.load(f)
+        ids = {row["id"] for row in rows if row["streams"]}
+        urls = [s["url"] for row in rows for s in row["streams"] if 1 <= s["successes"] <= s["checks"] <= 50]
+        if (len(ids) != data["stations"]["count"] or len(ids) != len(rows)
+                or len(urls) != len(backups) or set(urls) != backups):
+            raise ValueError("App catalog disagrees with verified playlists")
+        if "guide" in data:
+            guide = data["guide"]
+            check(guide, "guide.jsonl.gz")
+            seen = set()
+            programs = 0
+            with gzip.open(root / "guide.jsonl.gz") as f:
+                for line in f:
+                    key, items = json.loads(line)
+                    if key not in ids or key in seen or not all(a < b and t for a, b, t in items):
+                        raise ValueError("Invalid channel or program in TV guide")
+                    seen.add(key)
+                    programs += len(items)
+            if programs != guide["programs"] or len(seen) != guide["channels"]:
+                raise ValueError("TV guide counts disagree")
     files = set()
     languages = set()
     for group in GROUPS:

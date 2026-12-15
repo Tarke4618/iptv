@@ -587,6 +587,7 @@ async fn crawl_task(
                     height: 0,
                     quality_tag: String::new(),
                     latency_ms: 0,
+                    health: None,
                     watch_url: full_url.to_string(),
                     is_master_m3u8: true,
                     audio_tracks: Vec::new(),

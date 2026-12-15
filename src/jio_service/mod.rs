@@ -249,6 +249,7 @@ impl JioTvService {
             height: 0,
             quality_tag: String::new(),
             latency_ms: 0,
+            health: None,
             watch_url: String::new(),
             is_master_m3u8: false,
             audio_tracks: Vec::new(),

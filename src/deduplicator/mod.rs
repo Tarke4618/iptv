@@ -46,6 +46,11 @@ impl Deduplicator {
 
             // Sort mirrors by quality criteria
             mirrors.sort_by(|a, b| {
+                // Avoid choosing a frequently failing 4K mirror over a stable HD one.
+                let rank = |ch: &Channel| ch.health.map_or(0, |s| s.rank());
+                if rank(a) != rank(b) {
+                    return rank(b).cmp(&rank(a));
+                }
                 // 1. Higher resolution first
                 if a.height != b.height {
                     return b.height.cmp(&a.height);

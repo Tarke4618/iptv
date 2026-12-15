@@ -96,6 +96,16 @@ async fn published_files_follow_the_flags_and_the_index() {
     assert_eq!(idx["languages"]["Telugu"]["backups_count"], 4);
     assert_eq!(idx["categories"]["News"]["count"], 4);
     assert_eq!(idx["special"]["with_backups"]["count"], 5);
+    assert_eq!(idx["metrics"]["checked"], 6);
+    assert_eq!(idx["metrics"]["live"], 5);
+    assert_eq!(idx["stations"]["count"], 2);
+    let compressed = fs::read(root.join("playlists/channels.json.gz")).unwrap();
+    let stations: Vec<Value> =
+        serde_json::from_reader(flate2::read::GzDecoder::new(&compressed[..])).unwrap();
+    let tel = stations.iter().find(|s| s["language"] == "Telugu").unwrap();
+    assert_eq!(tel["streams"].as_array().unwrap().len(), 4);
+    assert_eq!(tel["streams"][0]["checks"], 1);
+    assert_eq!(tel["streams"][0]["score"], 100);
     for (name, expected) in [
         ("all.m3u", 4),
         ("categories/news.m3u", 4),

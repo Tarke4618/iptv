@@ -20,6 +20,10 @@ pub struct LanguageClassifier {
 }
 
 impl LanguageClassifier {
+    pub(crate) fn revision(&self) -> &str {
+        &self.catalog.revision
+    }
+
     pub fn new(catalog: &IPTVOrgCatalog) -> Self {
         Self::from_catalog(catalog.clone())
     }

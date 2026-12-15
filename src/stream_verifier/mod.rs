@@ -58,6 +58,24 @@ impl StreamVerifier {
         health_cache: Arc<HealthCache>,
         geo_manager: Arc<GeoBlockedManager>,
     ) -> Result<Vec<Channel>> {
+        self.verify_measured(
+            channels,
+            health_cache,
+            geo_manager,
+            &mut Default::default(),
+            &|_| {},
+        )
+        .await
+    }
+
+    pub(crate) async fn verify_measured(
+        &self,
+        channels: Vec<Channel>,
+        health_cache: Arc<HealthCache>,
+        geo_manager: Arc<GeoBlockedManager>,
+        metrics: &mut crate::BuildMetrics,
+        progress: &(impl Fn(&str) + Sync),
+    ) -> Result<Vec<Channel>> {
         let total = channels.len();
         info!(
             "Starting verification of {} channels with {} workers",
@@ -79,6 +97,7 @@ impl StreamVerifier {
                 }
             };
         let mut schedule = schedule::Schedule::new(channels, &previous);
+        drop(previous);
         let pb = indicatif::ProgressBar::new(total as u64);
         pb.set_style(indicatif::ProgressStyle::default_bar()
             .template("{spinner:.green} [{elapsed_precise}] [{bar:40.cyan/blue}] {pos}/{len} ({eta}) {msg}")
@@ -90,8 +109,15 @@ impl StreamVerifier {
         let mut jobs = JoinSet::new();
         let deadline = tokio::time::sleep(Duration::from_secs(self.max_verify_seconds));
         tokio::pin!(deadline);
+        let mut workers = self.max_workers.min(128);
+        let mut tick = tokio::time::interval(Duration::from_secs(1));
+        tick.set_missed_tick_behavior(tokio::time::MissedTickBehavior::Skip);
+        tick.tick().await;
+        let mut completed = 0usize;
+        let mut throttles = 0usize;
+        let mut seconds = 0;
         loop {
-            while jobs.len() < self.max_workers {
+            while jobs.len() < workers {
                 let Some((host, ch)) = schedule.next() else {
                     break;
                 };
@@ -99,12 +125,15 @@ impl StreamVerifier {
                 let health_cache = health_cache.clone();
                 let geo_manager = geo_manager.clone();
                 jobs.spawn(async move {
-                    (
-                        host,
-                        verify_channel(&client, ch, &health_cache, &geo_manager).await,
-                    )
+                    let url = ch.stream_url.clone();
+                    let result = verify_channel(&client, ch, &health_cache, &geo_manager).await;
+                    if !matches!(result, Ok(Some(_))) {
+                        health_cache.observe(&url, None);
+                    }
+                    (host, result)
                 });
             }
+            metrics.peak_workers = metrics.peak_workers.max(jobs.len());
             tokio::select! {
                 biased;
                 _ = &mut deadline => {
@@ -112,10 +141,35 @@ impl StreamVerifier {
                     jobs.shutdown().await;
                     break;
                 }
+                at = tick.tick() => {
+                    // Slow task wakeups indicate local CPU contention. Rate limits
+                    // and a low memory watermark also reduce the next batch.
+                    let overloaded = at.elapsed() > Duration::from_millis(150)
+                        || (completed > 12 && throttles * 5 > completed)
+                        || memory_pressure();
+                    workers = if overloaded {
+                        (workers * 3 / 4).max(8).min(self.max_workers)
+                    } else {
+                        (workers + workers / 3 + 1).min(self.max_workers)
+                    };
+                    completed = 0;
+                    throttles = 0;
+                    seconds += 1;
+                    if seconds % 5 == 0 {
+                        progress(&format!("Checked {checked}/{total} · {} live · {} active", verified.len(), jobs.len()));
+                    }
+                }
                 joined = jobs.join_next() => {
                     let Some(joined) = joined else { break };
                     let (host, result) = joined?;
-                    schedule.finished(host);
+                    let fast = matches!(&result, Ok(Some(ch)) if ch.latency_ms < 1800);
+                    let throttled = result.as_ref().err()
+                        .and_then(|e| e.downcast_ref::<reqwest::Error>())
+                        .and_then(|e| e.status())
+                        .is_some_and(|s| matches!(s.as_u16(), 429 | 503));
+                    schedule.finished(host, fast, throttled);
+                    completed += 1;
+                    throttles += usize::from(throttled);
                     checked += 1;
                     if let Ok(Some(channel)) = result {
                         verified.push(channel);
@@ -127,6 +181,7 @@ impl StreamVerifier {
                 }
             }
         }
+        metrics.checked = checked;
         info!(
             "Completed {checked}/{total} candidate checks; {} live",
             verified.len()
@@ -138,6 +193,18 @@ impl StreamVerifier {
         verified.sort_by_key(|ch| ch.name.to_lowercase());
         Ok(verified)
     }
+}
+
+fn memory_pressure() -> bool {
+    #[cfg(any(target_os = "linux", target_os = "android"))]
+    if let Ok(info) = std::fs::read_to_string("/proc/meminfo") {
+        return info
+            .lines()
+            .find_map(|line| line.strip_prefix("MemAvailable:"))
+            .and_then(|v| v.split_whitespace().next()?.parse::<u64>().ok())
+            .is_some_and(|kb| kb < 192 * 1024);
+    }
+    false
 }
 
 async fn verify_channel(
@@ -184,6 +251,9 @@ async fn verify_channel(
         }
 
         if !status.is_success() {
+            if matches!(status.as_u16(), 429 | 503) {
+                resp.error_for_status_ref()?;
+            }
             // Only repeated permanent errors at the entry point enter the cooldown.
             // A missing variant or expired segment doesn't make the master URL dead.
             if final_url == origin && matches!(status, StatusCode::NOT_FOUND | StatusCode::GONE) {
@@ -227,7 +297,7 @@ async fn verify_channel(
     };
     let req = stream_request(client, &channel, &origin, segment);
     let mut response = match tokio::time::timeout(Duration::from_secs(4), req.send()).await {
-        Ok(Ok(r)) if r.status().is_success() => r,
+        Ok(Ok(r)) => r.error_for_status()?,
         _ => return Ok(None),
     };
     let content_type = response
@@ -276,7 +346,7 @@ async fn verify_channel(
         return Ok(None);
     }
 
-    health_cache.mark_alive(&original_url);
+    channel.health = Some(health_cache.observe(&original_url, Some(latency_ms)));
     Ok(Some(channel))
 }
 

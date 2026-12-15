@@ -7,10 +7,38 @@ use std::sync::Arc;
 use std::time::{SystemTime, UNIX_EPOCH};
 use tokio::fs;
 
-#[derive(Debug, Clone, Serialize, Deserialize)]
+#[derive(Debug, Clone, Copy, Serialize, Deserialize)]
+pub struct Score {
+    pub checks: u8,
+    pub successes: u8,
+    pub latency: u32,
+}
+
+impl Score {
+    pub fn percent(self) -> u8 {
+        (100 * self.successes as u16 / self.checks.max(1) as u16) as u8
+    }
+
+    pub(crate) fn rank(self) -> i8 {
+        match (self.checks, self.percent()) {
+            (0..=2, _) => 0,
+            (_, 90..) => 1,
+            (_, ..=65) => -1,
+            _ => 0,
+        }
+    }
+}
+
+#[derive(Debug, Default, Clone, Serialize, Deserialize)]
+#[serde(default)]
 struct HealthRecord {
     fails: u32,
     ts: u64,
+    // One bit per completed probe; a fixed sliding window lets a recovered URL
+    // regain its rank and keeps the cache small on long-running installations.
+    history: u64,
+    checks: u8,
+    latency: u32,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -37,7 +65,12 @@ impl HealthCache {
             let cutoff = now.saturating_sub(14 * 86400); // 14 days
             for (url, record) in cache_data.data {
                 if record.ts >= cutoff {
-                    data.insert(url, record);
+                    let key = if url.contains("://") {
+                        crate::fingerprint(url.as_bytes())
+                    } else {
+                        url
+                    };
+                    data.insert(key, record);
                 }
             }
         }
@@ -46,7 +79,7 @@ impl HealthCache {
     }
 
     pub fn should_skip(&self, url: &str) -> bool {
-        if let Some(record) = self.data.get(url) {
+        if let Some(record) = self.data.get(&crate::fingerprint(url.as_bytes())) {
             record.fails >= 3 && (self.now.saturating_sub(record.ts)) < (72 * 3600)
         } else {
             false
@@ -54,12 +87,36 @@ impl HealthCache {
     }
 
     pub fn mark_alive(&self, url: &str) {
-        self.data.remove(url);
+        self.observe(url, Some(0));
+    }
+
+    pub(crate) fn observe(&self, url: &str, latency: Option<u64>) -> Score {
+        let mut r = self
+            .data
+            .entry(crate::fingerprint(url.as_bytes()))
+            .or_default();
+        r.ts = self.now;
+        r.history = ((r.history << 1) | u64::from(latency.is_some())) & ((1 << 50) - 1);
+        r.checks = (r.checks + 1).min(50);
+        if let Some(ms) = latency {
+            r.fails = 0;
+            let ms = ms.min(60_000) as u32;
+            r.latency = if r.latency == 0 {
+                ms
+            } else {
+                (r.latency * 3 + ms) / 4
+            };
+        }
+        Score {
+            checks: r.checks,
+            successes: r.history.count_ones() as u8,
+            latency: r.latency,
+        }
     }
 
     pub fn mark_dead(&self, url: &str) {
         self.data
-            .entry(url.to_string())
+            .entry(crate::fingerprint(url.as_bytes()))
             .and_modify(|r| {
                 r.fails = r.fails.saturating_add(1).min(10);
                 r.ts = self.now;
@@ -67,23 +124,14 @@ impl HealthCache {
             .or_insert(HealthRecord {
                 fails: 1,
                 ts: self.now,
+                ..Default::default()
             });
     }
 
     pub fn mark_geo_blocked(&self, url: &str) {
-        // Don't add to dead cache - geo-blocked streams are valid but region-locked
-        // Just ensure we don't retry them in this run
-        self.data
-            .entry(url.to_string())
-            .and_modify(|r| {
-                // Reset fails for geo-blocked so they don't get permanently cached as dead
-                r.fails = 0;
-                r.ts = self.now;
-            })
-            .or_insert(HealthRecord {
-                fails: 0,
-                ts: self.now,
-            });
+        if let Some(mut r) = self.data.get_mut(&crate::fingerprint(url.as_bytes())) {
+            r.fails = 0;
+        }
     }
 
     pub async fn save(&self) -> Result<()> {
@@ -102,5 +150,34 @@ impl HealthCache {
 
     pub fn is_empty(&self) -> bool {
         self.data.is_empty()
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    #[tokio::test]
+    async fn cooldown_is_distinct_from_rolling_playability() {
+        let dir = tempfile::tempdir().unwrap();
+        let path = dir.path().join("history");
+        let h = HealthCache::new(&path).await.unwrap();
+        let url = "https://station.test/index?temporary=token";
+        for _ in 0..5 {
+            h.observe(url, None);
+        }
+        assert!(!h.should_skip(url));
+        for _ in 0..3 {
+            h.mark_dead(url);
+        }
+        h.save().await.unwrap();
+        assert!(!fs::read_to_string(&path).await.unwrap().contains("token"));
+        let h = HealthCache::new(path).await.unwrap();
+        assert!(h.should_skip(url));
+        assert_eq!(h.observe(url, Some(100)).percent(), 16);
+        assert!(!h.should_skip(url));
+        for _ in 0..49 {
+            h.mark_alive(url);
+        }
+        assert_eq!(h.observe(url, Some(60)).percent(), 100);
     }
 }

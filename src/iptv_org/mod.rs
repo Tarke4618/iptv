@@ -13,6 +13,7 @@ pub struct IPTVOrgCatalog {
     pub channels: HashMap<String, CatalogEntry>,
     pub logos: HashMap<String, String>,
     pub(crate) languages: HashMap<String, String>,
+    pub(crate) revision: String,
     // Ambiguous names must not silently inherit a different station's metadata.
     names: HashMap<String, Option<String>>,
 }
@@ -90,6 +91,25 @@ impl IPTVOrgCatalog {
         languages: Vec<Language>,
     ) -> Self {
         let mut catalog = Self::default();
+        let mut revision = sha2::Sha256::default();
+        use sha2::Digest;
+        for c in &channels {
+            revision.update(c.id.as_bytes());
+            revision.update(c.name.as_bytes());
+            revision.update(c.country.as_bytes());
+            for alias in &c.alt_names {
+                revision.update(alias.as_bytes());
+            }
+        }
+        for f in feeds.iter().filter(|f| f.is_main) {
+            revision.update(f.channel.as_bytes());
+            revision.update(f.languages.join(";"));
+        }
+        for l in &languages {
+            revision.update(l.name.as_bytes());
+            revision.update(l.code.as_bytes());
+        }
+        catalog.revision = crate::fingerprint(&revision.finalize());
         // Only consider codes used by the provider. ISO 639-3 also contains thousands
         // of codes that overlap with country abbreviations and ordinary words.
         let used: std::collections::HashSet<_> = feeds.iter().flat_map(|f| &f.languages).collect();

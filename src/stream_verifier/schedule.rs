@@ -5,6 +5,7 @@ use tracing::info;
 use url::Url;
 
 const PER_HOST: usize = 4;
+const MAX_PER_HOST: usize = 12;
 const DISCOVERY_INTERVAL: usize = 4;
 
 struct HostQueue {
@@ -16,6 +17,8 @@ pub(super) struct Schedule {
     returning: VecDeque<HostQueue>,
     discovery: VecDeque<HostQueue>,
     active: Vec<usize>,
+    limits: Vec<usize>,
+    streak: Vec<usize>,
     started: usize,
 }
 
@@ -47,9 +50,13 @@ impl Schedule {
             returning: VecDeque::new(),
             discovery: VecDeque::new(),
             active: vec![0; hosts.len()],
+            limits: vec![PER_HOST; hosts.len()],
+            streak: vec![0; hosts.len()],
             started: 0,
         };
-        for (host, (returning, discovery)) in hosts.into_values().enumerate() {
+        let mut queues: Vec<_> = hosts.into_values().collect();
+        queues.sort_unstable_by_key(|(r, d)| std::cmp::Reverse(r.len() + d.len()));
+        for (host, (returning, discovery)) in queues.into_iter().enumerate() {
             if !returning.is_empty() {
                 schedule.returning.push_back(HostQueue {
                     host,
@@ -74,30 +81,51 @@ impl Schedule {
         } else {
             (&mut self.returning, &mut self.discovery)
         };
-        let job = take_available(first, &mut self.active)
-            .or_else(|| take_available(second, &mut self.active))?;
+        let job = take_available(first, &mut self.active, &self.limits)
+            .or_else(|| take_available(second, &mut self.active, &self.limits))?;
         self.started += 1;
         Some(job)
     }
 
-    pub(super) fn finished(&mut self, host: usize) {
+    pub(super) fn finished(&mut self, host: usize, fast: bool, throttled: bool) {
         self.active[host] -= 1;
+        let limit = &mut self.limits[host];
+        if throttled {
+            *limit = (*limit / 2).max(1);
+            self.streak[host] = 0;
+        } else if fast {
+            self.streak[host] += 1;
+            if self.streak[host] >= *limit {
+                *limit = (*limit + 1).min(MAX_PER_HOST);
+                self.streak[host] = 0;
+            }
+        } else {
+            self.streak[host] = 0;
+            if *limit > PER_HOST {
+                *limit -= 1;
+            }
+        }
     }
 }
 
 fn take_available(
     queue: &mut VecDeque<HostQueue>,
     active: &mut [usize],
+    limits: &[usize],
 ) -> Option<(usize, Channel)> {
     for _ in 0..queue.len() {
         let mut entry = queue.pop_front()?;
         let host = entry.host;
-        if active[host] >= PER_HOST {
+        if active[host] >= limits[host] {
             queue.push_back(entry);
             continue;
         }
         let channel = entry.channels.pop_front().expect("queued host has work");
-        if !entry.channels.is_empty() {
+        // Start large CDNs early. Otherwise each gets just one request per
+        // rotation through thousands of single-station servers.
+        if entry.channels.len() > 128 && active[host] + 1 < limits[host] {
+            queue.push_front(entry);
+        } else if !entry.channels.is_empty() {
             queue.push_back(entry);
         }
         active[host] += 1;
@@ -126,7 +154,7 @@ mod tests {
         let mut order = Vec::new();
         while let Some((host, ch)) = schedule.next() {
             order.push(ch.stream_url);
-            schedule.finished(host);
+            schedule.finished(host, false, false);
         }
         let paths: Vec<_> = order
             .iter()
@@ -155,8 +183,26 @@ mod tests {
         }
         assert_eq!((busy.len(), other), (PER_HOST, 1));
         for host in busy {
-            schedule.finished(host);
+            schedule.finished(host, false, false);
         }
         assert_eq!(std::iter::from_fn(|| schedule.next()).count(), 3);
+    }
+
+    #[test]
+    fn grows_only_on_fast_successes_and_backs_off_on_rate_limits() {
+        let mut s = Schedule::new(
+            (0..32).map(|i| channel("cdn.test", i)).collect(),
+            &HashSet::new(),
+        );
+        for _ in 0..4 {
+            let (host, _) = s.next().unwrap();
+            s.finished(host, true, false);
+        }
+        let active: Vec<_> = std::iter::from_fn(|| s.next()).collect();
+        assert_eq!(active.len(), 5);
+        for (host, _) in active {
+            s.finished(host, false, true);
+        }
+        assert_eq!(std::iter::from_fn(|| s.next()).count(), 1);
     }
 }

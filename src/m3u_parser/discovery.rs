@@ -19,10 +19,10 @@ use crate::config::ExternalSource;
 use crate::language_classifier::LanguageClassifier;
 use crate::models::{Channel, SourceStat};
 
-const MAX_FEEDS_PER_DIRECTORY: usize = 128;
-const CONCURRENT_FEEDS: usize = 4;
+const MAX_FEEDS_PER_DIRECTORY: usize = 384;
+const CONCURRENT_FEEDS: usize = if cfg!(target_os = "android") { 4 } else { 10 };
 
-/// Only directory membership is cached. Feed contents and stream health are fetched anew.
+/// Directory membership can be reused when a directory temporarily goes offline.
 #[derive(Serialize, Deserialize)]
 struct DirectoryListing {
     directory: Url,
@@ -123,8 +123,11 @@ impl M3UParser {
     /// Resolve the same feed inventory for the source browser and the builder.
     pub async fn discover_feeds(&self) -> Vec<ExternalSource> {
         let mut feeds = self.config.external_m3u_sources.clone();
-        for directory in &self.config.playlist_directories {
-            match self.discover(directory).await {
+        let mut directories = stream::iter(&self.config.playlist_directories)
+            .map(|directory| async move { (directory, self.discover(directory).await) })
+            .buffered(4);
+        while let Some((directory, result)) = directories.next().await {
+            match result {
                 Ok(discovered) => feeds.extend(discovered),
                 Err(e) => warn!("Skipping directory '{}': {e}", directory.name),
             }
@@ -140,28 +143,56 @@ impl M3UParser {
         classifier: &LanguageClassifier,
         eja_channels: Vec<Channel>,
     ) -> (Vec<Channel>, SourceInventory) {
-        let feeds = self.discover_feeds().await;
-        let mut channels = HashMap::new();
-        let mut inventory = SourceInventory::default();
+        self.collect_parallel(classifier, async { Ok(eja_channels) })
+            .await
+            .expect("preloaded channels")
+    }
+
+    pub(crate) async fn collect_parallel(
+        &self,
+        classifier: &LanguageClassifier,
+        crawler: impl Future<Output = Result<Vec<Channel>>>,
+    ) -> Result<(Vec<Channel>, SourceInventory)> {
+        let import = async {
+            let feeds = self.discover_feeds().await;
+            let mut channels = HashMap::new();
+            let mut inventory = SourceInventory::default();
+            // A slow publisher must not block other downloads. Reorder completed
+            // batches only at merge time, where configuration precedence matters.
+            let mut pending = std::collections::BTreeMap::new();
+            let mut next = 0;
+            let mut results = stream::iter(feeds.into_iter().enumerate())
+                .map(|(i, feed)| async move {
+                    let result = self.parse_source(&feed, classifier).await;
+                    (i, feed, result)
+                })
+                .buffer_unordered(CONCURRENT_FEEDS);
+            while let Some((i, feed, result)) = results.next().await {
+                let rows = result.unwrap_or_else(|e| {
+                    warn!("Skipping feed '{}': {e}", feed.name);
+                    Vec::new()
+                });
+                pending.insert(i, (feed, rows));
+                while let Some((feed, imported)) = pending.remove(&next) {
+                    inventory.record(feed.name, feed.url, imported, &mut channels);
+                    next += 1;
+                }
+            }
+            (channels, inventory)
+        };
+        let ((feeds, mut inventory), eja_channels) = tokio::join!(import, crawler);
+        let mut channels = HashMap::with_capacity(feeds.len());
         inventory.record(
             "eja.tv".into(),
             "https://eja.tv/".into(),
-            eja_channels,
+            eja_channels?,
             &mut channels,
         );
-        // Keep configuration order for metadata precedence, regardless of network latency.
-        let mut results = stream::iter(feeds)
-            .map(|feed| async move {
-                let result = self.parse_source(&feed, classifier).await;
-                (feed, result)
-            })
-            .buffered(CONCURRENT_FEEDS);
-        while let Some((feed, result)) = results.next().await {
-            let imported = result.unwrap_or_else(|e| {
-                warn!("Skipping feed '{}': {e}", feed.name);
-                Vec::new()
-            });
-            inventory.record(feed.name, feed.url, imported, &mut channels);
+        for (url, ch) in feeds {
+            channels
+                .entry(url)
+                .and_modify(|old| old.merge(&ch))
+                .or_insert(ch);
         }
 
         let mut channels: Vec<_> = channels.into_values().collect();
@@ -171,7 +202,7 @@ impl M3UParser {
                 .cmp(&candidate_rank(a))
                 .then_with(|| a.stream_url.cmp(&b.stream_url))
         });
-        (channels, inventory)
+        Ok((channels, inventory))
     }
 }
 

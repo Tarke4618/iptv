@@ -1,4 +1,5 @@
 mod discovery;
+mod feed_cache;
 
 pub use discovery::SourceInventory;
 
@@ -32,6 +33,8 @@ pub struct M3UParser {
     client: Client,
     directory_cache: PathBuf,
     write_cache: bool,
+    feed_cache: Option<PathBuf>,
+    hits: std::sync::atomic::AtomicUsize,
 }
 
 impl M3UParser {
@@ -47,6 +50,8 @@ impl M3UParser {
             client,
             directory_cache: PathBuf::from("cache/source_directories"),
             write_cache: true,
+            feed_cache: None,
+            hits: Default::default(),
         }
     }
 
@@ -61,24 +66,9 @@ impl M3UParser {
         source: &ExternalSource,
         lang_classifier: &LanguageClassifier,
     ) -> Result<Vec<Channel>> {
-        let resp = self.client.get(&source.url).send().await?;
-        if !resp.status().is_success() {
-            warn!(
-                "Failed to fetch M3U source '{}': {}",
-                source.name,
-                resp.status()
-            );
-            return Ok(Vec::new());
-        }
-
-        let base = resp.url().clone();
-        let body = read_text(resp, 32 * 1024 * 1024).await?;
-        let mut channels = parse_m3u_text(&body, &base, source, self.config.skip_raw_ip_streams)?;
-        for ch in &mut channels {
-            lang_classifier.classify_channel(ch);
-        }
-
-        // Apply language filtering if configured
+        let mut channels = self.fetch_feed(source, lang_classifier).await?;
+        // Apply language filtering after loading the cached entries. A user can
+        // change their filters without re-fetching the source.
         if self.config.only_matching_external_languages
             && !source.telugu_only
             && !source.always_keep
@@ -95,8 +85,36 @@ impl M3UParser {
                 allowed_langs.is_empty() || allowed_langs.iter().any(|l| lang_blob.contains(l))
             });
         }
-
         info!("Parsed {} channels from {}", channels.len(), source.name);
+        Ok(channels)
+    }
+
+    async fn parse_response(
+        &self,
+        source: &ExternalSource,
+        lang_classifier: &LanguageClassifier,
+        resp: Response,
+    ) -> Result<Vec<Channel>> {
+        if !resp.status().is_success() {
+            warn!(
+                "Failed to fetch M3U source '{}': {}",
+                source.name,
+                resp.status()
+            );
+            return Ok(Vec::new());
+        }
+
+        let base = resp.url().clone();
+        let body = read_text(resp, 32 * 1024 * 1024).await?;
+        let skip = self.config.skip_raw_ip_streams;
+        let source = source.clone();
+        let mut channels =
+            tokio::task::spawn_blocking(move || parse_m3u_text(&body, &base, &source, skip))
+                .await??;
+        for ch in &mut channels {
+            lang_classifier.classify_channel(ch);
+        }
+
         Ok(channels)
     }
 }
@@ -207,6 +225,7 @@ pub(crate) fn parse_m3u_text(
                 height: 0,
                 quality_tag: String::new(),
                 latency_ms: 0,
+                health: None,
                 watch_url: String::new(),
                 is_master_m3u8: true,
                 audio_tracks: Vec::new(),

@@ -35,6 +35,7 @@ pub use sources::{
 pub use stream_verifier::StreamVerifier;
 
 use anyhow::{Context, Result, ensure};
+use sha2::{Digest, Sha256};
 use std::collections::HashMap;
 use std::io::Write;
 use std::path::{Path, PathBuf};
@@ -55,7 +56,7 @@ pub fn http_client() -> reqwest::ClientBuilder {
 }
 
 /// Replace a complete file in one rename, including when the destination already exists.
-async fn atomic_write(path: &Path, content: String) -> Result<()> {
+async fn atomic_write(path: &Path, content: impl AsRef<[u8]> + Send + 'static) -> Result<()> {
     let path = path.to_owned();
     tokio::task::spawn_blocking(move || -> Result<()> {
         let parent = path
@@ -64,12 +65,38 @@ async fn atomic_write(path: &Path, content: String) -> Result<()> {
             .unwrap_or(Path::new("."));
         std::fs::create_dir_all(parent)?;
         let mut temp = tempfile::NamedTempFile::new_in(parent)?;
-        temp.write_all(content.as_bytes())?;
+        temp.write_all(content.as_ref())?;
         temp.persist(&path)
             .with_context(|| format!("Cannot update {}", path.display()))?;
         Ok(())
     })
     .await?
+}
+
+fn fingerprint(value: &[u8]) -> String {
+    use base64::{Engine, engine::general_purpose::URL_SAFE_NO_PAD};
+    URL_SAFE_NO_PAD.encode(&Sha256::digest(value)[..16])
+}
+
+pub fn checksum(bytes: &[u8]) -> String {
+    use std::fmt::Write;
+    let mut hex = String::with_capacity(64);
+    for byte in Sha256::digest(bytes) {
+        write!(hex, "{byte:02x}").unwrap();
+    }
+    hex
+}
+
+#[derive(Default, serde::Serialize)]
+pub struct BuildMetrics {
+    pub candidates: usize,
+    pub checked: usize,
+    pub live: usize,
+    pub skipped: usize,
+    pub cached_feeds: usize,
+    pub import_ms: u64,
+    pub verify_ms: u64,
+    pub peak_workers: usize,
 }
 
 #[derive(Default)]
@@ -133,32 +160,53 @@ pub async fn run_build(
         })
     };
     let classifier = Arc::new(LanguageClassifier::from_catalog(catalog));
-    let eja_channels = if options.feeds_only {
-        Vec::new()
-    } else {
-        progress("Discovering stations on EJA.tv");
-        EjaTvCrawler::new(config.clone(), classifier.clone())
-            .crawl_all()
-            .await?
-    };
-    progress("Importing playlists and directories");
+    progress("Discovering stations and importing playlists");
     let parser = M3UParser::new(config.clone())
-        .with_directory_cache(root.join("cache/source_directories"), !options.dry_run);
-    let (mut channels, inventory) = parser.collect_sources(&classifier, eja_channels).await;
+        .with_directory_cache(root.join("cache/source_directories"), !options.dry_run)
+        .with_feed_cache(root.join("cache/feeds"));
+    let crawler = EjaTvCrawler::new(config.clone(), classifier.clone());
+    let (mut channels, inventory) = parser
+        .collect_parallel(&classifier, async {
+            if options.feeds_only {
+                Ok(Vec::new())
+            } else {
+                crawler.crawl_all().await
+            }
+        })
+        .await?;
     for channel in &mut channels {
         classifier.enrich_channel(channel);
     }
     drop(classifier);
+    let mut metrics = BuildMetrics {
+        import_ms: start_time.elapsed().as_millis() as u64,
+        cached_feeds: parser.cache_hits(),
+        ..Default::default()
+    };
+    drop(parser);
+    drop(crawler);
     if let Some(verifier) = verifier {
+        let before = channels.len();
         channels.retain(|ch| !health_cache.should_skip(&ch.stream_url));
+        metrics.skipped = before - channels.len();
+        metrics.candidates = channels.len();
         progress(&format!(
             "Checking {} streams (up to {} seconds)",
             channels.len(),
             config.max_verify_seconds
         ));
+        let start = std::time::Instant::now();
         channels = verifier
-            .verify_all(channels, health_cache.clone(), geo_manager.clone())
+            .verify_measured(
+                channels,
+                health_cache.clone(),
+                geo_manager.clone(),
+                &mut metrics,
+                &progress,
+            )
             .await?;
+        metrics.verify_ms = start.elapsed().as_millis() as u64;
+        metrics.live = channels.len();
     }
     ensure!(
         !channels.is_empty(),
@@ -174,6 +222,7 @@ pub async fn run_build(
             health_cache.save().await?;
         }
         PlaylistWriter::new(config)
+            .with_metrics(metrics)
             .write_build(
                 &deduplicated,
                 &backups,

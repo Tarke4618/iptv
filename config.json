@@ -1,7 +1,7 @@
 {
   "max_pages_per_query": 15,
-  "max_verify_seconds": 300,
-  "max_workers": 500,
+  "max_verify_seconds": 210,
+  "max_workers": 620,
   "verify_streams": true,
   "deduplicate_channels": true,
   "tag_stream_info": true,
@@ -11,17 +11,7 @@
     "https://dearbulut.github.io/iptv/epg/guide.xml.gz",
     "https://i.mjh.nz/all/epg.xml.gz",
     "https://dearbulut.github.io/iptv/epg/in.xml.gz",
-    "https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz",
-    "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
-    "https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz",
-    "https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz",
-    "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
-    "https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz",
-    "https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz",
-    "https://dearbulut.github.io/iptv/epg/ca.xml.gz",
-    "https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz",
-    "https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz",
-    "https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
+    "https://dearbulut.github.io/iptv/epg/ca.xml.gz"
   ],
   "playlist_directories": [
     {
@@ -34,6 +24,17 @@
       "name": "Free-TV",
       "url": "https://api.github.com/repos/Free-TV/IPTV/contents/playlists",
       "always_keep": true
+    },
+    {
+      "name": "IPTV-org regional",
+      "url": "https://api.github.com/repos/iptv-org/iptv/contents/streams",
+      "always_keep": true
+    },
+    {
+      "name": "FAST regional",
+      "url": "https://api.github.com/repos/BuddyChewChew/app-m3u-generator/contents/playlists",
+      "always_keep": true,
+      "is_fast": true
     }
   ],
   "external_m3u_sources": [
