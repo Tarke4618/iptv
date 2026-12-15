@@ -1,5 +1,8 @@
 //! Shared desktop and Android application entry point.
 
+mod catalog;
+mod player;
+
 use iptv_aggregator::{BuildOptions, Config, M3UParser, playlist_writer::PUBLIC_ROOT, run_build};
 use serde_json::Value;
 use std::io::Write;
@@ -116,6 +119,17 @@ async fn save_playlist(app: AppHandle, path: String, local: bool) -> Result<bool
     if !content.starts_with(b"#EXTM3U") {
         return Err("The downloaded file is not an M3U playlist".into());
     }
+    save_file(app, name, content).await
+}
+
+#[tauri::command]
+async fn save_custom(app: AppHandle, ids: Vec<String>, local: bool) -> Result<bool, String> {
+    let path = catalog::path(&app, local)?;
+    let content = catalog::blocking(move || catalog::export(&path, &ids)).await?;
+    save_file(app, "my-channels.m3u".into(), content).await
+}
+
+async fn save_file(app: AppHandle, name: String, content: Vec<u8>) -> Result<bool, String> {
     tauri::async_runtime::spawn_blocking(move || {
         let Some(destination) = app
             .dialog()
@@ -145,12 +159,18 @@ pub fn run() {
         .manage(BuilderLock::default())
         .plugin(tauri_plugin_fs::init())
         .plugin(tauri_plugin_dialog::init())
+        .plugin(player::plugin())
         .invoke_handler(tauri::generate_handler![
             get_app_version,
             build_playlist_cmd,
             refresh_sources,
             load_index,
-            save_playlist
+            save_playlist,
+            save_custom,
+            catalog::sync_catalog,
+            catalog::search_catalog,
+            catalog::channel_info,
+            player::play
         ])
         .run(tauri::generate_context!())
         .expect("failed to start IPTV Aggregator");

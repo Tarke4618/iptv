@@ -26,7 +26,8 @@ on:
       - 'src-tauri/**'
       - 'dist/**'
       - '.github/workflows/release.yml'
-      - '.github/scripts/android.sh'
+      - '.github/workflows/update_playlists.yml'
+      - '.github/scripts/**'
 
 permissions:
   contents: read
@@ -59,7 +60,8 @@ jobs:
           cargo fmt --all --check
           cargo clippy --locked --all-targets -- -D warnings
           cargo test --locked --all-targets
-          node --check dist/app.js
+          for script in dist/*.js; do node --check "$script"; done
+          python3 -m compileall -q .github/scripts src-tauri/android
       - name: Select build targets
         id: plan
         env:
@@ -112,7 +114,7 @@ jobs:
             echo "CC_x86_64_unknown_linux_musl=musl-gcc" >> "$GITHUB_ENV"
             echo "CARGO_TARGET_X86_64_UNKNOWN_LINUX_MUSL_LINKER=musl-gcc" >> "$GITHUB_ENV"
           else
-            sudo apt-get install -y libwebkit2gtk-4.1-dev libayatana-appindicator3-dev librsvg2-dev xvfb xdotool
+            sudo apt-get install -y libwebkit2gtk-4.1-dev libayatana-appindicator3-dev librsvg2-dev xvfb xdotool libmpv2
           fi
       - name: Compile and smoke-test desktop CLI
         if: matrix.target != 'aarch64-linux-android'
@@ -140,6 +142,26 @@ jobs:
           else
             cp target/dist/iptv-app artifacts/iptv-app-linux-x86_64
           fi
+      - name: Package Windows player and check its window
+        if: matrix.target == 'x86_64-pc-windows-msvc'
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $version = '2026-12-14-412645e6e2'
+          $filename = 'mpv-dev-lgpl-x86_64-20261214-git-412645e6e2.7z'
+          gh release download $version -R zhongfly/mpv-winbuild -p $filename
+          if ((Get-FileHash $filename -Algorithm SHA256).Hash -ne '143b4126f32a5e8294aec363dab4c206d46662907de3d1200e4114a378ad2b4f') { throw 'Unexpected libmpv build' }
+          7z e $filename libmpv-2.dll -oplayer
+          if ($LASTEXITCODE) { throw 'Cannot extract libmpv' }
+          Copy-Item artifacts/iptv-app-windows-x86_64.exe player/
+          Copy-Item GUIDE.md player/
+          Invoke-WebRequest 'https://raw.githubusercontent.com/mpv-player/mpv/412645e6e2cec228d6f3360e0e88f1f6bcdeddb1/LICENSE.LGPL' -OutFile player/LICENSE.LGPL
+          $app = Start-Process player/iptv-app-windows-x86_64.exe -PassThru
+          try {
+            if (!$app.WaitForInputIdle(45000) -or $app.HasExited) { throw 'Windows app failed to launch' }
+          } finally { if (!$app.HasExited) { $app.Kill() } }
+          Compress-Archive -Path player/* -DestinationPath artifacts/iptv-app-windows-player-x86_64.zip
       - name: Launch the Linux app in a virtual display
         if: matrix.target == 'x86_64-unknown-linux-gnu'
         run: |
@@ -197,12 +219,17 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          test "$(find . -type f -size +0c | wc -l)" -eq 8
+          test "$(find . -type f -size +0c | wc -l)" -eq 9
+          unzip -tq iptv-app-windows-player-x86_64.zip
+          unzip -tq iptv-app-android-arm64*.apk
           sha256sum iptv-* > SHA256SUMS
+          sha256sum --check SHA256SUMS
           tag="$GITHUB_REF_NAME"
           if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then tag="v$(date -u +%Y%m%d-%H%M%S)"; fi
-          notes='Download iptv-app for the graphical interface, or iptv-aggregator for the command line. Linux desktop requires WebKitGTK 4.1. See GUIDE.md for setup.'
+          notes='Windows: extract the player ZIP for built-in playback. Linux: install WebKitGTK 4.1 and libmpv2. Android: install the ARM64 APK. The iptv-aggregator files are CLI builds. See GUIDE.md for controls and setup.'
           if [[ -f iptv-app-android-arm64-preview.apk ]]; then
             notes+=" The Android preview uses a per-build test key; uninstall an older preview before installing."
           fi
           gh release create "$tag" iptv-* SHA256SUMS --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "IPTV Aggregator $tag" --notes "$notes"
+          gh release download "$tag" --repo "$GITHUB_REPOSITORY" --dir "$RUNNER_TEMP/verified"
+          (cd "$RUNNER_TEMP/verified" && sha256sum --check "$GITHUB_WORKSPACE/artifacts/SHA256SUMS")

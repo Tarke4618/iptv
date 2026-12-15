@@ -15,9 +15,10 @@ if [[ "$1" == build ]]; then
   echo "a7ce5f42f83c7c6d943b64497969a36d496ca7a10f5be1c4e231e4c29684a245  $RUNNER_TEMP/$tool" | sha256sum -c -
   tar -xzf "$RUNNER_TEMP/$tool" -C "$HOME/.cargo/bin" cargo-tauri
   cargo tauri android init --ci --skip-targets-install
+  python3 src-tauri/android/install.py
   cargo tauri icon src-tauri/icons/icon.png --output "$RUNNER_TEMP/icons"
   cp -R "$RUNNER_TEMP/icons/android/." src-tauri/gen/android/app/src/main/res/
-  cargo tauri android build --ci --apk --target aarch64 --config "{\"bundle\":{\"android\":{\"versionCode\":$((5100000 + GITHUB_RUN_NUMBER))}}}"
+  cargo tauri android build --ci --apk --target aarch64 --config "{\"bundle\":{\"android\":{\"versionCode\":$((6000000 + GITHUB_RUN_NUMBER))}}}"
   git diff --exit-code -- Cargo.lock
   unsigned=$(find src-tauri/gen/android/app/build/outputs/apk -name '*-release-unsigned.apk' -print -quit)
   test -s "$unsigned"
@@ -49,3 +50,6 @@ out="artifacts/iptv-app-android-arm64${suffix}.apk"
 "$tools/zipalign" -c -P 16 4 "$out"
 unzip -Z1 "$out" > "$RUNNER_TEMP/apk-files.txt"
 grep -Fx 'lib/arm64-v8a/libiptv_app_lib.so' "$RUNNER_TEMP/apk-files.txt"
+"$tools/aapt" dump xmltree "$out" AndroidManifest.xml > "$RUNNER_TEMP/manifest.txt"
+grep -F PlayerActivity "$RUNNER_TEMP/manifest.txt"
+unzip -tq "$out"

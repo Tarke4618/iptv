@@ -123,8 +123,11 @@ impl M3UParser {
     /// Resolve the same feed inventory for the source browser and the builder.
     pub async fn discover_feeds(&self) -> Vec<ExternalSource> {
         let mut feeds = self.config.external_m3u_sources.clone();
-        let mut directories = stream::iter(&self.config.playlist_directories)
-            .map(|directory| async move { (directory, self.discover(directory).await) })
+        let mut directories = stream::iter(self.config.playlist_directories.clone())
+            .map(|directory| async move {
+                let result = self.discover(&directory).await;
+                (directory, result)
+            })
             .buffered(4);
         while let Some((directory, result)) = directories.next().await {
             match result {
