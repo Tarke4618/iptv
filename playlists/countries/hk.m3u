@@ -1,6 +1,10 @@
 #EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz"
-#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-685f27cca7111a932d28f1ae" tvg-name="Asian Drama" tvg-logo="https://provider-static.plex.tv/epg/cms/production/4d7c5e34-9335-479e-8d6a-e7a80565e45b/Asian_Drama_whtLogo.png" tvg-country="HK" tvg-language="Yue Chinese" group-title="NZ",Asian Drama [720p]
-https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-685f27cca7111a932d28f1ae/?X-Plex-Token=CLt98zEEUxWjfFEAkcJs
+#EXTINF:-1 tvg-id="mjh-mood-1289" tvg-name="J2" tvg-logo="https://gizmeon-vod.lg.mncdn.com/thumbnails/fastchannel/1762940270646.png" tvg-country="HK" tvg-language="Yue Chinese" group-title="Nz",J2
+#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
+#EXTVLCOPT:http-referrer=
+#EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=otg%2F1.5.1%20%28AppleTv%20Apple%20TV%204%3B%20tvOS16.0%3B%20appletv.client%29%20libcurl%2F7.58.0%20OpenSSL%2F1.0.2o%20zlib%2F1.2.11%20clib%2F1.8.56&Referer=
+#EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=otg%2F1.5.1%20%28AppleTv%20Apple%20TV%204%3B%20tvOS16.0%3B%20appletv.client%29%20libcurl%2F7.58.0%20OpenSSL%2F1.0.2o%20zlib%2F1.2.11%20clib%2F1.8.56&Referer=
+https://i.mjh.nz/.r/mood-1289.m3u8
 #EXTINF:-1 tvg-id="KIX.hk@SD" tvg-name="KIX" tvg-logo="https://i.imgur.com/zWcUAdb.png" tvg-country="HK" tvg-language="Malay" group-title="Entertainment",KIX [1080p]
 https://freem3u.xyz/api/live/play.m3u8?vid=9901
 #EXTINF:-1 tvg-id="NewsWorld.hk@FAST" tvg-name="NewsWorld" tvg-logo="https://provider-static.plex.tv/epg/cms/production/2e3bf0d9-3ca6-4f65-b1d4-f180ef725d96/NewsWorld_logo_dark_-_Angela_Chan.png" tvg-country="HK" tvg-language="English" group-title="News",NewsWorld [1080p]
@@ -9,7 +13,7 @@ https://amg01076-lightning-amg01076c5-rakuten-us-1788.playouts.now.amagi.tv/play
 https://lightning-petclub-xiaomi.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="PetClubTV.hk@SD" tvg-name="Petclub [Mirror 2]" tvg-logo="https://i.imgur.com/ykPNNwQ.png" tvg-country="HK" tvg-language="Yue Chinese" group-title="Entertainment",Petclub [Mirror 2] [1080p]
 https://petclub-samsungaus.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="RTHKTV31.hk@SD" tvg-name="RTHK TV 31" tvg-logo="https://i.imgur.com/kf818kM.png" tvg-country="HK" tvg-language="Chinese" group-title="Undefined",RTHK TV 31 [1080p]
-https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
-#EXTINF:-1 tvg-id="RTHKTV31.hk@SD" tvg-name="RTHK TV 31 [Mirror 2]" tvg-logo="https://i.imgur.com/kf818kM.png" tvg-country="HK" tvg-language="Chinese" group-title="HK",RTHK TV 31 [Mirror 2] [1080p]
-https://rthklive1-lh.akamaihd.net/i/rthk31_1@167495/master.m3u8
+#EXTINF:-1 tvg-id="PetClubTV.hk@SD" tvg-name="Petclub [Mirror 3]" tvg-logo="https://i.imgur.com/ykPNNwQ.png" tvg-country="HK" tvg-language="Yue Chinese" group-title="Entertainment",Petclub [Mirror 3] [1080p]
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-petclub-samsungnz/playlist.m3u8
+#EXTINF:-1 tvg-id="ViuTV.hk@SD" tvg-name="ViuTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/ViuTV_logo.svg/960px-ViuTV_logo.svg.png" tvg-country="HK" tvg-language="Chinese" group-title="Undefined",ViuTV [1080p]
+http://php.jdshipin.com/TVOD/iptv.php?id=viutv

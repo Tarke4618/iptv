@@ -13,15 +13,23 @@ http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8
 https://stream8.cinerama.uz/1455/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="AzTV.az@SD" tvg-name="Az TV [Mirror 2]" tvg-logo="https://i.imgur.com/snBMMeH.png" tvg-country="AZ" tvg-language="Azerbaijani" group-title="General",Az TV [Mirror 2] [720p]
 https://operativmm.az/tvs/az/stream9/index.m3u8
+#EXTINF:-1 tvg-id="AzadTV.az@HD" tvg-name="Azad TV HD" tvg-logo="https://i.imgur.com/rDYSoRL.png" tvg-country="AZ" tvg-language="Azerbaijani" group-title="General",Azad TV HD
+https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
 #EXTINF:-1 tvg-id="BakuTV.az" tvg-name="Baku TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Baku_TV_%282018%29.png/500px-Baku_TV_%282018%29.png" tvg-country="AZ" tvg-language="Azerbaijani" group-title="Azerbaijan",Baku TV [1080p]
 https://rtmp.baku.tv/hls/bakutv.m3u8
 #EXTINF:-1 tvg-id="BakuTV.az" tvg-name="Baku TV [Mirror 2]" tvg-logo="https://i.imgur.com/r4FzxSg.png" tvg-country="AZ" tvg-language="Azerbaijani" group-title="News",Baku TV [Mirror 2]
 https://rtmp.baku.tv/hls/bakutv_1080p.m3u8
 #EXTINF:-1 tvg-id="ELTV.az" tvg-name="EL TV" tvg-logo="https://i.imgur.com/tTlokZ2.png" tvg-country="AZ" tvg-language="Azerbaijani" group-title="General",EL TV
+https://live.eltv.az/live/eltv/playlist.m3u8
+#EXTINF:-1 tvg-id="ELTV.az" tvg-name="EL TV [Mirror 2]" tvg-logo="https://i.imgur.com/tTlokZ2.png" tvg-country="AZ" tvg-language="Azerbaijani" group-title="General",EL TV [Mirror 2]
 http://85.132.53.162:1935/live/eltv/playlist.m3u8
+#EXTINF:-1 tvg-id="KanalS.az@SD" tvg-name="Kanal S" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Kanal%20S.png" tvg-country="AZ" tvg-language="Azerbaijani" group-title="General",Kanal S
+https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
 #EXTINF:-1 tvg-id="KapazTV.az" tvg-name="Kapaz TV" tvg-logo="https://upload.wikimedia.org/wikipedia/az/thumb/3/3e/K%C9%99p%C9%99z_TV_%282019-h.h.%29.png/500px-K%C9%99p%C9%99z_TV_%282019-h.h.%29.png" tvg-country="AZ" tvg-language="Azerbaijani" group-title="News",Kapaz TV
 http://85.132.78.122:8050/hls/stream/index.m3u8
-#EXTINF:-1 tvg-id="ShowPlusTV.az" tvg-name="Show Plus TV" tvg-logo="https://i.imgur.com/Je2DGSG.jpg" tvg-country="AZ" tvg-language="Azerbaijani" group-title="Entertainment",Show Plus TV
-https://rtmp.showplus.tv/hls/myshow.m3u8
+#EXTINF:-1 tvg-id="MedeniyyetTV.az" tvg-name="Mədəniyyət TV Ⓢ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fc/M%C9%99d%C9%99niyy%C9%99t_TV_logo.png" tvg-country="AZ" tvg-language="Azerbaijani" group-title="Azerbaijan",Mədəniyyət TV Ⓢ [1080p]
+https://str.yodacdn.net/medeniyyettele/index.m3u8
 #EXTINF:-1 tvg-id="SpaceTV.az" tvg-name="Space TV" tvg-logo="https://i.imgur.com/ufvVQJH.png" tvg-country="AZ" tvg-language="Azerbaijani" group-title="General",Space TV [1080p]
 https://operativmm.az/tvs/space/stream8/index.m3u8
+#EXTINF:-1 tvg-id="VilayetTV.az" tvg-name="Vilayet TV" tvg-logo="https://vilayet.tv/wp-content/uploads/elementor/thumbs/logo-q3w2md1u47q39x7d0004wqzz74xdv1glw356ex6ph0.png" tvg-country="AZ" tvg-language="Azerbaijani" group-title="General",Vilayet TV
+https://nl.livekadeh.com/hls2/vilayet.m3u8

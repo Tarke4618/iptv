@@ -1,109 +1,471 @@
 #EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz"
+#EXTINF:-1 tvg-id="ES260001081" tvg-name="100% Navidad - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES260001081_20261102T070254SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Cine",100% Navidad - Rakuten TV [1080p]
+https://jmp2.uk/stvp-ES260001081
 #EXTINF:-1 tvg-id="101.la.1" tvg-name="101 La 1" tvg-logo="https://lge-static.ottera.tv/prod/lge/linear_channel/logo/930x400/la_1_372x160.png" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",101 La 1 [1080p]
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=17299&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_sp&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]&keep_scte=1&preroll_duration=30&preroll=1
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=17299&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNT]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_sp&player_height=720&player_width=1280&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]&keep_scte=1&preroll_duration=30&preroll=1
+#EXTINF:-1 tvg-id="102.la.2" tvg-name="102 La 2" tvg-logo="https://lge-static.ottera.tv/prod/lge/linear_channel/logo/930x400/la_2_372x160.png" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",102 La 2 [1080p]
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=15618&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNT]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_sp&player_height=720&player_width=1280&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]&keep_scte=1&preroll_duration=30&preroll=1
 #EXTINF:-1 tvg-id="123.go.spanish" tvg-name="123 Go Spanish" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",123 Go Spanish [1080p]
-https://amg02051-soulpublishing-amg02051c3-lg-ar-583.playouts.now.amagi.tv/playlist/amg02051-admecyltd-123gospanish-lgar/playlist.m3u8
-#EXTINF:-1 tvg-id="234.cine.español.rakuten.tv" tvg-name="234 Cine Español - Rakuten TV" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/logo-2-1/2c834a13-dcc4-4914-8148-9fc1bb82b4c2-width400-height200.png" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",234 Cine Español - Rakuten TV [1080p]
+https://amg02051-soulpublishing-amg02051c3-lg-mx-586.playouts.now.amagi.tv/playlist/amg02051-admecyltd-123gospanish-lgmx/playlist.m3u8
+#EXTINF:-1 tvg-id="123.go.spanish.mirror.2" tvg-name="123 Go Spanish [Mirror 2]" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",123 Go Spanish [Mirror 2] [1080p]
+https://amg02051-soulpublishing-amg02051c3-lg-co-585.playouts.now.amagi.tv/playlist/amg02051-admecyltd-123gospanish-lgco/playlist.m3u8
+#EXTINF:-1 tvg-id="123.go.spanish.mirror.3" tvg-name="123 Go Spanish [Mirror 3]" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",123 Go Spanish [Mirror 3] [1080p]
+https://amg02051-soulpublishing-amg02051c3-lg-cl-584.playouts.now.amagi.tv/playlist/amg02051-admecyltd-123gospanish-lgcl/playlist.m3u8
+#EXTINF:-1 tvg-id="231.cine.español.rakuten.tv" tvg-name="231 Cine Español - Rakuten TV" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/logo-2-1/2c834a13-dcc4-4914-8148-9fc1bb82b4c2-width400-height200.png" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",231 Cine Español - Rakuten TV [1080p]
 https://spanish-cinema-rakuten-tv-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6196-playout/master.m3u8?ads.app_bundle=&ads.app_name=LG%20Channel%20Plus&ads.app_store_url=&ads.app_version=&ads.brand_name=&ads.content_livestream=0&ads.device_lmt=&ads.device_model=&ads.did=&ads.fck=&ads.gdpr_consent=&ads.givn=&ads.ifa_type=&ads.inv_partner_domain=rakuten.tv&ads.market=es&ads.platform=lg_channelplus&ads.pod_type=playerpage_midroll&ads.rtv_channel_name=spanish-cinema-rakuten-tv_es&ads.rtv_content_id=6196&ads.rtv_language=es&ads.viewsize=&channel_id=6196&disable_subtitles=true&publishing_platform_id=2&tenant_identifier=rtv
 #EXTINF:-1 tvg-id="240.cheaters.en.español" tvg-name="240 Cheaters en español" tvg-logo="https://image.xumo.com/v1/channels/channel/99992630/400x200.png?type=white_cropped" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",240 Cheaters en español [720p]
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99992630&ads.xumo_streamId=99992630&ads.channelId=99992630&ads.ad_tag_id=130809&ads.csid=lgchannels_mx_filmrisecheaters_ssai&ads.channelName=FilmRise&ads.xumo_contentName=FilmRise&ads.xumo_contentId=260&ads.xumo_providerName=FilmRise&ads.xumo_providerId=260&ads.content_category=IAB1-7&ads.content_genre=Entertainment,Reality,GV&ads.content_language=es&ads.content_rating=tv-14&ads.coppa=0&ads.livestream=0&ads.prodq=1&aws.brightLineAdSignalingEnabled=true&ads.did=[IFA]&ads.lmt=[LMT]&ads.dnt=[DNS]&ads.us_privacy=[US_PRIVACY]&ads.gdpr=[GDPR]&ads.gdpr_consent=[GDPR_CONSENT]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.country=[COUNTRY]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.app_name=[APP_NAME]&ads.app_bundle=[APP_BUNDLE]&ads.app_storeurl=[APP_STOREURL]
+#EXTINF:-1 tvg-id="ES4700001VS" tvg-name="2M" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4700001VS_20260224T030748SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Entretenimiento",2M [1080p]
+https://jmp2.uk/stvp-ES4700001VS
 #EXTINF:-1 tvg-id="400.fifa.en.español" tvg-name="400 FIFA+ en Español" tvg-logo="http://img.platform.wurl.dev/channel/1780/lg/8193d6/LG-Logo-PNG-100x100_v3.png" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",400 FIFA+ en Español [720p]
-https://6a387273.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctY2xfRklGQVBsdXNTcGFuaXNoX0hMUw/playlist.m3u8
-#EXTINF:-1 tvg-id="400.fifa.en.español.mirror.2" tvg-name="400 FIFA+ en Español [Mirror 2]" tvg-logo="http://img.platform.wurl.dev/channel/1780/lg/8193d6/LG-Logo-PNG-100x100_v3.png" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",400 FIFA+ en Español [Mirror 2] [720p]
-https://7ee4278e.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctcGVfRklGQVBsdXNTcGFuaXNoX0hMUw/playlist.m3u8
-#EXTINF:-1 tvg-id="400.fifa.en.español.mirror.3" tvg-name="400 FIFA+ en Español [Mirror 3]" tvg-logo="http://img.platform.wurl.dev/channel/1780/lg/8193d6/LG-Logo-PNG-100x100_v3.png" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",400 FIFA+ en Español [Mirror 3] [720p]
 https://cbd76eef.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYXJfRklGQVBsdXNTcGFuaXNoX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="400.fifa.en.español.mirror.2" tvg-name="400 FIFA+ en Español [Mirror 2]" tvg-logo="http://img.platform.wurl.dev/channel/1780/lg/8193d6/LG-Logo-PNG-100x100_v3.png" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",400 FIFA+ en Español [Mirror 2] [720p]
+https://6a387273.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctY2xfRklGQVBsdXNTcGFuaXNoX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="400.fifa.en.español.mirror.3" tvg-name="400 FIFA+ en Español [Mirror 3]" tvg-logo="http://img.platform.wurl.dev/channel/1780/lg/8193d6/LG-Logo-PNG-100x100_v3.png" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",400 FIFA+ en Español [Mirror 3] [720p]
+https://8b5489ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctY29fRklGQVBsdXNTcGFuaXNoX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="404.top.barca.spanish" tvg-name="404 Top Barca Spanish" tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/LG_top_barca.png" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",404 Top Barca Spanish [1080p]
 https://amg17560-amg17560c2-amgplt0047.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg17560-amg17560c2-amgplt0047/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.donotsell=[DNS]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]
 #EXTINF:-1 tvg-id="404.top.barca.spanish.mirror.2" tvg-name="404 Top Barca Spanish [Mirror 2]" tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/LG_top_barca.png" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",404 Top Barca Spanish [Mirror 2] [1080p]
 https://amg17560-amg17560c2-amgplt0046.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg17560-amg17560c2-amgplt0046/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.donotsell=[DNS]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&coppa=0
 #EXTINF:-1 tvg-id="404.top.barca.spanish.mirror.3" tvg-name="404 Top Barca Spanish [Mirror 3]" tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/LG_top_barca.png" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",404 Top Barca Spanish [Mirror 3] [1080p]
-https://amg17560-amg17560c2-amgplt0025.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg17560-amg17560c2-amgplt0025/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.dmake=[DEVICE_MAKE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.hoteltype=[HOTEL_TYPE]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]&channel_name=REPLACE_ME&coppa=0&network_name=REPLACE_ME
+https://amg17560-amg17560c2-amgplt0045.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg17560-amg17560c2-amgplt0045/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.donotsell=[DNS]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]
 #EXTINF:-1 tvg-id="428.toon.goggles.en.español" tvg-name="428 Toon Goggles en Español" tvg-logo="https://lge-static.ottera.tv/prod/tg/linear_channel/anamorphic-logo/400x200/tg_espagnol_400x200px.png" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",428 Toon Goggles en Español [720p]
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=17322&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_latam&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]&keep_scte=1&preroll_duration=30&preroll=1
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=17322&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNT]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_latam&player_height=720&player_width=1280&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]&keep_scte=1&preroll_duration=30&preroll=1
 #EXTINF:-1 tvg-id="5.minute.crafts.spanish" tvg-name="5 Minute Crafts Spanish" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",5 Minute Crafts Spanish [1080p]
-https://amg02051-soulpublishing-amg02051c3-lg-cl-584.playouts.now.amagi.tv/playlist/amg02051-admecyltd-5minutecraftsspanish-lgcl/playlist.m3u8
+https://amg02051-soulpublishing-amg02051c3-lg-mx-586.playouts.now.amagi.tv/playlist/amg02051-admecyltd-5minutecraftsspanish-lgmx/playlist.m3u8
 #EXTINF:-1 tvg-id="5.minute.crafts.spanish.mirror.2" tvg-name="5 Minute Crafts Spanish [Mirror 2]" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",5 Minute Crafts Spanish [Mirror 2] [1080p]
-https://amg02051-soulpublishing-amg02051c3-lg-ar-583.playouts.now.amagi.tv/playlist/amg02051-admecyltd-5minutecraftsspanish-lgar/playlist.m3u8
+https://amg02051-soulpublishing-amg02051c3-lg-pe-587.playouts.now.amagi.tv/playlist/amg02051-admecyltd-5minutecraftsspanish-lgpe/playlist.m3u8
+#EXTINF:-1 tvg-id="5.minute.crafts.spanish.mirror.3" tvg-name="5 Minute Crafts Spanish [Mirror 3]" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",5 Minute Crafts Spanish [Mirror 3] [1080p]
+https://amg02051-soulpublishing-amg02051c3-lg-co-585.playouts.now.amagi.tv/playlist/amg02051-admecyltd-5minutecraftsspanish-lgco/playlist.m3u8
 #EXTINF:-1 tvg-id="5.minute.crafts.spanish.alt" tvg-name="5 Minute Crafts Spanish Alt" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",5 Minute Crafts Spanish Alt [1080p]
-https://amg02051-soulpublishing-amg02051c18-lg-ar-551.playouts.now.amagi.tv/playlist/amg02051-admecyltd-5minutecraftsspanish-lgar/playlist.m3u8
+https://amg02051-soulpublishing-amg02051c18-lg-mx-559.playouts.now.amagi.tv/playlist/amg02051-admecyltd-5minutecraftsspanish-lgmx/playlist.m3u8
 #EXTINF:-1 tvg-id="5.minute.crafts.spanish.alt.mirror.2" tvg-name="5 Minute Crafts Spanish Alt [Mirror 2]" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",5 Minute Crafts Spanish Alt [Mirror 2] [1080p]
+https://amg02051-soulpublishing-amg02051c18-lg-ar-551.playouts.now.amagi.tv/playlist/amg02051-admecyltd-5minutecraftsspanish-lgar/playlist.m3u8
+#EXTINF:-1 tvg-id="5.minute.crafts.spanish.alt.mirror.3" tvg-name="5 Minute Crafts Spanish Alt [Mirror 3]" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",5 Minute Crafts Spanish Alt [Mirror 3] [1080p]
 https://amg02051-soulpublishing-amg02051c18-lg-cl-553.playouts.now.amagi.tv/playlist/amg02051-admecyltd-5minutecraftsspanish-lgcl/playlist.m3u8
 #EXTINF:-1 tvg-id="538.ice.pilots.nwt.in.spanish" tvg-name="538 Ice Pilots NWT in Spanish" tvg-logo="https://image.xumo.com/v1/channels/channel/99993057/400x200.png?type=white_cropped" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",538 Ice Pilots NWT in Spanish [720p]
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99993057&ads.xumo_streamId=99993057&ads.channelId=99993057&ads.ad_tag_id=120203&ads.csid=lgchannels_es_icepilotsnwt_ssai&ads.channelName=IndigeniusSpanish&ads.xumo_contentName=IndigeniusSpanish&ads.xumo_contentId=2054&ads.xumo_providerName=IndigeniusSpanish&ads.xumo_providerId=2054&ads.content_category=IAB1-7&ads.content_genre=Entertainment,Reality,GV&ads.content_language=es&ads.content_rating=tv-14&ads.coppa=0&ads.livestream=0&ads.prodq=1&aws.brightLineAdSignalingEnabled=true&ads.did=[IFA]&ads.lmt=[LMT]&ads.dnt=[DNS]&ads.us_privacy=[US_PRIVACY]&ads.gdpr=[GDPR]&ads.gdpr_consent=[GDPR_CONSENT]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.country=[COUNTRY]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.app_name=[APP_NAME]&ads.app_bundle=[APP_BUNDLE]&ads.app_storeurl=[APP_STOREURL]
+#EXTINF:-1 tvg-id="700.fifa.en.español" tvg-name="700 FIFA+ en Español" tvg-logo="http://img.platform.wurl.dev/channel/1780/lg/8193d6/LG-Logo-PNG-100x100_v3.png" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",700 FIFA+ en Español [720p]
+https://87bb29fc.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZXNfRklGQVBsdXNTcGFuaXNoX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="806.top.barca.spanish" tvg-name="806 Top Barca Spanish" tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/LG_top_barca.png" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",806 Top Barca Spanish [1080p]
 https://amg17560-amg17560c2-amgplt0026.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg17560-amg17560c2-amgplt0026/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.donotsell=[DNS]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]
+#EXTINF:-1 tvg-id="ESBC40000248" tvg-name="Action Movie Channel" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC40000248_20250107T024921SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Cine",Action Movie Channel [720p]
+https://jmp2.uk/stvp-ESBC40000248
+#EXTINF:-1 tvg-id="ES300034BT" tvg-name="Actualidad 360" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES300034BT_20260818T050609SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Noticias",Actualidad 360 [1080p]
+https://jmp2.uk/stvp-ES300034BT
+#EXTINF:-1 tvg-id="ES45000012U" tvg-name="Alerta Cobra" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES45000012U_20251202T002544SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Crimen",Alerta Cobra [1080p]
+https://jmp2.uk/stvp-ES45000012U
+#EXTINF:-1 tvg-id="ES300029LP" tvg-name="Anime Visión" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES300029LP_20250326T013525SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Entretenimiento",Anime Visión [1080p]
+https://jmp2.uk/stvp-ES300029LP
+#EXTINF:-1 tvg-id="ES3000288I" tvg-name="Anime Visión Classics" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3000288I_20250326T013528SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Entretenimiento",Anime Visión Classics [1080p]
+https://jmp2.uk/stvp-ES3000288I
+#EXTINF:-1 tvg-id="ESBD1300004IG" tvg-name="Azteca Internacional" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD1300004IG_20241022T050448SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Entretenimiento",Azteca Internacional [1080p]
+https://jmp2.uk/stvp-ESBD1300004IG
+#EXTINF:-1 tvg-id="ES17000065P" tvg-name="BABY SHARK TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES17000065P_20260915T035727SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Niños",BABY SHARK TV [1080p]
+https://jmp2.uk/stvp-ES17000065P
+#EXTINF:-1 tvg-id="backstageenespanol" tvg-name="Backstage En Español" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Uncategorized",Backstage En Español [1080p]
+https://amg00375-amg00375c13-rlaxx-us-6030.playouts.now.amagi.tv/playlist/amg00375-fusemediafast-backstageespanol-rlaxxus/playlist.m3u8?tag_id=104047&app_name=Whale+TV%2B&app_store=Browser&ic=IAB1&url=&wtv_channel_id=0269&content_producer_name=AmagiConnect_FuseMedia_BackstageEnEspanol&content_categories=IAB1%2CIAB1-2%2CIAB1-7&content_custom_1_param=Amagi&content_custom_2_param=F%2CM&content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49&tv_language=&device_make=&tv_vendor=&brand_name=&device_model=&tv_model=&gdpr=1&gdpr_consent=&did=&ua=&ip=&dnt=&lmt=&coppa=0&us_privacy=1YNN&min_dur=5&max_dur=30&cb=&sid=&h=&w=&content_livestream=1&placement=1&ap=1&mute=0&skip=0&ads.gdpr=0
+#EXTINF:-1 tvg-id="ES1100001MT" tvg-name="Barça 24H" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1100001MT_20261102T070306SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Deporte",Barça 24H [1080p]
+https://jmp2.uk/stvp-ES1100001MT
+#EXTINF:-1 tvg-id="ES3200001F1" tvg-name="BBC Earth" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3200001F1_20260804T051214SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Documentales",BBC Earth [1080p]
+https://jmp2.uk/stvp-ES3200001F1
+#EXTINF:-1 tvg-id="ES1800003JN" tvg-name="BBC Food" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1800003JN_20261020T053446SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Viajes y Cocina",BBC Food [1080p]
+https://jmp2.uk/stvp-ES1800003JN
+#EXTINF:-1 tvg-id="ES1800005H2" tvg-name="BBC Historia" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1800005H2_20261006T033919SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Documentales",BBC Historia [1080p]
+https://jmp2.uk/stvp-ES1800005H2
+#EXTINF:-1 tvg-id="ES18000040D" tvg-name="BBC Lifestyle" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES18000040D_20260929T040939SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Entretenimiento",BBC Lifestyle [1080p]
+https://jmp2.uk/stvp-ES18000040D
+#EXTINF:-1 tvg-id="ES1400001T8" tvg-name="Beyblade" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1400001T8_20241106T142204SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Entretenimiento",Beyblade [1080p]
+https://jmp2.uk/stvp-ES1400001T8
+#EXTINF:-1 tvg-id="beyblade.en.español" tvg-name="Beyblade en Español" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",Beyblade en Español [1080p]
+https://amg01796-amg01796c8-rakuten-es-5333.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-beybladees-rakutenes/playlist.m3u8
+#EXTINF:-1 tvg-id="ESBC2700003T8" tvg-name="Bigtime - Películas Gratis" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2700003T8_20241022T050457SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Cine",Bigtime - Películas Gratis [720p]
+https://jmp2.uk/stvp-ESBC2700003T8
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-6a3c2c8c14e447db7984cc3a" tvg-name="Billboard Español TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/88e0bf85-8b11-4d7d-b67f-5ad11e972b06/Billboard-Espanol-TV_Logo_W.png" tvg-country="Spain" tvg-language="Spanish" group-title="NZ",Billboard Español TV [1080p]
+https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-6a3c2c8c14e447db7984cc3a/?X-Plex-Token=CLt98zEEUxWjfFEAkcJs
+#EXTINF:-1 tvg-id="ESBA3300024AJ" tvg-name="Bloomberg TV+" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBA3300024AJ_20260421T123714SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Noticias",Bloomberg TV+ [2160p]
+https://jmp2.uk/stvp-ESBA3300024AJ
+#EXTINF:-1 tvg-id="ESBA33000262Z" tvg-name="Bob Esponja" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBA33000262Z_20250307T152119SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Niños",Bob Esponja
+https://jmp2.uk/stvp-ESBA33000262Z
+#EXTINF:-1 tvg-id="ES4800002OZ" tvg-name="Caillou" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4800002OZ_20261124T074023SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Niños",Caillou [720p]
+https://jmp2.uk/stvp-ES4800002OZ
+#EXTINF:-1 tvg-id="ESBD3000002GP" tvg-name="Canal Sur Andalucía" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD3000002GP_20260528T055720SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Entretenimiento",Canal Sur Andalucía [1080p]
+https://jmp2.uk/stvp-ESBD3000002GP
+#EXTINF:-1 tvg-id="608049aefa2b8ae93c2c3a63-65623e0eb7d737841f30a4ff" tvg-name="Cheaters en Español" tvg-logo="https://provider-static.plex.tv/epg/cms/production/b0328822-b149-4524-ad89-1c87c2543268/FilmRise_CheatersEnEspanol_Logo_ColorRDX.png" tvg-country="Spain" tvg-language="Spanish" group-title="Mexico",Cheaters en Español [720p]
+https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-65623e0eb7d737841f30a4ff/?X-Plex-Token=CLt98zEEUxWjfFEAkcJs
+#EXTINF:-1 tvg-id="608049aefa2b8ae93c2c3a63-65623e0eb7d737841f30a4ff" tvg-name="Cheaters en Español [Mirror 2]" tvg-logo="https://provider-static.plex.tv/epg/cms/production/b0328822-b149-4524-ad89-1c87c2543268/FilmRise_CheatersEnEspanol_Logo_ColorRDX.png" tvg-country="Spain" tvg-language="Spanish" group-title="Mexico",Cheaters en Español [Mirror 2] [720p]
+https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-65623e0eb7d737841f30a4ff/?X-Plex-Token=FJmSigUujvJHaywG13dc
+#EXTINF:-1 tvg-id="ES4300001K6" tvg-name="Chicas Guapas TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4300001K6_20251125T101421SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Entretenimiento",Chicas Guapas TV [720p]
+https://jmp2.uk/stvp-ES4300001K6
 #EXTINF:-1 tvg-id="cine.de.horror" tvg-name="Cine de Horror" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Spanish",Cine de Horror [1080p]
 https://amg02724-somos-amg02724c2-orkatv-us-10142.playouts.now.amagi.tv/playlist/amg02724-somosfast-cinedehorror-orkatvus/playlist.m3u8?cb=1776194442&ip=104.23.198.47&did=[DID]&ifa_type=ppid&lat=34.2666&lon=-118.7643&country=US&region=CA&ua=Mozilla%2F5.0+%28Windows%3B+U%3B+Windows+NT+6.1%3B+en-US%29+AppleWebKit%2F533.20.25+%28KHTML%2C+like+Gecko%29+Version%2F5.0.4+Safari%2F533.20.27&device_make=&device_model=&width=[W]&height=[H]&app_name=OrkaTV&app_bundle=tv.orka.watch.webclient&app_store_url=https%3A%2F%2Fwatch.orka.tv&app_domain=watch.orka.tv&content_livestream=1&channel_name=Cine+de+Horror&language=en&network_name=OrkaTV&publisher_id=99388254&publisher_name=OrkaTV&maxseq=3&pod_max_dur=POD_MAX_DUR&content_id=CONTENT_ID&content_genre=CONTENT_GENRE&content_rating=CONTENT_RATING&content_season=CONTENT_SEASON&content_episode=CONTENT_EPISODE&content_title=CONTENT_TITLE&iris_id=IRIS_ID&iris_context=IRIS_CONTEXT&dnt=0&gdpr_consent=&gdpr=0&us_privacy=1---&coppa=0&lmt=0&url=[URL]
-#EXTINF:-1 tvg-id="spanish-cinema-rakuten-tv" tvg-name="Cine Español - Rakuten TV" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Películas",Cine Español - Rakuten TV [1080p]
+#EXTINF:-1 tvg-id="ES3000008O8" tvg-name="Cine Español - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3000008O8_20241022T050508SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Cine",Cine Español - Rakuten TV [1080p]
+https://jmp2.uk/stvp-ES3000008O8
+#EXTINF:-1 tvg-id="spanish-cinema-rakuten-tv" tvg-name="Cine Español - Rakuten TV [Mirror 2]" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Películas",Cine Español - Rakuten TV [Mirror 2] [1080p]
 https://spanish-cinema-rakuten-tv-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6196-playout/master.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_livestream=0&ads.content_url=rakuten.tv&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_year&ads.did&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.google_ad_manager_nonce&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=46.28.71.247&ads.market=es&ads.network_name=RakutenTV&ads.os_language&ads.placement=1&ads.platform=web&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=16&ads.rtv_channel_id=6196&ads.rtv_channel_name=spanish-cinema-rakuten-tv_es&ads.rtv_content_id=6196&ads.rtv_content_language=es&ads.rtv_language=es&ads.rtvid=271859&ads.streaming_id=25f1090a-ea29-4996-a6b1-a1b52b6be018&ads.tivo_devcountry&ads.tivo_devmakedate&ads.tivo_mvpd&ads.tivo_platform&ads.tivo_usid&ads.tivo_uxloc&ads.user_type=visitor&channel_id=6196&publishing_platform_id=5&tenant_identifier=rtv
+#EXTINF:-1 tvg-id="ESBC2700012RP" tvg-name="Cine Feel Good – Verdi TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2700012RP_20241022T050510SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Cine",Cine Feel Good – Verdi TV [720p]
+https://jmp2.uk/stvp-ESBC2700012RP
+#EXTINF:-1 tvg-id="ESBD800001RJ" tvg-name="Cine Friki" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD800001RJ_20261110T043451SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Cine",Cine Friki [1080p]
+https://jmp2.uk/stvp-ESBD800001RJ
+#EXTINF:-1 tvg-id="ES2300005G7" tvg-name="Cine Western" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2300005G7_20260127T040149SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Cine",Cine Western [1080p]
+https://jmp2.uk/stvp-ES2300005G7
+#EXTINF:-1 tvg-id="ESBC2700011AZ" tvg-name="Cines Verdi TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2700011AZ_20241022T050514SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Cine",Cines Verdi TV [720p]
+https://jmp2.uk/stvp-ESBC2700011AZ
+#EXTINF:-1 tvg-id="ES1700003C6" tvg-name="CJ ENM K-Novelas en Español" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1700003C6_20261201T052754SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Entretenimiento",CJ ENM K-Novelas en Español [1080p]
+https://jmp2.uk/stvp-ES1700003C6
+#EXTINF:-1 tvg-id="ES3900001QG" tvg-name="CJ ENM K-POP" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3900001QG_20260915T035740SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Música & ambiente",CJ ENM K-POP [1080p]
+https://jmp2.uk/stvp-ES3900001QG
 #EXTINF:-1 tvg-id="clicktv" tvg-name="ClickTV" tvg-logo="https://neotv.energeek.cl/assets/img/channels/clicktv.png" tvg-country="Spain" tvg-language="Spanish" group-title="Entretenimiento",ClickTV [720p]
 https://v2.tustreaming.cl/clicktv/playlist.m3u8
+#EXTINF:-1 tvg-id="ES32000027M" tvg-name="CLIPS don't lie" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES32000027M_20250729T045050SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Música & ambiente",CLIPS don't lie [1080p]
+https://jmp2.uk/stvp-ES32000027M
+#EXTINF:-1 tvg-id="ESBD36000026Z" tvg-name="CNBC" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD36000026Z_20260317T034118SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Noticias",CNBC [1080p]
+https://jmp2.uk/stvp-ESBD36000026Z
+#EXTINF:-1 tvg-id="ES34000039I" tvg-name="CNN en Español" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES34000039I_20260622T063630SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Noticias",CNN en Español [1080p]
+https://jmp2.uk/stvp-ES34000039I
+#EXTINF:-1 tvg-id="ESBD190000137" tvg-name="CNN Headlines International" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD190000137_20260331T032325SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Noticias",CNN Headlines International [1080p]
+https://jmp2.uk/stvp-ESBD190000137
+#EXTINF:-1 tvg-id="ES1200003SI" tvg-name="Concerto" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1200003SI_20260528T055728SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Música & ambiente",Concerto [1080p]
+https://jmp2.uk/stvp-ES1200003SI
+#EXTINF:-1 tvg-id="ES2500001F9" tvg-name="Cool Summer Channel" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2500001F9_20261208T060951SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Música & ambiente",Cool Summer Channel [1080p]
+https://jmp2.uk/stvp-ES2500001F9
+#EXTINF:-1 tvg-id="cops-en-espanol-new" tvg-name="COPS en español" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Reality",COPS en español [720p]
+https://89a863dd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX0NvcHNlbkVzcGFub2xJTlRMX0hMUw/playlist.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_categories=IAB1&ads.content_genre=action%2Ccrime%2Creality&ads.content_livestream=0&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_type=web&ads.device_year&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=46.28.71.247&ads.market=es&ads.network_name=RakutenTV&ads.nonce&ads.os_language&ads.placement=1&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=12&ads.rtv_channel_name=cops-en-espanol-new_es&ads.rtv_content_id=8231&ads.rtv_content_language=es&ads.rtvid=271859&ads.streaming_id=95b599e5-3f96-4107-8d6e-cde20495de67&ads.tivo_devcountry&ads.tivo_devmakedate&ads.tivo_mvpd&ads.tivo_platform&ads.tivo_usid&ads.tivo_uxloc&ads.user_type=visitor&ads.wurl_channel_id=2312
+#EXTINF:-1 tvg-id="ESBD1300003VN" tvg-name="Corazón" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD1300003VN_20241022T050520SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Serie",Corazón [720p]
+https://jmp2.uk/stvp-ESBD1300003VN
+#EXTINF:-1 tvg-id="ES190000224" tvg-name="Cozy Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES190000224_20260528T055738SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Música & ambiente",Cozy Vibes [1080p]
+https://jmp2.uk/stvp-ES190000224
+#EXTINF:-1 tvg-id="ES33000025N" tvg-name="Crimen & Historia" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES33000025N_20250715T004330SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Crimen",Crimen & Historia [1080p]
+https://jmp2.uk/stvp-ES33000025N
+#EXTINF:-1 tvg-id="ES2600005G9" tvg-name="Crimen - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2600005G9_20241126T043110SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Crimen",Crimen - Rakuten TV [1080p]
+https://jmp2.uk/stvp-ES2600005G9
+#EXTINF:-1 tvg-id="ES3300001MC" tvg-name="Crimenes Reales" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3300001MC_20241210T052636SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Crimen",Crimenes Reales [1080p]
+https://jmp2.uk/stvp-ES3300001MC
+#EXTINF:-1 tvg-id="ES4400005EJ" tvg-name="Cry Babies" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4400005EJ_20251209T004308SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Niños",Cry Babies [1080p]
+https://jmp2.uk/stvp-ES4400005EJ
+#EXTINF:-1 tvg-id="ES400002P5" tvg-name="Cuéntame cómo pasó" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES400002P5_20261124T072646SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Serie",Cuéntame cómo pasó [1080p]
+https://jmp2.uk/stvp-ES400002P5
+#EXTINF:-1 tvg-id="delito" tvg-name="Delito" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Spanish",Delito [1080p]
+https://amg27876-amg27876c2-amgplt0367.playout.now3.amagi.tv/playlist/amg27876-amg27876c2-amgplt0367/playlist.m3u8?cb=1776194441&ip=104.23.198.47&did=[DID]&ifa_type=ppid&lat=34.2666&lon=-118.7643&country=US&region=CA&ua=Mozilla%2F5.0+%28Windows%3B+U%3B+Windows+NT+6.1%3B+en-US%29+AppleWebKit%2F533.20.25+%28KHTML%2C+like+Gecko%29+Version%2F5.0.4+Safari%2F533.20.27&device_make=&device_model=&width=[W]&height=[H]&app_name=OrkaTV&app_bundle=tv.orka.watch.webclient&app_store_url=https%3A%2F%2Fwatch.orka.tv&app_domain=watch.orka.tv&content_livestream=1&channel_name=Delito&language=en&network_name=OrkaTV&publisher_id=99388254&publisher_name=OrkaTV&maxseq=3&pod_max_dur=POD_MAX_DUR&content_id=CONTENT_ID&content_genre=CONTENT_GENRE&content_rating=CONTENT_RATING&content_season=CONTENT_SEASON&content_episode=CONTENT_EPISODE&content_title=CONTENT_TITLE&iris_id=IRIS_ID&iris_context=IRIS_CONTEXT&dnt=0&gdpr_consent=&gdpr=0&us_privacy=1---&coppa=0&lmt=0&url=[URL]
+#EXTINF:-1 tvg-id="ESBA1500001C4" tvg-name="Deluxe Lounge HD" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBA1500001C4_20260915T043012SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Música & ambiente",Deluxe Lounge HD [720p]
+https://jmp2.uk/stvp-ESBA1500001C4
 #EXTINF:-1 tvg-id="DWEspanol.de" tvg-name="Dw Español" tvg-logo="https://image-cdn.metaxplay.tv/cmsMediaImage/202504/13691_720p_f_16x9.webp?v=1744275101" tvg-country="Spain" tvg-language="Spanish" group-title="AR | Current Affairs",Dw Español [1080p]
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=67f8e27d717c92fcfd004b57&AV_CHANNEL_NAME=DW-Espa%C3%B1ol&AV_CONTENT_LANGUAGE=es&AV_CONTENT_RATING=TV-G&cb=MX_CACHEBUSTER&AV_APPPKGNAME=MX_APP_BUNDLE&AV_APPNAME=MX_APP_NAME&AV_APPSTOREURL=MX_APP_STORE_URL&AV_WIDTH=MX_WIDTH&AV_HEIGHT=MX_HEIGHT&AV_LANGUAGE=MX_DEVICE_LANGUAGE&AV_IFA_TYPE=MX_IFA_TYPE&AV_CATEGORY=IAB12&AV_TITLE=DW-Espa%C3%B1ol&AV_EPISODE=MX_CONTENT_EPISODE&AV_CONTENT_GENRE=Current%20Affairs&AV_GDPR=MX_GDPR&AV_CONSENT=MX_CONSENT&AV_COPPA=MX_COPPA&AV_IDFA=MX_IFA&AV_CCPA=MX_US_PRIVACY&AV_CONTENT_CHANNEL=DW-Espa%C3%B1ol&AV_CUSTOM17=Google--520678__182__13691__0__0__0____MP&AV_CUSTOM18=MX_GIVN&AV_CUSTOM19=pn%3D2v2lTwj4%26context%3Dmid-13691
 #EXTINF:-1 tvg-id="DWEspanol.de" tvg-name="Dw Español [Mirror 2]" tvg-logo="https://i.imgur.com/A1xzjOI.png" tvg-country="Spain" tvg-language="Spanish" group-title="News (ES)",Dw Español [Mirror 2]
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/stream04/streamPlaylist.m3u8
+#EXTINF:-1 tvg-id="ESBA3300029UG" tvg-name="El Comisario" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBA3300029UG_20241022T051014SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Crimen",El Comisario
+https://jmp2.uk/stvp-ESBA3300029UG
+#EXTINF:-1 tvg-id="ESBC1400001L8" tvg-name="El Confidencial" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC1400001L8_20241022T050529SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Noticias",El Confidencial [1080p]
+https://jmp2.uk/stvp-ESBC1400001L8
+#EXTINF:-1 tvg-id="ESBC39000033J" tvg-name="El País" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC39000033J_20241106T142306SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Noticias",El País [1080p]
+https://jmp2.uk/stvp-ESBC39000033J
 #EXTINF:-1 tvg-id="electricnow.en.español" tvg-name="ElectricNOW en Español" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Spanish",ElectricNOW en Español [1080p]
 https://amg01705-amg01705c2-amgplt0367.playout.now3.amagi.tv/playlist.m3u8?cb=1776194442&ip=104.23.198.47&did=[DID]&ifa_type=ppid&lat=34.2666&lon=-118.7643&country=US&region=CA&ua=Mozilla%2F5.0+%28Windows%3B+U%3B+Windows+NT+6.1%3B+en-US%29+AppleWebKit%2F533.20.25+%28KHTML%2C+like+Gecko%29+Version%2F5.0.4+Safari%2F533.20.27&device_make=&device_model=&width=[W]&height=[H]&app_name=OrkaTV&app_bundle=tv.orka.watch.webclient&app_store_url=https%3A%2F%2Fwatch.orka.tv&app_domain=watch.orka.tv&content_livestream=1&channel_name=ElectricNOW+en+Espa%C3%B1ol&language=en&network_name=OrkaTV&publisher_id=99388254&publisher_name=OrkaTV&maxseq=3&pod_max_dur=POD_MAX_DUR&content_id=CONTENT_ID&content_genre=CONTENT_GENRE&content_rating=CONTENT_RATING&content_season=CONTENT_SEASON&content_episode=CONTENT_EPISODE&content_title=CONTENT_TITLE&iris_id=IRIS_ID&iris_context=IRIS_CONTEXT&dnt=0&gdpr_consent=&gdpr=0&us_privacy=1---&coppa=0&lmt=0&url=[URL]
+#EXTINF:-1 tvg-id="ES700006IP" tvg-name="ELEVN" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES700006IP_20261208T060957SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Música & ambiente",ELEVN [1080p]
+https://jmp2.uk/stvp-ES700006IP
+#EXTINF:-1 tvg-id="ESBA3300033PL" tvg-name="Encantador de Perros" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBA3300033PL_20241022T050532SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Entretenimiento",Encantador de Perros
+https://jmp2.uk/stvp-ESBA3300033PL
 #EXTINF:-1 tvg-id="energeek-retro" tvg-name="EnerGeek Retro" tvg-logo="https://neotv.energeek.cl/assets/img/channels/energeek-c1.png" tvg-country="Spain" tvg-language="Spanish" group-title="Retro",EnerGeek Retro [1080p]
 https://cdn.energeek.cl/hls/energeekretro.m3u8
+#EXTINF:-1 tvg-id="ES26000068D" tvg-name="Estilo y Vida – Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES26000068D_20260707T050942SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Entretenimiento",Estilo y Vida – Rakuten TV [1080p]
+https://jmp2.uk/stvp-ES26000068D
+#EXTINF:-1 tvg-id="ES260000968" tvg-name="Euronews EN DIRECTO" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES260000968_20260707T050947SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Noticias",Euronews EN DIRECTO [720p]
+https://jmp2.uk/stvp-ES260000968
+#EXTINF:-1 tvg-id="ESBA1400006NP" tvg-name="FailArmy" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBA1400006NP_20260210T035845SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Comedia",FailArmy [720p]
+https://jmp2.uk/stvp-ESBA1400006NP
+#EXTINF:-1 tvg-id="ESBC2700009B4" tvg-name="FIFA+" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2700009B4_20251028T011349SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Deporte",FIFA+ [720p]
+https://jmp2.uk/stvp-ESBC2700009B4
+#EXTINF:-1 tvg-id="ES2200001SF" tvg-name="Fireplace Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2200001SF_20260609T042949SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Música & ambiente",Fireplace Vibes [2160p]
+https://jmp2.uk/stvp-ES2200001SF
+#EXTINF:-1 tvg-id="ES2600001MC" tvg-name="Forensic Files" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2600001MC_20250722T005647SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Crimen",Forensic Files [720p]
+https://jmp2.uk/stvp-ES2600001MC
+#EXTINF:-1 tvg-id="ESBD1100001PQ" tvg-name="FRANCE 24 FAST" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD1100001PQ_20241106T142311SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Noticias",FRANCE 24 FAST [1080p]
+https://jmp2.uk/stvp-ESBD1100001PQ
+#EXTINF:-1 tvg-id="freetv.accion" tvg-name="FreeTV Accion" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Spanish",FreeTV Accion [1080p]
+https://oly-ftvau-orkatv.otteravision.com/oly/ftvau/ftvau.m3u8
 #EXTINF:-1 tvg-id="freetv.banda" tvg-name="FreeTV Banda" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Spanish",FreeTV Banda [1080p]
 https://api-ott-oly-fv.ottera.tv/loggingmediaurlpassthrough/a.m3u8?version=12&id=19359&partner=orkatv
 #EXTINF:-1 tvg-id="freetv.clasico" tvg-name="FreeTV Clasico" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Spanish",FreeTV Clasico [1080p]
 https://api-ott-oly-fv.ottera.tv/loggingmediaurlpassthrough/a.m3u8?version=12&id=16106&partner=orkatv
+#EXTINF:-1 tvg-id="ES500008IU" tvg-name="FreeTV Clásico" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES500008IU_20260901T054052SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Cine",FreeTV Clásico [1080p]
+https://jmp2.uk/stvp-ES500008IU
+#EXTINF:-1 tvg-id="freetv.estelar" tvg-name="FreeTV Estelar" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Spanish",FreeTV Estelar [1080p]
+https://oly-ftveu-orkatv.otteravision.com/oly/ftveu/ftveu.m3u8
 #EXTINF:-1 tvg-id="freetv.familia" tvg-name="FreeTV Familia" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Spanish",FreeTV Familia [1080p]
 https://api-ott-oly-fv.ottera.tv/loggingmediaurlpassthrough/a.m3u8?version=12&id=19355&partner=orkatv
+#EXTINF:-1 tvg-id="freetv.hits" tvg-name="FreeTV Hits" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Spanish",FreeTV Hits [1080p]
+https://oly-ftvht-orkatv.otteravision.com/oly/ftvht/ftvht.m3u8
 #EXTINF:-1 tvg-id="freetv.sureño" tvg-name="FreeTV Sureño" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Spanish",FreeTV Sureño [1080p]
 https://api-ott-oly-fv.ottera.tv/loggingmediaurlpassthrough/a.m3u8?version=12&id=16417&partner=orkatv
 #EXTINF:-1 tvg-id="freetv.terror" tvg-name="FreeTV Terror" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Spanish",FreeTV Terror [1080p]
 https://api-ott-oly-fv.ottera.tv/loggingmediaurlpassthrough/a.m3u8?version=12&id=19363&partner=orkatv
+#EXTINF:-1 tvg-id="ESBC2700002LO" tvg-name="Grjngo - Películas Del Oeste" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2700002LO_20260310T031628SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Cine",Grjngo - Películas Del Oeste [720p]
+https://jmp2.uk/stvp-ESBC2700002LO
+#EXTINF:-1 tvg-id="ES1200005Z1" tvg-name="H2O & Friends" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1200005Z1_20260505T085421SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Entretenimiento",H2O & Friends [1080p]
+https://jmp2.uk/stvp-ES1200005Z1
+#EXTINF:-1 tvg-id="ES12000024R" tvg-name="Historia y Vida" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES12000024R_20261026T043153SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Documentales",Historia y Vida [1080p]
+https://jmp2.uk/stvp-ES12000024R
+#EXTINF:-1 tvg-id="ESBA3300028OE" tvg-name="iCarly" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBA3300028OE_20241022T050631SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Niños",iCarly
+https://jmp2.uk/stvp-ESBA3300028OE
+#EXTINF:-1 tvg-id="ES24000028L" tvg-name="Ice Pilots" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES24000028L_20251111T011935SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Documentales",Ice Pilots [720p]
+https://jmp2.uk/stvp-ES24000028L
+#EXTINF:-1 tvg-id="ESBC3500002PW" tvg-name="Ideas en 5 Minutos" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC3500002PW_20241022T051025SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Entretenimiento",Ideas en 5 Minutos [1080p]
+https://jmp2.uk/stvp-ESBC3500002PW
+#EXTINF:-1 tvg-id="ideas.en.5.minutos.mirror.2" tvg-name="Ideas en 5 Minutos [Mirror 2]" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Spanish",Ideas en 5 Minutos [Mirror 2] [1080p]
+https://amg02051-amg02051c3-orkatv-us-8037.playouts.now.amagi.tv/playlist/amg02051-admecyltd-5minutecraftsspanish-orkatvus/playlist.m3u8?cb=1776194442&ip=104.23.198.47&did=[DID]&ifa_type=ppid&lat=34.2666&lon=-118.7643&country=US&region=CA&ua=Mozilla%2F5.0+%28Windows%3B+U%3B+Windows+NT+6.1%3B+en-US%29+AppleWebKit%2F533.20.25+%28KHTML%2C+like+Gecko%29+Version%2F5.0.4+Safari%2F533.20.27&device_make=&device_model=&width=[W]&height=[H]&app_name=OrkaTV&app_bundle=tv.orka.watch.webclient&app_store_url=https%3A%2F%2Fwatch.orka.tv&app_domain=watch.orka.tv&content_livestream=1&channel_name=Ideas+en+5+Minutos&language=en&network_name=OrkaTV&publisher_id=99388254&publisher_name=OrkaTV&maxseq=3&pod_max_dur=POD_MAX_DUR&content_id=CONTENT_ID&content_genre=CONTENT_GENRE&content_rating=CONTENT_RATING&content_season=CONTENT_SEASON&content_episode=CONTENT_EPISODE&content_title=CONTENT_TITLE&iris_id=IRIS_ID&iris_context=IRIS_CONTEXT&dnt=0&gdpr_consent=&gdpr=0&us_privacy=1---&coppa=0&lmt=0&url=[URL]
+#EXTINF:-1 tvg-id="ideas.en.5.minutos.spanish" tvg-name="Ideas En 5 Minutos Spanish" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",Ideas En 5 Minutos Spanish [1080p]
+https://amg02051-soulpublishing-amg02051c3-xiaomi-international-370.playouts.now.amagi.tv/playlist/amg02051-admecyltd-5minutecraftsspanish-xiaomiinternational/playlist.m3u8
+#EXTINF:-1 tvg-id="ES2100003VE" tvg-name="Inazuma Eleven" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2100003VE_20260818T050632SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Entretenimiento",Inazuma Eleven [1080p]
+https://jmp2.uk/stvp-ES2100003VE
+#EXTINF:-1 tvg-id="ES31000013F" tvg-name="INTER 24/7" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES31000013F_20260324T034829SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Deporte",INTER 24/7 [1080p]
+https://jmp2.uk/stvp-ES31000013F
+#EXTINF:-1 tvg-id="608049aefa2b8ae93c2c3a63-6707d20ab87b5cf57ac33c95" tvg-name="Iron Chef en español" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7e7e0544-7004-46ac-bea2-b21a2a7ab166/Plex_xumoTile_FilmRise_IronChefEnEspanol_logo_color_white_text.png" tvg-country="Spain" tvg-language="Spanish" group-title="Mexico",Iron Chef en español [720p]
+https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6707d20ab87b5cf57ac33c95/?X-Plex-Token=FJmSigUujvJHaywG13dc
+#EXTINF:-1 tvg-id="ES1800007GH" tvg-name="Island Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1800007GH_20260528T055756SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Música & ambiente",Island Vibes [1080p]
+https://jmp2.uk/stvp-ES1800007GH
+#EXTINF:-1 tvg-id="ESBC27000040I" tvg-name="Journy TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC27000040I_20260818T051644SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Viajes y Cocina",Journy TV [1080p]
+https://jmp2.uk/stvp-ESBC27000040I
+#EXTINF:-1 tvg-id="ESBC2700008SK" tvg-name="Just For Laughs" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2700008SK_20241022T051028SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Comedia",Just For Laughs [720p]
+https://jmp2.uk/stvp-ESBC2700008SK
+#EXTINF:-1 tvg-id="ESBD4100001DU" tvg-name="K-Drama+" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD4100001DU_20261208T060944SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Serie",K-Drama+ [1080p]
+https://jmp2.uk/stvp-ESBD4100001DU
+#EXTINF:-1 tvg-id="ESBD3200002V5" tvg-name="La Abeja Maya" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD3200002V5_20250307T152147SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Niños",La Abeja Maya [1080p]
+https://jmp2.uk/stvp-ESBD3200002V5
+#EXTINF:-1 tvg-id="ES1600002QL" tvg-name="La Fiebre del Jade" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1600002QL_20250923T011551SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Documentales",La Fiebre del Jade [720p]
+https://jmp2.uk/stvp-ES1600002QL
+#EXTINF:-1 tvg-id="ES4400001N3" tvg-name="Las 3 Mellizas" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4400001N3_20260421T125609SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Niños",Las 3 Mellizas [720p]
+https://jmp2.uk/stvp-ES4400001N3
+#EXTINF:-1 tvg-id="latination" tvg-name="LatiNation" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Spanish",LatiNation [1080p]
+https://amg00779-latv-amg00779c1-orkatv-us-10315.playouts.now.amagi.tv/playlist/amg00779-latvnetworkllc-latination-orkatvus/playlist.m3u8?cb=1776194442&ip=104.23.198.47&did=[DID]&ifa_type=ppid&lat=34.2666&lon=-118.7643&country=US&region=CA&ua=Mozilla%2F5.0+%28Windows%3B+U%3B+Windows+NT+6.1%3B+en-US%29+AppleWebKit%2F533.20.25+%28KHTML%2C+like+Gecko%29+Version%2F5.0.4+Safari%2F533.20.27&device_make=&device_model=&width=[W]&height=[H]&app_name=OrkaTV&app_bundle=tv.orka.watch.webclient&app_store_url=https%3A%2F%2Fwatch.orka.tv&app_domain=watch.orka.tv&content_livestream=1&channel_name=LatiNation&language=en&network_name=OrkaTV&publisher_id=99388254&publisher_name=OrkaTV&maxseq=3&pod_max_dur=POD_MAX_DUR&content_id=CONTENT_ID&content_genre=CONTENT_GENRE&content_rating=CONTENT_RATING&content_season=CONTENT_SEASON&content_episode=CONTENT_EPISODE&content_title=CONTENT_TITLE&iris_id=IRIS_ID&iris_context=IRIS_CONTEXT&dnt=0&gdpr_consent=&gdpr=0&us_privacy=1---&coppa=0&lmt=0&url=[URL]
+#EXTINF:-1 tvg-id="ES1600006S8" tvg-name="LOL España" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1600006S8_20260721T035558SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Comedia",LOL España [720p]
+https://jmp2.uk/stvp-ES1600006S8
+#EXTINF:-1 tvg-id="ES5000001CS" tvg-name="LooLoo Kids" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES5000001CS_20250218T035957SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Niños",LooLoo Kids [1080p]
+https://jmp2.uk/stvp-ES5000001CS
+#EXTINF:-1 tvg-id="ES80000246" tvg-name="Los asesinatos de Midsomer" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES80000246_20260811T161506SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Crimen",Los asesinatos de Midsomer [720p]
+https://jmp2.uk/stvp-ES80000246
+#EXTINF:-1 tvg-id="ES2900002JG" tvg-name="Los Gipsy Kings - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2900002JG_20250923T011554SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Serie",Los Gipsy Kings - Rakuten TV [1080p]
+https://jmp2.uk/stvp-ES2900002JG
+#EXTINF:-1 tvg-id="ESBC4700002TD" tvg-name="Love the Planet" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC4700002TD_20250722T005644SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Documentales",Love the Planet [1080p]
+https://jmp2.uk/stvp-ESBC4700002TD
 #EXTINF:-1 tvg-id="love.the.planet.en.español" tvg-name="Love The Planet en Español" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Nature & Travel",Love The Planet en Español [1080p]
 https://amg01821-amg01821c26-orkatv-us-9414.playouts.now.amagi.tv/playlist/amg01821-lovetvfast-lovetheplanetneutralsp-orkatvus/playlist.m3u8?cb=1776194442&ip=104.23.198.47&did=[DID]&ifa_type=ppid&lat=34.2666&lon=-118.7643&country=US&region=CA&ua=Mozilla%2F5.0+%28Windows%3B+U%3B+Windows+NT+6.1%3B+en-US%29+AppleWebKit%2F533.20.25+%28KHTML%2C+like+Gecko%29+Version%2F5.0.4+Safari%2F533.20.27&device_make=&device_model=&width=[W]&height=[H]&app_name=OrkaTV&app_bundle=tv.orka.watch.webclient&app_store_url=https%3A%2F%2Fwatch.orka.tv&app_domain=watch.orka.tv&content_livestream=1&channel_name=Love+The+Planet+en+Espa%C3%B1ol&language=en&network_name=OrkaTV&publisher_id=99388254&publisher_name=OrkaTV&maxseq=3&pod_max_dur=POD_MAX_DUR&content_id=CONTENT_ID&content_genre=CONTENT_GENRE&content_rating=CONTENT_RATING&content_season=CONTENT_SEASON&content_episode=CONTENT_EPISODE&content_title=CONTENT_TITLE&iris_id=IRIS_ID&iris_context=IRIS_CONTEXT&dnt=0&gdpr_consent=&gdpr=0&us_privacy=1---&coppa=0&lmt=0&url=[URL]
+#EXTINF:-1 tvg-id="love.the.planet.spanish.tcl" tvg-name="Love the Planet Spanish -TCL" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",Love the Planet Spanish -TCL [1080p]
+https://amg01821-lovetv-amg01821c26-tcl-us-4125.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="lovenature.spanish.tcl" tvg-name="Lovenature Spanish -TCL" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",Lovenature Spanish -TCL [1080p]
 https://amg01515-blueskyeus-amg01515c1-tclideo-northamerica-496.playouts.now.amagi.tv/playlist/amg01515-blueskyeentertainment-lovenaturespanish-tclideonorthamerica/playlist.m3u8
 #EXTINF:-1 tvg-id="magic-kids" tvg-name="Magic Kids" tvg-logo="https://magickids.site/favicon.ico" tvg-country="Spain" tvg-language="Spanish" group-title="Retro",Magic Kids
 https://kiiroilabs.ddns.net/magickids/stream/stream.m3u8
+#EXTINF:-1 tvg-id="ES1700007B1" tvg-name="Manchester City" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1700007B1_20261208T061004SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Deporte",Manchester City [720p]
+https://jmp2.uk/stvp-ES1700007B1
+#EXTINF:-1 tvg-id="ES2800002MM" tvg-name="Mayday: Catástrofe Aérea" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2800002MM_20251013T053451SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Documentales",Mayday: Catástrofe Aérea [1080p]
+https://jmp2.uk/stvp-ES2800002MM
+#EXTINF:-1 tvg-id="ES4400002LI" tvg-name="Mi Casa" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4400002LI_20260707T050954SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Entretenimiento",Mi Casa [720p]
+https://jmp2.uk/stvp-ES4400002LI
+#EXTINF:-1 tvg-id="ESBD3200001EG" tvg-name="Motorvision" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD3200001EG_20241022T051031SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Deporte",Motorvision [1080p]
+https://jmp2.uk/stvp-ESBD3200001EG
 #EXTINF:-1 tvg-id="moviesphere.spanish.onscreen.subs.tcl" tvg-name="Moviesphere Spanish onscreen subs -TCL" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",Moviesphere Spanish onscreen subs -TCL [1080p]
 https://amg00353-amg00353c29-tcl-us-6383.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ES900001SH" tvg-name="Mr Bean Animated" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES900001SH_20250923T011557SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Serie",Mr Bean Animated [1080p]
+https://jmp2.uk/stvp-ES900001SH
+#EXTINF:-1 tvg-id="ESAJ3800003LX" tvg-name="MTV Catfish" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESAJ3800003LX_20241022T050742SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Comedia",MTV Catfish
+https://jmp2.uk/stvp-ESAJ3800003LX
+#EXTINF:-1 tvg-id="ESAJ3800006TT" tvg-name="MTV Cribs" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESAJ3800006TT_20241106T142236SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Entretenimiento",MTV Cribs
+https://jmp2.uk/stvp-ESAJ3800006TT
+#EXTINF:-1 tvg-id="ESAJ380000226" tvg-name="MTV Originals" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESAJ380000226_20241022T050331SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Entretenimiento",MTV Originals
+https://jmp2.uk/stvp-ESAJ380000226
+#EXTINF:-1 tvg-id="ES30000091V" tvg-name="MyPadel TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES30000091V_20241022T050555SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Deporte",MyPadel TV [1080p]
+https://jmp2.uk/stvp-ES30000091V
+#EXTINF:-1 tvg-id="ESBA2200004G5" tvg-name="MyTime Movie Network" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBA2200004G5_20260127T040117SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Cine",MyTime Movie Network [720p]
+https://jmp2.uk/stvp-ESBA2200004G5
 #EXTINF:-1 tvg-id="mytime.movie.network.spanish.c3.tcl" tvg-name="Mytime Movie Network Spanish c3 -TCL" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",Mytime Movie Network Spanish c3 -TCL [1080p]
 https://amg00500-amg00500c3-tcl-us-3584.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="mytime.movie.network.spanish.c7.tcl" tvg-name="MyTime Movie Network Spanish c7 -TCL" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",MyTime Movie Network Spanish c7 -TCL [720p]
-https://amg00500-amg00500c7-tcl-us-3617.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="n.univision.24.7" tvg-name="N+ Univision 24/7" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",N+ Univision 24/7 [1080p]
+https://linear-254.frequency.stream/mt/vizio/254/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="604928030aa8a70007c1f213" tvg-name="Nashville en Español" tvg-logo="https://images.pluto.tv/channels/604928030aa8a70007c1f213/colorLogoPNG.png" tvg-country="Spain" tvg-language="Spanish" group-title="SPAIN PLUTO",Nashville en Español
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/604928030aa8a70007c1f213/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-id="nature.time.spanish.tcl" tvg-name="Nature Time Spanish -TCL" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",Nature Time Spanish -TCL [1080p]
 https://amg01515-amg01515c31-tcl-us-5836.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ESBD3400001AA" tvg-name="Negocios TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD3400001AA_20261208T061011SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Noticias",Negocios TV [1080p]
+https://jmp2.uk/stvp-ESBD3400001AA
 #EXTINF:-1 tvg-id="net-tv" tvg-name="Net TV" tvg-logo="https://neotv.energeek.cl/assets/img/channels/net-tv.png" tvg-country="Spain" tvg-language="Spanish" group-title="Regional",Net TV [1080p]
 https://unlimited1-cl-isp.dps.live/nettv/nettv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ES170000433" tvg-name="NEW K-MOVIES" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES170000433_20251013T053454SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Cine",NEW K-MOVIES [1080p]
+https://jmp2.uk/stvp-ES170000433
+#EXTINF:-1 tvg-id="ES1700005ME" tvg-name="NEW KPOP" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1700005ME_20251013T053458SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Música & ambiente",NEW KPOP [1080p]
+https://jmp2.uk/stvp-ES1700005ME
 #EXTINF:-1 tvg-id="newsmax.español" tvg-name="Newsmax Español" tvg-logo="https://image-cdn.metaxplay.tv/cmsMediaImage/202512/13875_720p_f_16x9.webp?v=1764831754" tvg-country="Spain" tvg-language="Spanish" group-title="AR | Current Affairs",Newsmax Español [1080p]
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=693781c6c9078e08bb0208f7&AV_CHANNEL_NAME=Newsmax-Espa%C3%B1ol&AV_CONTENT_LANGUAGE=es&AV_CONTENT_RATING=TV-G&cb=MX_CACHEBUSTER&AV_APPPKGNAME=MX_APP_BUNDLE&AV_APPNAME=MX_APP_NAME&AV_APPSTOREURL=MX_APP_STORE_URL&AV_WIDTH=MX_WIDTH&AV_HEIGHT=MX_HEIGHT&AV_LANGUAGE=MX_DEVICE_LANGUAGE&AV_IFA_TYPE=MX_IFA_TYPE&AV_CATEGORY=IAB12&AV_TITLE=Newsmax-Espa%C3%B1ol&AV_EPISODE=MX_CONTENT_EPISODE&AV_CONTENT_GENRE=Current%20Affairs&AV_GDPR=MX_GDPR&AV_CONSENT=MX_CONSENT&AV_COPPA=MX_COPPA&AV_IDFA=MX_IFA&AV_CCPA=MX_US_PRIVACY&AV_CONTENT_CHANNEL=Newsmax-Espa%C3%B1ol&AV_CUSTOM17=Google--520678__196__13875__0__0__0____MP&AV_CUSTOM18=MX_GIVN&AV_CUSTOM19=pn%3D2v2lTwj4%26context%3Dmid-13875
+#EXTINF:-1 tvg-id="noticias.telemundo.ahora" tvg-name="Noticias Telemundo Ahora" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",Noticias Telemundo Ahora [1080p]
+https://pb-21qh1uz4mmkrs.akamaized.net/master.m3u8
 #EXTINF:-1 tvg-id="novebox.spanish" tvg-name="Novebox Spanish" tvg-logo="https://image-cdn.metaxplay.tv/cmsMediaImage/202409/10888_720p_f_16x9.webp?v=1725346105" tvg-country="Spain" tvg-language="Spanish" group-title="BF | Comedy",Novebox Spanish [1080p]
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=6743dae9f0cbef3a2802e44e&AV_CHANNEL_NAME=Novebox-Spanish&AV_CONTENT_LANGUAGE=es&AV_CONTENT_RATING=TV-PG&cb=MX_CACHEBUSTER&AV_APPPKGNAME=MX_APP_BUNDLE&AV_APPNAME=MX_APP_NAME&AV_APPSTOREURL=MX_APP_STORE_URL&AV_WIDTH=MX_WIDTH&AV_HEIGHT=MX_HEIGHT&AV_LANGUAGE=MX_DEVICE_LANGUAGE&AV_IFA_TYPE=MX_IFA_TYPE&AV_CATEGORY=IAB1-7&AV_TITLE=Novebox-Spanish&AV_EPISODE=MX_CONTENT_EPISODE&AV_CONTENT_GENRE=Comedy&AV_GDPR=MX_GDPR&AV_CONSENT=MX_CONSENT&AV_COPPA=MX_COPPA&AV_IDFA=MX_IFA&AV_CCPA=MX_US_PRIVACY&AV_CONTENT_CHANNEL=Novebox-Spanish&AV_CUSTOM17=Google--520678__109__10888__0__0__0____MP&AV_CUSTOM18=MX_GIVN&AV_CUSTOM19=pn%3D2v2lTwj4%26context%3Dmid-10888
+#EXTINF:-1 tvg-id="ES1800008X7" tvg-name="Ocean Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1800008X7_20260528T055815SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Música & ambiente",Ocean Vibes [2160p]
+https://jmp2.uk/stvp-ES1800008X7
 #EXTINF:-1 tvg-id="parentesis-tv" tvg-name="Parentesis TV" tvg-logo="https://neotv.energeek.cl/assets/img/channels/parentesis-tv-2.png" tvg-country="Spain" tvg-language="Spanish" group-title="Musical",Parentesis TV [1080p]
 https://freya.mivideo.pro/parentesistv/index.m3u8
+#EXTINF:-1 tvg-id="ES2600012C9" tvg-name="Películas Románticas - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2600012C9_20241022T050603SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Cine",Películas Románticas - Rakuten TV [1080p]
+https://jmp2.uk/stvp-ES2600012C9
+#EXTINF:-1 tvg-id="ESAJ4500023Y5" tvg-name="People Are Awesome" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESAJ4500023Y5_20241022T050750SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Comedia",People Are Awesome [720p]
+https://jmp2.uk/stvp-ESAJ4500023Y5
+#EXTINF:-1 tvg-id="ES2100002BU" tvg-name="Pingu" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2100002BU_20260901T054127SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Niños",Pingu [1080p]
+https://jmp2.uk/stvp-ES2100002BU
+#EXTINF:-1 tvg-id="ESBD130000205" tvg-name="Pitufo TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD130000205_20241022T050609SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Niños",Pitufo TV [720p]
+https://jmp2.uk/stvp-ESBD130000205
+#EXTINF:-1 tvg-id="ES2800001G7" tvg-name="Planeta de Cine" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2800001G7_20250624T022314SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Cine",Planeta de Cine [1080p]
+https://jmp2.uk/stvp-ES2800001G7
+#EXTINF:-1 tvg-id="ES1600003FF" tvg-name="Planeta Salvaje" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1600003FF_20260421T125606SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Documentales",Planeta Salvaje [720p]
+https://jmp2.uk/stvp-ES1600003FF
 #EXTINF:-1 tvg-id="5d93b58e7ea6f9918873886f" tvg-name="Pluto TV 007 en Español" tvg-logo="https://images.pluto.tv/channels/5d93b58e7ea6f9918873886f/colorLogoPNG.png" tvg-country="Spain" tvg-language="Spanish" group-title="SPAIN PLUTO",Pluto TV 007 en Español
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5d93b58e7ea6f9918873886f/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-id="ESAJ3800001KT" tvg-name="Pluto TV Cine Estelar" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESAJ3800001KT_20241022T050403SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Cine",Pluto TV Cine Estelar
+https://jmp2.uk/stvp-ESAJ3800001KT
+#EXTINF:-1 tvg-id="ESAJ3800007PC" tvg-name="Pluto TV Cocina" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESAJ3800007PC_20241022T050753SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Viajes y Cocina",Pluto TV Cocina
+https://jmp2.uk/stvp-ESAJ3800007PC
+#EXTINF:-1 tvg-id="ESAJ38000046O" tvg-name="Pluto TV Kids" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESAJ38000046O_20241022T050405SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Niños",Pluto TV Kids
+https://jmp2.uk/stvp-ESAJ38000046O
+#EXTINF:-1 tvg-id="ESBC3900004ED" tvg-name="Pocoyó" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC3900004ED_20261208T061019SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Niños",Pocoyó [1080p]
+https://jmp2.uk/stvp-ESBC3900004ED
 #EXTINF:-1 tvg-id="69e6be40fde57cd5ba562b29" tvg-name="Pokémon en español" tvg-logo="https://images.pluto.tv/channels/69e6be40fde57cd5ba562b29/colorLogoPNG_1777592109830.png" tvg-country="Spain" tvg-language="Spanish" group-title="United States",Pokémon en español
 https://jmp2.uk/plu-69e6be40fde57cd5ba562b29.m3u8
+#EXTINF:-1 tvg-id="ES120000498" tvg-name="Quantum Makers" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES120000498_20261124T072706SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Entretenimiento",Quantum Makers [1080p]
+https://jmp2.uk/stvp-ES120000498
+#EXTINF:-1 tvg-id="ESBD2300003S5" tvg-name="Rabbids : La invasion" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD2300003S5_20251013T053506SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Niños",Rabbids : La invasion [1080p]
+https://jmp2.uk/stvp-ESBD2300003S5
+#EXTINF:-1 tvg-id="ES1800006ZS" tvg-name="Rainy Day Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1800006ZS_20260528T055835SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Música & ambiente",Rainy Day Vibes [1080p]
+https://jmp2.uk/stvp-ES1800006ZS
+#EXTINF:-1 tvg-id="ES51000017V" tvg-name="Rally.TV FAST+" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES51000017V_20260120T031334SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Deporte",Rally.TV FAST+ [1080p]
+https://jmp2.uk/stvp-ES51000017V
+#EXTINF:-1 tvg-id="ES3500003JZ" tvg-name="Real Madrid TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3500003JZ_20261124T072712SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Deporte",Real Madrid TV [1080p]
+https://jmp2.uk/stvp-ES3500003JZ
+#EXTINF:-1 tvg-id="ES3600001Y7" tvg-name="Rebelde" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3600001Y7_20260622T063730SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Telenovela",Rebelde [720p]
+https://jmp2.uk/stvp-ES3600001Y7
+#EXTINF:-1 tvg-id="ES3800001V1" tvg-name="Red Bull TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3800001V1_20260113T032331SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Deporte",Red Bull TV [1080p]
+https://jmp2.uk/stvp-ES3800001V1
+#EXTINF:-1 tvg-id="ESBD1400003QN" tvg-name="Royalworld - Nobleza y Dinastias" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD1400003QN_20260210T035856SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Documentales",Royalworld - Nobleza y Dinastias [720p]
+https://jmp2.uk/stvp-ESBD1400003QN
+#EXTINF:-1 tvg-id="ES33000079W" tvg-name="RTVE Cocina" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES33000079W_20260721T035618SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Viajes y Cocina",RTVE Cocina [720p]
+https://jmp2.uk/stvp-ES33000079W
+#EXTINF:-1 tvg-id="ES33000036Q" tvg-name="RTVE La Moderna" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES33000036Q_20260901T054134SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Serie",RTVE La Moderna [720p]
+https://jmp2.uk/stvp-ES33000036Q
+#EXTINF:-1 tvg-id="ES3300006QL" tvg-name="RTVE La Promesa" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3300006QL_20261026T043207SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Serie",RTVE La Promesa [720p]
+https://jmp2.uk/stvp-ES3300006QL
+#EXTINF:-1 tvg-id="ES3300004P0" tvg-name="RTVE Saber y Ganar" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3300004P0_20250819T033238SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Entretenimiento",RTVE Saber y Ganar [720p]
+https://jmp2.uk/stvp-ES3300004P0
+#EXTINF:-1 tvg-id="ES33000058B" tvg-name="RTVE Somos Cine" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES33000058B_20260915T035838SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Cine",RTVE Somos Cine [720p]
+https://jmp2.uk/stvp-ES33000058B
+#EXTINF:-1 tvg-id="ES4300004JP" tvg-name="Rugby Challenge" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4300004JP_20260120T031337SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Deporte",Rugby Challenge [1080p]
+https://jmp2.uk/stvp-ES4300004JP
+#EXTINF:-1 tvg-id="ESBC400001QQ" tvg-name="Runtime" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC400001QQ_20241022T050617SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Cine",Runtime [720p]
+https://jmp2.uk/stvp-ESBC400001QQ
+#EXTINF:-1 tvg-id="ESBD80000288" tvg-name="Runtime Acción" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD80000288_20260915T035850SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Cine",Runtime Acción [720p]
+https://jmp2.uk/stvp-ESBD80000288
+#EXTINF:-1 tvg-id="ES700004C8" tvg-name="Runtime Christmas" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES700004C8_20261208T061026SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Cine",Runtime Christmas [720p]
+https://jmp2.uk/stvp-ES700004C8
+#EXTINF:-1 tvg-id="ES2200003DA" tvg-name="Runtime Clásicos" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2200003DA_20261110T043528SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Cine",Runtime Clásicos [720p]
+https://jmp2.uk/stvp-ES2200003DA
+#EXTINF:-1 tvg-id="ESBD8000033W" tvg-name="Runtime Comedia" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD8000033W_20250722T005652SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Cine",Runtime Comedia [720p]
+https://jmp2.uk/stvp-ESBD8000033W
+#EXTINF:-1 tvg-id="ESBD800004KU" tvg-name="Runtime Romance" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD800004KU_20260804T051244SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Cine",Runtime Romance [720p]
+https://jmp2.uk/stvp-ESBD800004KU
 #EXTINF:-1 tvg-id="santa-maria-tv" tvg-name="Santa Maria TV" tvg-logo="https://neotv.energeek.cl/assets/img/channels/santa-maria-tv.png" tvg-country="Spain" tvg-language="Spanish" group-title="Regional",Santa Maria TV [720p]
 https://unlimited1-cl-isp.dps.live/smtv/smtv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ES500004NO" tvg-name="Sci-Fi - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES500004NO_20250408T021816SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Cine",Sci-Fi - Rakuten TV [1080p]
+https://jmp2.uk/stvp-ES500004NO
+#EXTINF:-1 tvg-id="ES200041FT" tvg-name="Series K COMEDIA ROMÁNTICA" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES200041FT_20261201T052759SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Serie",Series K COMEDIA ROMÁNTICA [1080p]
+https://jmp2.uk/stvp-ES200041FT
+#EXTINF:-1 tvg-id="ES200040YF" tvg-name="Series K DRAMA" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES200040YF_20260127T040143SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Serie",Series K DRAMA [1080p]
+https://jmp2.uk/stvp-ES200040YF
+#EXTINF:-1 tvg-id="ES3400004SS" tvg-name="Sky News International" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3400004SS_20250624T020505SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Noticias",Sky News International [1080p]
+https://jmp2.uk/stvp-ES3400004SS
+#EXTINF:-1 tvg-id="ES1000001EF" tvg-name="SMTOWN" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1000001EF_20261201T052720SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Música & ambiente",SMTOWN [1080p]
+https://jmp2.uk/stvp-ES1000001EF
+#EXTINF:-1 tvg-id="ESBD2300004Y7" tvg-name="Sol Música" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD2300004Y7_20241022T051039SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Música & ambiente",Sol Música [720p]
+https://jmp2.uk/stvp-ESBD2300004Y7
+#EXTINF:-1 tvg-id="ES300003D4" tvg-name="Sony One Éxitos" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES300003D4_20260421T123722SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Serie",Sony One Éxitos [1080p]
+https://jmp2.uk/stvp-ES300003D4
+#EXTINF:-1 tvg-id="ES7000088K" tvg-name="Space Live" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES7000088K_20260901T054146SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Documentales",Space Live [1080p]
+https://jmp2.uk/stvp-ES7000088K
 #EXTINF:-1 tvg-id="sportmax" tvg-name="SportMax" tvg-logo="https://arc.cms.elektamedia.com/media/uploads/channel/ef4cd7cc-89a7-499e-9c04-49249d56db9f/channel-icon/2026/03/23/1774306183054-uhirfw-favicon-1.png" tvg-country="Spain" tvg-language="Spanish" group-title="Deportes",SportMax [1080p]
 https://cdn.global.elektamedia.com/live/c7eds/SportMax_AR_Feed1/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="6049295e7dcef800073c2499" tvg-name="Star Trek en español" tvg-logo="https://images.pluto.tv/channels/6049295e7dcef800073c2499/colorLogoPNG_1771543916293.png" tvg-country="Spain" tvg-language="Spanish" group-title="United States",Star Trek en español
 https://jmp2.uk/plu-6049295e7dcef800073c2499.m3u8
+#EXTINF:-1 tvg-id="ES1900003JT" tvg-name="Storm Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1900003JT_20260528T055908SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Música & ambiente",Storm Vibes [1080p]
+https://jmp2.uk/stvp-ES1900003JT
 #EXTINF:-1 tvg-id="supersonika-fm" tvg-name="SuperSonika FM" tvg-logo="https://neotv.energeek.cl/assets/img/channels/supersonika.png" tvg-country="Spain" tvg-language="Spanish" group-title="Radio",SuperSonika FM [720p]
 https://unlimited2-cl-isp.dps.live/supersonikatv/supersonikatv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ESBD5100001G0" tvg-name="SuperToons TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD5100001G0_20250729T045047SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Niños",SuperToons TV [1080p]
+https://jmp2.uk/stvp-ESBD5100001G0
+#EXTINF:-1 tvg-id="ES3400002PY" tvg-name="Surf Channel" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3400002PY_20250121T012834SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Deporte",Surf Channel [1080p]
+https://jmp2.uk/stvp-ES3400002PY
+#EXTINF:-1 tvg-id="ESBC4700003RJ" tvg-name="Teen Vee" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC4700003RJ_20241106T142207SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Entretenimiento",Teen Vee [1080p]
+https://jmp2.uk/stvp-ESBC4700003RJ
 #EXTINF:-1 tvg-id="telemundo.accion" tvg-name="Telemundo Accion" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",Telemundo Accion [1080p]
 https://xumo-drct-ch835-ekq0p.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-id="telemundo.noticias.ahora" tvg-name="Telemundo Noticias Ahora" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",Telemundo Noticias Ahora [1080p]
+https://xumo-xumoent-ch827-uj0ch.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-id="65790feacbd0d60008fac87a" tvg-name="Telemundo Noticias California" tvg-logo="https://images.pluto.tv/channels/65790feacbd0d60008fac87a/colorLogoPNG.png" tvg-country="Spain" tvg-language="Spanish" group-title="United States",Telemundo Noticias California
 https://jmp2.uk/plu-65790feacbd0d60008fac87a.m3u8
 #EXTINF:-1 tvg-id="telemundo.romance" tvg-name="Telemundo Romance" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",Telemundo Romance [1080p]
 https://xumo-drct-ch836-57aiq.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-id="ES1600007AI" tvg-name="Teletubbies" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1600007AI_20261124T074018SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Niños",Teletubbies [720p]
+https://jmp2.uk/stvp-ES1600007AI
+#EXTINF:-1 tvg-id="ES3100002GL" tvg-name="Terra Mater Wild" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3100002GL_20261026T043232SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Documentales",Terra Mater Wild [720p]
+https://jmp2.uk/stvp-ES3100002GL
+#EXTINF:-1 tvg-id="ESAJ4500016BH" tvg-name="The Pet Collective" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESAJ4500016BH_20241022T050852SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Comedia",The Pet Collective [720p]
+https://jmp2.uk/stvp-ESAJ4500016BH
+#EXTINF:-1 tvg-id="ES4100002WB" tvg-name="Thrillers - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4100002WB_20261102T070300SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Cine",Thrillers - Rakuten TV [1080p]
+https://jmp2.uk/stvp-ES4100002WB
 #EXTINF:-1 tvg-id="63dac1b78795f300086d5ca6" tvg-name="TikTok Radio en Español" tvg-logo="https://images.pluto.tv/channels/63dac1b78795f300086d5ca6/colorLogoPNG_1758309507155.png" tvg-country="Spain" tvg-language="Spanish" group-title="Mexico",TikTok Radio en Español
 https://jmp2.uk/plu-63dac1b78795f300086d5ca6.m3u8
+#EXTINF:-1 tvg-id="ES1600004JV" tvg-name="Todo Crimen" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1600004JV_20250819T033248SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Crimen",Todo Crimen [720p]
+https://jmp2.uk/stvp-ES1600004JV
+#EXTINF:-1 tvg-id="ES440000327" tvg-name="Todo Drama" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES440000327_20260915T035905SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Serie",Todo Drama [720p]
+https://jmp2.uk/stvp-ES440000327
+#EXTINF:-1 tvg-id="ESBC43000013T" tvg-name="Todo Novelas" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC43000013T_20241106T142336SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Telenovela",Todo Novelas [1080p]
+https://jmp2.uk/stvp-ESBC43000013T
+#EXTINF:-1 tvg-id="ES900002ZD" tvg-name="Todo Pasión" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES900002ZD_20250422T103210SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Cine",Todo Pasión [1080p]
+https://jmp2.uk/stvp-ES900002ZD
 #EXTINF:-1 tvg-id="toon.goggles.en.español" tvg-name="Toon Goggles En Español" tvg-logo="https://image-cdn.metaxplay.tv/001/98a0af489997f81ac292403e8b0eeece.webp" tvg-country="Spain" tvg-language="Spanish" group-title="AR | Cartoons",Toon Goggles En Español [720p]
 https://api.toongoggles.com/loggingmediaurlpassthrough/a.m3u8?version=12&id=266202&partner=metax&content_network=MetaXTV&coppa=1&app_name=MX_APP_NAME&app_bundle=MX_APP_BUNDLE&app_store_url=MX_APP_STORE_URL&cb=MX_CACHEBUSTER&device_id=MX_DUID&gdpr=MX_GDPR&gdpr_consent=MX_CONSENT&us_privacy=MX_US_PRIVACY&device_width=MX_WIDTH&device_height=MX_HEIGHT&AV_CUSTOM18=MX_GIVN&AV_CUSTOM19=pn%3D2v2lTwj4%26context%3Dmid-12203&AV_CUSTOM17=Google--520678__151__12203__0__0__0____MP
+#EXTINF:-1 tvg-id="ESBA3300042Y6" tvg-name="Trace Latina" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBA3300042Y6_20241022T051129SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Música & ambiente",Trace Latina [1080p]
+https://jmp2.uk/stvp-ESBA3300042Y6
+#EXTINF:-1 tvg-id="ESBA3300043M0" tvg-name="Trace Urban" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBA3300043M0_20241022T051131SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Música & ambiente",Trace Urban [1080p]
+https://jmp2.uk/stvp-ESBA3300043M0
+#EXTINF:-1 tvg-id="ESBC1700004PX" tvg-name="Trailers" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC1700004PX_20250715T004332SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Cine",Trailers [1080p]
+https://jmp2.uk/stvp-ESBC1700004PX
 #EXTINF:-1 tvg-id="ucv-eventos" tvg-name="UCV Eventos" tvg-logo="https://neotv.energeek.cl/assets/img/channels/ucv-television.png" tvg-country="Spain" tvg-language="Spanish" group-title="Educativo",UCV Eventos [720p]
 https://unlimited1-cl-isp.dps.live/ucvtveventos/ucvtveventos.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ucv-television" tvg-name="UCV Television" tvg-logo="https://neotv.energeek.cl/assets/img/channels/ucv-television.png" tvg-country="Spain" tvg-language="Spanish" group-title="Educativo",UCV Television [480p]
+https://unlimited2-cl-isp.dps.live/ucvtv2/ucvtv2.smil/ucvtv2/livestream2/playlist.m3u8
+#EXTINF:-1 tvg-id="ESBC2100002LV" tvg-name="Vevo Latino" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2100002LV_20260707T051048SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Música & ambiente",Vevo Latino [1080p]
+https://jmp2.uk/stvp-ESBC2100002LV
+#EXTINF:-1 tvg-id="ES3600002W5" tvg-name="Vevo Navidad" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3600002W5_20261208T061039SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Música & ambiente",Vevo Navidad [1080p]
+https://jmp2.uk/stvp-ES3600002W5
+#EXTINF:-1 tvg-id="ESBC2100001IU" tvg-name="Vevo Pop" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2100001IU_20241022T051146SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Música & ambiente",Vevo Pop [1080p]
+https://jmp2.uk/stvp-ESBC2100001IU
+#EXTINF:-1 tvg-id="ESBD230000289" tvg-name="Vevo Retro" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD230000289_20250513T005434SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Música & ambiente",Vevo Retro [1080p]
+https://jmp2.uk/stvp-ESBD230000289
+#EXTINF:-1 tvg-id="ES300033TI" tvg-name="Viajes & Sabores" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES300033TI_20250805T005128SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Viajes y Cocina",Viajes & Sabores [1080p]
+https://jmp2.uk/stvp-ES300033TI
+#EXTINF:-1 tvg-id="ES340000152" tvg-name="Video Game Heroes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES340000152_20250326T013206SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Niños",Video Game Heroes [1080p]
+https://jmp2.uk/stvp-ES340000152
+#EXTINF:-1 tvg-id="ESBC170000388" tvg-name="WaterBear" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC170000388_20241022T051159SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Documentales",WaterBear [1080p]
+https://jmp2.uk/stvp-ESBC170000388
 #EXTINF:-1 tvg-id="wedo.big.stories.spanish.subtitles.tcl" tvg-name="Wedo Big Stories Spanish subtitles -TCL" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",Wedo Big Stories Spanish subtitles -TCL [1080p]
 https://amg00735-amg00735c33-tcl-us-3668.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="wedo.tv.amor.spanish.tcl" tvg-name="Wedo TV Amor Spanish -TCL" tvg-logo="" tvg-country="Spain" tvg-language="Spanish" group-title="Spain",Wedo TV Amor Spanish -TCL [1080p]
+https://amg00735-amg00735c15-tcl-us-3623.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ESBA330004121" tvg-name="WildEarth" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBA330004121_20241022T051202SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Documentales",WildEarth [1080p]
+https://jmp2.uk/stvp-ESBA330004121
+#EXTINF:-1 tvg-id="ES1800009VX" tvg-name="Winter Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1800009VX_20261201T052731SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Música & ambiente",Winter Vibes [1080p]
+https://jmp2.uk/stvp-ES1800009VX
+#EXTINF:-1 tvg-id="ESBD2900001P9" tvg-name="World Poker Tour" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD2900001P9_20241022T051205SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Deporte",World Poker Tour [1080p]
+https://jmp2.uk/stvp-ESBD2900001P9
+#EXTINF:-1 tvg-id="ES42000022E" tvg-name="Xataka" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES42000022E_20251202T002550SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Entretenimiento",Xataka [720p]
+https://jmp2.uk/stvp-ES42000022E
+#EXTINF:-1 tvg-id="ES7000056Z" tvg-name="Yu-Gi-Oh!" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES7000056Z_20250408T021823SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Entretenimiento",Yu-Gi-Oh! [1080p]
+https://jmp2.uk/stvp-ES7000056Z
+#EXTINF:-1 tvg-id="ES26000025M" tvg-name="¡Hola! Play" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES26000025M_20241210T052650SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Entretenimiento",¡Hola! Play [1080p]
+https://jmp2.uk/stvp-ES26000025M
+#EXTINF:-1 tvg-id="ES500005BP" tvg-name="Águila Roja" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES500005BP_20250610T010520SQUARE.png" tvg-country="Spain" tvg-language="Spanish" group-title="Serie",Águila Roja [720p]
+https://jmp2.uk/stvp-ES500005BP
