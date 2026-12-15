@@ -1,14 +1,16 @@
-#EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
-#EXTINF:-1 tvg-id="TV Creta" tvg-name="Creta [Mirror 2]" tvg-logo="https://i.imgur.com/dUH5Mfw.jpg" tvg-country="GR" tvg-language="Greek" group-title="GREECE",Creta [Mirror 2]
-https://live.streams.ovh/tvcreta/tvcreta/chunklist.m3u8
+#EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz"
+#EXTINF:-1 tvg-id="Action24TV.gr" tvg-name="Action 24" tvg-logo="https://i.imgur.com/Zi1YohT.png" tvg-country="GR" tvg-language="Greek" group-title="Greece",Action 24 [1080p]
+https://actionlive.siliconweb.com/actionabr/actiontv/playlist.m3u8
 #EXTINF:-1 tvg-id="DeltaTV.gr" tvg-name="Delta Evros" tvg-logo="https://i.imgur.com/PDfSkRF.png" tvg-country="GR" tvg-language="English" group-title="Greece",Delta Evros
 http://81.171.10.42:1935/liveD/DStream.sdp/chunklist_w819085920.m3u8
-#EXTINF:-1 tvg-id="egnatiatv.gr" tvg-name="Egnatia" tvg-logo="https://i.imgur.com/zuyYIca.png" tvg-country="GR" tvg-language="Greek" group-title="Greece",Egnatia [480p]
-https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u
-#EXTINF:-1 tvg-id="ioniantv.gr" tvg-name="Ionian Channel" tvg-logo="https://i.imgur.com/ADVYeQd.png" tvg-country="GR" tvg-language="Greek" group-title="Greece",Ionian Channel [1080p]
-https://stream.ioniantv.gr/ionian/live_abr/playlist.m3u8
+#EXTINF:-1 tvg-id="hightv.gr" tvg-name="High TV" tvg-logo="https://i.imgur.com/wHzCGry.png" tvg-country="GR" tvg-language="English" group-title="Greece",High TV [720p]
+https://live.streams.ovh/hightv/hightv/playlist.m3u8
 #EXTINF:-1 tvg-id="Kriti1Tv.gr" tvg-name="Kriti 1" tvg-logo="https://i.imgur.com/C1ucQeC.png" tvg-country="GR" tvg-language="Greek" group-title="Greece",Kriti 1 [480p]
 https://livetv.streams.ovh:8081/kriti/index.m3u8
+#EXTINF:-1 tvg-id="NeaTV.gr" tvg-name="Nea TV [Mirror 2]" tvg-logo="https://i.imgur.com/nvNW8G7.png" tvg-country="GR" tvg-language="Greek" group-title="Greece",Nea TV [Mirror 2]
+https://live.neatv.gr:8888/hls/neatv_high/index.m3u8
+#EXTINF:-1 tvg-id="OneChannel.gr" tvg-name="One Channel [Mirror 2]" tvg-logo="https://i.imgur.com/GwKaHbM.png" tvg-country="GR" tvg-language="Greek" group-title="Greece",One Channel [Mirror 2]
+https://onechannel.siliconweb.com/one/stream/chunks_dvr.m3u8
 #EXTINF:-1 tvg-id="pellatv.gr" tvg-name="Pella" tvg-logo="https://i.imgur.com/pwUkkGL.jpeg" tvg-country="GR" tvg-language="Greek" group-title="Greece",Pella [720p]
 https://video.streams.ovh:1936/pellatv/pellatv/playlist.m3u8
 #EXTINF:-1 tvg-id="Pik Sat (Cyprus)" tvg-name="Pik Sat" tvg-logo="https://i.imgur.com/gHwbGLR.png" tvg-country="United States" tvg-language="English" group-title="GREECE",Pik Sat [720p]
@@ -17,3 +19,7 @@ http://l3.cloudskep.com/cybcsat/abr/playlist.m3u8
 https://skai-live-back.siliconweb.com/media/cambria4/index.m3u8
 #EXTINF:-1 tvg-id="StarChannel.gr" tvg-name="STAR HD" tvg-logo="https://i.imgur.com/Hp0stVQ.png" tvg-country="GR" tvg-language="Greek" group-title="Greece",STAR HD [1080p]
 https://livestar.siliconweb.com/starvod/star4/star4.m3u8
+#EXTINF:-1 tvg-id="trttv.gr" tvg-name="TRT" tvg-logo="https://i.imgur.com/g0jPOcC.png" tvg-country="GR" tvg-language="English" group-title="Greece",TRT [720p]
+https://av.hellasnet.tv/rst/trt/index.m3u8
+#EXTINF:-1 tvg-id="TV Creta" tvg-name="TV Creta" tvg-logo="https://i.imgur.com/dUH5Mfw.jpg" tvg-country="GR" tvg-language="Greek" group-title="GREECE",TV Creta
+https://live.streams.ovh/tvcreta/tvcreta/chunklist.m3u8

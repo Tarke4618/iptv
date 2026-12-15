@@ -1,15 +1,26 @@
 {
   "latest": {
-    "run_id": "49511172699",
-    "event": "schedule",
-    "compared_to": "b13a2e85fc09417202d9fc2936149829b4714e3b",
-    "previous": 21055,
-    "published": 14981,
-    "retained": 13565,
-    "added": 1416,
-    "removed": 7490,
-    "previous_news": 1161,
-    "news": 845
+    "run_id": "49515101710",
+    "event": "workflow_dispatch",
+    "compared_to": "9fd0b171562d5b344f4cd217b32d6c2128734582",
+    "previous": 14981,
+    "published": 18081,
+    "retained": 11703,
+    "added": 6378,
+    "removed": 3278,
+    "previous_news": 845,
+    "news": 1092,
+    "elapsed": 186,
+    "productive": 634,
+    "programs": 126401,
+    "candidates": 50027,
+    "checked": 39065,
+    "live": 20795,
+    "skipped": 1264,
+    "cached_feeds": 0,
+    "import_ms": 34418,
+    "verify_ms": 150176,
+    "peak_workers": 620
   },
   "last_three_scheduled": [
     {
@@ -47,6 +58,31 @@
       "removed": 7490,
       "previous_news": 1161,
       "news": 845
+    }
+  ],
+  "performance": [
+    {
+      "run_id": "49515101710",
+      "event": "workflow_dispatch",
+      "compared_to": "9fd0b171562d5b344f4cd217b32d6c2128734582",
+      "previous": 14981,
+      "published": 18081,
+      "retained": 11703,
+      "added": 6378,
+      "removed": 3278,
+      "previous_news": 845,
+      "news": 1092,
+      "elapsed": 186,
+      "productive": 634,
+      "programs": 126401,
+      "candidates": 50027,
+      "checked": 39065,
+      "live": 20795,
+      "skipped": 1264,
+      "cached_feeds": 0,
+      "import_ms": 34418,
+      "verify_ms": 150176,
+      "peak_workers": 620
     }
   ]
 }
