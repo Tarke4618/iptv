@@ -44,6 +44,7 @@ jobs:
       - name: Pre-flight checks
         run: |
           jq -e '.verify_streams == true' config.json
+          python3 tests/test_playlist_coverage.py
           cargo fmt --all --check
           cargo clippy --locked --all-targets -- -D warnings
           cargo test --locked --all-targets
@@ -60,11 +61,24 @@ jobs:
           restore-keys: feeds-v6-
 
       - name: Run Rust IPTV Aggregator
+        id: build
         timeout-minutes: 45
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           ./target/release/iptv-aggregator --config config.json --write-readme
+          python3 .github/scripts/playlist_coverage.py --check-retry
+
+      - name: Retry low coverage with fewer workers and a longer verification window
+        if: steps.build.outputs.retry == 'true'
+        timeout-minutes: 20
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          # Keep the original priorities and count only one round of probes in stream health.
+          git restore --source="$GITHUB_SHA" -- playlists/all.m3u cache/health_cache.json
+          ./target/release/iptv-aggregator --config config.json --write-readme \
+            --max-workers 256 --max-verify-seconds 600
 
       - name: Match and compress XMLTV listings
         run: python3 .github/scripts/guide.py
@@ -74,10 +88,11 @@ jobs:
           python3 .github/scripts/validate_playlists.py --prune
 
       - name: Compare verified coverage with the previous playlist
+        id: coverage
         run: python3 .github/scripts/playlist_coverage.py
 
       - name: Commit and push updated playlists
-        if: ${{ inputs.dry_run != true }}
+        if: ${{ inputs.dry_run != true && steps.coverage.outputs.publish == 'true' }}
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"

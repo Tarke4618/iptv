@@ -1,8 +1,10 @@
-"""Compare the published stream URLs before and after this playlist refresh."""
+"""Decide whether a verified refresh can replace the published playlists."""
 
+import argparse
 import json
-import statistics
+import math
 import os
+import statistics
 import subprocess
 from pathlib import Path
 
@@ -17,6 +19,23 @@ def urls(text):
 
 def news_count(index):
     return index["categories"].get("News", {}).get("count", 0)
+
+
+def coverage_shortfall(row):
+    minimum = max(50, math.ceil(row["previous"] * 0.80))
+    minimum_news = math.ceil(row["previous_news"] * 0.70)
+    reasons = []
+    if row["published"] < minimum:
+        reasons.append(f"{row['published']:,} main streams (previous {row['previous']:,}, minimum {minimum:,})")
+    if row["news"] < minimum_news:
+        reasons.append(f"{row['news']:,} News streams (previous {row['previous_news']:,}, minimum {minimum_news:,})")
+    return "; ".join(reasons)
+
+
+def set_output(name, value):
+    if path := os.environ.get("GITHUB_OUTPUT"):
+        with open(path, "a", encoding="utf-8") as out:
+            print(f"{name}={'true' if value else 'false'}", file=out)
 
 
 def report(index, row, history):
@@ -58,7 +77,7 @@ def report(index, row, history):
     return history
 
 
-def main():
+def main(check_retry=False):
     base = os.environ["GITHUB_SHA"]
     run_id = os.environ["GITHUB_RUN_ID"]
     event = os.environ["GITHUB_EVENT_NAME"]
@@ -74,8 +93,6 @@ def main():
     index = json.loads(index_path.read_text(encoding="utf-8"))
     if len(current) != index["total_channels"]:
         raise ValueError("all.m3u and index.json disagree on the number of published URLs")
-    if len(current) < max(50, len(previous) * 0.80):
-        raise ValueError(f"Only {len(current)} of {len(previous)} previous total streams. Keeping the last publication.")
 
     row = {
         "run_id": run_id,
@@ -89,8 +106,21 @@ def main():
         "previous_news": news_count(json.loads(before(index_path))),
         "news": news_count(index),
     }
-    if row["news"] < row["previous_news"] * 0.70:
-        raise ValueError("Unexpected loss of news coverage. Keeping the last publication.")
+    shortfall = coverage_shortfall(row)
+    if check_retry:
+        if shortfall:
+            print(f"::notice::Low coverage: {shortfall}. Retrying with fewer workers and more time.")
+        set_output("retry", bool(shortfall))
+        return
+    if shortfall:
+        message = f"Low coverage: {shortfall}. Keeping the last published playlists."
+        print(f"::warning::Publication skipped. {message}")
+        if summary := os.environ.get("GITHUB_STEP_SUMMARY"):
+            with open(summary, "a", encoding="utf-8") as out:
+                print(f"\n## Playlist publication skipped\n\n{message}\n", file=out)
+        set_output("publish", False)
+        return
+
     scheduled, history = [], []
     if history_path.exists():
         last = json.loads(history_path.read_text(encoding="utf-8"))
@@ -116,7 +146,10 @@ def main():
                 f"| {r['added']} | {r['removed']} | {r['previous_news']} → {r['news']} |",
                 file=summary,
             )
+    set_output("publish", True)
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--check-retry", action="store_true", help="Request a retry before generating reports")
+    main(parser.parse_args().check_retry)
