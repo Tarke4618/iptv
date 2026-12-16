@@ -1,6 +1,4 @@
 #EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz"
-#EXTINF:-1 tvg-id="IRRTV.fi" tvg-name="Alfa Ⓢ" tvg-logo="https://upload.wikimedia.org/wikipedia/fi/9/93/IRR-TV-1.png" tvg-country="FI" tvg-language="Finnish" group-title="Finland",Alfa Ⓢ [480p]
-https://irrtv2.digitacdn.net/live/ott/irrtv/playlist.m3u8?organizationId=229401409&suiteItemId=230439940
 #EXTINF:-1 tvg-id="HimlenTV7.fi" tvg-name="Himlen TV7" tvg-logo="https://i.imgur.com/a4iNVXA.png" tvg-country="FI" tvg-language="Swedish" group-title="Finland",Himlen TV7 [1080p]
 https://vod.tv7.fi/tv7-se/_definst_/smil:tv7-se.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Jim.fi" tvg-name="Jim [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/92/Jim_color_RGB.png" tvg-country="FI" tvg-language="Finnish" group-title="Finland",Jim [Mirror 2]
@@ -11,13 +9,11 @@ https://live-fi.tvkaista.net/kutonen/live.m3u8?src=freetv
 https://live-fi.tvkaista.net/liv/live.m3u8?src=freetv
 #EXTINF:-1 tvg-id="AVA.fi" tvg-name="MTV Ava [Mirror 2]" tvg-logo="https://i.imgur.com/rtyJVgB.png" tvg-country="FI" tvg-language="Finnish" group-title="Finland",MTV Ava [Mirror 2]
 https://live-fi.tvkaista.net/ava/live.m3u8?src=freetv
-#EXTINF:-1 tvg-id="MTVSub.fi@SD" tvg-name="MTV Sub" tvg-logo="https://i.imgur.com/rmV8LO1.png" tvg-country="FI" tvg-language="Finnish" group-title="Finland",MTV Sub
-https://live-fi.tvkaista.net/sub/live.m3u8
-#EXTINF:-1 tvg-id="Sub.fi" tvg-name="MTV Sub [Mirror 2]" tvg-logo="https://i.imgur.com/VRCuxQt.png" tvg-country="FI" tvg-language="Finnish" group-title="Finland",MTV Sub [Mirror 2]
+#EXTINF:-1 tvg-id="Sub.fi" tvg-name="MTV Sub" tvg-logo="https://i.imgur.com/VRCuxQt.png" tvg-country="FI" tvg-language="Finnish" group-title="Finland",MTV Sub
 https://live-fi.tvkaista.net/sub/live.m3u8?src=freetv
 #EXTINF:-1 tvg-id="MTVUutiset.fi" tvg-name="MTV Uutiset Live" tvg-logo="https://i.imgur.com/IyB6mIb.png" tvg-country="FI" tvg-language="Finnish" group-title="Finland",MTV Uutiset Live [720p]
 https://live.streaming.a2d.tv/content/channels/uutiset/cmaf.m3u8
-#EXTINF:-1 tvg-id="MTV3.fi" tvg-name="MTV3 [Mirror 2]" tvg-logo="https://i.imgur.com/kNbmc8n.png" tvg-country="FI" tvg-language="Finnish" group-title="Finland",MTV3 [Mirror 2]
+#EXTINF:-1 tvg-id="MTV3.fi" tvg-name="MTV3" tvg-logo="https://i.imgur.com/kNbmc8n.png" tvg-country="FI" tvg-language="Finnish" group-title="Finland",MTV3
 https://live-fi.tvkaista.net/mtv3/live.m3u8?src=freetv
 #EXTINF:-1 tvg-id="Nelonen.fi" tvg-name="Nelonen [Mirror 2]" tvg-logo="https://i.imgur.com/BFbCyfY.png" tvg-country="FI" tvg-language="Finnish" group-title="Finland",Nelonen [Mirror 2]
 https://live-fi.tvkaista.net/nelonen/live.m3u8?src=freetv
