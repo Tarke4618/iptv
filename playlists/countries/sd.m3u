@@ -1,7 +1,13 @@
 #EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz"
 #EXTINF:-1 tvg-id="AlzargaTV.sd@SD" tvg-name="Alzarga TV" tvg-logo="https://i.imgur.com/aMxID9Q.png" tvg-country="SD" tvg-language="Arabic" group-title="News",Alzarga TV
 https://dark-shape-0af9.maburahma21.workers.dev/live/8181.m3u8
-#EXTINF:-1 tvg-id="DabangaTV.sd@SD" tvg-name="Dabanga TV" tvg-logo="https://i.imgur.com/BH1N6TA.png" tvg-country="SD" tvg-language="Arabic" group-title="Education",Dabanga TV
+#EXTINF:-1 tvg-id="DabangaTV.sd@SD" tvg-name="Dabanga TV" tvg-logo="https://i.imgur.com/BH1N6TA.png" tvg-country="SD" tvg-language="Arabic" group-title="Education;News",Dabanga TV
 https://hls.dabangasudan.org/hls/stream.m3u8
+#EXTINF:-1 tvg-id="DabangaTV.sd@SD" tvg-name="Dabanga TV [Mirror 2]" tvg-logo="https://i.imgur.com/BH1N6TA.png" tvg-country="SD" tvg-language="Arabic" group-title="News",Dabanga TV [Mirror 2] [1080p]
+http://edge01.cdn.omxx.net/live/ar/sd/xx/dabanga/index.m3u8
 #EXTINF:-1 tvg-id="SudanTV.sd@SD" tvg-name="Sudan TV" tvg-logo="https://i.imgur.com/XUPAYAA.png" tvg-country="SD" tvg-language="Arabic" group-title="Undefined",Sudan TV
 https://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8
+#EXTINF:-1 tvg-id="SudanTV.sd@SD" tvg-name="Sudan TV [Mirror 2]" tvg-logo="https://i.imgur.com/XUPAYAA.png" tvg-country="SD" tvg-language="Arabic" group-title="Undefined",Sudan TV [Mirror 2] [480p]
+http://edge01.cdn.omxx.net/live/ar/sd/xx/sudan/index.m3u8
+#EXTINF:-1 tvg-id="TaybaTV.sd@SD" tvg-name="Tayba TV" tvg-logo="https://user-images.githubusercontent.com/41021857/75287296-67145080-581a-11ea-8978-5e31cdd84243.jpg" tvg-country="SD" tvg-language="Arabic" group-title="General",Tayba TV [480p]
+http://edge01.cdn.omxx.net/live/ar/sd/xx/tayba_tv/index.m3u8

@@ -1,12 +1,20 @@
 #EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz"
 #EXTINF:-1 tvg-id="AghapyTV.eg@SD" tvg-name="Aghapy TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/e/eb/AghapyTV.jpg" tvg-country="EG" tvg-language="Arabic" group-title="Religious",Aghapy TV [1080p]
 https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AlGhadTV.eg@SD" tvg-name="Al Ghad TV" tvg-logo="https://i.imgur.com/ga6NXb9.png" tvg-country="EG" tvg-language="Arabic" group-title="News",Al Ghad TV
+https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8
 #EXTINF:-1 tvg-id="AlfathSonnahTV.eg@SD" tvg-name="Alfath Sonnah TV" tvg-logo="https://i.imgur.com/7VYJStp.png" tvg-country="EG" tvg-language="Arabic" group-title="Religious",Alfath Sonnah TV
 https://alfat7-q.com:5443/alsona/streams/096709129419176949609301.m3u8
 #EXTINF:-1 tvg-id="CopticTV.eg@SD" tvg-name="Coptic TV" tvg-logo="https://www.ctvchannel.tv/images/CTV-logo-white.png" tvg-country="EG" tvg-language="Arabic" group-title="Religious",Coptic TV [1080p]
 https://ctv.icopts.app/CTV/index.fmp4.m3u8
+#EXTINF:-1 tvg-id="DMC.eg@SD" tvg-name="DMC" tvg-logo="https://i.imgur.com/iy70Xxr.png" tvg-country="EG" tvg-language="Arabic" group-title="General",DMC [720p]
+http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8
+#EXTINF:-1 tvg-id="DMCDrama.eg@SD" tvg-name="DMC Drama" tvg-logo="https://i.imgur.com/OOXylJI.png" tvg-country="EG" tvg-language="Arabic" group-title="Series",DMC Drama [720p]
+http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8
 #EXTINF:-1 tvg-id="ElRadio9090FM.eg@SD" tvg-name="El Radio 9090 FM" tvg-logo="https://www.9090.fm/images/logo.png" tvg-country="EG" tvg-language="Arabic" group-title="Music",El Radio 9090 FM [480p]
 https://9090video.mobtada.com/hls/stream.m3u8
+#EXTINF:-1 tvg-id="HudaTV.eg@SD" tvg-name="Huda TV" tvg-logo="https://i.imgur.com/1UUjU26.png" tvg-country="EG" tvg-language="English" group-title="Religious",Huda TV
+https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8
 #EXTINF:-1 tvg-id="HyaTV.eg@SD" tvg-name="Hya TV" tvg-logo="https://i.imgur.com/XjBIi0e.png" tvg-country="EG" tvg-language="Arabic" group-title="Entertainment",Hya TV [1080p]
 https://freem3u.xyz/api/live/play.m3u8?vid=187
 #EXTINF:-1 tvg-id="KoogiTV.eg@SD" tvg-name="Koogi TV" tvg-logo="https://i.imgur.com/zojMTP9.png" tvg-country="EG" tvg-language="Arabic" group-title="Kids",Koogi TV [1080p]
@@ -21,7 +29,5 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d4724
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8
 #EXTINF:-1 tvg-id="MBCMasr.eg@SD" tvg-name="MBC Masr [Mirror 2]" tvg-logo="https://i.imgur.com/o2elx0u.png" tvg-country="EG" tvg-language="Arabic" group-title="General",MBC Masr [Mirror 2] [480p]
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mbc_masr/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="NogoumFMTV.eg@SD" tvg-name="NogoumFMTV" tvg-logo="https://i.imgur.com/krp3kgv.png" tvg-country="EG" tvg-language="Arabic" group-title="Music",NogoumFMTV [480p]
-https://nogoumtv.nrpstream.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="WatanTV.eg@SD" tvg-name="Watan TV" tvg-logo="https://i.imgur.com/pZyKaUH.png" tvg-country="EG" tvg-language="Arabic" group-title="General",Watan TV [1080p]
 https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8

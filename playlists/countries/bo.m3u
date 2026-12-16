@@ -19,16 +19,16 @@ https://edge.enhdtv.com/aynitv/index.m3u8
 http://190.181.61.93:8000/play/a001/index.m3u8
 #EXTINF:-1 tvg-id="Bolivision.bo@LaPaz" tvg-name="Bolivision" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/Bolivisi%C3%B3n2025.png" tvg-country="BO" tvg-language="Spanish" group-title="General",Bolivision
 http://190.181.61.93:8000/play/a00j/index.m3u8
-#EXTINF:-1 tvg-id="CadenaA.bo@SD" tvg-name="Cadena A" tvg-logo="https://i.imgur.com/BxQPPAA.png" tvg-country="BO" tvg-language="Spanish" group-title="General",Cadena A [720p]
-https://5fe2654d6127d.streamlock.net/cadenaa/videocadenaa/playlist.m3u8
-#EXTINF:-1 tvg-id="CadenaA.bo@LaPaz" tvg-name="Cadena A [Mirror 2]" tvg-logo="https://i.imgur.com/BxQPPAA.png" tvg-country="BO" tvg-language="Spanish" group-title="General",Cadena A [Mirror 2]
-http://190.181.61.93:8000/play/a00k/index.m3u8
+#EXTINF:-1 tvg-id="Bolivision.bo@SantaCruz" tvg-name="Bolivision Santa Cruz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/Bolivisi%C3%B3n2025.png" tvg-country="BO" tvg-language="Spanish" group-title="General",Bolivision Santa Cruz
+http://200.50.155.180:8010/play/BOLIVISIONHD/index.m3u8
 #EXTINF:-1 tvg-id="CanalGuiaABE.bo@SD" tvg-name="Canal Guia ABE" tvg-logo="https://i.imgur.com/NAvMyZK.png" tvg-country="BO" tvg-language="Spanish" group-title="General",Canal Guia ABE
 http://190.181.61.93:8000/play/a00q/index.m3u8
 #EXTINF:-1 tvg-id="CineramaTelevision.bo@SD" tvg-name="Cinerama Television" tvg-logo="https://play-lh.googleusercontent.com/RJ49IeJve4VPALBXqrqJGeAYOEoLQIZZ4zWwtJhofisng6ZYwGemZ-VXCx9ZQ-u7fw" tvg-country="BO" tvg-language="Spanish" group-title="Entertainment",Cinerama Television
 https://tv.cineramatvbo.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ConectatelTV.bo@SD" tvg-name="Conectatel TV" tvg-logo="https://i.imgur.com/eLf026p.jpeg" tvg-country="BO" tvg-language="Spanish" group-title="General",Conectatel TV [1080p]
 https://edge.enhdtv.com/conectatel/index.m3u8
+#EXTINF:-1 tvg-id="CoralTV.bo@SD" tvg-name="Coral TV" tvg-logo="https://i.ibb.co/xDrc5MD/CORALTv.png" tvg-country="BO" tvg-language="Spanish" group-title="General",Coral TV [720p]
+https://tv.mediacp.eu:8081/coraltv/index.m3u8
 #EXTINF:-1 tvg-id="CTV.bo@SD" tvg-name="CTV" tvg-logo="https://ctvbolivia.com/wp-content/uploads/2026/06/Red-Nacional.png" tvg-country="BO" tvg-language="Spanish" group-title="General",CTV [480p]
 https://streaming.ctvbolivia.com/app/ctv/ts:master.m3u8
 #EXTINF:-1 tvg-id="CTV.bo@SD" tvg-name="CTV [Mirror 2]" tvg-logo="https://ctvbolivia.com/wp-content/uploads/2026/06/Red-Nacional.png" tvg-country="BO" tvg-language="Spanish" group-title="General",CTV [Mirror 2]
@@ -59,18 +59,22 @@ https://tv2.bitstreaming.net:3576/multi_live/play.m3u8
 https://tv.bitstreaming.net:3348/live/gigavisionlive.m3u8
 #EXTINF:-1 tvg-id="Gigavision.bo@LaPaz" tvg-name="Gigavision La Paz" tvg-logo="https://i.imgur.com/fE3BkcT.png" tvg-country="BO" tvg-language="Spanish" group-title="Undefined",Gigavision La Paz
 http://190.181.61.93:8000/play/a00i/index.m3u8
-#EXTINF:-1 tvg-id="GoGoPlayTV.bo@SD" tvg-name="GoGoPlayTV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/ba/Gogoplay_TV.jpg" tvg-country="BO" tvg-language="Spanish" group-title="General",GoGoPlayTV [480p]
-https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/playlist.m3u8
-#EXTINF:-1 tvg-id="GoGoPlayTV.bo@SD" tvg-name="GoGoPlayTV [Mirror 2]" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/ba/Gogoplay_TV.jpg" tvg-country="BO" tvg-language="Spanish" group-title="General",GoGoPlayTV [Mirror 2]
+#EXTINF:-1 tvg-id="GoGoPlayTV.bo@SD" tvg-name="GoGoPlayTV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/ba/Gogoplay_TV.jpg" tvg-country="BO" tvg-language="Spanish" group-title="General",GoGoPlayTV
 http://190.181.61.93:8000/play/a00d/index.m3u8
-#EXTINF:-1 tvg-id="InteractivoTelevision.bo@SD" tvg-name="Interactivo Television" tvg-logo="https://i.imgur.com/sGOSDo2.jpeg" tvg-country="BO" tvg-language="Spanish" group-title="General",Interactivo Television [1080p]
-https://mist89.homestreamiptv.com/hls/interactivotv/index.m3u8
-#EXTINF:-1 tvg-id="InteractivoTelevision.bo@SD" tvg-name="Interactivo Television [Mirror 2]" tvg-logo="https://i.imgur.com/sGOSDo2.jpeg" tvg-country="BO" tvg-language="Spanish" group-title="General",Interactivo Television [Mirror 2] [720p]
+#EXTINF:-1 tvg-id="GoGoPlayTV.bo@SD" tvg-name="GoGoPlayTV [Mirror 2]" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/ba/Gogoplay_TV.jpg" tvg-country="BO" tvg-language="Spanish" group-title="General",GoGoPlayTV [Mirror 2] [480p]
+https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/playlist.m3u8
+#EXTINF:-1 tvg-id="InteractivoTelevision.bo@SD" tvg-name="Interactivo Television" tvg-logo="https://i.imgur.com/sGOSDo2.jpeg" tvg-country="BO" tvg-language="Spanish" group-title="General",Interactivo Television [720p]
 https://mist89.homestreamiptv.com/hls/interactivotv2/index.m3u8
+#EXTINF:-1 tvg-id="InteractivoTelevision.bo@SD" tvg-name="Interactivo Television [Mirror 2]" tvg-logo="https://i.imgur.com/sGOSDo2.jpeg" tvg-country="BO" tvg-language="Spanish" group-title="General",Interactivo Television [Mirror 2] [1080p]
+https://mist89.homestreamiptv.com/hls/interactivotv/index.m3u8
+#EXTINF:-1 tvg-id="LaExitosaTVRiberalta.bo@SD" tvg-name="La Exitosa TV Riberalta" tvg-logo="https://i.imgur.com/LnF0zWB.png" tvg-country="BO" tvg-language="Spanish" group-title="General",La Exitosa TV Riberalta [480p]
+https://ares.disfrutaenlared.com:1936/exitosa/exitosa/playlist.m3u8
 #EXTINF:-1 tvg-id="MegaTVYacuiba.bo@SD" tvg-name="MegaTV Yacuiba" tvg-logo="https://i.imgur.com/wAw2XJJ.png" tvg-country="BO" tvg-language="Spanish" group-title="Entertainment",MegaTV Yacuiba [720p]
 https://edge.enhdtv.com/8220/index.m3u8
 #EXTINF:-1 tvg-id="PalenqueTV.bo@SD" tvg-name="Palenque TV" tvg-logo="https://i.imgur.com/wAIBvaO.png" tvg-country="BO" tvg-language="Spanish" group-title="General",Palenque TV
 http://190.181.61.93:8000/play/a009/index.m3u8
+#EXTINF:-1 tvg-id="PalenqueTV.bo@SD" tvg-name="Palenque TV [Mirror 2]" tvg-logo="https://i.imgur.com/wAIBvaO.png" tvg-country="BO" tvg-language="Spanish" group-title="General",Palenque TV [Mirror 2]
+https://tv.bitstreaming.net:3234/live/palenquetvlive.m3u8
 #EXTINF:-1 tvg-id="PAT.bo@SantaCruz" tvg-name="PAT" tvg-logo="https://i.imgur.com/4A7R2Jt.png" tvg-country="BO" tvg-language="Spanish" group-title="General",PAT
 http://186.33.57.100:8000/play/a1vm/index.m3u8
 #EXTINF:-1 tvg-id="PlusTLT.bo@SD" tvg-name="Plus TLT" tvg-logo="https://plustlt.tv/wp-content/uploads/2026/07/cropped-PLUSTLT_LOGO-2.png" tvg-country="BO" tvg-language="English" group-title="Undefined",Plus TLT
@@ -87,18 +91,18 @@ https://streamlov.alsolnet.com/grupocentrobo/live/playlist.m3u8
 https://ares.disfrutaenlared.com:1936/clasica/clasica/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioKollasuyo.bo@SD" tvg-name="Radio Kollasuyo" tvg-logo="https://kollasuyobucket.s3.amazonaws.com/wp_files/2022/08/01/rk-white-500.png" tvg-country="BO" tvg-language="Spanish" group-title="General",Radio Kollasuyo
 https://azura2.bitstreaming.net/hls/kollasuyo3/live.m3u8
-#EXTINF:-1 tvg-id="RadioUniversitariaSanAndres.bo@SD" tvg-name="Radio Universitaria San Andres" tvg-logo="https://tvu.umsa.bo/documents/780216/0/LogoRUSA+%283%29.jpg" tvg-country="BO" tvg-language="Spanish" group-title="Education",Radio Universitaria San Andres [720p]
+#EXTINF:-1 tvg-id="RadioUniversitariaSanAndres.bo@SD" tvg-name="Radio Universitaria San Andres" tvg-logo="https://tvu.umsa.bo/documents/780216/0/LogoRUSA+%283%29.jpg" tvg-country="BO" tvg-language="Spanish" group-title="Culture;Education;Entertainment",Radio Universitaria San Andres [720p]
 https://edge.enhdtv.com/8054/index.m3u8
 #EXTINF:-1 tvg-id="RedAmericaTV.bo@SD" tvg-name="Red America TV" tvg-logo="https://i.imgur.com/qYNmeDe.png" tvg-country="BO" tvg-language="Spanish" group-title="General",Red America TV [1080p]
 https://edge.enhdtv.com/redamerica/index.m3u8
+#EXTINF:-1 tvg-id="RedCCTV.bo@SD" tvg-name="Red CCTV" tvg-logo="https://i.imgur.com/YC5FRmq.png" tvg-country="BO" tvg-language="English" group-title="BO",Red CCTV [480p]
+https://ares.disfrutaenlared.com:1936/redcctv/redcctv/playlist.m3u8
 #EXTINF:-1 tvg-id="RedTVShop.bo@SD" tvg-name="Red TV Shop" tvg-logo="https://i.imgur.com/I7yB176.png" tvg-country="BO" tvg-language="Spanish" group-title="Shop",Red TV Shop [720p]
 https://master.tucableip.com/redtvshop/index.m3u8
-#EXTINF:-1 tvg-id="RedUno.bo@SD" tvg-name="Red Uno" tvg-logo="https://i.imgur.com/wfNaEV9.png" tvg-country="BO" tvg-language="Spanish" group-title="General",Red Uno
-https://tv.centaurychile.com/interactiva/streams/KIgB6QvZ0L8XaSLd3211668845221245.m3u8
+#EXTINF:-1 tvg-id="RedUno.bo@SantaCruz" tvg-name="Red Uno" tvg-logo="https://pxcdn.reduno.com.bo/reduno/102025/1761881380017.webp?cw=800&ch=450&extw=jpg" tvg-country="BO" tvg-language="Spanish" group-title="General",Red Uno
+http://190.181.61.93:8000/play/a002/index.m3u8
 #EXTINF:-1 tvg-id="RedUno.bo@SantaCruz" tvg-name="Red Uno [Mirror 2]" tvg-logo="https://i.imgur.com/wfNaEV9.png" tvg-country="BO" tvg-language="Spanish" group-title="General",Red Uno [Mirror 2]
 http://186.33.57.100:8000/play/a2h3/index.m3u8
-#EXTINF:-1 tvg-id="RedUno.bo@SantaCruz" tvg-name="Red Uno [Mirror 3]" tvg-logo="https://pxcdn.reduno.com.bo/reduno/102025/1761881380017.webp?cw=800&ch=450&extw=jpg" tvg-country="BO" tvg-language="Spanish" group-title="General",Red Uno [Mirror 3]
-http://190.181.61.93:8000/play/a002/index.m3u8
 #EXTINF:-1 tvg-id="RedUno.bo@LaPaz" tvg-name="Red Uno La Paz" tvg-logo="https://pxcdn.reduno.com.bo/reduno/102025/1761881380017.webp?cw=800&ch=450&extw=jpg" tvg-country="BO" tvg-language="Spanish" group-title="General",Red Uno La Paz
 http://190.181.61.93:8000/play/a003/index.m3u8
 #EXTINF:-1 tvg-id="RedADvenirTV.bo@SD" tvg-name="RedADvenir TV" tvg-logo="https://i.imgur.com/970zAEn.png" tvg-country="BO" tvg-language="Spanish" group-title="Undefined",RedADvenir TV
@@ -108,19 +112,17 @@ http://186.33.57.100:8000/play/a2q0/index.m3u8
 #EXTINF:-1 tvg-id="RedADvenirTV.bo@KSCE" tvg-name="RedADvenir TV KSCE" tvg-logo="https://i.imgur.com/970zAEn.png" tvg-country="BO" tvg-language="Spanish" group-title="Undefined",RedADvenir TV KSCE
 https://2-fss-2.streamhoster.com/pl_120/200226-1449024-1/playlist.m3u8
 #EXTINF:-1 tvg-id="RTP.bo@SD" tvg-name="RTP" tvg-logo="https://i.imgur.com/cECNvvr.png" tvg-country="BO" tvg-language="Spanish" group-title="General",RTP
-https://rtp.noxun.net/hls/stream.m3u8
-#EXTINF:-1 tvg-id="RTP.bo@SD" tvg-name="RTP [Mirror 2]" tvg-logo="https://i.imgur.com/cECNvvr.png" tvg-country="BO" tvg-language="Spanish" group-title="General",RTP [Mirror 2]
 https://rtp.noxun.net/hls720/stream3.m3u8
-#EXTINF:-1 tvg-id="RTP.bo@SD" tvg-name="RTP [Mirror 3]" tvg-logo="https://i.imgur.com/cECNvvr.png" tvg-country="BO" tvg-language="Spanish" group-title="General",RTP [Mirror 3]
+#EXTINF:-1 tvg-id="RTP.bo@SD" tvg-name="RTP [Mirror 2]" tvg-logo="https://i.imgur.com/cECNvvr.png" tvg-country="BO" tvg-language="Spanish" group-title="General",RTP [Mirror 2]
 https://rtp.noxun.net/hls480/stream2.m3u8
+#EXTINF:-1 tvg-id="RTP.bo@SD" tvg-name="RTP [Mirror 3]" tvg-logo="https://i.imgur.com/cECNvvr.png" tvg-country="BO" tvg-language="Spanish" group-title="General",RTP [Mirror 3]
+http://186.33.57.100:8000/play/a2sn/index.m3u8
 #EXTINF:-1 tvg-id="SABCOVision.bo@SD" tvg-name="SABCO Vision" tvg-logo="https://i.imgur.com/1psliIs.jpeg" tvg-country="BO" tvg-language="Spanish" group-title="General",SABCO Vision
 https://59d39900ebfb8.streamlock.net/rytqrolive/rytqrolive/playlist.m3u8
 #EXTINF:-1 tvg-id="SigloXXITV.bo@SD" tvg-name="Siglo XXI TV" tvg-logo="https://i.imgur.com/d1N2WzD.png" tvg-country="BO" tvg-language="Spanish" group-title="General",Siglo XXI TV
 http://190.181.61.93:8000/play/a00b/index.m3u8
-#EXTINF:-1 tvg-id="SPCCanal15.bo@SD" tvg-name="SPC Canal 15" tvg-logo="https://i.imgur.com/8GzjELt.jpeg" tvg-country="BO" tvg-language="Spanish" group-title="General",SPC Canal 15
-https://tv.centaurychile.com/magicatv/streams/22AdscM3Y6Un17Zo4747081346569358.m3u8
-#EXTINF:-1 tvg-id="TigoSports.bo@SD" tvg-name="Tigo Sports" tvg-logo="https://i.imgur.com/6wkmgGM.png" tvg-country="BO" tvg-language="Spanish" group-title="Sports",Tigo Sports
-http://186.33.57.100:8000/play/a2dt/index.m3u8
+#EXTINF:-1 tvg-id="TigoSports.bo@SD" tvg-name="Tigo Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png" tvg-country="BO" tvg-language="Spanish" group-title="Sports",Tigo Sports
+http://186.33.57.100:8000/play/a27r/index.m3u8
 #EXTINF:-1 tvg-id="TigoSports.bo@SD" tvg-name="Tigo Sports [Mirror 2]" tvg-logo="https://i.imgur.com/6wkmgGM.png" tvg-country="BO" tvg-language="Spanish" group-title="Sports",Tigo Sports [Mirror 2]
 http://186.33.57.100:8000/play/a1vl/index.m3u8
 #EXTINF:-1 tvg-id="TigoSports.bo@SD" tvg-name="Tigo Sports [Mirror 3]" tvg-logo="https://i.imgur.com/6wkmgGM.png" tvg-country="BO" tvg-language="Spanish" group-title="Sports",Tigo Sports [Mirror 3]
@@ -129,8 +131,8 @@ http://186.33.57.100:8000/play/a1az/index.m3u8
 https://edge.enhdtv.com/teleestrella/index.m3u8
 #EXTINF:-1 tvg-id="TvCarigso.bo@SD" tvg-name="Tv Carigso" tvg-logo="https://i.imgur.com/nhg1uM9.png" tvg-country="BO" tvg-language="Spanish" group-title="Music",Tv Carigso [1080p]
 https://183.giatvcdn.com/ssh101/ssh101/carigsotv2026/playlist.m3u8
-#EXTINF:-1 tvg-id="TVLatina.bo@SD" tvg-name="TV Latina" tvg-logo="https://i.imgur.com/V6wxEdh.png" tvg-country="BO" tvg-language="Spanish" group-title="BO",TV Latina [1080p]
-https://master.tucableip.com/tvlatina/index.m3u8
+#EXTINF:-1 tvg-id="TVLatina.bo@SD" tvg-name="TV Latina" tvg-logo="https://i.imgur.com/V6wxEdh.png" tvg-country="BO" tvg-language="Spanish" group-title="Undefined",TV Latina [1080p]
+https://castv10.plugstreaming.com:19360/redtv/redtv.m3u8
 #EXTINF:-1 tvg-id="TVOFF.bo@SD" tvg-name="TV OFF" tvg-logo="https://i.imgur.com/vBe1GgI.png" tvg-country="BO" tvg-language="Spanish" group-title="Travel",TV OFF [1080p]
 https://edge.enhdtv.com/tvoff/index.m3u8
 #EXTINF:-1 tvg-id="TVShowOruro.bo@SD" tvg-name="TV Show Oruro" tvg-logo="https://i.ibb.co/nnsYJCq/IMG-20210731-094609.png" tvg-country="BO" tvg-language="Spanish" group-title="General",TV Show Oruro [480p]
@@ -141,21 +143,21 @@ http://190.181.61.93:8000/play/a006/index.m3u8
 https://edge.enhdtv.com/8214/index.m3u8
 #EXTINF:-1 tvg-id="TVUSucre.bo@SD" tvg-name="TVU Sucre [Mirror 2]" tvg-logo="https://i.imgur.com/7c0b4Y4.png" tvg-country="BO" tvg-language="Spanish" group-title="General",TVU Sucre [Mirror 2]
 http://190.181.61.93:8000/play/a008/index.m3u8
-#EXTINF:-1 tvg-id="UMSATVUInternacional.bo@HD" tvg-name="UMSA TVU Internacional" tvg-logo="https://tvu.umsa.bo/documents/780216/12171558/Logo+TVU-Int.png/b67c9c61-7516-e38a-a425-72e61f3824c6?t=1751574228493" tvg-country="BO" tvg-language="Spanish" group-title="Documentary",UMSA TVU Internacional [720p]
+#EXTINF:-1 tvg-id="UMSATVUInternacional.bo@HD" tvg-name="UMSA TVU Internacional" tvg-logo="https://tvu.umsa.bo/documents/780216/12171558/Logo+TVU-Int.png/b67c9c61-7516-e38a-a425-72e61f3824c6?t=1751574228493" tvg-country="BO" tvg-language="Spanish" group-title="Documentary;Education;Science",UMSA TVU Internacional [720p]
 https://edge.enhdtv.com/8026/index.m3u8
 #EXTINF:-1 tvg-id="UMSATVUInternacional.bo@HD" tvg-name="UMSA TVU Internacional [Mirror 2]" tvg-logo="https://tvu.umsa.bo/documents/780216/12171558/Logo+TVU-Int.png/b67c9c61-7516-e38a-a425-72e61f3824c6?t=1751574228493" tvg-country="BO" tvg-language="Spanish" group-title="Education",UMSA TVU Internacional [Mirror 2]
 #EXTVLCOPT:http-referrer=https://tvu.umsa.bo/tvu-internacional
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Ftvu.umsa.bo%2Ftvu-internacional
 #EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Ftvu.umsa.bo%2Ftvu-internacional
 https://live.enhdtv.com:8081/8026/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="UMSATVULP.bo@SD" tvg-name="UMSA TVU LP" tvg-logo="https://tvu.umsa.bo/documents/780216/12171558/logo+tvu+icon.png/4367e79e-4541-d340-0e82-3943b73e7b18?t=1747686917412" tvg-country="BO" tvg-language="Spanish" group-title="Education",UMSA TVU LP [720p]
+#EXTINF:-1 tvg-id="UMSATVULP.bo@SD" tvg-name="UMSA TVU LP" tvg-logo="https://tvu.umsa.bo/documents/780216/12171558/logo+tvu+icon.png/4367e79e-4541-d340-0e82-3943b73e7b18?t=1747686917412" tvg-country="BO" tvg-language="Spanish" group-title="Culture;Education;News",UMSA TVU LP [720p]
 https://edge.enhdtv.com/8190/index.m3u8
 #EXTINF:-1 tvg-id="UMSATVULP.bo@SD" tvg-name="UMSA TVU LP [Mirror 2]" tvg-logo="https://tvu.umsa.bo/documents/780216/12171558/logo+tvu+icon.png/4367e79e-4541-d340-0e82-3943b73e7b18?t=1747686917412" tvg-country="BO" tvg-language="Spanish" group-title="News",UMSA TVU LP [Mirror 2]
 #EXTVLCOPT:http-referrer=https://tvu.umsa.bo/en-vivo
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Ftvu.umsa.bo%2Fen-vivo
 #EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Ftvu.umsa.bo%2Fen-vivo
 https://live.enhdtv.com:8081/8190/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="Unifranz.bo@HD" tvg-name="Unifranz" tvg-logo="https://unifranz.edu.bo/wp-content/themes/unifranz-web/public/images/logos/logo-light-min.442cee.svg" tvg-country="BO" tvg-language="Spanish" group-title="Education",Unifranz [720p]
+#EXTINF:-1 tvg-id="Unifranz.bo@HD" tvg-name="Unifranz" tvg-logo="https://unifranz.edu.bo/wp-content/themes/unifranz-web/public/images/logos/logo-light-min.442cee.svg" tvg-country="BO" tvg-language="Spanish" group-title="Education;Entertainment;News",Unifranz [720p]
 https://edge.enhdtv.com/8192/index.m3u8
 #EXTINF:-1 tvg-id="Unifranz.bo@HD" tvg-name="Unifranz [Mirror 2]" tvg-logo="https://unifranz.edu.bo/wp-content/themes/unifranz-web/public/images/logos/logo-light-min.442cee.svg" tvg-country="BO" tvg-language="Spanish" group-title="Education",Unifranz [Mirror 2] [720p]
 https://live.enhdtv.com:8081/8192/index.m3u8
@@ -165,13 +167,15 @@ http://190.181.61.93:8000/play/1909/index.m3u8
 http://190.181.61.93:8000/play/1913/index.m3u8
 #EXTINF:-1 tvg-id="Unitel.bo@LaPaz" tvg-name="Unitel La Paz" tvg-logo="https://integraciones.unitel.bo/v25/resources/unitel/images/png/logo-unitel-2026.png" tvg-country="BO" tvg-language="Spanish" group-title="General",Unitel La Paz
 http://190.181.61.93:8000/play/1910/index.m3u8
+#EXTINF:-1 tvg-id="UnivalleTelevision.bo@SD" tvg-name="Univalle Television" tvg-logo="https://i.imgur.com/qgrWDIs.png" tvg-country="BO" tvg-language="Spanish" group-title="Undefined",Univalle Television [1080p]
+https://master.tucableip.com/univalletv/playlist.m3u8
 #EXTINF:-1 tvg-id="UPEATV.bo@SD" tvg-name="UPEA TV" tvg-logo="https://tvadmin.upea.bo/storage/imagenes_institucion/imagen_institucion_66cd025754fcb.png" tvg-country="BO" tvg-language="Spanish" group-title="Undefined",UPEA TV
+http://190.181.61.93:8000/play/a00h/index.m3u8
+#EXTINF:-1 tvg-id="UPEATV.bo@SD" tvg-name="UPEA TV [Mirror 2]" tvg-logo="https://tvadmin.upea.bo/storage/imagenes_institucion/imagen_institucion_66cd025754fcb.png" tvg-country="BO" tvg-language="Spanish" group-title="BO",UPEA TV [Mirror 2]
 #EXTVLCOPT:http-referrer=https://tv.upea.bo/live
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Ftv.upea.bo%2Flive
 #EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Ftv.upea.bo%2Flive
 https://tvstream.upea.bo/hls/oSs0jSWumTFIIVY97559.m3u8
-#EXTINF:-1 tvg-id="UPEATV.bo@SD" tvg-name="UPEA TV [Mirror 2]" tvg-logo="https://tvadmin.upea.bo/storage/imagenes_institucion/imagen_institucion_66cd025754fcb.png" tvg-country="BO" tvg-language="Spanish" group-title="Undefined",UPEA TV [Mirror 2]
-http://190.181.61.93:8000/play/a00h/index.m3u8
 #EXTINF:-1 tvg-id="VosTV.bo@SD" tvg-name="Vos TV" tvg-logo="https://i.imgur.com/Cm1Xjeq.png" tvg-country="BO" tvg-language="Spanish" group-title="Undefined",Vos TV [1080p]
 https://edge.enhdtv.com/vostv/index.m3u8
 #EXTINF:-1 tvg-id="VosTV.bo@SD" tvg-name="Vos TV [Mirror 2]" tvg-logo="https://i.imgur.com/Cm1Xjeq.png" tvg-country="BO" tvg-language="Spanish" group-title="BO",Vos TV [Mirror 2]

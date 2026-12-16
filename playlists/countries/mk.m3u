@@ -11,10 +11,10 @@ https://stream.nasatv.com.mk/hls/nasatv_live.m3u8
 https://t2.tvmak.com/tv/TVSHENJA.m3u8
 #EXTINF:-1 tvg-id="Sitel.mk" tvg-name="Sitel Ⓢ Ⓖ" tvg-logo="https://i.imgur.com/pdobwKt.png" tvg-country="MK" tvg-language="Macedonian" group-title="North Macedonia",Sitel Ⓢ Ⓖ [480p]
 https://teve.mk/tvstanici/s1/playlist.m3u8
-#EXTINF:-1 tvg-id="SkyFolkTV.mk" tvg-name="Sky Folk" tvg-logo="https://i.imgur.com/xRw4Hmu.png" tvg-country="MK" tvg-language="Macedonian" group-title="North Macedonia",Sky Folk
-https://skyfolk.mk/live.m3u8
-#EXTINF:-1 tvg-id="SkyFolkTV.mk@SD" tvg-name="Sky Folk [Mirror 2]" tvg-logo="https://i.imgur.com/ya5xpUL.png" tvg-country="MK" tvg-language="Macedonian" group-title="Music",Sky Folk [Mirror 2]
+#EXTINF:-1 tvg-id="SkyFolkTV.mk@SD" tvg-name="Sky Folk" tvg-logo="https://i.imgur.com/ya5xpUL.png" tvg-country="MK" tvg-language="Macedonian" group-title="Music",Sky Folk
 https://eu.live.skyfolk.mk/live.m3u8
+#EXTINF:-1 tvg-id="SkyFolkTV.mk" tvg-name="Sky Folk [Mirror 2]" tvg-logo="https://i.imgur.com/xRw4Hmu.png" tvg-country="MK" tvg-language="Macedonian" group-title="North Macedonia",Sky Folk [Mirror 2]
+https://skyfolk.mk/live.m3u8
 #EXTINF:-1 tvg-id="TopEstradaTV.mk@SD" tvg-name="TopEstrada TV" tvg-logo="https://i.imgur.com/0Dh1FJZ.png" tvg-country="MK" tvg-language="Albanian" group-title="Music",TopEstrada TV [720p]
 http://live.topestrada.com/live/topestrada/playlist.m3u8
 #EXTINF:-1 tvg-id="TV21.mk" tvg-name="TV 21 Ⓢ Ⓖ" tvg-logo="https://i.imgur.com/IC1f4h3.png" tvg-country="MK" tvg-language="Albanian" group-title="North Macedonia",TV 21 Ⓢ Ⓖ
@@ -31,3 +31,5 @@ http://zdravkin.hugo.mk:1935/live/zdravkin/playlist.m3u8
 https://live.vtv.mk/live/vtv/chunks.m3u8
 #EXTINF:-1 tvg-id="TV Orbis" tvg-name="Орбис" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6f/Orbis-logo.png" tvg-country="MK" tvg-language="English" group-title="North Macedonia",Орбис [720p]
 http://tvorbis.hugo.mk:1935/live/orbis/index.m3u8
+#EXTINF:-1 tvg-id="Hugo2.mk" tvg-name="Хуго 2" tvg-logo="https://i.imgur.com/yb3xjOZ.png" tvg-country="MK" tvg-language="English" group-title="North Macedonia",Хуго 2
+http://fta.hugo.mk:1935/live/tvhugo/stream/2.m3u8
