@@ -29,6 +29,8 @@ http://maxotts.maxdigitaltv.com/x-media/C87/master.m3u8
 http://maxotts.maxdigitaltv.com/x-media/C30/master.m3u8
 #EXTINF:-1 tvg-id="83" tvg-name="AP1 HD" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_19_1729065018_thumb.png" tvg-country="NP" tvg-language="Nepali" group-title="Nepali Channels",AP1 HD
 http://maxotts.maxdigitaltv.com/x-media/C22/master.m3u8
+#EXTINF:-1 tvg-id="Public4KTV.np@HD" tvg-name="AP1 HD [Mirror 2]" tvg-logo="https://i.imgur.com/JxEzgDP.png" tvg-country="NP" tvg-language="Nepali" group-title="Entertainment",AP1 HD [Mirror 2]
+http://103.180.240.141:8080/hls/main1/playlist.m3u8
 #EXTINF:-1 tvg-id="19679" tvg-name="ARANIKO HD" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_44_1729076920_thumb.png" tvg-country="NP" tvg-language="Nepali" group-title="Nepali Channels",ARANIKO HD
 http://maxotts.maxdigitaltv.com/x-media/C138/master.m3u8
 #EXTINF:-1 tvg-id="42" tvg-name="ARIRANG TV HD" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_185_1729085110_thumb.png" tvg-country="NP" tvg-language="Nepali" group-title="News",ARIRANG TV HD
@@ -115,8 +117,6 @@ http://maxotts.maxdigitaltv.com/x-media/C89/master.m3u8
 http://maxotts.maxdigitaltv.com/x-media/C91/master.m3u8
 #EXTINF:-1 tvg-id="DivyaDarshanTV.np@HD" tvg-name="Divya Darshan TV HD" tvg-logo="https://i.ibb.co/WWn5gFnp/Divya-Darshan-TV-HD.png" tvg-country="NP" tvg-language="Nepali" group-title="Religious",Divya Darshan TV HD
 https://live.divyadarshantv.com/hls/0/stream.m3u8
-#EXTINF:-1 tvg-id="DivyaDarshanTV.np@SD" tvg-name="Divya Darshan TV HD [Mirror 2]" tvg-logo="https://i.ibb.co/WWn5gFnp/Divya-Darshan-TV-HD.png" tvg-country="NP" tvg-language="Nepali" group-title="Religious",Divya Darshan TV HD [Mirror 2]
-http://live.divyadarshantv.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="415" tvg-name="DVYA DARSHAN HD" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_68_1729079609_thumb.png" tvg-country="NP" tvg-language="Nepali" group-title="Nepali Channels",DVYA DARSHAN HD
 http://maxotts.maxdigitaltv.com/x-media/C157/master.m3u8
 #EXTINF:-1 tvg-id="303066" tvg-name="ENGLISH CLUB" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_195_1729069385_thumb.png" tvg-country="NP" tvg-language="Nepali" group-title="Infotainment",ENGLISH CLUB
@@ -169,8 +169,6 @@ http://maxotts.maxdigitaltv.com/x-media/C53/master.m3u8
 http://maxotts.maxdigitaltv.com/x-media/C159/master.m3u8
 #EXTINF:-1 tvg-id="303064" tvg-name="INPLUS HD" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_110_1729066603_thumb.png" tvg-country="NP" tvg-language="Nepali" group-title="Movies",INPLUS HD
 http://maxotts.maxdigitaltv.com/x-media/C276/master.m3u8
-#EXTINF:-1 tvg-id="17573" tvg-name="J MUSIC HD" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel-logo-C180-1750072339.png" tvg-country="NP" tvg-language="Nepali" group-title="Nepali Channels",J MUSIC HD
-http://maxotts.maxdigitaltv.com/x-media/C180/master.m3u8
 #EXTINF:-1 tvg-id="303070" tvg-name="JIM JAM" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_145_1738736850_thumb.png" tvg-country="NP" tvg-language="Nepali" group-title="Kids & Educations",JIM JAM
 http://maxotts.maxdigitaltv.com/x-media/C282/master.m3u8
 #EXTINF:-1 tvg-id="507" tvg-name="KALIKA HD" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_48_1729077461_thumb.png" tvg-country="NP" tvg-language="Nepali" group-title="Nepali Channels",KALIKA HD
@@ -217,6 +215,8 @@ http://maxotts.maxdigitaltv.com/x-media/C268/master.m3u8
 http://maxotts.maxdigitaltv.com/x-media/C168/master.m3u8
 #EXTINF:-1 tvg-id="20345" tvg-name="MEGA TV" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_151_1744700608_thumb.png" tvg-country="NP" tvg-language="Nepali" group-title="Nepali Channels",MEGA TV
 http://maxotts.maxdigitaltv.com/x-media/C242/master.m3u8
+#EXTINF:-1 tvg-id="MithilaNepalTV.np@SD" tvg-name="Mithila Nepal TV" tvg-logo="https://i.ibb.co/CWn3fH9/1689333550464.jpg" tvg-country="NP" tvg-language="Nepali" group-title="General",Mithila Nepal TV [1080p]
+http://150.107.205.212:1935/live/mithila/playlist.m3u8?DVR=
 #EXTINF:-1 tvg-id="23007" tvg-name="MITHILA TV" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel-logo-C249-1761722307.png" tvg-country="NP" tvg-language="Nepali" group-title="Nepali Channels",MITHILA TV
 http://maxotts.maxdigitaltv.com/x-media/C249/master.m3u8
 #EXTINF:-1 tvg-id="51" tvg-name="MOUNTAIN TV" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_23_1729065269_thumb.png" tvg-country="NP" tvg-language="Nepali" group-title="Nepali Channels",MOUNTAIN TV
@@ -290,9 +290,7 @@ http://maxotts.maxdigitaltv.com/x-media/C665/master.m3u8
 http://maxotts.maxdigitaltv.com/x-media/C192/master.m3u8
 #EXTINF:-1 tvg-id="23037" tvg-name="PTV SPORTS HD" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_164_1729083913_thumb.png" tvg-country="NP" tvg-language="Nepali" group-title="Sports",PTV SPORTS HD
 http://maxotts.maxdigitaltv.com/x-media/C212/master.m3u8
-#EXTINF:-1 tvg-id="Public4KTV.np@HD" tvg-name="Public 4K TV HD" tvg-logo="https://i.imgur.com/JxEzgDP.png" tvg-country="NP" tvg-language="Nepali" group-title="Entertainment",Public 4K TV HD
-http://103.180.240.141:8080/hls/main1/playlist.m3u8
-#EXTINF:-1 tvg-id="20056" tvg-name="Public 4K TV HD [Mirror 2]" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_12_1729063856_thumb.png" tvg-country="NP" tvg-language="Nepali" group-title="Nepali Channels",Public 4K TV HD [Mirror 2]
+#EXTINF:-1 tvg-id="20056" tvg-name="PUBLIC TV 4K" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_12_1729063856_thumb.png" tvg-country="NP" tvg-language="Nepali" group-title="Nepali Channels",PUBLIC TV 4K
 http://maxotts.maxdigitaltv.com/x-media/C210/master.m3u8
 #EXTINF:-1 tvg-id="12652" tvg-name="RAJYA TV HD" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_31_1729066777_thumb.png" tvg-country="NP" tvg-language="Nepali" group-title="Nepali Channels",RAJYA TV HD
 http://maxotts.maxdigitaltv.com/x-media/C161/master.m3u8
@@ -396,8 +394,6 @@ http://maxotts.maxdigitaltv.com/x-media/C279/master.m3u8
 http://maxotts.maxdigitaltv.com/x-media/C78/master.m3u8
 #EXTINF:-1 tvg-id="17575" tvg-name="TV TODAY" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_37_1729068923_thumb.png" tvg-country="NP" tvg-language="Nepali" group-title="Nepali Channels",TV TODAY
 http://maxotts.maxdigitaltv.com/x-media/C6/master.m3u8
-#EXTINF:-1 tvg-id="TVTodayJanakpur.np@SD" tvg-name="TV Today Janakpur" tvg-logo="https://i.imgur.com/5fZF69m.png" tvg-country="NP" tvg-language="Nepali" group-title="Entertainment;General",TV Today Janakpur
-https://tvtoday.rpmc.com.np/hls/bipashatech/1_2/index.m3u8
 #EXTINF:-1 tvg-id="86" tvg-name="TV5 MONDE HD" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_191_1729084721_thumb.png" tvg-country="NP" tvg-language="Nepali" group-title="News",TV5 MONDE HD
 http://maxotts.maxdigitaltv.com/x-media/C67/master.m3u8
 #EXTINF:-1 tvg-id="23038" tvg-name="VENUS ENTERTAINMENT" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_72_1739945507_thumb.png" tvg-country="NP" tvg-language="Nepali" group-title="Entertainment",VENUS ENTERTAINMENT

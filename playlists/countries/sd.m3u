@@ -3,9 +3,11 @@
 https://dark-shape-0af9.maburahma21.workers.dev/live/8181.m3u8
 #EXTINF:-1 tvg-id="DabangaTV.sd@SD" tvg-name="Dabanga TV" tvg-logo="https://i.imgur.com/BH1N6TA.png" tvg-country="SD" tvg-language="Arabic" group-title="News",Dabanga TV [1080p]
 http://edge01.cdn.omxx.net/live/ar/sd/xx/dabanga/index.m3u8
-#EXTINF:-1 tvg-id="SudanTV.sd@SD" tvg-name="Sudan TV" tvg-logo="https://i.imgur.com/XUPAYAA.png" tvg-country="SD" tvg-language="Arabic" group-title="Undefined",Sudan TV
-https://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8
-#EXTINF:-1 tvg-id="SudanTV.sd@SD" tvg-name="Sudan TV [Mirror 2]" tvg-logo="https://i.imgur.com/XUPAYAA.png" tvg-country="SD" tvg-language="Arabic" group-title="Undefined",Sudan TV [Mirror 2] [480p]
+#EXTINF:-1 tvg-id="DabangaTV.sd@SD" tvg-name="Dabanga TV [Mirror 2]" tvg-logo="https://i.imgur.com/BH1N6TA.png" tvg-country="SD" tvg-language="Arabic" group-title="Education;News",Dabanga TV [Mirror 2]
+https://hls.dabangasudan.org/hls/stream.m3u8
+#EXTINF:-1 tvg-id="SudanTV.sd@SD" tvg-name="Sudan TV" tvg-logo="https://i.imgur.com/XUPAYAA.png" tvg-country="SD" tvg-language="Arabic" group-title="Undefined",Sudan TV [480p]
 http://edge01.cdn.omxx.net/live/ar/sd/xx/sudan/index.m3u8
+#EXTINF:-1 tvg-id="SudanTV.sd@SD" tvg-name="Sudan TV [Mirror 2]" tvg-logo="https://i.imgur.com/XUPAYAA.png" tvg-country="SD" tvg-language="Arabic" group-title="SD",Sudan TV [Mirror 2]
+https://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8
 #EXTINF:-1 tvg-id="TaybaTV.sd@SD" tvg-name="Tayba TV" tvg-logo="https://user-images.githubusercontent.com/41021857/75287296-67145080-581a-11ea-8978-5e31cdd84243.jpg" tvg-country="SD" tvg-language="Arabic" group-title="General",Tayba TV [480p]
 http://edge01.cdn.omxx.net/live/ar/sd/xx/tayba_tv/index.m3u8

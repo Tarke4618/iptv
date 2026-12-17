@@ -11,7 +11,7 @@ https://hls.maahtv.live/hls/stream.m3u8
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Frtm-player.glueapi.io%2F
 #EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Frtm-player.glueapi.io%2F
 https://d25tgymtnqzu8s.cloudfront.net/smil:okey/playlist.m3u8?id=3
-#EXTINF:-1 tvg-id="susun.tv" tvg-name="Susun TV" tvg-logo="" tvg-country="MY" tvg-language="Malay" group-title="MY",Susun TV
+#EXTINF:-1 tvg-id="susun.tv" tvg-name="Susun TV" tvg-logo="" tvg-country="MY" tvg-language="Malay" group-title="MY",Susun TV [720p]
 https://vodcdn.bamboo-cloud.com/livehls/6901607706304423c1685213/master.m3u8
 #EXTINF:-1 tvg-id="TV1.my@SD" tvg-name="TV1" tvg-logo="https://i.imgur.com/wSyPmiY.png" tvg-country="MY" tvg-language="Malay" group-title="General",TV1 [1080p]
 #EXTVLCOPT:http-referrer=https://rtm-player.glueapi.io/
@@ -23,3 +23,5 @@ https://d25tgymtnqzu8s.cloudfront.net/smil:tv1/playlist.m3u8?id=1
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Frtm-player.glueapi.io%2F
 #EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Frtm-player.glueapi.io%2F
 https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/playlist.m3u8?id=2
+#EXTINF:-1 tvg-id="UpinIpinChannel.my@HD" tvg-name="Upin & Ipin Channel" tvg-logo="https://videocdn.bamboo-cloud.com/p/11261/sp/1126100/thumbnail/entry_id/0_bfi3ryy4/version/100002/width/800" tvg-country="MY" tvg-language="Malay" group-title="Kids",Upin & Ipin Channel
+https://ta-sg1.vidinfra.com/ta-sg1/68569c4d-0568-4933-83b2-f3b3bc32fe45/master.m3u8
