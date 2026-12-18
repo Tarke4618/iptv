@@ -6,15 +6,15 @@ http://edge01.cdn.omxx.net/live/ar/kw/xx/alrai/index.m3u8
 #EXTINF:-1 tvg-id="AlshahedTV.kw@SD" tvg-name="Alshahed TV" tvg-logo="https://i.imgur.com/aiK384O.png" tvg-country="KW" tvg-language="Arabic" group-title="Undefined",Alshahed TV [1080p]
 http://edge01.cdn.omxx.net/live/ar/kw/xx/alshahed/index.m3u8
 #EXTINF:-1 tvg-id="Ch4Teen.kw" tvg-name="Ch4Teen" tvg-logo="https://i.imgur.com/pHpFGeg.png" tvg-country="KW" tvg-language="Arabic" group-title="Religious",Ch4Teen [1080p]
-#EXTVLCOPT:http-referrer=https://ch14.tv
-#EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Fch14.tv
-#EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Fch14.tv
-https://ch14.tv/live/ch4teenclip/playlist.m3u8
-#EXTINF:-1 tvg-id="Ch4Teen.kw" tvg-name="Ch4Teen [Mirror 2]" tvg-logo="https://i.imgur.com/pHpFGeg.png" tvg-country="KW" tvg-language="Arabic" group-title="Religious",Ch4Teen [Mirror 2] [1080p]
 #EXTVLCOPT:http-referrer=http://ch14.tv
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=http%3A%2F%2Fch14.tv
 #EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=http%3A%2F%2Fch14.tv
 https://ch14.tv/live/ch4teen1/playlist.m3u8
+#EXTINF:-1 tvg-id="Ch4Teen.kw" tvg-name="Ch4Teen [Mirror 2]" tvg-logo="https://i.imgur.com/pHpFGeg.png" tvg-country="KW" tvg-language="Arabic" group-title="Religious",Ch4Teen [Mirror 2] [1080p]
+#EXTVLCOPT:http-referrer=https://ch14.tv
+#EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Fch14.tv
+#EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Fch14.tv
+https://ch14.tv/live/ch4teenclip/playlist.m3u8
 #EXTINF:-1 tvg-id="Ch4TeenDocumentary.kw@SD" tvg-name="Ch4Teen Documentary" tvg-logo="https://i.imgur.com/pHpFGeg.png" tvg-country="KW" tvg-language="Arabic" group-title="Religious",Ch4Teen Documentary [1080p]
 https://ch14.tv/live/ch4teendoc/playlist.m3u8
 #EXTINF:-1 tvg-id="KTV1.kw@SD" tvg-name="KTV 1" tvg-logo="https://i.imgur.com/kG0d8Ay.png" tvg-country="KW" tvg-language="Arabic" group-title="General",KTV 1 [480p]
@@ -25,6 +25,10 @@ https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist.m3u8
 http://edge01.cdn.omxx.net/live/ar/kw/xx/kuwait_1/index.m3u8
 #EXTINF:-1 tvg-id="KTV2.kw@SD" tvg-name="KTV 2" tvg-logo="https://i.imgur.com/hB57mNh.png" tvg-country="KW" tvg-language="English" group-title="Culture",KTV 2 [1080p]
 http://edge01.cdn.omxx.net/live/ar/kw/xx/kuwait_2/index.m3u8
+#EXTINF:-1 tvg-id="KTV2.kw@SD" tvg-name="KTV 2 [Mirror 2]" tvg-logo="https://i.imgur.com/hB57mNh.png" tvg-country="KW" tvg-language="English" group-title="Culture",KTV 2 [Mirror 2] [1080p]
+https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-id="KTVAlQurain.kw@SD" tvg-name="KTV Al Qurain" tvg-logo="https://i.imgur.com/naVEZtj.png" tvg-country="KW" tvg-language="Arabic" group-title="Religious",KTV Al Qurain [1080p]
+https://kwtktvaqta.cdn.mangomolo.com/ktvaq/smil:tktvaq.stream.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="KTVArabe.kw@SD" tvg-name="KTV Arabe" tvg-logo="https://i.imgur.com/jg3VAxO.png" tvg-country="KW" tvg-language="Arabic" group-title="Culture",KTV Arabe [1080p]
 https://kwtktvata.cdn.mangomolo.com/ktva/smil:tktva.stream.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="KTVEthraa.kw@SD" tvg-name="KTV Ethraa" tvg-logo="https://i.imgur.com/hqEbc49.png" tvg-country="KW" tvg-language="Arabic" group-title="Religious",KTV Ethraa [1080p]
@@ -33,5 +37,7 @@ https://kwtethta.cdn.mangomolo.com/eth/smil:eth.stream.smil/chunklist.m3u8
 https://cdn-globecast.akamaized.net/live/eds/ktv_al_akhbar/hls_roku/ktv_al_akhbar.m3u8
 #EXTINF:-1 tvg-id="KTVNews.kw@SD" tvg-name="KTV News [Mirror 2]" tvg-logo="https://i.imgur.com/erZ0Ol1.png" tvg-country="KW" tvg-language="Arabic" group-title="News",KTV News [Mirror 2] [1080p]
 https://kwtkbta.cdn.mangomolo.com/kb/smil:kb.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-id="KTVSport.kw@SD" tvg-name="KTV Sport" tvg-logo="https://i.imgur.com/R1hGX1d.png" tvg-country="KW" tvg-language="English" group-title="Sports",KTV Sport [1080p]
+https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="KTVSportPlus.kw@SD" tvg-name="KTV Sport Plus" tvg-logo="https://i.imgur.com/l4oX0gf.png" tvg-country="KW" tvg-language="Arabic" group-title="Sports",KTV Sport Plus [1080p]
 https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8

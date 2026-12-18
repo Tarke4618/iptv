@@ -5,7 +5,7 @@ https://restr2.bgtv.bg/agro/hls/agro.m3u8
 https://shift03.isp.bg/BNT1_HD/index.m3u8
 #EXTINF:-1 tvg-id="BNT3.bg@SD" tvg-name="BNT 3" tvg-logo="https://i.imgur.com/pPpSJ4u.png" tvg-country="BG" tvg-language="Bulgarian" group-title="General",BNT 3 [1080p]
 https://shift03.isp.bg/BNT3_HD/index.m3u8
-#EXTINF:-1 tvg-id="BNT4.bg@SD" tvg-name="BNT 4" tvg-logo="https://i.imgur.com/Lw8b3yu.png" tvg-country="BG" tvg-language="Bulgarian" group-title="General",BNT 4 [1080p]
+#EXTINF:-1 tvg-id="BNT4.bg@SD" tvg-name="BNT 4" tvg-logo="https://i.imgur.com/Lw8b3yu.png" tvg-country="BG" tvg-language="Bulgarian" group-title="General",BNT 4 [480p]
 https://shift03.isp.bg/BNT4_HD/index.m3u8
 #EXTINF:-1 tvg-id="bTV.bg@SD" tvg-name="bTV" tvg-logo="https://i.imgur.com/l47z7gw.png" tvg-country="BG" tvg-language="Bulgarian" group-title="General",bTV [480p]
 http://85.11.189.178:8080/bTV/index.m3u8
@@ -15,12 +15,12 @@ https://tv.city.bg/play/tshls/citytv/index.m3u8
 https://cdn2.invivo.bg/Codefashion_5500/index.m3u8
 #EXTINF:-1 tvg-id="CodeHealthTV.bg@SD" tvg-name="Code Health TV" tvg-logo="https://i.imgur.com/NXBMzGV.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Lifestyle",Code Health TV [1080p]
 https://cdn2.invivo.bg/codehealth_test/index.m3u8
-#EXTINF:-1 tvg-id="DiemaSport.bg@SD" tvg-name="Diema Sport" tvg-logo="https://i.imgur.com/NFsWTVp.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Sports",Diema Sport [1080p]
-https://cdn.bulgariatv.workers.dev/diemasport.m3u8
 #EXTINF:-1 tvg-id="DSTV.bg@SD" tvg-name="DSTV" tvg-logo="https://i.imgur.com/YMgzzkf.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Music",DSTV
 http://46.249.95.140:8081/hls/data.m3u8
 #EXTINF:-1 tvg-id="HopeChannelBulgaria.bg@SD" tvg-name="Hope Channel Bulgaria" tvg-logo="https://i.imgur.com/bxzeEML.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Religious",Hope Channel Bulgaria [1080p]
 https://hc1.hopetv.bg/live/hopetv_all.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="LightChannel.bg@SD" tvg-name="Light Channel" tvg-logo="https://i.imgur.com/S3Fbf8T.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Religious",Light Channel [480p]
+https://streamer1.streamhost.org/salive/GMIlcbgM/playlist.m3u8
 #EXTINF:-1 tvg-id="Live7TV.bg@SD" tvg-name="Live 7 TV" tvg-logo="https://i.imgur.com/1VIWMNy.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Culture",Live 7 TV [720p]
 https://cdn-eu-west-prod-ingest-infra-dacast-com.akamaized.net/df7ffb5d-c132-47c2-9bf4-3adaa96fdf5a/index.m3u8
 #EXTINF:-1 tvg-id="MagicTV.bg@SD" tvg-name="Magic TV" tvg-logo="https://i.imgur.com/n7bcrrp.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Music",Magic TV [720p]
@@ -30,7 +30,7 @@ https://bss1.neterra.tv/magictv/magictv.m3u8
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F149.0.0.0%20Safari%2F537.36
 #EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F149.0.0.0%20Safari%2F537.36
 https://shift03.isp.bg/MovieStar/index.m3u8
-#EXTINF:-1 tvg-id="PlovdivOrthodoxTV.bg@SD" tvg-name="Plovdiv Orthodox TV" tvg-logo="" tvg-country="BG" tvg-language="Bulgarian" group-title="Religious",Plovdiv Orthodox TV [1080p]
+#EXTINF:-1 tvg-id="PlovdivOrthodoxTV.bg@SD" tvg-name="Plovdivska Pravoslavna TV" tvg-logo="" tvg-country="BG" tvg-language="Bulgarian" group-title="Religious",Plovdivska Pravoslavna TV [1080p]
 http://78.130.149.196:1935/live/pptv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="RMTV.bg@SD" tvg-name="RMTV" tvg-logo="https://rmtv.bg/img/logo.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Undefined",RMTV
 https://transcoder1.bitcare.eu/streaming/rimextv/rmtv.m3u8
@@ -46,8 +46,15 @@ https://streamer103.neterra.tv/tiankov-folk/live.m3u8
 https://streamer103.neterra.tv/tiankov-orient/live.m3u8
 #EXTINF:-1 tvg-id="TravelTV.bg@SD" tvg-name="Travel TV" tvg-logo="https://i.imgur.com/5xllfed.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Travel",Travel TV [480p]
 https://streamer103.neterra.tv/travel/live.m3u8
-#EXTINF:-1 tvg-id="TVShumen.bg@SD" tvg-name="TV Shumen" tvg-logo="" tvg-country="BG" tvg-language="Bulgarian" group-title="General",TV Shumen
-http://109.104.223.124/hls/stream1.m3u8
+#EXTINF:-1 tvg-id="TV1.bg@SD" tvg-name="TV 1" tvg-logo="https://i.imgur.com/YLDp5u3.png" tvg-country="BG" tvg-language="Bulgarian" group-title="General",TV 1 [720p]
+https://tv1.cloudcdn.bg/temp/livestream.m3u8
+#EXTINF:-1 tvg-id="TVRodina.bg@SD" tvg-name="TV Rodina" tvg-logo="" tvg-country="BG" tvg-language="Bulgarian" group-title="Music",TV Rodina [1080p]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F149.0.0.0%20Safari%2F537.36
+#EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F149.0.0.0%20Safari%2F537.36
+https://shift03.isp.bg/RodinaTV/index.m3u8
+#EXTINF:-1 tvg-id="TVSpravedlivaBulgariya.bg@SD" tvg-name="TV Spravedliva Bulgariya" tvg-logo="https://tvsb.bg/theme/images/logo.png" tvg-country="BG" tvg-language="Bulgarian" group-title="General",TV Spravedliva Bulgariya
+https://tv.tvsb.bg/112.m3u8
 #EXTINF:-1 tvg-id="TVZagora.bg@SD" tvg-name="TV Zagora" tvg-logo="https://i.imgur.com/DvBboqe.png" tvg-country="BG" tvg-language="Bulgarian" group-title="General",TV Zagora
 http://zagoratv.ddns.net:8080/tvzagora.m3u8
 #EXTINF:-1 tvg-id="ViasatExplore.bg@SD" tvg-name="Viasat Explore" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/71/Viasat_Explore_2026.svg" tvg-country="BG" tvg-language="Bulgarian" group-title="Documentary",Viasat Explore [1080p]

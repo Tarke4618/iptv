@@ -7,14 +7,12 @@ https://tv.mitvparaguay.com/hls?id=a24&type=hls
 https://a24-live.argosworkspace.com/a24/index.m3u8
 #EXTINF:-1 tvg-id="ABCTVParaguay.py@SD" tvg-name="ABC-TV Paraguay" tvg-logo="https://i.imgur.com/OqfBMGy.png" tvg-country="PY" tvg-language="Spanish" group-title="News",ABC-TV Paraguay
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/7.m3u8
-#EXTINF:-1 tvg-id="AGRFMTV.py@SD" tvg-name="AGR FM TV" tvg-logo="https://i.imgur.com/tg6EjTU.png" tvg-country="PY" tvg-language="Spanish" group-title="General",AGR FM TV [720p]
-https://tigocloud.desdeparaguay.net/agrtv/agrtv/playlist.m3u8
+#EXTINF:-1 tvg-id="AlcanceFMPLAYTV.py@SD" tvg-name="Alcance FM PLAY TV" tvg-logo="https://i.imgur.com/ymcWecA.png" tvg-country="PY" tvg-language="Spanish" group-title="Music",Alcance FM PLAY TV
+https://video.wilohosting.com:19360/alcancefmtv/alcancefmtv.m3u8
 #EXTINF:-1 tvg-id="AmericaParaguay.py@SD" tvg-name="America Paraguay" tvg-logo="https://i.imgur.com/0COKxet.png" tvg-country="PY" tvg-language="Spanish" group-title="General",America Paraguay [720p]
 https://tv.mitvparaguay.com/hls?id=americatv&type=hls
 #EXTINF:-1 tvg-id="AmericaParaguay.py@SD" tvg-name="America Paraguay [Mirror 2]" tvg-logo="https://i.imgur.com/0COKxet.png" tvg-country="PY" tvg-language="Spanish" group-title="General",America Paraguay [Mirror 2] [1080p]
 https://america-live.argosworkspace.com/america/index.m3u8
-#EXTINF:-1 tvg-id="BrunoMasiTV.py@SD" tvg-name="Bruno Masi TV" tvg-logo="https://i.ibb.co/QFmyjZN/unnamed-1.png" tvg-country="PY" tvg-language="Spanish" group-title="General",Bruno Masi TV [1080p]
-https://rds3.desdeparaguay.net/brunomasitv/brunomasitv/playlist.m3u8
 #EXTINF:-1 tvg-id="CADTV.py@SD" tvg-name="CAD TV" tvg-logo="https://i.imgur.com/lafmmRa.jpeg" tvg-country="PY" tvg-language="Spanish" group-title="General",CAD TV
 https://videoserver.tmcreativos.com:19360/dcsajkpvrh/dcsajkpvrh.m3u8
 #EXTINF:-1 tvg-id="Canal5TVMax.py@SD" tvg-name="Canal 5 TV Max" tvg-logo="https://i.imgur.com/6oihaDM.png" tvg-country="PY" tvg-language="Spanish" group-title="General",Canal 5 TV Max
@@ -28,8 +26,6 @@ https://guapa-live.argosworkspace.com/guapa/index.m3u8
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Fwww.canalpro.com.py%2Fen-vivo
 #EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Fwww.canalpro.com.py%2Fen-vivo
 https://www.desde-paraguay.com/pro.m3u8
-#EXTINF:-1 tvg-id="CaritasTV.py@SD" tvg-name="Caritas TV" tvg-logo="https://i.ibb.co/rwkpQx6/unnamed-2.png" tvg-country="PY" tvg-language="Spanish" group-title="General;Religious",Caritas TV
-https://rds3.desdeparaguay.net/caritastv/caritastv/playlist.m3u8
 #EXTINF:-1 tvg-id="CosmosTV.py@SD" tvg-name="Cosmos TV" tvg-logo="https://i.imgur.com/dAMyExY.jpg" tvg-country="PY" tvg-language="Spanish" group-title="Science",Cosmos TV
 https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8
 #EXTINF:-1 tvg-id="DelReyTV.py@SD" tvg-name="Del Rey TV" tvg-logo="https://i.imgur.com/Zjxvg9u.jpeg" tvg-country="PY" tvg-language="Spanish" group-title="Entertainment",Del Rey TV
@@ -37,13 +33,10 @@ https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Ftvonline.com.py%2F
 #EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Ftvonline.com.py%2F
 https://video.hostingcaaguazu.com:19360/delreytv/delreytv.m3u8
-#EXTINF:-1 tvg-id="DismarRadioTV.py@SD" tvg-name="Dismar Radio TV" tvg-logo="https://i.imgur.com/KOuxdMD.png" tvg-country="PY" tvg-language="Spanish" group-title="Music",Dismar Radio TV [720p]
-https://rds3.desdeparaguay.net/dismartv/dismartv/playlist.m3u8
-#EXTINF:-1 tvg-id="E40.py@SD" tvg-name="E40" tvg-logo="https://i.imgur.com/0RypDUY.png" tvg-country="PY" tvg-language="Spanish" group-title="Music",E40
-#EXTVLCOPT:http-referrer=https://www.estacion40.com.py/
-#EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Fwww.estacion40.com.py%2F
-#EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Fwww.estacion40.com.py%2F
-https://copacotf.desdeparaguay.net/e40tv/e40tv_py_alta/playlist.m3u8?admin=tvaccion
+#EXTINF:-1 tvg-id="FarraPlay.py@SD" tvg-name="Farra Play" tvg-logo="https://i.imgur.com/bXWzstH.png" tvg-country="PY" tvg-language="Spanish" group-title="Music",Farra Play
+https://stream.farra.com.py/live/farra_low.m3u8
+#EXTINF:-1 tvg-id="FarraPlay.py@SD" tvg-name="Farra Play [Mirror 2]" tvg-logo="https://i.imgur.com/bXWzstH.png" tvg-country="PY" tvg-language="Spanish" group-title="Music",Farra Play [Mirror 2]
+http://159.203.148.226/live/farra.m3u8
 #EXTINF:-1 tvg-id="Gen.py@SD" tvg-name="Gen" tvg-logo="https://i.imgur.com/vEMnZF4.png" tvg-country="PY" tvg-language="Spanish" group-title="General",Gen
 #EXTVLCOPT:http-referrer=https%3A//gentv.desdepylabs.com/External/gentv
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%253A%2F%2Fgentv.desdepylabs.com%2FExternal%2Fgentv
@@ -55,75 +48,57 @@ https://tv-omega-nine.vercel.app/hls/live.m3u8
 https://stmv6.voxtvhd.com.br/losangeles/losangeles/playlist.m3u8
 #EXTINF:-1 tvg-id="MegaTV.py@SD" tvg-name="Mega TV" tvg-logo="https://i.imgur.com/CaA7l86.png" tvg-country="PY" tvg-language="Spanish" group-title="News",Mega TV
 https://www.desde-paraguay.com/mega.m3u8
-#EXTINF:-1 tvg-id="MonumentalTV.py@SD" tvg-name="Monumental TV" tvg-logo="https://i.imgur.com/kEcOYML.png" tvg-country="PY" tvg-language="Spanish" group-title="General",Monumental TV
-#EXTVLCOPT:http-referrer=https://www.monumental.com.py/
-#EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Fwww.monumental.com.py%2F
-#EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Fwww.monumental.com.py%2F
-https://copacogen.desdeparaguay.net/monumentaltv/monumentaltv_alta/playlist.m3u8?admin=tvaccion
 #EXTINF:-1 tvg-id="NextHD.py@SD" tvg-name="Next HD" tvg-logo="https://i.imgur.com/c2rF3SS.png" tvg-country="PY" tvg-language="Spanish" group-title="Movies",Next HD [1080p]
 https://live.enhdtv.com:19360/nexthd/nexthd.m3u8
-#EXTINF:-1 tvg-id="NPY.py@SD" tvg-name="NPY" tvg-logo="https://i.imgur.com/pUEkaiW.png" tvg-country="PY" tvg-language="Spanish" group-title="News",NPY
-#EXTVLCOPT:http-referrer=https://www.npy.com.py/
-#EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Fwww.npy.com.py%2F
-#EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Fwww.npy.com.py%2F
-https://copacogen.desdeparaguay.net/npy/npy_py_alta/playlist.m3u8?admin=tvaccion
 #EXTINF:-1 tvg-id="OasisTV.py@SD" tvg-name="Oasis TV" tvg-logo="https://i.imgur.com/u9umNKp.jpeg" tvg-country="PY" tvg-language="Spanish" group-title="Entertainment",Oasis TV
 https://video.hostingcaaguazu.com:19360/oasistv/oasistv.m3u8
 #EXTINF:-1 tvg-id="OccidentalTV.py@SD" tvg-name="Occidental TV" tvg-logo="https://i.imgur.com/8IRBA9h.png" tvg-country="PY" tvg-language="Spanish" group-title="General",Occidental TV
 https://video.wilohosting.com:19360/occidentaltv/occidentaltv.m3u8
 #EXTINF:-1 tvg-id="OviedoTV.py@SD" tvg-name="Oviedo TV" tvg-logo="https://i.imgur.com/6OlfgSQ.png" tvg-country="PY" tvg-language="Spanish" group-title="General",Oviedo TV
 https://video.wilohosting.com:19360/oviedotv/oviedotv.m3u8
-#EXTINF:-1 tvg-id="ParaguayTV.py@SD" tvg-name="Paraguay TV" tvg-logo="https://i.imgur.com/TWnTZ3c.png" tvg-country="PY" tvg-language="Spanish" group-title="General",Paraguay TV
+#EXTINF:-1 tvg-id="ParaguayTV.py@SD" tvg-name="Paraguay TV" tvg-logo="https://i.imgur.com/TWnTZ3c.png" tvg-country="PY" tvg-language="Spanish" group-title="General",Paraguay TV [1080p]
 https://stream.paraguaytv.gov.py/memfs/bbe36fed-9b49-4d1d-adaa-4bd6d1b2e386.m3u8
-#EXTINF:-1 tvg-id="PopuTV.py@SD" tvg-name="Popu TV" tvg-logo="https://i.imgur.com/UqCogyZ.png" tvg-country="PY" tvg-language="Spanish" group-title="Entertainment",Popu TV
-#EXTVLCOPT:http-referrer=https://www.popular.com.py/
-#EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Fwww.popular.com.py%2F
-#EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Fwww.popular.com.py%2F
-https://copacogen.desdeparaguay.net/universotv/universotv_py_alta/playlist.m3u8?admin=nacion
-#EXTINF:-1 tvg-id="ProductivaTV.py@SD" tvg-name="Productiva TV" tvg-logo="https://i.imgur.com/KXHK7UP.png" tvg-country="PY" tvg-language="Spanish" group-title="Outdoor",Productiva TV [720p]
-https://copacoradios.desdeparaguay.net/productivatv/productivatv_baja/playlist.m3u8?admin=nacion
+#EXTINF:-1 tvg-id="Paravision.py@SD" tvg-name="Paravision" tvg-logo="https://i.imgur.com/yd9Dw2G.png" tvg-country="PY" tvg-language="Spanish" group-title="General",Paravision
+http://45.170.130.224:8000/play/a032/index.m3u8?hls
 #EXTINF:-1 tvg-id="RadioColmenar925FM.py@SD" tvg-name="Radio Colmenar 92.5 FM" tvg-logo="https://i.imgur.com/LniNLO1.jpeg" tvg-country="PY" tvg-language="Spanish" group-title="Music",Radio Colmenar 92.5 FM
 https://tvdatta.com:3041/live/colmenarlive.m3u8
 #EXTINF:-1 tvg-id="RadioGuairaTV.py@SD" tvg-name="Radio Guaira TV" tvg-logo="https://i.imgur.com/kLanG1t.jpeg" tvg-country="PY" tvg-language="Spanish" group-title="General",Radio Guaira TV
 https://tvdatta.com:3991/live/guairatvlive.m3u8
 #EXTINF:-1 tvg-id="RadioSanCristobal887FM.py@SD" tvg-name="Radio San Cristobal 88.7 FM" tvg-logo="https://i.imgur.com/zaJhBdj.png" tvg-country="PY" tvg-language="Spanish" group-title="Music",Radio San Cristobal 88.7 FM
 https://video.wilohosting.com:19360/sancristobalfm/sancristobalfm.m3u8
-#EXTINF:-1 tvg-id="RadioTVElArcadelPacto.py@SD" tvg-name="Radio TV El Arca del Pacto" tvg-logo="https://i.imgur.com/Oq0i3Rb.png" tvg-country="PY" tvg-language="Spanish" group-title="Religious",Radio TV El Arca del Pacto
-https://video.wilohosting.com:19360/radiotvelarcadelpacto/radiotvelarcadelpacto.m3u8
-#EXTINF:-1 tvg-id="RCCTV.py@SD" tvg-name="RCC TV" tvg-logo="https://i.imgur.com/sd9iOIh.png" tvg-country="PY" tvg-language="Spanish" group-title="Religious",RCC TV
-https://copacoradios.desdeparaguay.net/rcctv/rcctv/playlist.m3u8?admin=nacion
+#EXTINF:-1 tvg-id="RBTV.py@SD" tvg-name="RB TV" tvg-logo="https://i.imgur.com/EMFAFX0.png" tvg-country="PY" tvg-language="Spanish" group-title="General",RB TV
+https://video.hostingcaaguazu.com:19360/rbtv/rbtv.m3u8
+#EXTINF:-1 tvg-id="RedInteriorTV.py@SD" tvg-name="Red Interior TV" tvg-logo="https://i.imgur.com/z89GLCw.png" tvg-country="PY" tvg-language="Spanish" group-title="General",Red Interior TV
+https://video.wilohosting.com:19360/redinteriortv/redinteriortv.m3u8
 #EXTINF:-1 tvg-id="RegionalTVYaguaron.py@SD" tvg-name="Regional TV Yaguaron" tvg-logo="https://i.imgur.com/iL5JnSy.jpeg" tvg-country="PY" tvg-language="Spanish" group-title="General",Regional TV Yaguaron
 https://video.hostingcaaguazu.com:19360/regionaltv/regionaltv.m3u8
-#EXTINF:-1 tvg-id="RepublicaTV.py@SD" tvg-name="Republica TV" tvg-logo="https://i.ibb.co/qYRw4JP/Captura.png" tvg-country="PY" tvg-language="Spanish" group-title="General",Republica TV [720p]
-https://rds3.desdeparaguay.net/republicatv/republicatv/playlist.m3u8
 #EXTINF:-1 tvg-id="SenadoTV.py@SD" tvg-name="Senado TV" tvg-logo="https://i.imgur.com/LzgODUS.png" tvg-country="PY" tvg-language="Spanish" group-title="Legislative",Senado TV
 https://vid.hls.protv.ro/liveibu6/liveibu6_highw/index.m3u8?1
 #EXTINF:-1 tvg-id="SNT.py@SD" tvg-name="SNT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/af/SNT_LOGO.jpg" tvg-country="PY" tvg-language="Spanish" group-title="General",SNT
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/113.m3u8
 #EXTINF:-1 tvg-id="SucesoTV.py@SD" tvg-name="Suceso TV" tvg-logo="https://i.imgur.com/BwRNes1.png" tvg-country="PY" tvg-language="Spanish" group-title="News",Suceso TV [720p]
 https://live.enhdtv.com:8081/8060/index.m3u8
+#EXTINF:-1 tvg-id="SURTVItapua.py@SD" tvg-name="SUR TV Itapua" tvg-logo="https://i.imgur.com/ltJQvZd.png" tvg-country="PY" tvg-language="Spanish" group-title="General",SUR TV Itapua
+http://45.170.130.224:8000/play/a036/index.m3u8?hls
 #EXTINF:-1 tvg-id="Telefuturo.py@SD" tvg-name="Telefuturo" tvg-logo="https://i.imgur.com/6lVrFvb.png" tvg-country="PY" tvg-language="Spanish" group-title="General",Telefuturo
 http://158.172.217.18:8000/play/a0ns/index.m3u8
-#EXTINF:-1 tvg-id="Telefuturo.py@SD" tvg-name="Telefuturo [Mirror 2]" tvg-logo="https://i.imgur.com/6lVrFvb.png" tvg-country="PY" tvg-language="Spanish" group-title="General",Telefuturo [Mirror 2]
-#EXTVLCOPT:http-referrer=https://www.telefuturo.com.py
-#EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Fwww.telefuturo.com.py
-#EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Fwww.telefuturo.com.py
-https://copacotf.desdeparaguay.net/telefuturo/telefuturo_py_alta/playlist.m3u8
-#EXTINF:-1 tvg-id="tigo.sports" tvg-name="Tigo Sports+" tvg-logo="" tvg-country="PY" tvg-language="Spanish" group-title="Sports",Tigo Sports+
-http://45.170.130.224:8000/play/a04i/index.m3u8
 #EXTINF:-1 tvg-id="Trece.py@SD" tvg-name="Trece" tvg-logo="https://i.imgur.com/cgIv5QK.png" tvg-country="PY" tvg-language="Spanish" group-title="General",Trece
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/82.m3u8
 #EXTINF:-1 tvg-id="Trece.py@SD" tvg-name="Trece [Mirror 2]" tvg-logo="https://i.imgur.com/cgIv5QK.png" tvg-country="PY" tvg-language="Spanish" group-title="General",Trece [Mirror 2] [720p]
 https://tv.mitvparaguay.com/hls?id=trece&type=hls
 #EXTINF:-1 tvg-id="Tropicalia939FM.py@SD" tvg-name="Tropicalia 93.9 FM" tvg-logo="https://i.imgur.com/oMML5Ue.png" tvg-country="PY" tvg-language="Spanish" group-title="Music",Tropicalia 93.9 FM
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/67.m3u8
+#EXTINF:-1 tvg-id="TVAire.py@SD" tvg-name="TV Aire" tvg-logo="https://i.imgur.com/7gHFKPZ.png" tvg-country="PY" tvg-language="Spanish" group-title="General",TV Aire
+https://video.hostingcaaguazu.com:19360/tvairepy/tvairepy.m3u8
 #EXTINF:-1 tvg-id="TVCamara.py@SD" tvg-name="TV Camara" tvg-logo="https://i.imgur.com/8Jl0h8F.jpeg" tvg-country="PY" tvg-language="Spanish" group-title="Legislative",TV Camara
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/119.m3u8
 #EXTINF:-1 tvg-id="TVCamara.py@SD" tvg-name="TV Camara [Mirror 2]" tvg-logo="https://i.imgur.com/8Jl0h8F.jpeg" tvg-country="PY" tvg-language="Spanish" group-title="Legislative",TV Camara [Mirror 2]
 http://158.172.217.18:8000/play/a00m/index.m3u8
+#EXTINF:-1 tvg-id="TVCamara.py@SD" tvg-name="TV Camara [Mirror 3]" tvg-logo="https://i.imgur.com/8Jl0h8F.jpeg" tvg-country="PY" tvg-language="Spanish" group-title="Legislative",TV Camara [Mirror 3]
+http://45.170.130.224:8000/play/a03x/index.m3u8?hls
+#EXTINF:-1 tvg-id="TVCanindeyu.py@SD" tvg-name="TV Canindeyu" tvg-logo="https://i.imgur.com/cateqjx.jpeg" tvg-country="PY" tvg-language="Spanish" group-title="General",TV Canindeyu
+https://video.hostingcaaguazu.com:19360/tvcanindeyu/tvcanindeyu.m3u8
 #EXTINF:-1 tvg-id="Unicanal.py@SD" tvg-name="Unicanal" tvg-logo="https://i.imgur.com/cgTD2TW.png" tvg-country="PY" tvg-language="Spanish" group-title="News",Unicanal
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/72.m3u8
-#EXTINF:-1 tvg-id="UnionTV.py@SD" tvg-name="Union TV" tvg-logo="https://i.imgur.com/No9YzNC.png" tvg-country="PY" tvg-language="Spanish" group-title="General",Union TV [1080p]
-https://tigocloud.desdeparaguay.net/800tv/800tv/playlist.m3u8
-#EXTINF:-1 tvg-id="VenusMedia.py@SD" tvg-name="Venus Media" tvg-logo="https://i.imgur.com/XwmUbfp.png" tvg-country="PY" tvg-language="Spanish" group-title="Music",Venus Media [1080p]
-https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8
+#EXTINF:-1 tvg-id="UniRadioTV.py@SD" tvg-name="UniRadio TV" tvg-logo="https://i.imgur.com/Co3YrU0.png" tvg-country="PY" tvg-language="Spanish" group-title="Undefined",UniRadio TV
+https://video.hostingcaaguazu.com:19360/uniradiotv/uniradiotv.m3u8

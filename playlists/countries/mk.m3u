@@ -13,6 +13,8 @@ https://t2.tvmak.com/tv/TVSHENJA.m3u8
 https://teve.mk/tvstanici/s1/playlist.m3u8
 #EXTINF:-1 tvg-id="SkyFolkTV.mk" tvg-name="Sky Folk" tvg-logo="https://i.imgur.com/xRw4Hmu.png" tvg-country="MK" tvg-language="Macedonian" group-title="North Macedonia",Sky Folk
 https://skyfolk.mk/live.m3u8
+#EXTINF:-1 tvg-id="SkyFolkTV.mk@SD" tvg-name="Sky Folk [Mirror 2]" tvg-logo="https://i.imgur.com/ya5xpUL.png" tvg-country="MK" tvg-language="Macedonian" group-title="Music",Sky Folk [Mirror 2]
+https://eu.live.skyfolk.mk/live.m3u8
 #EXTINF:-1 tvg-id="TV21.mk" tvg-name="TV 21 Ⓢ Ⓖ" tvg-logo="https://i.imgur.com/IC1f4h3.png" tvg-country="MK" tvg-language="Albanian" group-title="North Macedonia",TV 21 Ⓢ Ⓖ
 https://t2.tvmak.com/tv/TV21MK.m3u8?QScgsh2FfM
 #EXTINF:-1 tvg-id="TV Era" tvg-name="TV Era" tvg-logo="https://i.imgur.com/VA3iIP0.png" tvg-country="MK" tvg-language="Albanian" group-title="ALBANIA",TV Era
@@ -23,5 +25,9 @@ https://t2.tvmak.com/tv/USKANATETOVE.m3u8
 https://t2.tvmak.com/tv/USKANAKERCOVE.m3u8
 #EXTINF:-1 tvg-id="TVZdravkin.mk@SD" tvg-name="TV Zdravkin" tvg-logo="https://i.imgur.com/w4rRUNQ.png" tvg-country="MK" tvg-language="Macedonian" group-title="General",TV Zdravkin
 http://zdravkin.hugo.mk:1935/live/zdravkin/playlist.m3u8
+#EXTINF:-1 tvg-id="вистел" tvg-name="Вистел" tvg-logo="https://i.imgur.com/MbM0E6L.png" tvg-country="MK" tvg-language="English" group-title="North Macedonia",Вистел
+https://live.vtv.mk/live/vtv/chunks.m3u8
 #EXTINF:-1 tvg-id="TV Orbis" tvg-name="Орбис" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6f/Orbis-logo.png" tvg-country="MK" tvg-language="English" group-title="North Macedonia",Орбис [720p]
 http://tvorbis.hugo.mk:1935/live/orbis/index.m3u8
+#EXTINF:-1 tvg-id="Hugo2.mk" tvg-name="Хуго 2" tvg-logo="https://i.imgur.com/yb3xjOZ.png" tvg-country="MK" tvg-language="English" group-title="North Macedonia",Хуго 2
+http://fta.hugo.mk:1935/live/tvhugo/stream/2.m3u8
