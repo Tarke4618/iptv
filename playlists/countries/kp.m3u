@@ -3,8 +3,12 @@
 https://live.koryocdn.org/kctv/index.m3u8
 #EXTINF:-1 tvg-id="KoreanCentralTelevision.kp@HD" tvg-name="Korean Central Television [Mirror 2]" tvg-logo="https://i.imgur.com/p02AEOF.png" tvg-country="KP" tvg-language="Korean" group-title="General",Korean Central Television [Mirror 2] [1080p]
 https://stream.intchoson.com/kctv/index.m3u8
-#EXTINF:-1 tvg-id="KoreanCentralTelevision.kp@HD" tvg-name="Korean Central Television [Mirror 3]" tvg-logo="https://i.imgur.com/p02AEOF.png" tvg-country="KP" tvg-language="Korean" group-title="General",Korean Central Television [Mirror 3]
-https://stream.intchoson.com/kctv/main_stream.m3u8
+#EXTINF:-1 tvg-id="KoreanCentralTelevision.kp@SD" tvg-name="Korean Central Television [Mirror 3]" tvg-logo="https://i.imgur.com/p02AEOF.png" tvg-country="KP" tvg-language="Korean" group-title="General",Korean Central Television [Mirror 3]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://kcnawatch.org/
+#EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20Chrome%2F143.0.0.0%20Safari%2F537.36&Referer=https%3A%2F%2Fkcnawatch.org%2F
+#EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20Chrome%2F143.0.0.0%20Safari%2F537.36&Referer=https%3A%2F%2Fkcnawatch.org%2F
+https://streamer.nknews.org/tvhls/stream.m3u8
 #EXTINF:-1 tvg-id="RyongnamsanTelevision.kp@HD" tvg-name="Ryongnamsan Television" tvg-logo="https://i.imgur.com/1BHJjY4.png" tvg-country="KP" tvg-language="Korean" group-title="Education",Ryongnamsan Television [1080p]
 https://live.koryocdn.org/ryongnamsan/index.m3u8
 #EXTINF:-1 tvg-id="SportsTelevision.kp@HD" tvg-name="Sports Television" tvg-logo="https://i.imgur.com/HvFpGeH.png" tvg-country="KP" tvg-language="Korean" group-title="Sports",Sports Television [1080p]

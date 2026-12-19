@@ -11,7 +11,21 @@ https://vod.tv7.fi/tv7-se/_definst_/smil:tv7-se.smil/playlist.m3u8
 https://vod.tv7.fi/tv7-se/smil:tv7-se.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Kanal10.se" tvg-name="Kanal 10 Sverige" tvg-logo="https://i.imgur.com/vlh699v.png" tvg-country="SE" tvg-language="Swedish" group-title="Sweden",Kanal 10 Sverige [1080p]
 https://rrr.sz.xlcdn.com/?account=cn_kanal10media&file=live_transcoded&type=live&service=wowza&protocol=https&output=playlist.m3u8
-#EXTINF:-1 tvg-id="NarTV.fi@SD" tvg-name="NärTV" tvg-logo="https://i.imgur.com/Ht5yePq.png" tvg-country="FI" tvg-language="Swedish" group-title="General",NärTV
+#EXTINF:-1 tvg-id="Kanal5.se@SD" tvg-name="Kanal 5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d3/Kanal_5_%26_TV5_Logo_2024.svg" tvg-country="SE" tvg-language="Swedish" group-title="Entertainment",Kanal 5 [720p]
+http://edge01.cdn.omxx.net/live/se/se/unit/kanal_5/index.m3u8
+#EXTINF:-1 tvg-id="Kanal9.se@SD" tvg-name="Kanal 9" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/df/Kanal_9_Logo_2024.svg" tvg-country="SE" tvg-language="Swedish" group-title="Entertainment",Kanal 9 [720p]
+http://edge01.cdn.omxx.net/live/se/se/unit/kanal_9/index.m3u8
+#EXTINF:-1 tvg-id="NarTV.fi@SD" tvg-name="Nar-TV" tvg-logo="https://i.imgur.com/Ht5yePq.png" tvg-country="FI" tvg-language="Swedish" group-title="General",Nar-TV
 https://streaming.nartv.fi/live/ngrp:NAR_TV.stream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="Sundskanalen.se" tvg-name="Sundskanalen" tvg-logo="https://i.imgur.com/8uT0p3q.jpg" tvg-country="SE" tvg-language="Swedish" group-title="Sweden",Sundskanalen
 https://stream.sundskanalen.se/live/view/index.m3u8
+#EXTINF:-1 tvg-id="SVT1.se@SD" tvg-name="SVT1" tvg-logo="https://i.imgur.com/j6KusQX.png" tvg-country="SE" tvg-language="Swedish" group-title="Undefined",SVT1 [720p]
+http://edge01.cdn.omxx.net/live/se/se/unit/svt_1/index.m3u8
+#EXTINF:-1 tvg-id="SVT2.se@SD" tvg-name="SVT2" tvg-logo="https://i.imgur.com/pGWvCxp.png" tvg-country="SE" tvg-language="Swedish" group-title="Undefined",SVT2 [720p]
+http://edge01.cdn.omxx.net/live/se/se/unit/svt_2/index.m3u8
+#EXTINF:-1 tvg-id="VSportGolf.se@SD" tvg-name="V Sport Golf" tvg-logo="https://i.imgur.com/wCw8Pmz.png" tvg-country="SE" tvg-language="Swedish" group-title="Sports",V Sport Golf [480p]
+http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_golf/index.m3u8
+#EXTINF:-1 tvg-id="VSportMotor.se@SD" tvg-name="V Sport Motor" tvg-logo="https://i.imgur.com/zspl8AY.png" tvg-country="SE" tvg-language="Swedish" group-title="Sports",V Sport Motor [1080p]
+http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_motor/index.m3u8
+#EXTINF:-1 tvg-id="VSportVinter.se@SD" tvg-name="V Sport Vinter" tvg-logo="https://i.imgur.com/1vtjktv.png" tvg-country="SE" tvg-language="Swedish" group-title="Sports",V Sport Vinter [1080p]
+http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_vinter/index.m3u8

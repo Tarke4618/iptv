@@ -5,8 +5,6 @@
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36&Referer=https%3A%2F%2Fcdn.maksnet.tv%2Fem%2Fcubesanewz-secure%2F
 #EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36&Referer=https%3A%2F%2Fcdn.maksnet.tv%2Fem%2Fcubesanewz-secure%2F
 https://edge-rs-01.maksnet.tv/cubesanewz-secure/smil:cubesanewz-secure.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="APATV.az" tvg-name="APA TV" tvg-logo="https://i.imgur.com/2CSW4V4.png" tvg-country="AZ" tvg-language="Azerbaijani" group-title="News",APA TV [1080p]
-http://stream.apa.tv/apastream/index.m3u8
 #EXTINF:-1 tvg-id="ARB24.az@SD" tvg-name="ARB 24" tvg-logo="https://i.imgur.com/mtvIFyq.png" tvg-country="AZ" tvg-language="Azerbaijani" group-title="News",ARB 24 [1080p]
 https://operativmm.az/tvs/arb24/stream/index.m3u8
 #EXTINF:-1 tvg-id="AyazTV.az@SD" tvg-name="Ayaz TV" tvg-logo="https://www.ayaztv.com/storage/assets/site_logo.png" tvg-country="AZ" tvg-language="Azerbaijani" group-title="General",Ayaz TV [1080p]
@@ -26,6 +24,8 @@ https://rtmp.baku.tv/hls/bakutv.m3u8
 #EXTINF:-1 tvg-id="BakuTV.az" tvg-name="Baku TV [Mirror 2]" tvg-logo="https://i.imgur.com/r4FzxSg.png" tvg-country="AZ" tvg-language="Azerbaijani" group-title="News",Baku TV [Mirror 2]
 https://rtmp.baku.tv/hls/bakutv_1080p.m3u8
 #EXTINF:-1 tvg-id="ELTV.az" tvg-name="EL TV" tvg-logo="https://i.imgur.com/tTlokZ2.png" tvg-country="AZ" tvg-language="Azerbaijani" group-title="General",EL TV
+http://85.132.53.162:1935/live/eltv/playlist.m3u8
+#EXTINF:-1 tvg-id="ELTV.az" tvg-name="EL TV [Mirror 2]" tvg-logo="https://i.imgur.com/tTlokZ2.png" tvg-country="AZ" tvg-language="Azerbaijani" group-title="General",EL TV [Mirror 2]
 https://live.eltv.az/live/eltv/playlist.m3u8
 #EXTINF:-1 tvg-id="KanalS.az@SD" tvg-name="Kanal S" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Kanal%20S.png" tvg-country="AZ" tvg-language="Azerbaijani" group-title="General",Kanal S
 https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
