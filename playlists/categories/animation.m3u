@@ -1,6 +1,4 @@
 #EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz"
-#EXTINF:-1 tvg-id="3ABNKids.us@SD" tvg-name="3ABN Kids" tvg-logo="https://i.imgur.com/z3npqO1.png" tvg-country="US" tvg-language="English" group-title="Animation;Kids;Religious",3ABN Kids [720p]
-https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ADNTVPlus.fr@SD" tvg-name="ADN TV+" tvg-logo="https://i.imgur.com/HQZQyWt.png" tvg-country="FR" tvg-language="French" group-title="Animation",ADN TV+ [720p]
 https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8
 #EXTINF:-1 tvg-id="AdultSwimAquaTeenHungerForce.us@SD" tvg-name="Adult Swim Aqua Teen Hunger Force" tvg-logo="https://i.imgur.com/cvnniFH.png" tvg-country="US" tvg-language="English" group-title="Animation",Adult Swim Aqua Teen Hunger Force [1080p]
@@ -31,30 +29,38 @@ https://live.antenna-tv.com/multfilmy/index.m3u8
 https://jmp2.uk/plu-61c09b48d6d97900076e91c5.m3u8
 #EXTINF:-1 tvg-id="Avatar.de@GB" tvg-name="Avatar" tvg-logo="https://images.pluto.tv/channels/656df599c0fc8800089c75ab/colorLogoPNG.png" tvg-country="DE" tvg-language="English" group-title="Animation;Kids;Series",Avatar
 https://jmp2.uk/plu-656df599c0fc8800089c75ab.m3u8
+#EXTINF:-1 tvg-id="MrBeanAnimated.uk@FR" tvg-name="Banijay Mr Bean Animé" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png" tvg-country="United States" tvg-language="English" group-title="Animation;Kids",Banijay Mr Bean Animé [1080p]
+https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanfrcc-rakutenfr/playlist.m3u8
 #EXTINF:-1 tvg-id="blues.tv" tvg-name="Blues TV" tvg-logo="" tvg-country="US" tvg-language="English" group-title="Animation",Blues TV [720p]
 https://2-fss-2.streamhoster.com/pl_138/205510-3094608-1/playlist.m3u8
-#EXTINF:-1 tvg-id="BotflixKids.us@HD" tvg-name="Botflix Kids" tvg-logo="https://botflixkids.com/assets/img/bk-badge-160.webp" tvg-country="US" tvg-language="English" group-title="Animation",Botflix Kids [1080p]
+#EXTINF:-1 tvg-id="BotflixKids.us@HD" tvg-name="Botflix Kids" tvg-logo="https://botflixkids.com/assets/img/bk-badge-160.webp" tvg-country="US" tvg-language="English" group-title="Animation;Kids",Botflix Kids [1080p]
 https://hls.botflix.tv/kids/index.m3u8
-#EXTINF:-1 tvg-id="BotflixTV.us@HD" tvg-name="Botflix TV" tvg-logo="https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp" tvg-country="US" tvg-language="English" group-title="Animation",Botflix TV [1080p]
+#EXTINF:-1 tvg-id="BotflixTV.us@HD" tvg-name="Botflix TV" tvg-logo="https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp" tvg-country="US" tvg-language="English" group-title="Animation;Entertainment",Botflix TV [1080p]
 https://hls.botflix.tv/tv/index.m3u8
+#EXTINF:-1 tvg-id="CartoonCartoons.us@SD" tvg-name="Cartoon Cartoons" tvg-logo="https://cartooncartoons.thatsoretro.com/logo" tvg-country="US" tvg-language="English" group-title="Animation",Cartoon Cartoons [1080p]
+https://cartooncartoons.thatsoretro.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="CartoonNetwork.tr@SD" tvg-name="Cartoon Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-country="TR" tvg-language="Turkish" group-title="Animation",Cartoon Network
 http://176.65.153.40:6002/play/a013/index.m3u8
 #EXTINF:-1 tvg-id="CartoonNetwork.uk@SD" tvg-name="Cartoon Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-country="UK" tvg-language="English" group-title="Animation;Kids",Cartoon Network [1080p]
 http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8
-#EXTINF:-1 tvg-id="CartoonNetworkAsia.sg@HD" tvg-name="Cartoon Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-country="United States" tvg-language="English" group-title="Animation;Kids",Cartoon Network [720p]
+#EXTINF:-1 tvg-id="CartoonNetwork.us@East" tvg-name="Cartoon Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-country="US" tvg-language="English" group-title="Animation;Kids",Cartoon Network
+https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkArabic.ae@SD" tvg-name="Cartoon Network Arabic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Cartoon_Network_Arabic_logo.png/960px-Cartoon_Network_Arabic_logo.png" tvg-country="AE" tvg-language="Arabic" group-title="Animation",Cartoon Network Arabic
+http://149.100.11.252:8000/play/a056/index.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkAsia.sg@HD" tvg-name="Cartoon Network Asia HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-country="SG" tvg-language="English" group-title="Animation;Kids",Cartoon Network Asia HD [720p]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F144.0.0.0%20Safari%2F537.36
 #EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F144.0.0.0%20Safari%2F537.36
 https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
-#EXTINF:-1 tvg-id="CartoonNetwork.us@East" tvg-name="Cartoon Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-country="US" tvg-language="English" group-title="Animation;Kids",Cartoon Network
-https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8
 #EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@CzechRepublic" tvg-name="Cartoon Network CEE Czech Republic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-country="UK" tvg-language="Hungarian" group-title="Animation;Kids",Cartoon Network CEE Czech Republic
 http://88.212.7.14/live/test_cartoon_network_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="CartoonNetwork.us@East" tvg-name="Cartoon Network East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-country="US" tvg-language="English" group-title="Animation",Cartoon Network East
 https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@Brazil" tvg-name="Cartoon Network Latin America Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-country="US" tvg-language="Portuguese" group-title="Animation",Cartoon Network Latin America Brazil [1080p]
+http://15.204.246.24:8080/CartoonNetworkHD/index.m3u8
 #EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@Brazil" tvg-name="Cartoon Network Latin America Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-country="US" tvg-language="Spanish" group-title="Animation",Cartoon Network Latin America Brazil [720p]
 https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8
-#EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@Brazil" tvg-name="Cartoon Network Latin America Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-country="US" tvg-language="Portuguese" group-title="Animation",Cartoon Network Latin America Brazil
+#EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@Brazil" tvg-name="Cartoon Network Latin America Brazil [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-country="US" tvg-language="Portuguese" group-title="Animation",Cartoon Network Latin America Brazil [Mirror 2]
 https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@Brazil" tvg-name="Cartoon Network Latin America Brazil [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-country="US" tvg-language="Spanish" group-title="Animation",Cartoon Network Latin America Brazil [Mirror 2]
 https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a3/mono.m3u8
@@ -63,8 +69,10 @@ https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a3/mono.m3u8
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Linux%3B%20Android%2016%3B%20Pixel%2010%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F158.0.0.0%20Mobile%20Safari%2F537.36
 #EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Linux%3B%20Android%2016%3B%20Pixel%2010%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F158.0.0.0%20Mobile%20Safari%2F537.36
 https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8
-#EXTINF:-1 tvg-id="CartoonNetworkMENA.uk@SD" tvg-name="Cartoon Network MENA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-country="UK" tvg-language="English" group-title="Animation",Cartoon Network MENA [720p]
+#EXTINF:-1 tvg-id="CartoonNetworkMENA.uk@SD" tvg-name="Cartoon Network MENA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-country="UK" tvg-language="English" group-title="Animation",Cartoon Network MENA [1080p]
 http://edge01.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8
+#EXTINF:-1 tvg-id="CartoonNetwork.us@West" tvg-name="Cartoon Network West" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-country="US" tvg-language="English" group-title="Animation;Kids",Cartoon Network West [720p]
+http://212.5.144.156:8080/cartoon/index.m3u8
 #EXTINF:-1 tvg-id="Cartoonito.uk@SD" tvg-name="Cartoonito" tvg-logo="https://i.imgur.com/B29D2s1.png" tvg-country="UK" tvg-language="English" group-title="Animation;Kids",Cartoonito [480p]
 http://85.237.89.70:9590/uk-s/Cartoonito-HD/index.m3u8
 #EXTINF:-1 tvg-id="CartoonitoAsia.sg@HD" tvg-name="Cartoonito Asia HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" tvg-country="SG" tvg-language="English" group-title="Animation;Kids",Cartoonito Asia HD [720p]
@@ -81,7 +89,7 @@ https://cdnbarinas.tvzamora.com/cartoonito/index.m3u8
 http://200.50.155.180:8010/play/cartoonito/index.m3u8
 #EXTINF:-1 tvg-id="CartoonitoLatinAmerica.us@Brazil" tvg-name="Cartoonito Latin America Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" tvg-country="US" tvg-language="Spanish" group-title="Animation",Cartoonito Latin America Brazil [720p]
 https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8
-#EXTINF:-1 tvg-id="CartoonitoMENA.uk@SD" tvg-name="Cartoonito MENA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" tvg-country="UK" tvg-language="English" group-title="Animation;Kids",Cartoonito MENA [720p]
+#EXTINF:-1 tvg-id="CartoonitoMENA.uk@SD" tvg-name="Cartoonito MENA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" tvg-country="UK" tvg-language="English" group-title="Animation;Kids",Cartoonito MENA [1080p]
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8
 #EXTINF:-1 tvg-id="ComedyCentralSouthPark.us@BR" tvg-name="Comedy Central South Park" tvg-logo="https://images.pluto.tv/channels/609ae66b359b270007869ff1/colorLogoPNG_1733160636316.png" tvg-country="US" tvg-language="Portuguese" group-title="Animation;Comedy",Comedy Central South Park
 https://jmp2.uk/plu-609ae66b359b270007869ff1.m3u8
@@ -89,26 +97,30 @@ https://jmp2.uk/plu-609ae66b359b270007869ff1.m3u8
 https://jmp2.uk/plu-609ae5cd48d3200007b0a98e.m3u8
 #EXTINF:-1 tvg-id="Crunchyroll.us@SD" tvg-name="Crunchyroll" tvg-logo="https://i.imgur.com/2FlIQUO.png" tvg-country="US" tvg-language="English" group-title="Animation",Crunchyroll
 https://jmp2.uk/plu-65652f7fc0fc88000883537a.m3u8
-#EXTINF:-1 tvg-id="DetectiveConan.us@Spain" tvg-name="Detective Conan" tvg-logo="https://images.pluto.tv/channels/629a066860ef810008267b70/solidLogoPNG.png?w=512" tvg-country="US" tvg-language="Spanish" group-title="Animation;Kids",Detective Conan
-https://jmp2.uk/plu-629a066860ef810008267b70.m3u8
 #EXTINF:-1 tvg-id="DetectiveConan.us@France" tvg-name="Detective Conan France" tvg-logo="https://images.pluto.tv/channels/62f3e8ad2a8e8000077b013d/colorLogoPNG.png?w=512" tvg-country="US" tvg-language="Spanish" group-title="Animation;Kids",Detective Conan France
 https://jmp2.uk/plu-62f3e8ad2a8e8000077b013d.m3u8
-#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-name="Disney Channel Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" tvg-country="AR" tvg-language="Portuguese" group-title="Animation",Disney Channel Latin America [1080p]
-https://cdnbarinas.tvzamora.com/disneychannel/index.m3u8
+#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-name="Disney Channel Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" tvg-country="AR" tvg-language="Spanish" group-title="Animation",Disney Channel Latin America
+http://190.14.10.19:16000/play/a06z/index.m3u8
+#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar" tvg-name="Disney Channel Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" tvg-country="AR" tvg-language="Portuguese" group-title="Animation",Disney Channel Latin America [1080p]
+http://45.171.108.253:8888/DISNEY_CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-name="Disney Channel Latin America [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" tvg-country="AR" tvg-language="Spanish" group-title="Animation",Disney Channel Latin America [Mirror 2]
 http://38.250.174.39:8199/play/a03h/index.m3u8
-#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar" tvg-name="Disney Channel Latin America [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" tvg-country="AR" tvg-language="Portuguese" group-title="Animation",Disney Channel Latin America [Mirror 2] [1080p]
-http://45.171.108.253:8888/DISNEY_CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-name="Disney Channel Latin America [Mirror 3]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" tvg-country="AR" tvg-language="Spanish" group-title="Animation",Disney Channel Latin America [Mirror 3]
 http://45.185.163.75:8000/play/a02j/index.m3u8
+#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Mexico" tvg-name="Disney Channel Latin America Mexico" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" tvg-country="AR" tvg-language="Spanish" group-title="Animation",Disney Channel Latin America Mexico
+http://45.166.93.156:9999/play/a0f3/index.m3u8
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@North" tvg-name="Disney Channel Latin America North" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" tvg-country="AR" tvg-language="Spanish" group-title="Animation",Disney Channel Latin America North [1080p]
 http://138.121.15.230:9002/DISNEY-CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar@Panregional" tvg-name="Disney Jr. Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" tvg-country="AR" tvg-language="Spanish" group-title="Animation",Disney Jr. Latin America [480p]
 http://190.93.224.42/DISNEY-JR/index.m3u8
+#EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar@NorthHD" tvg-name="Disney Jr. Latin America North HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" tvg-country="AR" tvg-language="Portuguese" group-title="Animation",Disney Jr. Latin America North HD
+http://181.78.14.26:4000/play/a073/index.m3u8
 #EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar@South" tvg-name="Disney Jr. Latin America South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" tvg-country="AR" tvg-language="Portuguese" group-title="Animation",Disney Jr. Latin America South
 http://45.185.163.75:8000/play/a016/index.m3u8
-#EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar@South" tvg-name="Disney Jr. Latin America South [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" tvg-country="AR" tvg-language="Portuguese" group-title="Animation",Disney Jr. Latin America South [Mirror 2] [1080p]
+#EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar@South" tvg-name="Disney Jr. Latin America South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" tvg-country="AR" tvg-language="Spanish" group-title="Animation",Disney Jr. Latin America South [1080p]
 https://cdnbarinas.tvzamora.com/disneyjr/index.m3u8
+#EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar@South" tvg-name="Disney Jr. Latin America South [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" tvg-country="AR" tvg-language="Spanish" group-title="Animation",Disney Jr. Latin America South [Mirror 2] [1080p]
+http://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
 #EXTINF:-1 tvg-id="DreamWorksChannelLatinAmerica.us@SD" tvg-name="DreamWorks Channel Latin America" tvg-logo="https://i.imgur.com/mZnH8ep.png" tvg-country="US" tvg-language="Portuguese" group-title="Animation",DreamWorks Channel Latin America [1080p]
 http://138.121.15.230:9002/DREAMWORKS/index.m3u8
 #EXTINF:-1 tvg-id="DreamWorksChannelLatinAmerica.us@Brazil" tvg-name="DreamWorks Channel Latin America Brazil" tvg-logo="https://i.imgur.com/mZnH8ep.png" tvg-country="US" tvg-language="Spanish" group-title="Animation",DreamWorks Channel Latin America Brazil [1080p]
@@ -128,13 +140,15 @@ https://31u.duckdns.org/hls/stream.m3u8
 #EXTINF:-1 tvg-id="Gong.fr@SD" tvg-name="Gong" tvg-logo="https://i.imgur.com/lA9UFMG.png" tvg-country="FR" tvg-language="French" group-title="Animation",Gong
 https://amg01596-gongnetworks-gong-ono-vh5f2.amagi.tv/1080p-vtt/index.m3u8
 #EXTINF:-1 tvg-id="HasbroLegends.us" tvg-name="Hasbro Legends" tvg-logo="https://i.imgur.com/JDM9rEV.png" tvg-country="United States" tvg-language="English" group-title="Animation",Hasbro Legends [1080p]
-https://amg00461-amg00461c11-tclideo-na-10449.playouts.now.amagi.tv/playlist/amg00461-entertainmentone-hasbrolegends-tclideona/playlist.m3u8?device[did]={{DID}}&appname={{appName}}&app_bundle={{appBundle}}&app_package={{appPackage}}&app_domain={{AppDomain}}&app_version={{AppVersion}}&app_store_url={{AppStoreUrl}}&device[dnt]={{DNT}}&us_privacy={{UsPrivacy}}&gdpr={{Gdpr}}&device_make={{DeviceMake}}&device_model={{DeviceModel}}&operating_system={{operatingSystem}}&player_width={{PlayerWidth}}&player_height={{PlayerHeight}}&cb={{CB}}&live_stream={{LiveStream}}&ic={{IC}}&ua={{UA}}&app_cat={{AppCat}}&ifa_type={{IfaType}}&coppa={{COPPA}}&gdpr_consent={{GdprConsent}}
+https://amg00461-eone-amg00461c11-firetv-us-10109.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="HasbroLegends.us@SD" tvg-name="Hasbro Legends" tvg-logo="https://i.imgur.com/JDM9rEV.png" tvg-country="US" tvg-language="English" group-title="Animation;Kids",Hasbro Legends [1080p]
 https://amg02713-amg02713c11-amgplt0852.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg02713-amg02713c11-amgplt0852/playlist.m3u8
 #EXTINF:-1 tvg-id="HasbroLegends.us" tvg-name="Hasbro Legends [Mirror 2]" tvg-logo="https://i.imgur.com/JDM9rEV.png" tvg-country="United States" tvg-language="English" group-title="Animation",Hasbro Legends [Mirror 2] [1080p]
-https://amg00461-eone-amg00461c11-firetv-us-10109.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="JeemTV.qa@SD" tvg-name="JeemTV" tvg-logo="https://i.imgur.com/dvCrNQ8.png" tvg-country="QA" tvg-language="Arabic" group-title="Animation;Kids",JeemTV [720p]
+https://amg00461-amg00461c11-tclideo-na-10449.playouts.now.amagi.tv/playlist/amg00461-entertainmentone-hasbrolegends-tclideona/playlist.m3u8?device[did]={{DID}}&appname={{appName}}&app_bundle={{appBundle}}&app_package={{appPackage}}&app_domain={{AppDomain}}&app_version={{AppVersion}}&app_store_url={{AppStoreUrl}}&device[dnt]={{DNT}}&us_privacy={{UsPrivacy}}&gdpr={{Gdpr}}&device_make={{DeviceMake}}&device_model={{DeviceModel}}&operating_system={{operatingSystem}}&player_width={{PlayerWidth}}&player_height={{PlayerHeight}}&cb={{CB}}&live_stream={{LiveStream}}&ic={{IC}}&ua={{UA}}&app_cat={{AppCat}}&ifa_type={{IfaType}}&coppa={{COPPA}}&gdpr_consent={{GdprConsent}}
+#EXTINF:-1 tvg-id="JeemTV.qa@SD" tvg-name="JeemTV" tvg-logo="https://i.imgur.com/dvCrNQ8.png" tvg-country="QA" tvg-language="Arabic" group-title="Animation",JeemTV [1080p]
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_jeem_hd/index.m3u8
+#EXTINF:-1 tvg-id="KuriakosKids.pt@SD" tvg-name="Kuriakos Kids" tvg-logo="https://i.imgur.com/SRX6EPY.png" tvg-country="PT" tvg-language="Portuguese" group-title="Animation;Kids;Religious",Kuriakos Kids [1080p]
+https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="LAMIL35TV.ar@SD" tvg-name="LAMIL35 TV" tvg-logo="https://i.pinimg.com/736x/2d/fa/25/2dfa25f5d2e4d5c19886a3a263706317.jpg" tvg-country="AR" tvg-language="Spanish" group-title="Animation;Classic;Entertainment",LAMIL35 TV
 #EXTVLCOPT:http-referrer=https://www.lamil35.com.ar/
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Fwww.lamil35.com.ar%2F
@@ -148,24 +162,22 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mangas/live.livx/playlist.m3u8
 https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8
 #EXTINF:-1 tvg-id="MCN6MusicChannel.us@SD" tvg-name="MCN6 Music Channel" tvg-logo="https://i.imgur.com/j6IiysJ.png" tvg-country="US" tvg-language="English" group-title="Animation;Kids;Music",MCN6 Music Channel [1080p]
 https://d18fcxaqfnwjhj.cloudfront.net/CDN_Ingest/MCN6_MUSIC.smil/Playlist.m3u8
-#EXTINF:-1 tvg-id="Minimax.ro@SD" tvg-name="Minimax" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/ba/Minimax_2021.svg" tvg-country="RO" tvg-language="Romanian" group-title="Animation;Kids",Minimax
-https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/minimaxy/usergendxny9zrnd.m3u8
-#EXTINF:-1 tvg-id="MrBeanAnimated.uk@ES" tvg-name="Mr Bean Animated ES" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png" tvg-country="UK" tvg-language="English" group-title="Animation;Kids",Mr Bean Animated ES [1080p]
-https://amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanescc-rakutenes/playlist.m3u8
-#EXTINF:-1 tvg-id="MrBeanAnimated.uk@FR" tvg-name="Mr Bean Animated FR" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png" tvg-country="UK" tvg-language="English" group-title="Animation;Kids",Mr Bean Animated FR [1080p]
-https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanfrcc-rakutenfr/playlist.m3u8
-#EXTINF:-1 tvg-id="MrBeanAnimated.uk@IT" tvg-name="Mr Bean Animated IT" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png" tvg-country="UK" tvg-language="English" group-title="Animation;Kids",Mr Bean Animated IT [1080p]
-https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/playlist.m3u8
-#EXTINF:-1 tvg-id="MrBeanAnimated.uk@English" tvg-name="Mr. Bean Animated" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png" tvg-country="UK" tvg-language="English" group-title="Animation",Mr. Bean Animated [1080p]
-https://amg00627-amg00627c23-samsung-gb-3927.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="MrBeanAnimated.uk@English" tvg-name="Mr. Bean Animated [Mirror 2]" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png" tvg-country="UK" tvg-language="English" group-title="Animation;Kids",Mr. Bean Animated [Mirror 2] [1080p]
+#EXTINF:-1 tvg-id="MeTVToons.us@SD" tvg-name="MeTV Toons" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/MeTV_Toons.png/250px-MeTV_Toons.png" tvg-country="US" tvg-language="English" group-title="Animation",MeTV Toons
+https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8
+#EXTINF:-1 tvg-id="MrBeanAnimated.uk@English" tvg-name="Mr Bean Animated" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png" tvg-country="UK" tvg-language="English" group-title="Animation;Kids",Mr Bean Animated [1080p]
 https://amg00627-amg00627c23-samsung-au-4110.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="MrBeanAnimated.uk" tvg-name="Mr. Bean Animated [Mirror 3]" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png" tvg-country="UK" tvg-language="English" group-title="Animation",Mr. Bean Animated [Mirror 3] [1080p]
+#EXTINF:-1 tvg-id="MrBeanAnimated.uk@English" tvg-name="Mr Bean Animated [Mirror 2]" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png" tvg-country="UK" tvg-language="English" group-title="Animation",Mr Bean Animated [Mirror 2] [1080p]
+https://amg00627-amg00627c23-samsung-gb-3927.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="MrBeanAnimated.uk" tvg-name="Mr Bean Animated [Mirror 3]" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png" tvg-country="UK" tvg-language="English" group-title="Animation",Mr Bean Animated [Mirror 3] [1080p]
 https://amg00627-amg00627c23-samsung-au-4110.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanuk-samsungau/playlist.m3u8
-#EXTINF:-1 tvg-id="MrBeanAnimated.uk@English" tvg-name="Mr. Bean Anime" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png" tvg-country="UK" tvg-language="English" group-title="Animation",Mr. Bean Anime [1080p]
+#EXTINF:-1 tvg-id="MrBeanAnimated.uk@English" tvg-name="Mr. Bean Anime" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png" tvg-country="United States" tvg-language="English" group-title="Animation",Mr. Bean Anime [1080p]
 https://amg00627-amg00627c28-rakuten-uk-3984.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanukcc-rakutenuk/playlist.m3u8
-#EXTINF:-1 tvg-id="Naruto.us" tvg-name="Naruto [Mirror 2]" tvg-logo="https://i.imgur.com/M8X3Kvc.png" tvg-country="US" tvg-language="English" group-title="Animation",Naruto [Mirror 2] [1080p]
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00609-palatinmediafil-naruto-lgde/playlist.m3u8
+#EXTINF:-1 tvg-id="MrBeanAnimated.uk@IT" tvg-name="Mr. Bean Anime Italy" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png" tvg-country="United States" tvg-language="English" group-title="Animation;Kids",Mr. Bean Anime Italy [1080p]
+https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/playlist.m3u8
+#EXTINF:-1 tvg-id="MrBeanAnimated.uk@ES" tvg-name="Mr. Bean Anime Spain" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png" tvg-country="United States" tvg-language="English" group-title="Animation;Kids",Mr. Bean Anime Spain [1080p]
+https://amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanescc-rakutenes/playlist.m3u8
+#EXTINF:-1 tvg-id="Naruto.us" tvg-name="Naruto [Mirror 3]" tvg-logo="https://i.imgur.com/M8X3Kvc.png" tvg-country="US" tvg-language="English" group-title="Animation",Naruto [Mirror 3] [1080p]
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00609-palatinmediafil-naruto-lgat/playlist.m3u8
 #EXTINF:-1 tvg-id="Naruto.us@Brazil" tvg-name="Naruto Brazil" tvg-logo="https://i.imgur.com/M8X3Kvc.png" tvg-country="US" tvg-language="English" group-title="Animation",Naruto Brazil
 https://jmp2.uk/plu-5f6df5a173d7340007c559f7.m3u8
 #EXTINF:-1 tvg-id="Narutoenespanol.us@SD" tvg-name="Naruto en espanol" tvg-logo="https://i.imgur.com/hG8F0RY.png" tvg-country="US" tvg-language="Spanish" group-title="Animation",Naruto en espanol
@@ -192,7 +204,7 @@ https://jmp2.uk/plu-680ba8992472a7200a183eb5.m3u8
 https://toy.vcdn.fyi/placid/index.m3u8
 #EXTINF:-1 tvg-id="PlimPlim.ar@SD" tvg-name="Plim Plim" tvg-logo="https://i.imgur.com/MYc8srh.png" tvg-country="AR" tvg-language="Spanish" group-title="Animation",Plim Plim
 http://200.115.120.1:8000/play/ca091/index.m3u8
-#EXTINF:-1 tvg-id="PlimPlim.ar@SD" tvg-name="Plim Plim [Mirror 2]" tvg-logo="https://i.imgur.com/MYc8srh.png" tvg-country="AR" tvg-language="Spanish" group-title="Animation;Kids",Plim Plim [Mirror 2]
+#EXTINF:-1 tvg-id="PlimPlim.ar@SD" tvg-name="Plim Plim [Mirror 2]" tvg-logo="https://i.imgur.com/MYc8srh.png" tvg-country="AR" tvg-language="Spanish" group-title="Animation",Plim Plim [Mirror 2]
 http://45.70.168.162:1503/play/a02a/index.m3u8
 #EXTINF:-1 tvg-id="PlimPlim.ar@SD" tvg-name="Plim Plim [Mirror 3]" tvg-logo="https://i.imgur.com/MYc8srh.png" tvg-country="AR" tvg-language="Spanish" group-title="Animation",Plim Plim [Mirror 3]
 http://38.250.174.39:8199/play/a03l/index.m3u8
@@ -226,7 +238,7 @@ https://amg01927-amg01927c3-vizio-us-11299.playouts.now.amagi.tv/playlist.m3u8
 https://pb-xs4ais85724vy.akamaized.net/Pokeman.m3u8
 #EXTINF:-1 tvg-id="Pokemon.us" tvg-name="Pokémon [Mirror 3]" tvg-logo="https://i.imgur.com/GEbRABE.png" tvg-country="US" tvg-language="English" group-title="Animation",Pokémon [Mirror 3] [1080p]
 https://docpe51mdltl5.cloudfront.net/Pokemon_GB.m3u8
-#EXTINF:-1 tvg-id="Quantum.sv@HD" tvg-name="Quantum" tvg-logo="https://www.image2url.com/r2/default/images/1796944600461-bd62768e-ac39-4056-8227-c399aafa916d.png" tvg-country="SV" tvg-language="Spanish" group-title="Animation;Entertainment;General;Series",Quantum [720p]
+#EXTINF:-1 tvg-id="Quantum.sv@HD" tvg-name="Quantum" tvg-logo="https://www.image2url.com/r2/default/images/1796944600461-bd62768e-ac39-4056-8227-c399aafa916d.png" tvg-country="SV" tvg-language="Spanish" group-title="Animation",Quantum [720p]
 https://cdn.kift.live/live/quantumtvla/index.m3u8
 #EXTINF:-1 tvg-id="Solnce.ru@SD" tvg-name="Solnce" tvg-logo="https://i.imgur.com/HCefxaK.png" tvg-country="RU" tvg-language="Russian" group-title="Animation",Solnce [480p]
 http://217.114.191.150/Solnce/index.m3u8
@@ -262,22 +274,12 @@ https://jmp2.uk/plu-65d87a66ec9fda0008a5ac11.m3u8
 https://jmp2.uk/plu-65d87fcb66eec8000887f4aa.m3u8
 #EXTINF:-1 tvg-id="SouthParkCartmanCollection.us@CA" tvg-name="South Park: Cartman Collection [Mirror 2]" tvg-logo="https://images.pluto.tv/channels/65df4934f7f0af0008c32545/colorLogoPNG.png" tvg-country="US" tvg-language="English" group-title="Animation;Comedy",South Park: Cartman Collection [Mirror 2]
 https://jmp2.uk/plu-65df4934f7f0af0008c32545.m3u8
-#EXTINF:-1 tvg-id="SouthParkColecaoCartman.us@BR" tvg-name="South Park: Colecao Cartman" tvg-logo="https://images.pluto.tv/channels/65df71008b24c80008f04281/colorLogoPNG.png" tvg-country="US" tvg-language="Portuguese" group-title="Animation;Comedy",South Park: Colecao Cartman
-https://jmp2.uk/plu-65df71008b24c80008f04281.m3u8
 #EXTINF:-1 tvg-id="SouthParkColecaoKenny.us@BR" tvg-name="South Park: Colecao Kenny" tvg-logo="https://images.pluto.tv/channels/65df704366eec8000898e32f/colorLogoPNG.png" tvg-country="US" tvg-language="Portuguese" group-title="Animation;Comedy",South Park: Colecao Kenny
 https://jmp2.uk/plu-65df704366eec8000898e32f.m3u8
-#EXTINF:-1 tvg-id="SouthParkColecaoKyle.us@BR" tvg-name="South Park: Colecao Kyle" tvg-logo="https://images.pluto.tv/channels/65df713dec9fda0008b7a81d/colorLogoPNG.png" tvg-country="US" tvg-language="Portuguese" group-title="Animation;Comedy",South Park: Colecao Kyle
-https://jmp2.uk/plu-65df713dec9fda0008b7a81d.m3u8
-#EXTINF:-1 tvg-id="SouthParkColecaoStan.us@BR" tvg-name="South Park: Colecao Stan" tvg-logo="https://images.pluto.tv/channels/65df70b0f7f0af0008c3b316/colorLogoPNG.png" tvg-country="US" tvg-language="Portuguese" group-title="Animation;Comedy",South Park: Colecao Stan
-https://jmp2.uk/plu-65df70b0f7f0af0008c3b316.m3u8
 #EXTINF:-1 tvg-id="SouthParkColeccionCartman.us@LatAm" tvg-name="South Park: Coleccion Cartman" tvg-logo="https://images.pluto.tv/channels/65df731cec9fda0008b7aa8d/colorLogoPNG.png" tvg-country="US" tvg-language="Spanish" group-title="Animation;Comedy",South Park: Coleccion Cartman
 https://jmp2.uk/plu-65df731cec9fda0008b7aa8d.m3u8
-#EXTINF:-1 tvg-id="SouthParkColeccionKenny.us@LatAm" tvg-name="South Park: Coleccion Kenny" tvg-logo="https://images.pluto.tv/channels/65df7272ec9fda0008b7a970/colorLogoPNG.png" tvg-country="US" tvg-language="Spanish" group-title="Animation;Comedy",South Park: Coleccion Kenny
-https://jmp2.uk/plu-65df7272ec9fda0008b7a970.m3u8
 #EXTINF:-1 tvg-id="SouthParkColeccionKyle.us@LatAm" tvg-name="South Park: Coleccion Kyle" tvg-logo="https://images.pluto.tv/channels/65df73520d4561000817c29b/colorLogoPNG.png" tvg-country="US" tvg-language="Spanish" group-title="Animation;Comedy",South Park: Coleccion Kyle
 https://jmp2.uk/plu-65df73520d4561000817c29b.m3u8
-#EXTINF:-1 tvg-id="SouthParkColeccionStan.us@LatAm" tvg-name="South Park: Coleccion Stan" tvg-logo="https://images.pluto.tv/channels/65df72db18036500081a8292/colorLogoPNG.png" tvg-country="US" tvg-language="Spanish" group-title="Animation;Comedy",South Park: Coleccion Stan
-https://jmp2.uk/plu-65df72db18036500081a8292.m3u8
 #EXTINF:-1 tvg-id="SouthParkIntotheStars.se@SE" tvg-name="South Park: Into the Stars" tvg-logo="https://images.pluto.tv/channels/664f0eaa8ce31100088036bd/colorLogoPNG.png" tvg-country="SE" tvg-language="English" group-title="Animation;Comedy",South Park: Into the Stars
 https://jmp2.uk/plu-664f0eea0120f40008bf97d6.m3u8
 #EXTINF:-1 tvg-id="SouthParkIntotheStars.se@DK" tvg-name="South Park: Into the Stars DK" tvg-logo="https://images.pluto.tv/channels/664f0eaa8ce31100088036bd/colorLogoPNG.png" tvg-country="SE" tvg-language="English" group-title="Animation;Comedy",South Park: Into the Stars DK
@@ -286,31 +288,31 @@ https://jmp2.uk/plu-664f0eaa8ce31100088036bd.m3u8
 https://jmp2.uk/plu-664f0ecc41af640008e37b43.m3u8
 #EXTINF:-1 tvg-id="SouthParkOriginalVersion.de@DACH" tvg-name="South Park: Original Version" tvg-logo="https://images.pluto.tv/channels/646b150a15939400089e2702/colorLogoPNG.png" tvg-country="DE" tvg-language="German" group-title="Animation;Comedy",South Park: Original Version
 https://jmp2.uk/plu-646b150a15939400089e2702.m3u8
-#EXTINF:-1 tvg-id="SouthParkStanCollection.us@CA" tvg-name="South Park: Stan Collection [Mirror 2]" tvg-logo="https://images.pluto.tv/channels/65df48ba28730900089f8480/colorLogoPNG.png" tvg-country="US" tvg-language="English" group-title="Animation;Comedy",South Park: Stan Collection [Mirror 2]
-https://jmp2.uk/plu-65df48ba28730900089f8480.m3u8
 #EXTINF:-1 tvg-id="SouthParkWelcometoCanada.us@CA" tvg-name="South Park: Welcome to Canada!" tvg-logo="https://images.pluto.tv/channels/663115d923e24f000843b49c/colorLogoPNG.png" tvg-country="US" tvg-language="English" group-title="Animation;Comedy",South Park: Welcome to Canada!
 https://jmp2.uk/plu-663115d923e24f000843b49c.m3u8
+#EXTINF:-1 tvg-id="SpacetoonTurkey.tr@SD" tvg-name="Spacetoon Turkey" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/2/2b/Spacetoon_logo.png" tvg-country="TR" tvg-language="Turkish" group-title="Animation;Kids",Spacetoon Turkey [720p]
+#EXTVLCOPT:http-referrer=https://spacetoon.com.tr/
+#EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Fspacetoon.com.tr%2F
+#EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Fspacetoon.com.tr%2F
+https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
 #EXTINF:-1 tvg-id="TeenageMutantNinjaTurtles.de@IT" tvg-name="Teenage Mutant Ninja Turtles" tvg-logo="https://images.pluto.tv/channels/62619405c733e8000732d1fe/colorLogoPNG.png" tvg-country="DE" tvg-language="Italian" group-title="Animation;Kids",Teenage Mutant Ninja Turtles
 https://jmp2.uk/plu-62619405c733e8000732d1fe.m3u8
 #EXTINF:-1 tvg-id="TLPlus.sv@HD" tvg-name="TL+ [Mirror 2]" tvg-logo="https://tlmas.elektamedia.com/assets/imgs/logo.png" tvg-country="SV" tvg-language="Spanish" group-title="Animation",TL+ [Mirror 2] [1080p]
 https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 tvg-id="TLPlusSantaAna.sv@HD" tvg-name="TL+ Santa Ana [Mirror 2]" tvg-logo="https://www.image2url.com/r2/default/images/1795924796022-1a18d099-da37-471c-b2ab-0f6da5e1a222.png" tvg-country="SV" tvg-language="Spanish" group-title="Animation;Entertainment;Family;General;Series",TL+ Santa Ana [Mirror 2] [720p]
+#EXTINF:-1 tvg-id="TLPlusSantaAna.sv@HD" tvg-name="TL+ Santa Ana" tvg-logo="https://www.image2url.com/r2/default/images/1795924796022-1a18d099-da37-471c-b2ab-0f6da5e1a222.png" tvg-country="SV" tvg-language="Spanish" group-title="Animation;Entertainment;Family;General;Series",TL+ Santa Ana [720p]
 https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="TLPlusSantaAna.sv@HD" tvg-name="TL+ Santa Ana [Mirror 3]" tvg-logo="https://www.image2url.com/r2/default/images/1795924796022-1a18d099-da37-471c-b2ab-0f6da5e1a222.png" tvg-country="SV" tvg-language="Spanish" group-title="Animation",TL+ Santa Ana [Mirror 3]
 https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/mono.ts.m3u8
-#EXTINF:-1 tvg-id="Tokusato.us@Brazil" tvg-name="Tokusato [Mirror 2]" tvg-logo="https://i.imgur.com/tWpjXtl.png" tvg-country="US" tvg-language="Portuguese" group-title="Animation",Tokusato [Mirror 2]
+#EXTINF:-1 tvg-id="Tokusato.us@Brazil" tvg-name="Tokusato" tvg-logo="https://i.imgur.com/tWpjXtl.png" tvg-country="US" tvg-language="Portuguese" group-title="Animation",Tokusato
 https://jmp2.uk/plu-5ff609de50ab210008025c1b.m3u8
+#EXTINF:-1 tvg-id="Tooku.ru@SD" tvg-name="Tooku" tvg-logo="https://tooku.ru/wp-content/uploads/2024/11/tooku-kanal-logo.png" tvg-country="RU" tvg-language="Russian" group-title="Animation",Tooku [1080p]
+http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8
 #EXTINF:-1 tvg-id="ToonTime.us@SD" tvg-name="Toon Time" tvg-logo="https://static.wikia.nocookie.net/logofanon2/images/8/8c/ToonTime_%28Europe%29_%282004-2007%29.png/revision/latest?cb=20240424122956" tvg-country="US" tvg-language="English" group-title="Animation",Toon Time
 https://playout.vidiyo.com/api/v1/streams/m9a4ueygv2dtetpxmjicauwey8mn3e0c/playlist/1080p.m3u8
-#EXTINF:-1 tvg-id="ToonamiAftermath.us@East" tvg-name="Toonami Aftermath East" tvg-logo="https://i.imgur.com/aSjhZK7.png" tvg-country="US" tvg-language="English" group-title="Animation",Toonami Aftermath East
+#EXTINF:-1 tvg-id="ToonamiAftermath.us@East" tvg-name="Toonami Aftermath" tvg-logo="https://i.imgur.com/aSjhZK7.png" tvg-country="US" tvg-language="English" group-title="Animation",Toonami Aftermath
 http://api.toonamiaftermath.com:3000/est/playlist.m3u8
 #EXTINF:-1 tvg-id="ToonamiAftermath.us@West" tvg-name="Toonami Aftermath West" tvg-logo="https://i.imgur.com/aSjhZK7.png" tvg-country="US" tvg-language="English" group-title="Animation",Toonami Aftermath West
 http://api.toonamiaftermath.com:3000/pst/playlist.m3u8
-#EXTINF:-1 tvg-id="Tooncast.us@Panregional" tvg-name="Tooncast" tvg-logo="https://i.imgur.com/3yXRbQy.png" tvg-country="US" tvg-language="Portuguese" group-title="Animation",Tooncast [720p]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Linux%3B%20Android%2016%3B%20Pixel%2010%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F158.0.0.0%20Mobile%20Safari%2F537.36
-#EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Linux%3B%20Android%2016%3B%20Pixel%2010%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F158.0.0.0%20Mobile%20Safari%2F537.36
-https://cdnbarinas.tvzamora.com/tooncast/index.m3u8
 #EXTINF:-1 tvg-id="Tooncast.us@Panregional" tvg-name="Tooncast [Mirror 2]" tvg-logo="https://i.imgur.com/3yXRbQy.png" tvg-country="US" tvg-language="Spanish" group-title="Animation;Kids",Tooncast [Mirror 2]
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8
 #EXTINF:-1 tvg-id="Tooncast.us" tvg-name="Tooncast [Mirror 3]" tvg-logo="https://i.imgur.com/3yXRbQy.png" tvg-country="US" tvg-language="Spanish" group-title="Animation",Tooncast [Mirror 3]

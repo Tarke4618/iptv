@@ -23,12 +23,8 @@ https://i.mjh.nz/.r/te-reo.m3u8
 http://stream.wairarapatv.co.nz/Cellular_High/playlist.m3u8
 #EXTINF:-1 tvg-id="WairarapaTV.nz@SD" tvg-name="Wairarapa TV [Mirror 2]" tvg-logo="https://i.imgur.com/xm4KBwE.png" tvg-country="NZ" tvg-language="English" group-title="NZ",Wairarapa TV [Mirror 2]
 https://stream.wairarapatv.co.nz/Cellular_High/playlist.m3u8
-#EXTINF:-1 tvg-id="mjh-wairarapa-tv" tvg-name="Wairarapa TV [Mirror 3]" tvg-logo="https://i.mjh.nz/.images/wairarapa-tv.png" tvg-country="NZ" tvg-language="English" group-title="Nz",Wairarapa TV [Mirror 3]
-#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
-#EXTVLCOPT:http-referrer=
-#EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=otg%2F1.5.1%20%28AppleTv%20Apple%20TV%204%3B%20tvOS16.0%3B%20appletv.client%29%20libcurl%2F7.58.0%20OpenSSL%2F1.0.2o%20zlib%2F1.2.11%20clib%2F1.8.56&Referer=
-#EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=otg%2F1.5.1%20%28AppleTv%20Apple%20TV%204%3B%20tvOS16.0%3B%20appletv.client%29%20libcurl%2F7.58.0%20OpenSSL%2F1.0.2o%20zlib%2F1.2.11%20clib%2F1.8.56&Referer=
-https://i.mjh.nz/.r/wairarapa-tv.m3u8
+#EXTINF:-1 tvg-id="WairarapaTV.nz@SD" tvg-name="Wairarapa TV [Mirror 3]" tvg-logo="https://i.imgur.com/xm4KBwE.png" tvg-country="NZ" tvg-language="English" group-title="NZ",Wairarapa TV [Mirror 3]
+https://stream.wairarapatv.co.nz/Broadband_High/playlist.m3u8
 #EXTINF:-1 tvg-id="WhakaataMaori.nz@SD" tvg-name="Whakaata Maori" tvg-logo="https://i.imgur.com/oT3PrHZ.png" tvg-country="NZ" tvg-language="Maori" group-title="Undefined",Whakaata Maori [1080p]
 #EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
 #EXTVLCOPT:http-referrer=
