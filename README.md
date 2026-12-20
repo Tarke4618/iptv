@@ -1,6 +1,6 @@
 # Verified Multi-Source Global IPTV Playlists (Rust v6.0.0)
 
-**Last synced:** `20 Dec 2026, 04:19 UTC` · **Streams:** `23573`
+**Last synced:** `20 Dec 2026, 17:06 UTC` · **Streams:** `20764`
 
 [All channels](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/all.m3u) · [News](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/categories/news.m3u) · [Performance & feed health](playlists/REPORT.md) · [Coverage history](playlists/coverage.json) · [App & CLI guide](GUIDE.md) · [Downloads](https://github.com/Tarke4618/iptv/releases/latest)
 
@@ -9,119 +9,114 @@
 | Playlist | Verified streams | Raw M3U | With backups |
 | :--- | ---: | :--- | :--- |
 | Acoli | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/acoli.m3u) | [1 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/acoli_backups.m3u) |
-| Albanian | 49 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/albanian.m3u) | [49 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/albanian_backups.m3u) |
+| Albanian | 40 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/albanian.m3u) | [40 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/albanian_backups.m3u) |
 | Algerian Sign Language | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/algerian_sign_language.m3u) | [1 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/algerian_sign_language_backups.m3u) |
 | Amharic | 3 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/amharic.m3u) | [3 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/amharic_backups.m3u) |
-| Arabic | 457 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/arabic.m3u) | [478 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/arabic_backups.m3u) |
-| Armenian | 8 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/armenian.m3u) | [8 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/armenian_backups.m3u) |
-| Assamese | 40 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/assamese.m3u) | [49 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/assamese_backups.m3u) |
+| Arabic | 434 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/arabic.m3u) | [452 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/arabic_backups.m3u) |
+| Armenian | 11 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/armenian.m3u) | [11 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/armenian_backups.m3u) |
+| Assamese | 38 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/assamese.m3u) | [46 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/assamese_backups.m3u) |
 | Assyrian Neo-aramaic | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/assyrian_neo-aramaic.m3u) | [2 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/assyrian_neo-aramaic_backups.m3u) |
-| Aymara | 3 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/aymara.m3u) | [5 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/aymara_backups.m3u) |
-| Azerbaijani | 17 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/azerbaijani.m3u) | [17 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/azerbaijani_backups.m3u) |
+| Aymara | 3 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/aymara.m3u) | [4 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/aymara_backups.m3u) |
+| Azerbaijani | 15 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/azerbaijani.m3u) | [15 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/azerbaijani_backups.m3u) |
 | Bashkir | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/bashkir.m3u) | [1 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/bashkir_backups.m3u) |
-| Basque | 8 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/basque.m3u) | [8 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/basque_backups.m3u) |
-| Belarusian | 3 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/belarusian.m3u) | [3 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/belarusian_backups.m3u) |
-| Bengali | 110 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/bengali.m3u) | [120 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/bengali_backups.m3u) |
-| Bhojpuri | 25 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/bhojpuri.m3u) | [26 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/bhojpuri_backups.m3u) |
-| Bosnian | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/bosnian.m3u) | [2 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/bosnian_backups.m3u) |
-| Bulgarian | 35 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/bulgarian.m3u) | [35 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/bulgarian_backups.m3u) |
-| Burmese | 12 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/burmese.m3u) | [12 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/burmese_backups.m3u) |
-| Catalan | 29 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/catalan.m3u) | [29 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/catalan_backups.m3u) |
+| Basque | 10 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/basque.m3u) | [10 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/basque_backups.m3u) |
+| Belarusian | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/belarusian.m3u) | [2 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/belarusian_backups.m3u) |
+| Bengali | 108 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/bengali.m3u) | [118 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/bengali_backups.m3u) |
+| Bhojpuri | 23 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/bhojpuri.m3u) | [25 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/bhojpuri_backups.m3u) |
+| Bosnian | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/bosnian.m3u) | [1 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/bosnian_backups.m3u) |
+| Bulgarian | 34 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/bulgarian.m3u) | [34 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/bulgarian_backups.m3u) |
+| Burmese | 10 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/burmese.m3u) | [10 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/burmese_backups.m3u) |
+| Catalan | 36 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/catalan.m3u) | [36 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/catalan_backups.m3u) |
 | Central Kurdish | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/central_kurdish.m3u) | [1 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/central_kurdish_backups.m3u) |
-| Chinese | 113 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/chinese.m3u) | [131 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/chinese_backups.m3u) |
-| Croatian | 16 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/croatian.m3u) | [16 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/croatian_backups.m3u) |
-| Czech | 93 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/czech.m3u) | [93 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/czech_backups.m3u) |
-| Danish | 20 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/danish.m3u) | [20 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/danish_backups.m3u) |
+| Chinese | 104 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/chinese.m3u) | [121 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/chinese_backups.m3u) |
+| Croatian | 14 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/croatian.m3u) | [14 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/croatian_backups.m3u) |
+| Czech | 91 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/czech.m3u) | [91 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/czech_backups.m3u) |
+| Danish | 19 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/danish.m3u) | [19 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/danish_backups.m3u) |
 | Dari (parsi) | 6 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/dari_parsi_.m3u) | [6 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/dari_parsi__backups.m3u) |
 | Dhivehi | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/dhivehi.m3u) | [2 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/dhivehi_backups.m3u) |
-| Dutch | 119 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/dutch.m3u) | [119 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/dutch_backups.m3u) |
+| Dutch | 100 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/dutch.m3u) | [100 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/dutch_backups.m3u) |
 | Egyptian Arabic | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/egyptian_arabic.m3u) | [1 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/egyptian_arabic_backups.m3u) |
-| English | 13359 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/english.m3u) | [17146 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/english_backups.m3u) |
-| Estonian | 4 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/estonian.m3u) | [4 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/estonian_backups.m3u) |
-| Filipino | 4 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/filipino.m3u) | [4 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/filipino_backups.m3u) |
-| Finnish | 33 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/finnish.m3u) | [33 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/finnish_backups.m3u) |
-| French | 416 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/french.m3u) | [495 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/french_backups.m3u) |
-| Galician | 8 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/galician.m3u) | [8 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/galician_backups.m3u) |
-| Ganda | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/ganda.m3u) | [2 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/ganda_backups.m3u) |
+| English | 11554 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/english.m3u) | [14581 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/english_backups.m3u) |
+| Estonian | 6 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/estonian.m3u) | [6 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/estonian_backups.m3u) |
+| Filipino | 5 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/filipino.m3u) | [5 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/filipino_backups.m3u) |
+| Finnish | 34 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/finnish.m3u) | [34 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/finnish_backups.m3u) |
+| French | 378 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/french.m3u) | [435 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/french_backups.m3u) |
+| Galician | 7 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/galician.m3u) | [7 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/galician_backups.m3u) |
+| Ganda | 3 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/ganda.m3u) | [3 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/ganda_backups.m3u) |
 | Georgian | 11 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/georgian.m3u) | [11 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/georgian_backups.m3u) |
-| German | 575 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/german.m3u) | [651 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/german_backups.m3u) |
-| Goan Konkani | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/goan_konkani.m3u) | [1 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/goan_konkani_backups.m3u) |
-| Greek | 80 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/greek.m3u) | [80 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/greek_backups.m3u) |
-| Gujarati | 47 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/gujarati.m3u) | [51 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/gujarati_backups.m3u) |
+| German | 512 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/german.m3u) | [589 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/german_backups.m3u) |
+| Greek | 64 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/greek.m3u) | [64 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/greek_backups.m3u) |
+| Gujarati | 45 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/gujarati.m3u) | [45 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/gujarati_backups.m3u) |
 | Haitian | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/haitian.m3u) | [2 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/haitian_backups.m3u) |
-| Hebrew | 62 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/hebrew.m3u) | [62 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/hebrew_backups.m3u) |
-| Hindi | 965 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/hindi.m3u) | [1085 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/hindi_backups.m3u) |
+| Hebrew | 48 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/hebrew.m3u) | [48 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/hebrew_backups.m3u) |
+| Hindi | 876 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/hindi.m3u) | [966 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/hindi_backups.m3u) |
 | Hmong | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/hmong.m3u) | [2 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/hmong_backups.m3u) |
 | Hungarian | 111 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/hungarian.m3u) | [111 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/hungarian_backups.m3u) |
 | Icelandic | 3 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/icelandic.m3u) | [3 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/icelandic_backups.m3u) |
-| Indonesian | 104 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/indonesian.m3u) | [104 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/indonesian_backups.m3u) |
+| Indonesian | 79 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/indonesian.m3u) | [79 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/indonesian_backups.m3u) |
 | Irish | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/irish.m3u) | [1 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/irish_backups.m3u) |
-| Italian | 420 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/italian.m3u) | [425 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/italian_backups.m3u) |
-| Japanese | 50 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/japanese.m3u) | [51 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/japanese_backups.m3u) |
+| Isekiri | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/isekiri.m3u) | [1 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/isekiri_backups.m3u) |
+| Italian | 365 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/italian.m3u) | [369 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/italian_backups.m3u) |
+| Japanese | 30 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/japanese.m3u) | [31 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/japanese_backups.m3u) |
 | Javanese | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/javanese.m3u) | [2 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/javanese_backups.m3u) |
-| Kannada | 73 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/kannada.m3u) | [81 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/kannada_backups.m3u) |
-| Kazakh | 16 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/kazakh.m3u) | [16 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/kazakh_backups.m3u) |
-| Khmer | 12 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/khmer.m3u) | [12 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/khmer_backups.m3u) |
-| Kinyarwanda | 3 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/kinyarwanda.m3u) | [3 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/kinyarwanda_backups.m3u) |
+| Kannada | 72 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/kannada.m3u) | [77 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/kannada_backups.m3u) |
+| Kazakh | 17 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/kazakh.m3u) | [17 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/kazakh_backups.m3u) |
+| Khmer | 13 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/khmer.m3u) | [13 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/khmer_backups.m3u) |
+| Kinyarwanda | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/kinyarwanda.m3u) | [2 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/kinyarwanda_backups.m3u) |
 | Konkani | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/konkani.m3u) | [2 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/konkani_backups.m3u) |
-| Korean | 88 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/korean.m3u) | [91 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/korean_backups.m3u) |
-| Kurdish | 24 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/kurdish.m3u) | [24 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/kurdish_backups.m3u) |
+| Korean | 76 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/korean.m3u) | [79 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/korean_backups.m3u) |
+| Kurdish | 20 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/kurdish.m3u) | [20 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/kurdish_backups.m3u) |
 | Kyrgyz | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/kyrgyz.m3u) | [1 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/kyrgyz_backups.m3u) |
 | Lao | 5 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/lao.m3u) | [5 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/lao_backups.m3u) |
-| Latvian | 4 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/latvian.m3u) | [4 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/latvian_backups.m3u) |
-| Letzeburgesch | 8 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/letzeburgesch.m3u) | [8 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/letzeburgesch_backups.m3u) |
-| Lithuanian | 3 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/lithuanian.m3u) | [3 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/lithuanian_backups.m3u) |
+| Latvian | 3 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/latvian.m3u) | [3 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/latvian_backups.m3u) |
+| Letzeburgesch | 7 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/letzeburgesch.m3u) | [7 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/letzeburgesch_backups.m3u) |
+| Lithuanian | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/lithuanian.m3u) | [1 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/lithuanian_backups.m3u) |
 | Lushai | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/lushai.m3u) | [2 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/lushai_backups.m3u) |
-| Macedonian | 12 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/macedonian.m3u) | [12 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/macedonian_backups.m3u) |
-| Malay | 7 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/malay.m3u) | [7 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/malay_backups.m3u) |
-| Malayalam | 120 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/malayalam.m3u) | [137 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/malayalam_backups.m3u) |
+| Macedonian | 9 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/macedonian.m3u) | [9 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/macedonian_backups.m3u) |
+| Malay | 6 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/malay.m3u) | [6 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/malay_backups.m3u) |
+| Malayalam | 104 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/malayalam.m3u) | [120 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/malayalam_backups.m3u) |
 | Maltese | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/maltese.m3u) | [2 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/maltese_backups.m3u) |
 | Maori | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/maori.m3u) | [2 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/maori_backups.m3u) |
-| Marathi | 50 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/marathi.m3u) | [60 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/marathi_backups.m3u) |
+| Marathi | 48 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/marathi.m3u) | [57 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/marathi_backups.m3u) |
 | Mongolian | 46 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/mongolian.m3u) | [46 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/mongolian_backups.m3u) |
-| Montenegrin | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/montenegrin.m3u) | [1 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/montenegrin_backups.m3u) |
-| Nepali | 209 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/nepali.m3u) | [210 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/nepali_backups.m3u) |
-| Norwegian | 10 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/norwegian.m3u) | [10 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/norwegian_backups.m3u) |
+| Nepali | 204 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/nepali.m3u) | [205 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/nepali_backups.m3u) |
+| Norwegian | 8 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/norwegian.m3u) | [8 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/norwegian_backups.m3u) |
 | Nyankole | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/nyankole.m3u) | [1 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/nyankole_backups.m3u) |
-| Odia | 28 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/odia.m3u) | [31 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/odia_backups.m3u) |
-| Papiamento | 3 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/papiamento.m3u) | [3 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/papiamento_backups.m3u) |
-| Pashto | 7 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/pashto.m3u) | [7 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/pashto_backups.m3u) |
-| Persian | 148 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/persian.m3u) | [149 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/persian_backups.m3u) |
-| Polish | 95 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/polish.m3u) | [156 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/polish_backups.m3u) |
-| Portuguese | 706 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/portuguese.m3u) | [742 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/portuguese_backups.m3u) |
-| Punjabi | 135 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/punjabi.m3u) | [163 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/punjabi_backups.m3u) |
-| Romanian | 194 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/romanian.m3u) | [196 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/romanian_backups.m3u) |
-| Romany | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/romany.m3u) | [1 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/romany_backups.m3u) |
+| Odia | 27 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/odia.m3u) | [30 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/odia_backups.m3u) |
+| Papiamento | 4 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/papiamento.m3u) | [4 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/papiamento_backups.m3u) |
+| Pashto | 6 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/pashto.m3u) | [6 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/pashto_backups.m3u) |
+| Persian | 130 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/persian.m3u) | [131 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/persian_backups.m3u) |
+| Polish | 86 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/polish.m3u) | [133 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/polish_backups.m3u) |
+| Portuguese | 626 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/portuguese.m3u) | [655 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/portuguese_backups.m3u) |
+| Punjabi | 125 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/punjabi.m3u) | [149 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/punjabi_backups.m3u) |
+| Romanian | 157 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/romanian.m3u) | [157 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/romanian_backups.m3u) |
 | Rundi | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/rundi.m3u) | [1 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/rundi_backups.m3u) |
-| Russian | 481 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/russian.m3u) | [707 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/russian_backups.m3u) |
-| Serbian | 28 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/serbian.m3u) | [28 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/serbian_backups.m3u) |
+| Russian | 436 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/russian.m3u) | [647 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/russian_backups.m3u) |
+| Serbian | 24 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/serbian.m3u) | [24 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/serbian_backups.m3u) |
 | Serrano | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/serrano.m3u) | [1 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/serrano_backups.m3u) |
-| Sindhi | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/sindhi.m3u) | [2 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/sindhi_backups.m3u) |
-| Sinhala | 4 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/sinhala.m3u) | [4 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/sinhala_backups.m3u) |
-| Slovak | 38 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/slovak.m3u) | [38 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/slovak_backups.m3u) |
-| Slovenian | 4 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/slovenian.m3u) | [4 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/slovenian_backups.m3u) |
+| Sinhala | 3 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/sinhala.m3u) | [3 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/sinhala_backups.m3u) |
+| Slovak | 40 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/slovak.m3u) | [40 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/slovak_backups.m3u) |
+| Slovenian | 3 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/slovenian.m3u) | [3 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/slovenian_backups.m3u) |
 | Somali | 5 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/somali.m3u) | [5 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/somali_backups.m3u) |
-| Spanish | 2341 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/spanish.m3u) | [2562 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/spanish_backups.m3u) |
-| Swahili | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/swahili.m3u) | [1 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/swahili_backups.m3u) |
+| Spanish | 2157 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/spanish.m3u) | [2363 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/spanish_backups.m3u) |
 | Swati | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/swati.m3u) | [1 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/swati_backups.m3u) |
-| Swedish | 29 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/swedish.m3u) | [29 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/swedish_backups.m3u) |
+| Swedish | 27 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/swedish.m3u) | [27 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/swedish_backups.m3u) |
 | Tajik | 3 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/tajik.m3u) | [3 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/tajik_backups.m3u) |
-| Tamil | 467 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/tamil.m3u) | [474 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/tamil_backups.m3u) |
-| Telugu | 205 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/telugu.m3u) | [228 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/telugu_backups.m3u) |
-| Thai | 58 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/thai.m3u) | [58 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/thai_backups.m3u) |
+| Tamil | 402 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/tamil.m3u) | [410 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/tamil_backups.m3u) |
+| Telugu | 200 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/telugu.m3u) | [221 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/telugu_backups.m3u) |
+| Thai | 48 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/thai.m3u) | [48 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/thai_backups.m3u) |
 | Tibetan | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/tibetan.m3u) | [1 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/tibetan_backups.m3u) |
-| Turkish | 155 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/turkish.m3u) | [155 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/turkish_backups.m3u) |
-| Turkmen | 16 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/turkmen.m3u) | [16 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/turkmen_backups.m3u) |
-| Uighur | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/uighur.m3u) | [1 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/uighur_backups.m3u) |
-| Ukrainian | 86 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/ukrainian.m3u) | [86 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/ukrainian_backups.m3u) |
-| Urdu | 52 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/urdu.m3u) | [55 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/urdu_backups.m3u) |
-| Uzbek | 19 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/uzbek.m3u) | [19 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/uzbek_backups.m3u) |
-| Vietnamese | 104 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/vietnamese.m3u) | [104 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/vietnamese_backups.m3u) |
-| Wolof | 3 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/wolof.m3u) | [3 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/wolof_backups.m3u) |
+| Turkish | 121 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/turkish.m3u) | [121 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/turkish_backups.m3u) |
+| Turkmen | 14 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/turkmen.m3u) | [14 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/turkmen_backups.m3u) |
+| Uighur | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/uighur.m3u) | [2 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/uighur_backups.m3u) |
+| Ukrainian | 57 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/ukrainian.m3u) | [57 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/ukrainian_backups.m3u) |
+| Urdu | 35 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/urdu.m3u) | [38 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/urdu_backups.m3u) |
+| Uzbek | 25 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/uzbek.m3u) | [25 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/uzbek_backups.m3u) |
+| Vietnamese | 87 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/vietnamese.m3u) | [87 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/vietnamese_backups.m3u) |
+| Wolof | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/wolof.m3u) | [2 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/wolof_backups.m3u) |
 | Yakut | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/yakut.m3u) | [1 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/yakut_backups.m3u) |
 | Yoruba | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/yoruba.m3u) | [1 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/yoruba_backups.m3u) |
-| Yucatec Maya | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/yucatec_maya.m3u) | [1 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/yucatec_maya_backups.m3u) |
-| Yue Chinese | 7 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/yue_chinese.m3u) | [7 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/yue_chinese_backups.m3u) |
+| Yue Chinese | 5 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/yue_chinese.m3u) | [5 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/yue_chinese_backups.m3u) |
 
 ## By Country
 
@@ -129,209 +124,204 @@
 | :--- | ---: | :--- | :--- |
 | AD | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ad.m3u) | — |
 | AE | 65 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ae.m3u) | — |
-| AF | 6 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/af.m3u) | — |
+| AF | 5 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/af.m3u) | — |
 | AG | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ag.m3u) | — |
-| AL | 25 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/al.m3u) | — |
-| AM | 7 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/am.m3u) | — |
-| AO | 3 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ao.m3u) | — |
-| AR | 159 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ar.m3u) | — |
-| AT | 38 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/at.m3u) | — |
-| AU | 58 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/au.m3u) | — |
-| AW | 8 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/aw.m3u) | — |
-| AZ | 16 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/az.m3u) | — |
-| BA | 5 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ba.m3u) | — |
-| BB | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/bb.m3u) | — |
-| BD | 11 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/bd.m3u) | — |
-| BE | 24 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/be.m3u) | — |
-| BF | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/bf.m3u) | — |
-| BG | 30 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/bg.m3u) | — |
-| BH | 7 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/bh.m3u) | — |
-| BI | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/bi.m3u) | — |
+| AL | 21 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/al.m3u) | — |
+| AM | 9 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/am.m3u) | — |
+| AO | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ao.m3u) | — |
+| AR | 145 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ar.m3u) | — |
+| AT | 29 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/at.m3u) | — |
+| AU | 53 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/au.m3u) | — |
+| AW | 7 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/aw.m3u) | — |
+| AZ | 14 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/az.m3u) | — |
+| BA | 3 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ba.m3u) | — |
+| BD | 12 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/bd.m3u) | — |
+| BE | 15 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/be.m3u) | — |
+| BF | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/bf.m3u) | — |
+| BG | 28 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/bg.m3u) | — |
+| BH | 6 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/bh.m3u) | — |
+| BI | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/bi.m3u) | — |
 | BJ | 8 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/bj.m3u) | — |
-| BO | 92 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/bo.m3u) | — |
-| BQ | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/bq.m3u) | — |
-| BR | 211 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/br.m3u) | — |
-| BS | 3 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/bs.m3u) | — |
-| BY | 10 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/by.m3u) | — |
-| BZ | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/bz.m3u) | — |
-| Brazil | 240 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/brazil.m3u) | — |
-| CA | 187 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ca.m3u) | — |
-| CD | 3 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/cd.m3u) | — |
+| BO | 87 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/bo.m3u) | — |
+| BQ | 3 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/bq.m3u) | — |
+| BR | 194 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/br.m3u) | — |
+| BS | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/bs.m3u) | — |
+| BY | 6 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/by.m3u) | — |
+| BZ | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/bz.m3u) | — |
+| Brazil | 204 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/brazil.m3u) | — |
+| CA | 169 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ca.m3u) | — |
+| CD | 5 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/cd.m3u) | — |
 | CG | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/cg.m3u) | — |
-| CH | 42 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ch.m3u) | — |
-| CI | 7 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ci.m3u) | — |
-| CL | 204 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/cl.m3u) | — |
-| CM | 12 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/cm.m3u) | — |
-| CN | 111 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/cn.m3u) | — |
-| CO | 166 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/co.m3u) | — |
-| CR | 59 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/cr.m3u) | — |
+| CH | 35 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ch.m3u) | — |
+| CI | 6 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ci.m3u) | — |
+| CL | 164 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/cl.m3u) | — |
+| CM | 11 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/cm.m3u) | — |
+| CN | 112 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/cn.m3u) | — |
+| CO | 149 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/co.m3u) | — |
+| CR | 57 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/cr.m3u) | — |
 | CU | 3 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/cu.m3u) | — |
-| CV | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/cv.m3u) | — |
-| CW | 3 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/cw.m3u) | — |
-| CY | 12 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/cy.m3u) | — |
-| CZ | 96 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/cz.m3u) | — |
-| Canada | 113 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/canada.m3u) | — |
-| DE | 451 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/de.m3u) | — |
+| CW | 4 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/cw.m3u) | — |
+| CY | 10 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/cy.m3u) | — |
+| CZ | 94 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/cz.m3u) | — |
+| DE | 422 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/de.m3u) | — |
 | DK | 5 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/dk.m3u) | — |
-| DO | 208 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/do.m3u) | — |
-| DZ | 14 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/dz.m3u) | — |
-| EC | 61 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ec.m3u) | — |
-| EE | 24 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ee.m3u) | — |
-| EG | 26 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/eg.m3u) | — |
-| EH | 3 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/eh.m3u) | — |
-| ES | 262 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/es.m3u) | — |
+| DO | 173 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/do.m3u) | — |
+| DZ | 15 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/dz.m3u) | — |
+| EC | 57 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ec.m3u) | — |
+| EE | 23 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ee.m3u) | — |
+| EG | 23 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/eg.m3u) | — |
+| EH | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/eh.m3u) | — |
+| ES | 259 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/es.m3u) | — |
 | FI | 38 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/fi.m3u) | — |
-| FO | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/fo.m3u) | — |
-| FR | 298 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/fr.m3u) | — |
+| FO | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/fo.m3u) | — |
+| FR | 267 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/fr.m3u) | — |
 | France | 6 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/france.m3u) | — |
 | GB | 5 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/gb.m3u) | — |
-| GE | 13 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ge.m3u) | — |
+| GE | 11 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ge.m3u) | — |
 | GF | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/gf.m3u) | — |
-| GH | 6 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/gh.m3u) | — |
-| GN | 4 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/gn.m3u) | — |
-| GP | 5 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/gp.m3u) | — |
+| GH | 4 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/gh.m3u) | — |
+| GN | 5 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/gn.m3u) | — |
+| GP | 4 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/gp.m3u) | — |
 | GQ | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/gq.m3u) | — |
-| GR | 78 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/gr.m3u) | — |
-| GT | 37 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/gt.m3u) | — |
+| GR | 65 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/gr.m3u) | — |
+| GT | 34 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/gt.m3u) | — |
 | GU | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/gu.m3u) | — |
-| GY | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/gy.m3u) | — |
-| Germany | 189 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/germany.m3u) | — |
+| GY | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/gy.m3u) | — |
+| Germany | 170 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/germany.m3u) | — |
 | Global | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/global.m3u) | — |
-| HK | 10 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/hk.m3u) | — |
-| HN | 55 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/hn.m3u) | — |
-| HR | 16 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/hr.m3u) | — |
+| HK | 8 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/hk.m3u) | — |
+| HN | 53 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/hn.m3u) | — |
+| HR | 13 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/hr.m3u) | — |
 | HT | 6 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ht.m3u) | — |
-| HU | 115 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/hu.m3u) | — |
-| ID | 110 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/id.m3u) | — |
+| HU | 114 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/hu.m3u) | — |
+| ID | 86 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/id.m3u) | — |
 | IE | 6 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ie.m3u) | — |
-| IL | 76 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/il.m3u) | — |
-| IN | 1931 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/in.m3u) | — |
-| IQ | 45 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/iq.m3u) | — |
-| IR | 99 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ir.m3u) | — |
+| IL | 60 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/il.m3u) | — |
+| IN | 1775 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/in.m3u) | — |
+| IQ | 44 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/iq.m3u) | — |
+| IR | 83 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ir.m3u) | — |
 | IS | 3 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/is.m3u) | — |
-| IT | 394 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/it.m3u) | — |
-| India | 458 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/india.m3u) | — |
-| JM | 5 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/jm.m3u) | — |
-| JO | 14 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/jo.m3u) | — |
+| IT | 336 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/it.m3u) | — |
+| India | 392 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/india.m3u) | — |
+| JM | 6 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/jm.m3u) | — |
+| JO | 12 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/jo.m3u) | — |
 | JP | 21 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/jp.m3u) | — |
-| Japan | 20 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/japan.m3u) | — |
-| KE | 7 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ke.m3u) | — |
+| Japan | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/japan.m3u) | — |
+| KE | 9 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ke.m3u) | — |
 | KG | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/kg.m3u) | — |
 | KH | 13 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/kh.m3u) | — |
-| KN | 3 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/kn.m3u) | — |
+| KN | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/kn.m3u) | — |
 | KP | 5 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/kp.m3u) | — |
-| KR | 52 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/kr.m3u) | — |
-| KW | 13 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/kw.m3u) | — |
+| KR | 38 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/kr.m3u) | — |
+| KW | 14 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/kw.m3u) | — |
 | KZ | 15 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/kz.m3u) | — |
 | LA | 8 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/la.m3u) | — |
-| LB | 26 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/lb.m3u) | — |
-| LC | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/lc.m3u) | — |
-| LK | 7 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/lk.m3u) | — |
-| LT | 3 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/lt.m3u) | — |
-| LU | 11 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/lu.m3u) | — |
-| LV | 4 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/lv.m3u) | — |
+| LB | 22 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/lb.m3u) | — |
+| LC | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/lc.m3u) | — |
+| LK | 5 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/lk.m3u) | — |
+| LT | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/lt.m3u) | — |
+| LU | 9 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/lu.m3u) | — |
+| LV | 3 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/lv.m3u) | — |
 | LY | 4 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ly.m3u) | — |
-| MA | 12 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ma.m3u) | — |
-| MC | 3 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/mc.m3u) | — |
-| MD | 18 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/md.m3u) | — |
+| MA | 11 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ma.m3u) | — |
+| MC | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/mc.m3u) | — |
+| MD | 17 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/md.m3u) | — |
 | ME | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/me.m3u) | — |
-| MK | 17 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/mk.m3u) | — |
+| MK | 12 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/mk.m3u) | — |
 | ML | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ml.m3u) | — |
-| MM | 13 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/mm.m3u) | — |
-| MN | 50 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/mn.m3u) | — |
-| MQ | 5 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/mq.m3u) | — |
+| MM | 11 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/mm.m3u) | — |
+| MN | 49 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/mn.m3u) | — |
+| MQ | 4 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/mq.m3u) | — |
 | MR | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/mr.m3u) | — |
 | MT | 5 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/mt.m3u) | — |
 | MV | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/mv.m3u) | — |
 | MW | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/mw.m3u) | — |
-| MX | 147 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/mx.m3u) | — |
+| MX | 122 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/mx.m3u) | — |
 | MY | 7 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/my.m3u) | — |
-| MZ | 4 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/mz.m3u) | — |
-| NA | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/na.m3u) | — |
-| NC | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/nc.m3u) | — |
+| MZ | 3 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/mz.m3u) | — |
 | NE | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ne.m3u) | — |
-| NG | 33 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ng.m3u) | — |
-| NI | 6 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ni.m3u) | — |
-| NL | 135 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/nl.m3u) | — |
-| NO | 10 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/no.m3u) | — |
-| NP | 206 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/np.m3u) | — |
-| NZ | 9 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/nz.m3u) | — |
+| NG | 34 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ng.m3u) | — |
+| NI | 7 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ni.m3u) | — |
+| NL | 109 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/nl.m3u) | — |
+| NO | 6 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/no.m3u) | — |
+| NP | 201 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/np.m3u) | — |
+| NZ | 10 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/nz.m3u) | — |
 | OM | 7 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/om.m3u) | — |
-| PA | 15 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/pa.m3u) | — |
-| PE | 174 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/pe.m3u) | — |
+| PA | 14 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/pa.m3u) | — |
+| PE | 177 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/pe.m3u) | — |
 | PG | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/pg.m3u) | — |
-| PH | 11 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ph.m3u) | — |
-| PK | 42 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/pk.m3u) | — |
-| PL | 138 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/pl.m3u) | — |
-| PR | 27 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/pr.m3u) | — |
-| PS | 22 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ps.m3u) | — |
-| PT | 43 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/pt.m3u) | — |
-| PY | 40 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/py.m3u) | — |
-| QA | 82 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/qa.m3u) | — |
-| RO | 181 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ro.m3u) | — |
-| RS | 27 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/rs.m3u) | — |
-| RU | 461 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ru.m3u) | — |
-| RW | 9 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/rw.m3u) | — |
+| PH | 7 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ph.m3u) | — |
+| PK | 24 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/pk.m3u) | — |
+| PL | 128 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/pl.m3u) | — |
+| PR | 20 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/pr.m3u) | — |
+| PS | 20 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ps.m3u) | — |
+| PT | 26 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/pt.m3u) | — |
+| PY | 36 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/py.m3u) | — |
+| QA | 75 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/qa.m3u) | — |
+| RO | 145 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ro.m3u) | — |
+| RS | 25 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/rs.m3u) | — |
+| RU | 414 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ru.m3u) | — |
+| RW | 7 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/rw.m3u) | — |
 | Russia | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/russia.m3u) | — |
-| SA | 70 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/sa.m3u) | — |
+| SA | 74 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/sa.m3u) | — |
 | SD | 6 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/sd.m3u) | — |
-| SE | 286 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/se.m3u) | — |
-| SG | 20 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/sg.m3u) | — |
+| SE | 285 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/se.m3u) | — |
+| SG | 16 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/sg.m3u) | — |
 | SI | 3 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/si.m3u) | — |
-| SK | 41 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/sk.m3u) | — |
+| SK | 45 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/sk.m3u) | — |
+| SL | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/sl.m3u) | — |
 | SN | 7 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/sn.m3u) | — |
 | SO | 5 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/so.m3u) | — |
-| SR | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/sr.m3u) | — |
+| SR | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/sr.m3u) | — |
 | SS | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ss.m3u) | — |
 | SV | 22 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/sv.m3u) | — |
 | SX | 4 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/sx.m3u) | — |
-| SY | 16 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/sy.m3u) | — |
+| SY | 12 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/sy.m3u) | — |
 | Saudi Arabia | 18 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/saudi_arabia.m3u) | — |
-| South Korea | 32 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/south_korea.m3u) | — |
-| Spain | 71 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/spain.m3u) | — |
+| South Korea | 34 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/south_korea.m3u) | — |
+| Spain | 72 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/spain.m3u) | — |
 | TD | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/td.m3u) | — |
-| TG | 6 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/tg.m3u) | — |
-| TH | 59 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/th.m3u) | — |
+| TG | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/tg.m3u) | — |
+| TH | 52 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/th.m3u) | — |
 | TJ | 3 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/tj.m3u) | — |
-| TM | 16 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/tm.m3u) | — |
-| TN | 9 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/tn.m3u) | — |
-| TR | 163 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/tr.m3u) | — |
-| TT | 4 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/tt.m3u) | — |
-| TW | 6 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/tw.m3u) | — |
+| TM | 14 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/tm.m3u) | — |
+| TN | 10 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/tn.m3u) | — |
+| TR | 127 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/tr.m3u) | — |
+| TT | 5 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/tt.m3u) | — |
+| TW | 3 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/tw.m3u) | — |
 | TZ | 3 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/tz.m3u) | — |
-| UA | 97 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ua.m3u) | — |
-| UG | 15 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ug.m3u) | — |
-| UK | 267 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/uk.m3u) | — |
-| US | 3079 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/us.m3u) | — |
-| UY | 8 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/uy.m3u) | — |
-| UZ | 21 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/uz.m3u) | — |
-| United Kingdom | 266 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/united_kingdom.m3u) | — |
-| United States | 9395 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/united_states.m3u) | — |
+| UA | 68 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ua.m3u) | — |
+| UG | 14 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ug.m3u) | — |
+| UK | 242 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/uk.m3u) | — |
+| US | 2894 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/us.m3u) | — |
+| UY | 6 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/uy.m3u) | — |
+| UZ | 27 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/uz.m3u) | — |
+| United Kingdom | 244 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/united_kingdom.m3u) | — |
+| United States | 7998 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/united_states.m3u) | — |
 | VA | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/va.m3u) | — |
-| VC | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/vc.m3u) | — |
-| VE | 72 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ve.m3u) | — |
+| VE | 65 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ve.m3u) | — |
 | VG | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/vg.m3u) | — |
-| VN | 98 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/vn.m3u) | — |
-| XK | 12 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/xk.m3u) | — |
-| YE | 7 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ye.m3u) | — |
-| ZA | 26 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/za.m3u) | — |
+| VN | 82 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/vn.m3u) | — |
+| XK | 9 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/xk.m3u) | — |
+| YE | 6 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ye.m3u) | — |
+| ZA | 22 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/za.m3u) | — |
 | ZW | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/zw.m3u) | — |
 
 ## Special Playlists
 
 | Playlist | Verified streams | Raw M3U | With backups |
 | :--- | ---: | :--- | :--- |
-| All Channels | 23573 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/all.m3u) | — |
-| External Feeds | 19863 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/external_verified.m3u) | — |
-| FAST Movies & Live TV | 11757 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/fast_movies_tv.m3u) | — |
-| HD & 4K | 16346 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/hd_1080p.m3u) | — |
-| India | 2389 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/india_all.m3u) | — |
-| Multi-Audio Tracks | 592 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/multi_audio.m3u) | — |
-| Live Sports | 1089 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/sports_live.m3u) | — |
-| Telugu Hub | 205 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/telugu_hub.m3u) | — |
-| Telugu Hub + Backups | 228 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/telugu_hub_backups.m3u) | — |
+| All Channels | 20764 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/all.m3u) | — |
+| External Feeds | 17430 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/external_verified.m3u) | — |
+| FAST Movies & Live TV | 10009 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/fast_movies_tv.m3u) | — |
+| HD & 4K | 13967 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/hd_1080p.m3u) | — |
+| India | 2167 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/india_all.m3u) | — |
+| Multi-Audio Tracks | 568 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/multi_audio.m3u) | — |
+| Live Sports | 914 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/sports_live.m3u) | — |
+| Telugu Hub | 200 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/telugu_hub.m3u) | — |
+| Telugu Hub + Backups | 221 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/telugu_hub_backups.m3u) | — |
 | Telugu Multi-Audio | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/telugu_multi_audio.m3u) | — |
-| All Channels + Backups | 28356 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/with_backups.m3u) | — |
+| All Channels + Backups | 24663 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/with_backups.m3u) | — |
 
 ## Source Statistics
 
@@ -339,310 +329,280 @@ Ranked by verified URLs supplied by no other feed before mirror grouping. Shared
 
 | Source | Exclusive verified URLs | Verified / Imported | Verified yield |
 | :--- | ---: | ---: | ---: |
-| [Crisbez Free TV](https://raw.githubusercontent.com/crisbez/iptvlist/master/ZZ_PLAYLIST_ALL_TV.m3u) | 824 | 984 / 3557 | 27% |
-| [APSATTV: lg.m3u](https://www.apsattv.com/lg.m3u) | 748 | 758 / 1278 | 59% |
-| [APSATTV Local Now US](https://www.apsattv.com/localnow.m3u) | 512 | 512 / 542 | 94% |
-| [APSATTV VIDAA US](https://www.apsattv.com/vidaa.m3u) | 484 | 484 / 741 | 65% |
-| [APSATTV Vizio TV US](https://www.apsattv.com/vizio.m3u) | 425 | 425 / 478 | 88% |
-| [Xumo TV All](https://www.apsattv.com/xumo.m3u) | 339 | 342 / 389 | 87% |
-| [APSATTV TCL TV Plus US](https://www.apsattv.com/tclplus.m3u) | 339 | 339 / 494 | 68% |
-| [APSATTV LG Channels US](https://www.apsattv.com/uslg.m3u) | 330 | 403 / 472 | 85% |
-| [APSATTV: tcl.m3u](https://www.apsattv.com/tcl.m3u) | 260 | 284 / 593 | 47% |
-| [Roku Channel All](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/roku_all.m3u) | 257 | 258 / 258 | 100% |
-| [IPTV-org regional: us_vizio.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_vizio.m3u) | 251 | 377 / 425 | 88% |
-| [Plex TV All Regions](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plex_all.m3u) | 249 | 249 / 2888 | 8% |
-| [APSATTV: gblg.m3u](https://www.apsattv.com/gblg.m3u) | 245 | 287 / 353 | 81% |
-| [IPTV-org regional: us_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_samsung.m3u) | 239 | 308 / 378 | 81% |
-| [IPTV-org regional: ru_smotrim.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru_smotrim.m3u) | 230 | 249 / 265 | 93% |
-| [Max Digital TV Nepal](https://raw.githubusercontent.com/amazeyourself/m3u/main/maxdigitaltv.m3u) | 203 | 203 / 222 | 91% |
-| [APSATTV Whale TV All Regions](https://www.apsattv.com/whaletvplus_all.m3u) | 203 | 248 / 360 | 68% |
-| [IPTV-org regional: in.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/in.m3u) | 190 | 1490 / 1822 | 81% |
-| [eja.tv](https://eja.tv/) | 184 | 3958 / 4504 | 87% |
-| [Rakuten TV UK](https://www.apsattv.com/rakuten_uk.m3u) | 178 | 178 / 189 | 94% |
-| [APSATTV: calg.m3u](https://www.apsattv.com/calg.m3u) | 176 | 219 / 243 | 90% |
-| [YuppTV FAST](https://raw.githubusercontent.com/amazeyourself/m3u/main/yupptvfast.m3u) | 170 | 170 / 256 | 66% |
-| [APSATTV: rakuten_se.m3u](https://www.apsattv.com/rakuten_se.m3u) | 163 | 163 / 168 | 97% |
-| [APSATTV: metax.m3u](https://www.apsattv.com/metax.m3u) | 163 | 163 / 232 | 70% |
-| [APSATTV: rakuten_no.m3u](https://www.apsattv.com/rakuten_no.m3u) | 162 | 162 / 169 | 95% |
-| [APSATTV: delg.m3u](https://www.apsattv.com/delg.m3u) | 160 | 188 / 231 | 81% |
-| [APSATTV: rakuten_nl.m3u](https://www.apsattv.com/rakuten_nl.m3u) | 159 | 159 / 166 | 95% |
-| [APSATTV: rakuten_fi.m3u](https://www.apsattv.com/rakuten_fi.m3u) | 155 | 155 / 165 | 93% |
-| [APSATTV: rakuten_dk.m3u](https://www.apsattv.com/rakuten_dk.m3u) | 151 | 151 / 167 | 90% |
-| [IPTV-org regional: us.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us.m3u) | 148 | 847 / 1140 | 74% |
-| [APSATTV LG Channels India](https://www.apsattv.com/inlg.m3u) | 146 | 151 / 202 | 74% |
-| [TDTChannels Television](https://www.tdtchannels.com/lists/tv.m3u8) | 146 | 363 / 575 | 63% |
-| [APSATTV: rakuten_de.m3u](https://www.apsattv.com/rakuten_de.m3u) | 145 | 145 / 159 | 91% |
-| [APSATTV: rakuten_ie.m3u](https://www.apsattv.com/rakuten_ie.m3u) | 142 | 142 / 147 | 96% |
-| [APSATTV: rakuten_at.m3u](https://www.apsattv.com/rakuten_at.m3u) | 136 | 136 / 149 | 91% |
-| [APSATTV: dklg.m3u](https://www.apsattv.com/dklg.m3u) | 131 | 171 / 215 | 79% |
-| [APSATTV: filg.m3u](https://www.apsattv.com/filg.m3u) | 131 | 146 / 186 | 78% |
-| [APSATTV: selg.m3u](https://www.apsattv.com/selg.m3u) | 131 | 170 / 218 | 77% |
-| [APSATTV: nllg.m3u](https://www.apsattv.com/nllg.m3u) | 131 | 142 / 200 | 71% |
-| [APSATTV: xiaomi.m3u](https://www.apsattv.com/xiaomi.m3u) | 130 | 132 / 253 | 52% |
-| [APSATTV: rakuten_ch.m3u](https://www.apsattv.com/rakuten_ch.m3u) | 129 | 129 / 150 | 86% |
-| [APSATTV: nolg.m3u](https://www.apsattv.com/nolg.m3u) | 129 | 168 / 215 | 78% |
-| [APSATTV: rakuten_fr.m3u](https://www.apsattv.com/rakuten_fr.m3u) | 128 | 128 / 132 | 96% |
-| [APSATTV: itlg.m3u](https://www.apsattv.com/itlg.m3u) | 127 | 159 / 206 | 77% |
-| [APSATTV: eslg.m3u](https://www.apsattv.com/eslg.m3u) | 127 | 157 / 220 | 71% |
-| [APSATTV: frlg.m3u](https://www.apsattv.com/frlg.m3u) | 123 | 159 / 203 | 78% |
-| [Movie Ark Brazil](https://www.apsattv.com/moviearkbr.m3u) | 123 | 132 / 168 | 78% |
-| [APSATTV: orka.m3u](https://www.apsattv.com/orka.m3u) | 121 | 122 / 196 | 62% |
-| [APSATTV: brlg.m3u](https://www.apsattv.com/brlg.m3u) | 120 | 204 / 223 | 91% |
-| [APSATTV: aulg.m3u](https://www.apsattv.com/aulg.m3u) | 119 | 131 / 175 | 74% |
-| [APSATTV: redeitv.m3u](https://www.apsattv.com/redeitv.m3u) | 111 | 148 / 308 | 48% |
-| [APSATTV: ielg.m3u](https://www.apsattv.com/ielg.m3u) | 109 | 132 / 167 | 79% |
-| [APSATTV: rakuten_be.m3u](https://www.apsattv.com/rakuten_be.m3u) | 108 | 108 / 116 | 93% |
-| [APSATTV: whaletvplus_us.m3u](https://www.apsattv.com/whaletvplus_us.m3u) | 108 | 152 / 196 | 77% |
-| [FAST regional: plex_gb.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plex_gb.m3u) | 108 | 108 / 369 | 29% |
-| [FAST regional: plex_nz.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plex_nz.m3u) | 107 | 107 / 274 | 39% |
-| [APSATTV: hp.m3u](https://www.apsattv.com/hp.m3u) | 106 | 106 / 134 | 79% |
-| [APSATTV: rakuten_it.m3u](https://www.apsattv.com/rakuten_it.m3u) | 104 | 104 / 116 | 89% |
-| [NeoTV India](https://raw.githubusercontent.com/amazeyourself/m3u/main/neotv.m3u) | 100 | 127 / 141 | 90% |
-| [APSATTV: rakuten_es.m3u](https://www.apsattv.com/rakuten_es.m3u) | 98 | 98 / 127 | 77% |
-| [Samsung TV Plus Brazil](https://www.apsattv.com/ssungbra.m3u) | 94 | 128 / 159 | 80% |
-| [APSATTV: krlg.m3u](https://www.apsattv.com/krlg.m3u) | 93 | 93 / 101 | 92% |
-| [IPTV-org regional: uk_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/uk_samsung.m3u) | 93 | 139 / 166 | 83% |
-| [APSATTV: tablo.m3u](https://www.apsattv.com/tablo.m3u) | 93 | 98 / 165 | 59% |
-| [APSATTV: chlg.m3u](https://www.apsattv.com/chlg.m3u) | 87 | 130 / 194 | 67% |
-| [APSATTV: atlg.m3u](https://www.apsattv.com/atlg.m3u) | 86 | 129 / 184 | 70% |
-| [Ashoka Digital India](https://raw.githubusercontent.com/amazeyourself/m3u/main/ashokadigital.m3u) | 86 | 122 / 218 | 55% |
-| [APSATTV: mxlg.m3u](https://www.apsattv.com/mxlg.m3u) | 85 | 195 / 213 | 91% |
-| [APSATTV Fire TV US](https://www.apsattv.com/firetv.m3u) | 83 | 113 / 122 | 92% |
-| [IPTV-org regional: ru.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u) | 79 | 289 / 534 | 54% |
-| [APSATTV: nzlg.m3u](https://www.apsattv.com/nzlg.m3u) | 75 | 85 / 120 | 70% |
-| [APSATTV: rakuten_pl.m3u](https://www.apsattv.com/rakuten_pl.m3u) | 74 | 74 / 81 | 91% |
-| [Nellai IPTV](https://raw.githubusercontent.com/amazeyourself/m3u/main/nellaiiptv.m3u) | 74 | 213 / 500 | 42% |
-| [Kodinerds TV](https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/iptv/kodi/kodi_tv.m3u) | 72 | 130 / 305 | 42% |
-| [FAST regional: plex_mx.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plex_mx.m3u) | 72 | 72 / 277 | 25% |
-| [IPTV-org regional: us_xumo.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_xumo.m3u) | 68 | 96 / 107 | 89% |
-| [APSATTV: rakuten_pt.m3u](https://www.apsattv.com/rakuten_pt.m3u) | 66 | 66 / 69 | 95% |
-| [IPTV-org regional: us_sofast.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_sofast.m3u) | 64 | 79 / 83 | 95% |
-| [SmartPlay India](https://raw.githubusercontent.com/amazeyourself/m3u/main/smartplay.m3u) | 60 | 136 / 249 | 54% |
-| [APSATTV Free Live Sports](https://www.apsattv.com/freelivesports.m3u) | 56 | 56 / 125 | 44% |
-| [APSATTV: pllg.m3u](https://www.apsattv.com/pllg.m3u) | 51 | 53 / 61 | 86% |
-| [FAST regional: plex_es.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plex_es.m3u) | 51 | 51 / 265 | 19% |
-| [APSATTV: rakuten_al.m3u](https://www.apsattv.com/rakuten_al.m3u) | 50 | 50 / 52 | 96% |
-| [APSATTV: rakuten_bg.m3u](https://www.apsattv.com/rakuten_bg.m3u) | 49 | 49 / 51 | 96% |
-| [APSATTV: rakuten_ee.m3u](https://www.apsattv.com/rakuten_ee.m3u) | 49 | 49 / 51 | 96% |
-| [APSATTV: rakuten_ro.m3u](https://www.apsattv.com/rakuten_ro.m3u) | 49 | 49 / 51 | 96% |
-| [APSATTV: rakuten_gr.m3u](https://www.apsattv.com/rakuten_gr.m3u) | 49 | 49 / 52 | 94% |
-| [APSATTV: rakuten_rs.m3u](https://www.apsattv.com/rakuten_rs.m3u) | 49 | 49 / 52 | 94% |
-| [APSATTV: rakuten_sk.m3u](https://www.apsattv.com/rakuten_sk.m3u) | 48 | 48 / 50 | 96% |
-| [APSATTV: rakuten_cz.m3u](https://www.apsattv.com/rakuten_cz.m3u) | 48 | 48 / 51 | 94% |
-| [APSATTV: rakuten_hr.m3u](https://www.apsattv.com/rakuten_hr.m3u) | 48 | 48 / 51 | 94% |
+| [Crisbez Free TV](https://raw.githubusercontent.com/crisbez/iptvlist/master/ZZ_PLAYLIST_ALL_TV.m3u) | 803 | 949 / 3557 | 26% |
+| [APSATTV: lg.m3u](https://www.apsattv.com/lg.m3u) | 569 | 579 / 1278 | 45% |
+| [APSATTV Local Now US](https://www.apsattv.com/localnow.m3u) | 489 | 489 / 542 | 90% |
+| [APSATTV VIDAA US](https://www.apsattv.com/vidaa.m3u) | 419 | 419 / 741 | 56% |
+| [APSATTV Vizio TV US](https://www.apsattv.com/vizio.m3u) | 345 | 345 / 478 | 72% |
+| [Xumo TV All](https://www.apsattv.com/xumo.m3u) | 305 | 307 / 389 | 78% |
+| [APSATTV TCL TV Plus US](https://www.apsattv.com/tclplus.m3u) | 290 | 290 / 494 | 58% |
+| [APSATTV LG Channels US](https://www.apsattv.com/uslg.m3u) | 261 | 330 / 472 | 69% |
+| [APSATTV: tcl.m3u](https://www.apsattv.com/tcl.m3u) | 221 | 243 / 593 | 40% |
+| [IPTV-org regional: ru_smotrim.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru_smotrim.m3u) | 216 | 227 / 265 | 85% |
+| [IPTV-org regional: us_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_samsung.m3u) | 214 | 265 / 378 | 70% |
+| [IPTV-org regional: us_vizio.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_vizio.m3u) | 209 | 319 / 425 | 75% |
+| [Max Digital TV Nepal](https://raw.githubusercontent.com/amazeyourself/m3u/main/maxdigitaltv.m3u) | 196 | 196 / 222 | 88% |
+| [IPTV-org regional: in.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/in.m3u) | 196 | 1337 / 1822 | 73% |
+| [APSATTV: gblg.m3u](https://www.apsattv.com/gblg.m3u) | 196 | 240 / 353 | 67% |
+| [eja.tv](https://eja.tv/) | 195 | 3521 / 4603 | 76% |
+| [Rakuten TV UK](https://www.apsattv.com/rakuten_uk.m3u) | 166 | 166 / 193 | 86% |
+| [APSATTV: rakuten_no.m3u](https://www.apsattv.com/rakuten_no.m3u) | 162 | 162 / 170 | 95% |
+| [APSATTV: rakuten_se.m3u](https://www.apsattv.com/rakuten_se.m3u) | 162 | 162 / 170 | 95% |
+| [IPTV-org regional: us.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us.m3u) | 161 | 771 / 1147 | 67% |
+| [APSATTV Whale TV All Regions](https://www.apsattv.com/whaletvplus_all.m3u) | 158 | 193 / 360 | 53% |
+| [APSATTV: rakuten_dk.m3u](https://www.apsattv.com/rakuten_dk.m3u) | 157 | 157 / 169 | 92% |
+| [YuppTV FAST](https://raw.githubusercontent.com/amazeyourself/m3u/main/yupptvfast.m3u) | 156 | 156 / 256 | 60% |
+| [APSATTV: rakuten_nl.m3u](https://www.apsattv.com/rakuten_nl.m3u) | 152 | 152 / 171 | 88% |
+| [FAST regional: plex_nz.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plex_nz.m3u) | 150 | 150 / 274 | 54% |
+| [APSATTV: rakuten_fi.m3u](https://www.apsattv.com/rakuten_fi.m3u) | 148 | 148 / 167 | 88% |
+| [TDTChannels Television](https://www.tdtchannels.com/lists/tv.m3u8) | 148 | 331 / 575 | 57% |
+| [APSATTV: calg.m3u](https://www.apsattv.com/calg.m3u) | 142 | 182 / 243 | 74% |
+| [Plex TV All Regions](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plex_all.m3u) | 142 | 142 / 2888 | 4% |
+| [APSATTV: delg.m3u](https://www.apsattv.com/delg.m3u) | 135 | 163 / 231 | 70% |
+| [APSATTV: rakuten_ie.m3u](https://www.apsattv.com/rakuten_ie.m3u) | 133 | 133 / 149 | 89% |
+| [APSATTV: rakuten_de.m3u](https://www.apsattv.com/rakuten_de.m3u) | 130 | 130 / 160 | 81% |
+| [APSATTV: rakuten_at.m3u](https://www.apsattv.com/rakuten_at.m3u) | 129 | 129 / 151 | 85% |
+| [APSATTV LG Channels India](https://www.apsattv.com/inlg.m3u) | 128 | 133 / 202 | 65% |
+| [APSATTV: rakuten_ch.m3u](https://www.apsattv.com/rakuten_ch.m3u) | 125 | 125 / 154 | 81% |
+| [APSATTV: filg.m3u](https://www.apsattv.com/filg.m3u) | 124 | 139 / 186 | 74% |
+| [APSATTV: eslg.m3u](https://www.apsattv.com/eslg.m3u) | 122 | 149 / 220 | 67% |
+| [APSATTV: selg.m3u](https://www.apsattv.com/selg.m3u) | 116 | 156 / 218 | 71% |
+| [APSATTV: itlg.m3u](https://www.apsattv.com/itlg.m3u) | 116 | 147 / 206 | 71% |
+| [APSATTV: xiaomi.m3u](https://www.apsattv.com/xiaomi.m3u) | 116 | 117 / 253 | 46% |
+| [APSATTV: aulg.m3u](https://www.apsattv.com/aulg.m3u) | 113 | 125 / 175 | 71% |
+| [APSATTV: nolg.m3u](https://www.apsattv.com/nolg.m3u) | 113 | 150 / 215 | 69% |
+| [APSATTV: metax.m3u](https://www.apsattv.com/metax.m3u) | 113 | 113 / 232 | 48% |
+| [APSATTV: dklg.m3u](https://www.apsattv.com/dklg.m3u) | 111 | 152 / 215 | 70% |
+| [APSATTV: nllg.m3u](https://www.apsattv.com/nllg.m3u) | 110 | 121 / 200 | 60% |
+| [APSATTV: rakuten_fr.m3u](https://www.apsattv.com/rakuten_fr.m3u) | 109 | 109 / 136 | 80% |
+| [APSATTV: brlg.m3u](https://www.apsattv.com/brlg.m3u) | 107 | 190 / 223 | 85% |
+| [APSATTV: frlg.m3u](https://www.apsattv.com/frlg.m3u) | 107 | 143 / 203 | 70% |
+| [APSATTV: orka.m3u](https://www.apsattv.com/orka.m3u) | 106 | 106 / 196 | 54% |
+| [APSATTV: rakuten_be.m3u](https://www.apsattv.com/rakuten_be.m3u) | 103 | 103 / 120 | 85% |
+| [Movie Ark Brazil](https://www.apsattv.com/moviearkbr.m3u) | 103 | 110 / 168 | 65% |
+| [APSATTV: whaletvplus_us.m3u](https://www.apsattv.com/whaletvplus_us.m3u) | 98 | 132 / 196 | 67% |
+| [APSATTV: rakuten_it.m3u](https://www.apsattv.com/rakuten_it.m3u) | 97 | 97 / 120 | 80% |
+| [APSATTV: ielg.m3u](https://www.apsattv.com/ielg.m3u) | 96 | 118 / 167 | 70% |
+| [FAST regional: plex_mx.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plex_mx.m3u) | 96 | 96 / 277 | 34% |
+| [APSATTV: rakuten_es.m3u](https://www.apsattv.com/rakuten_es.m3u) | 95 | 95 / 129 | 73% |
+| [APSATTV: hp.m3u](https://www.apsattv.com/hp.m3u) | 89 | 89 / 134 | 66% |
+| [APSATTV: redeitv.m3u](https://www.apsattv.com/redeitv.m3u) | 87 | 121 / 308 | 39% |
+| [APSATTV: tablo.m3u](https://www.apsattv.com/tablo.m3u) | 84 | 89 / 165 | 53% |
+| [APSATTV: krlg.m3u](https://www.apsattv.com/krlg.m3u) | 83 | 83 / 101 | 82% |
+| [Samsung TV Plus Brazil](https://www.apsattv.com/ssungbra.m3u) | 80 | 113 / 159 | 71% |
+| [IPTV-org regional: uk_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/uk_samsung.m3u) | 77 | 118 / 166 | 71% |
+| [APSATTV: chlg.m3u](https://www.apsattv.com/chlg.m3u) | 76 | 118 / 194 | 60% |
+| [Ashoka Digital India](https://raw.githubusercontent.com/amazeyourself/m3u/main/ashokadigital.m3u) | 76 | 106 / 218 | 48% |
+| [NeoTV India](https://raw.githubusercontent.com/amazeyourself/m3u/main/neotv.m3u) | 74 | 97 / 141 | 68% |
+| [APSATTV: rakuten_pl.m3u](https://www.apsattv.com/rakuten_pl.m3u) | 73 | 73 / 82 | 89% |
+| [APSATTV Fire TV US](https://www.apsattv.com/firetv.m3u) | 72 | 97 / 122 | 79% |
+| [APSATTV: mxlg.m3u](https://www.apsattv.com/mxlg.m3u) | 70 | 175 / 213 | 82% |
+| [APSATTV: nzlg.m3u](https://www.apsattv.com/nzlg.m3u) | 69 | 79 / 120 | 65% |
+| [IPTV-org regional: ru.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u) | 66 | 254 / 534 | 47% |
+| [Nellai IPTV](https://raw.githubusercontent.com/amazeyourself/m3u/main/nellaiiptv.m3u) | 65 | 175 / 500 | 35% |
+| [SmartPlay India](https://raw.githubusercontent.com/amazeyourself/m3u/main/smartplay.m3u) | 64 | 138 / 249 | 55% |
+| [IPTV-org regional: us_sofast.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_sofast.m3u) | 63 | 78 / 83 | 93% |
+| [Kodinerds TV](https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/iptv/kodi/kodi_tv.m3u) | 62 | 113 / 305 | 37% |
+| [APSATTV: rakuten_pt.m3u](https://www.apsattv.com/rakuten_pt.m3u) | 60 | 60 / 69 | 86% |
+| [APSATTV: atlg.m3u](https://www.apsattv.com/atlg.m3u) | 60 | 102 / 184 | 55% |
+| [IPTV-org regional: us_xumo.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_xumo.m3u) | 59 | 84 / 107 | 78% |
+| [IPTV-org regional: co.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/co.m3u) | 59 | 179 / 270 | 66% |
+| [APSATTV: rakuten_gr.m3u](https://www.apsattv.com/rakuten_gr.m3u) | 50 | 50 / 53 | 94% |
+| [APSATTV Free Live Sports](https://www.apsattv.com/freelivesports.m3u) | 50 | 50 / 125 | 40% |
+| [APSATTV: rakuten_ee.m3u](https://www.apsattv.com/rakuten_ee.m3u) | 49 | 49 / 52 | 94% |
+| [APSATTV: rakuten_hr.m3u](https://www.apsattv.com/rakuten_hr.m3u) | 49 | 49 / 52 | 94% |
+| [APSATTV: rakuten_ro.m3u](https://www.apsattv.com/rakuten_ro.m3u) | 49 | 49 / 52 | 94% |
+| [APSATTV: rakuten_bg.m3u](https://www.apsattv.com/rakuten_bg.m3u) | 48 | 48 / 51 | 94% |
+| [APSATTV: rakuten_cz.m3u](https://www.apsattv.com/rakuten_cz.m3u) | 48 | 48 / 52 | 92% |
 | [APSATTV: rakuten_lt.m3u](https://www.apsattv.com/rakuten_lt.m3u) | 47 | 47 / 51 | 92% |
-| [APSATTV: aelg.m3u](https://www.apsattv.com/aelg.m3u) | 47 | 61 / 85 | 71% |
-| [APSATTV: ptlg.m3u](https://www.apsattv.com/ptlg.m3u) | 46 | 64 / 74 | 86% |
-| [IPTV-org regional: co.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/co.m3u) | 46 | 192 / 270 | 71% |
-| [APSATTV: belg.m3u](https://www.apsattv.com/belg.m3u) | 44 | 63 / 83 | 75% |
-| [APSATTV: ssungaus.m3u](https://www.apsattv.com/ssungaus.m3u) | 44 | 85 / 140 | 60% |
-| [APSATTV: lulg.m3u](https://www.apsattv.com/lulg.m3u) | 43 | 62 / 75 | 82% |
-| [APSATTV: ssungph.m3u](https://www.apsattv.com/ssungph.m3u) | 43 | 55 / 89 | 61% |
-| [IPTV-org regional: us_klowdtv.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_klowdtv.m3u) | 41 | 87 / 97 | 89% |
-| [IPTV-org regional: fr.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr.m3u) | 41 | 214 / 294 | 72% |
-| [PiShow India](https://raw.githubusercontent.com/amazeyourself/m3u/main/pishow.m3u) | 38 | 230 / 257 | 89% |
-| [IPTV-org regional: us_turner.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_turner.m3u) | 37 | 64 / 64 | 100% |
-| [APSATTV: sglg.m3u](https://www.apsattv.com/sglg.m3u) | 35 | 43 / 64 | 67% |
-| [IPTV-org regional: cn.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u) | 35 | 87 / 520 | 16% |
-| [IPTV-org regional: us_stirr.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_stirr.m3u) | 34 | 47 / 65 | 72% |
-| [APSATTV: soultv.m3u](https://www.apsattv.com/soultv.m3u) | 34 | 44 / 163 | 26% |
-| [APSATTV: tclbr.m3u](https://www.apsattv.com/tclbr.m3u) | 32 | 54 / 95 | 56% |
-| [IPTV-org regional: bo.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bo.m3u) | 31 | 95 / 151 | 62% |
-| [APSATTV: 10fast.m3u](https://www.apsattv.com/10fast.m3u) | 31 | 31 / 55 | 56% |
-| [IPTV-org regional: br.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/br.m3u) | 31 | 171 / 392 | 43% |
-| [IPTV-org regional: uk_rakuten.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/uk_rakuten.m3u) | 30 | 45 / 49 | 91% |
-| [APSATTV: sportstv.m3u](https://www.apsattv.com/sportstv.m3u) | 30 | 32 / 125 | 25% |
-| [APSATTV: colg.m3u](https://www.apsattv.com/colg.m3u) | 28 | 136 / 149 | 91% |
-| [APSATTV: arlg.m3u](https://www.apsattv.com/arlg.m3u) | 27 | 133 / 148 | 89% |
-| [WebChnl](https://raw.githubusercontent.com/amazeyourself/m3u/main/webchnl.m3u) | 27 | 34 / 47 | 72% |
-| [IPTV-org regional: pe.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/pe.m3u) | 27 | 175 / 278 | 62% |
-| [APSATTV: kogantvplus.m3u](https://www.apsattv.com/kogantvplus.m3u) | 27 | 27 / 82 | 32% |
-| [APSATTV: pelg.m3u](https://www.apsattv.com/pelg.m3u) | 26 | 134 / 149 | 89% |
-| [IPTV-org regional: fr_rakuten.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u) | 26 | 40 / 47 | 85% |
-| [IPTV-org regional: ca_stingray.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ca_stingray.m3u) | 25 | 54 / 55 | 98% |
-| [Ridsys IPTV](https://raw.githubusercontent.com/amazeyourself/m3u/main/riptv.m3u) | 25 | 26 / 27 | 96% |
-| [Joshua OTT](https://raw.githubusercontent.com/amazeyourself/m3u/main/joshuaott.m3u) | 24 | 37 / 78 | 47% |
-| [APSATTV: cllg.m3u](https://www.apsattv.com/cllg.m3u) | 23 | 129 / 148 | 87% |
-| [Tango TV India](https://raw.githubusercontent.com/amazeyourself/m3u/main/tangotv.m3u) | 23 | 110 / 422 | 26% |
-| [Madurai IPTV](https://raw.githubusercontent.com/amazeyourself/m3u/main/maduraiiptv.m3u) | 22 | 197 / 322 | 61% |
-| [IPTV-org regional: ru_zabava.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru_zabava.m3u) | 21 | 34 / 35 | 97% |
+| [APSATTV: rakuten_sk.m3u](https://www.apsattv.com/rakuten_sk.m3u) | 47 | 47 / 51 | 92% |
+| [APSATTV: pllg.m3u](https://www.apsattv.com/pllg.m3u) | 47 | 49 / 61 | 80% |
+| [APSATTV: rakuten_al.m3u](https://www.apsattv.com/rakuten_al.m3u) | 45 | 45 / 52 | 86% |
+| [APSATTV: rakuten_rs.m3u](https://www.apsattv.com/rakuten_rs.m3u) | 45 | 45 / 52 | 86% |
+| [APSATTV: ssungaus.m3u](https://www.apsattv.com/ssungaus.m3u) | 44 | 79 / 140 | 56% |
+| [APSATTV: ptlg.m3u](https://www.apsattv.com/ptlg.m3u) | 43 | 61 / 74 | 82% |
+| [IPTV-org regional: fr.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr.m3u) | 42 | 189 / 294 | 64% |
+| [APSATTV: belg.m3u](https://www.apsattv.com/belg.m3u) | 39 | 58 / 83 | 69% |
+| [IPTV-org regional: us_turner.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_turner.m3u) | 38 | 64 / 64 | 100% |
+| [PiShow India](https://raw.githubusercontent.com/amazeyourself/m3u/main/pishow.m3u) | 38 | 219 / 257 | 85% |
+| [APSATTV: ssungph.m3u](https://www.apsattv.com/ssungph.m3u) | 38 | 47 / 89 | 52% |
+| [APSATTV: aelg.m3u](https://www.apsattv.com/aelg.m3u) | 36 | 49 / 85 | 57% |
+| [APSATTV: lulg.m3u](https://www.apsattv.com/lulg.m3u) | 32 | 51 / 75 | 68% |
+| [IPTV-org regional: pe.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/pe.m3u) | 32 | 177 / 278 | 63% |
+| [IPTV-org regional: us_klowdtv.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_klowdtv.m3u) | 31 | 66 / 97 | 68% |
+| [APSATTV: tclbr.m3u](https://www.apsattv.com/tclbr.m3u) | 31 | 51 / 95 | 53% |
+| [IPTV-org regional: us_stirr.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_stirr.m3u) | 30 | 42 / 65 | 64% |
+| [APSATTV: sglg.m3u](https://www.apsattv.com/sglg.m3u) | 29 | 37 / 64 | 57% |
+| [APSATTV: 10fast.m3u](https://www.apsattv.com/10fast.m3u) | 29 | 29 / 55 | 52% |
+| [IPTV-org regional: bo.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bo.m3u) | 28 | 90 / 151 | 59% |
+| [IPTV-org regional: br.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/br.m3u) | 28 | 159 / 392 | 40% |
+| [IPTV-org regional: uk_rakuten.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/uk_rakuten.m3u) | 25 | 38 / 49 | 77% |
+| [WebChnl](https://raw.githubusercontent.com/amazeyourself/m3u/main/webchnl.m3u) | 25 | 30 / 47 | 63% |
+| [IPTV-org regional: cn.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u) | 25 | 77 / 521 | 14% |
+| [IPTV-org regional: ca_stingray.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ca_stingray.m3u) | 24 | 55 / 55 | 100% |
+| [IPTV-org regional: in_doordarshan.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/in_doordarshan.m3u) | 24 | 35 / 35 | 100% |
+| [APSATTV: pelg.m3u](https://www.apsattv.com/pelg.m3u) | 24 | 124 / 149 | 83% |
+| [APSATTV: arlg.m3u](https://www.apsattv.com/arlg.m3u) | 24 | 122 / 148 | 82% |
+| [Elekta Media](https://raw.githubusercontent.com/amazeyourself/m3u/main/elektamedia.m3u) | 23 | 33 / 62 | 53% |
+| [Tango TV India](https://raw.githubusercontent.com/amazeyourself/m3u/main/tangotv.m3u) | 23 | 99 / 422 | 23% |
+| [APSATTV: sportstv.m3u](https://www.apsattv.com/sportstv.m3u) | 23 | 26 / 125 | 20% |
+| [APSATTV: cllg.m3u](https://www.apsattv.com/cllg.m3u) | 22 | 120 / 148 | 81% |
+| [APSATTV: soultv.m3u](https://www.apsattv.com/soultv.m3u) | 22 | 32 / 163 | 19% |
 | [IPTV-org regional: us_afrolandtv.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_afrolandtv.m3u) | 21 | 21 / 22 | 95% |
-| [Elekta Media](https://raw.githubusercontent.com/amazeyourself/m3u/main/elektamedia.m3u) | 21 | 35 / 62 | 56% |
-| [APSATTV DistroTV](https://www.apsattv.com/distro.m3u) | 21 | 21 / 336 | 6% |
-| [FAST TV Japan](https://raw.githubusercontent.com/amazeyourself/m3u/main/fastvjp.m3u) | 19 | 19 / 19 | 100% |
-| [IPTV-org regional: de_rakuten.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/de_rakuten.m3u) | 19 | 21 / 24 | 87% |
-| [IPTV-org regional: qa.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/qa.m3u) | 18 | 85 / 101 | 84% |
-| [IPTV-org regional: mx.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mx.m3u) | 18 | 131 / 223 | 58% |
-| [APSATTV: galxytv.m3u](https://www.apsattv.com/galxytv.m3u) | 18 | 18 / 49 | 36% |
-| [IPTV-org regional: in_doordarshan.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/in_doordarshan.m3u) | 17 | 35 / 35 | 100% |
-| [IPTV-org regional: cl.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cl.m3u) | 17 | 185 / 243 | 76% |
-| [IPTV-org regional: vn.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/vn.m3u) | 17 | 96 / 134 | 71% |
-| [Livebox](https://raw.githubusercontent.com/amazeyourself/m3u/main/livebox.m3u) | 16 | 28 / 34 | 82% |
-| [IPTV-org regional: it.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/it.m3u) | 16 | 243 / 409 | 59% |
-| [APSATTV: 9fast.m3u](https://www.apsattv.com/9fast.m3u) | 16 | 16 / 30 | 53% |
-| [IPTV-org regional: ru_televizor24.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru_televizor24.m3u) | 15 | 32 / 33 | 96% |
-| [IPTV-org regional: es.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/es.m3u) | 15 | 196 / 322 | 60% |
-| [APSATTV: ssungnz.m3u](https://www.apsattv.com/ssungnz.m3u) | 15 | 57 / 118 | 48% |
-| [IPTV-org regional: pl_rakuten.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/pl_rakuten.m3u) | 14 | 41 / 45 | 91% |
-| [APSATTV: ssungsg.m3u](https://www.apsattv.com/ssungsg.m3u) | 14 | 14 / 24 | 58% |
-| [IPTV-org regional: az.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u) | 14 | 26 / 50 | 52% |
-| [Tubi Live TV All](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_all.m3u) | 14 | 38 / 177 | 21% |
-| [IPTV-org regional: uk.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/uk.m3u) | 13 | 143 / 188 | 76% |
-| [APSATTV: ssungth.m3u](https://www.apsattv.com/ssungth.m3u) | 13 | 15 / 39 | 38% |
-| [APSATTV: jplg.m3u](https://www.apsattv.com/jplg.m3u) | 12 | 16 / 17 | 94% |
-| [IPTV-org regional: us_roku.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_roku.m3u) | 12 | 26 / 31 | 83% |
-| [IPTV-org regional: ar.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ar.m3u) | 12 | 151 / 242 | 62% |
+| [IPTV-org regional: fr_rakuten.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u) | 21 | 32 / 47 | 68% |
+| [Joshua OTT](https://raw.githubusercontent.com/amazeyourself/m3u/main/joshuaott.m3u) | 21 | 32 / 78 | 41% |
+| [IPTV-org regional: de_rakuten.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/de_rakuten.m3u) | 20 | 22 / 24 | 91% |
+| [Ridsys IPTV](https://raw.githubusercontent.com/amazeyourself/m3u/main/riptv.m3u) | 20 | 21 / 27 | 77% |
+| [IPTV-org regional: mx.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mx.m3u) | 20 | 112 / 223 | 50% |
+| [APSATTV: kogantvplus.m3u](https://www.apsattv.com/kogantvplus.m3u) | 20 | 20 / 82 | 24% |
+| [APSATTV DistroTV](https://www.apsattv.com/distro.m3u) | 20 | 20 / 336 | 5% |
+| [IPTV-org regional: ru_zabava.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru_zabava.m3u) | 19 | 34 / 35 | 97% |
+| [Madurai IPTV](https://raw.githubusercontent.com/amazeyourself/m3u/main/maduraiiptv.m3u) | 17 | 166 / 322 | 51% |
+| [IPTV-org regional: qa.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/qa.m3u) | 16 | 77 / 101 | 76% |
+| [APSATTV: galxytv.m3u](https://www.apsattv.com/galxytv.m3u) | 16 | 16 / 49 | 32% |
+| [IPTV-org regional: pl_rakuten.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/pl_rakuten.m3u) | 15 | 38 / 45 | 84% |
+| [APSATTV: colg.m3u](https://www.apsattv.com/colg.m3u) | 15 | 115 / 149 | 77% |
+| [Livebox](https://raw.githubusercontent.com/amazeyourself/m3u/main/livebox.m3u) | 15 | 24 / 34 | 70% |
+| [IPTV-org regional: vn.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/vn.m3u) | 14 | 79 / 134 | 58% |
+| [IPTV-org regional: it.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/it.m3u) | 14 | 213 / 409 | 52% |
+| [APSATTV: ssungth.m3u](https://www.apsattv.com/ssungth.m3u) | 14 | 16 / 39 | 41% |
+| [IPTV-org regional: ru_televizor24.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru_televizor24.m3u) | 13 | 29 / 33 | 87% |
+| [APSATTV: ssungnz.m3u](https://www.apsattv.com/ssungnz.m3u) | 13 | 40 / 118 | 33% |
+| [Tubi Live TV All](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_all.m3u) | 13 | 36 / 177 | 20% |
+| [IPTV-org regional: uk.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/uk.m3u) | 12 | 127 / 188 | 67% |
+| [IPTV-org regional: sa.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/sa.m3u) | 11 | 73 / 93 | 78% |
 | [APSATTV: fetchtv.m3u](https://www.apsattv.com/fetchtv.m3u) | 11 | 11 / 17 | 64% |
-| [IPTV-org regional: de.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/de.m3u) | 11 | 145 / 269 | 53% |
-| [IPTV-org regional: fi_rakuten.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fi_rakuten.m3u) | 10 | 11 / 11 | 100% |
-| [IPTV-org regional: sa.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/sa.m3u) | 10 | 69 / 93 | 74% |
-| [IPTV-org regional: ro.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ro.m3u) | 10 | 182 / 247 | 73% |
+| [IPTV-org regional: cl.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cl.m3u) | 11 | 151 / 243 | 62% |
+| [IPTV-org regional: az.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u) | 11 | 20 / 50 | 40% |
+| [EKTV India](https://raw.githubusercontent.com/amazeyourself/m3u/main/ektv.m3u) | 10 | 240 / 273 | 87% |
+| [APSATTV: jplg.m3u](https://www.apsattv.com/jplg.m3u) | 10 | 14 / 17 | 82% |
+| [IPTV-org regional: it_rakuten.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/it_rakuten.m3u) | 10 | 13 / 17 | 76% |
+| [IPTV-org regional: iq.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/iq.m3u) | 10 | 47 / 74 | 63% |
+| [IPTV-org regional: es.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/es.m3u) | 10 | 186 / 322 | 57% |
 | [APSATTV: zeasn.m3u](https://www.apsattv.com/zeasn.m3u) | 10 | 10 / 45 | 22% |
-| [EKTV India](https://raw.githubusercontent.com/amazeyourself/m3u/main/ektv.m3u) | 9 | 246 / 273 | 90% |
-| [IPTV-org regional: es_rakuten.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/es_rakuten.m3u) | 9 | 18 / 22 | 81% |
-| [IPTV-org regional: it_rakuten.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/it_rakuten.m3u) | 9 | 13 / 17 | 76% |
-| [IPTV-org regional: iq.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/iq.m3u) | 9 | 47 / 74 | 63% |
-| [AmigoFX](https://raw.githubusercontent.com/amazeyourself/m3u/main/amigofx.m3u) | 9 | 10 / 19 | 52% |
-| [APSATTV: freetv.m3u](https://www.apsattv.com/freetv.m3u) | 9 | 12 / 85 | 14% |
-| [IPTV-org regional: tm.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tm.m3u) | 8 | 16 / 16 | 100% |
-| [Ekamra OTT India](https://raw.githubusercontent.com/amazeyourself/m3u/main/ekamraott.m3u) | 8 | 11 / 12 | 91% |
-| [IPTV-org regional: nz_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/nz_samsung.m3u) | 8 | 52 / 60 | 86% |
-| [Vinayaga OTT](https://raw.githubusercontent.com/amazeyourself/m3u/main/vinayagaott.m3u) | 8 | 16 / 20 | 80% |
-| [IPTV-org regional: ec.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ec.m3u) | 8 | 61 / 99 | 61% |
-| [VV Solutions](https://raw.githubusercontent.com/amazeyourself/m3u/main/vvsolutions.m3u) | 8 | 9 / 21 | 42% |
-| [APSATTV: ssungswe.m3u](https://www.apsattv.com/ssungswe.m3u) | 8 | 22 / 75 | 29% |
+| [IPTV-org regional: fi_rakuten.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fi_rakuten.m3u) | 9 | 11 / 11 | 100% |
+| [Vinayaga OTT](https://raw.githubusercontent.com/amazeyourself/m3u/main/vinayagaott.m3u) | 9 | 16 / 20 | 80% |
+| [IPTV-org regional: ro.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ro.m3u) | 9 | 144 / 245 | 58% |
+| [IPTV-org regional: de.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/de.m3u) | 9 | 124 / 270 | 45% |
+| [APSATTV: ssungsg.m3u](https://www.apsattv.com/ssungsg.m3u) | 9 | 9 / 24 | 37% |
+| [APSATTV: freetv.m3u](https://www.apsattv.com/freetv.m3u) | 9 | 10 / 85 | 11% |
+| [IPTV-org regional: tm.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tm.m3u) | 8 | 14 / 16 | 87% |
+| [IPTV-org regional: es_rakuten.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/es_rakuten.m3u) | 8 | 17 / 22 | 77% |
+| [IPTV-org regional: nz_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/nz_samsung.m3u) | 8 | 36 / 60 | 60% |
+| [IPTV-org regional: ar.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ar.m3u) | 8 | 135 / 243 | 55% |
 | [IPTV-org regional: us_uplynk.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_uplynk.m3u) | 7 | 22 / 22 | 100% |
-| [IPTV-org regional: sk_antik.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/sk_antik.m3u) | 7 | 52 / 53 | 98% |
-| [IPTV-org regional: tr.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tr.m3u) | 7 | 161 / 181 | 88% |
-| [IPTV-org regional: do.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/do.m3u) | 7 | 204 / 259 | 78% |
-| [IPTV-org regional: au_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/au_samsung.m3u) | 7 | 58 / 75 | 77% |
-| [APSATTV: olhosnatv.m3u](https://www.apsattv.com/olhosnatv.m3u) | 7 | 27 / 35 | 77% |
-| [IPTV-org regional: ee.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ee.m3u) | 7 | 20 / 31 | 64% |
-| [APSATTV: klowd.m3u](https://www.apsattv.com/klowd.m3u) | 7 | 14 / 80 | 17% |
-| [IPTV-org regional: us_glewedtv.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_glewedtv.m3u) | 6 | 9 / 11 | 81% |
-| [IPTV-org regional: cr.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cr.m3u) | 6 | 61 / 97 | 62% |
-| [IPTV-org regional: nl.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/nl.m3u) | 6 | 116 / 201 | 57% |
-| [IPTV-org regional: ca.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ca.m3u) | 6 | 63 / 131 | 48% |
-| [IPTV-org regional: us_distro.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_distro.m3u) | 5 | 6 / 6 | 100% |
-| [IPTV-org regional: sy.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/sy.m3u) | 5 | 16 / 18 | 88% |
-| [IPTV-org regional: th.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/th.m3u) | 5 | 59 / 84 | 70% |
-| [IPTV-org regional: ru_bonustv.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru_bonustv.m3u) | 5 | 18 / 27 | 66% |
-| [IPTV-org regional: us_local.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_local.m3u) | 5 | 112 / 174 | 64% |
-| [IPTV-org regional: kr.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/kr.m3u) | 5 | 57 / 90 | 63% |
-| [IPTV-org regional: py.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/py.m3u) | 5 | 39 / 81 | 48% |
-| [IPTV-org regional: ua.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ua.m3u) | 5 | 60 / 151 | 39% |
-| [RunnTV India](https://raw.githubusercontent.com/amazeyourself/m3u/main/runntv.m3u) | 5 | 8 / 22 | 36% |
-| [IPTV-org regional: ca_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ca_samsung.m3u) | 4 | 5 / 6 | 83% |
-| [IPTV-org regional: se_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/se_samsung.m3u) | 4 | 19 / 23 | 82% |
-| [IPTV-org regional: ru_rt.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru_rt.m3u) | 4 | 11 / 14 | 78% |
-| [IPTV-org regional: kw.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/kw.m3u) | 4 | 13 / 21 | 61% |
-| [IPTV-org regional: ir.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ir.m3u) | 4 | 24 / 40 | 60% |
-| [IPTV-org regional: al.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/al.m3u) | 4 | 19 / 32 | 59% |
-| [IPTV-org regional: us_wcetv.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_wcetv.m3u) | 4 | 7 / 12 | 58% |
-| [IPTV-org regional: id.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/id.m3u) | 4 | 103 / 181 | 56% |
-| [Jayam OTT](https://raw.githubusercontent.com/amazeyourself/m3u/main/jayamott.m3u) | 4 | 30 / 62 | 48% |
-| [APSATTV Cineverse US](https://www.apsattv.com/cineverse.m3u) | 4 | 14 / 29 | 48% |
-| [IPTV-org regional: pk.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/pk.m3u) | 4 | 42 / 124 | 33% |
-| [IPTV-org regional: bg.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bg.m3u) | 4 | 30 / 89 | 33% |
+| [IPTV-org regional: us_glewedtv.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_glewedtv.m3u) | 7 | 10 / 11 | 90% |
+| [APSATTV: olhosnatv.m3u](https://www.apsattv.com/olhosnatv.m3u) | 7 | 21 / 35 | 60% |
+| [IPTV-org regional: us_roku.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_roku.m3u) | 7 | 18 / 31 | 58% |
+| [IPTV-org regional: ec.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ec.m3u) | 7 | 57 / 99 | 57% |
+| [IPTV-org regional: ve.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ve.m3u) | 7 | 65 / 116 | 56% |
+| [VV Solutions](https://raw.githubusercontent.com/amazeyourself/m3u/main/vvsolutions.m3u) | 7 | 9 / 21 | 42% |
+| [AmigoFX](https://raw.githubusercontent.com/amazeyourself/m3u/main/amigofx.m3u) | 7 | 8 / 19 | 42% |
+| [IPTV-org regional: ca.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ca.m3u) | 7 | 52 / 131 | 39% |
+| [APSATTV: ssungswe.m3u](https://www.apsattv.com/ssungswe.m3u) | 7 | 19 / 75 | 25% |
+| [IPTV-org regional: sk_antik.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/sk_antik.m3u) | 6 | 52 / 53 | 98% |
+| [Ekamra OTT India](https://raw.githubusercontent.com/amazeyourself/m3u/main/ekamraott.m3u) | 6 | 8 / 12 | 66% |
+| [IPTV-org regional: do.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/do.m3u) | 6 | 170 / 259 | 65% |
+| [IPTV-org regional: tr.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tr.m3u) | 5 | 123 / 182 | 67% |
+| [IPTV-org regional: kw.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/kw.m3u) | 5 | 14 / 21 | 66% |
+| [IPTV-org regional: sy.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/sy.m3u) | 5 | 12 / 18 | 66% |
+| [IPTV-org regional: ru_bonustv.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru_bonustv.m3u) | 5 | 17 / 27 | 62% |
+| [IPTV-org regional: ir.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ir.m3u) | 5 | 23 / 40 | 57% |
+| [IPTV-org regional: nl.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/nl.m3u) | 5 | 92 / 201 | 45% |
+| [APSATTV: 9fast.m3u](https://www.apsattv.com/9fast.m3u) | 5 | 5 / 30 | 16% |
+| [APSATTV: klowd.m3u](https://www.apsattv.com/klowd.m3u) | 5 | 9 / 80 | 11% |
+| [IPTV-org regional: us_distro.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_distro.m3u) | 4 | 5 / 6 | 83% |
+| [IPTV-org regional: au_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/au_samsung.m3u) | 4 | 48 / 75 | 64% |
+| [APSATTV Cineverse US](https://www.apsattv.com/cineverse.m3u) | 4 | 15 / 29 | 51% |
+| [IPTV-org regional: al.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/al.m3u) | 4 | 15 / 32 | 46% |
+| [IPTV-org regional: kr.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/kr.m3u) | 4 | 39 / 90 | 43% |
+| [IPTV-org regional: py.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/py.m3u) | 4 | 35 / 81 | 43% |
 | [IPTV-org regional: us_cbsn.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_cbsn.m3u) | 4 | 7 / 21 | 33% |
-| [IPTV-org regional: ps.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ps.m3u) | 3 | 22 / 25 | 88% |
-| [IPTV-org regional: nl_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/nl_samsung.m3u) | 3 | 15 / 17 | 88% |
 | [IPTV-org regional: ae.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ae.m3u) | 3 | 64 / 73 | 87% |
-| [IPTV-org regional: om.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/om.m3u) | 3 | 7 / 9 | 77% |
-| [IPTV-org regional: jp.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/jp.m3u) | 3 | 21 / 29 | 72% |
-| [IPTV-org regional: sg.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/sg.m3u) | 3 | 16 / 37 | 43% |
-| [IPTV-org regional: fr_traceplus.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_traceplus.m3u) | 2 | 26 / 26 | 100% |
-| [IPTV-org regional: rw.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/rw.m3u) | 2 | 9 / 9 | 100% |
-| [IPTV-org regional: dk_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/dk_samsung.m3u) | 2 | 8 / 8 | 100% |
-| [IPTV-org regional: no_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/no_samsung.m3u) | 2 | 8 / 8 | 100% |
-| [IPTV-org regional: bh.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bh.m3u) | 2 | 7 / 7 | 100% |
+| [IPTV-org regional: mn_skygo.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mn_skygo.m3u) | 3 | 43 / 51 | 84% |
+| [IPTV-org regional: ps.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ps.m3u) | 3 | 20 / 25 | 80% |
+| [IPTV-org regional: jp.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/jp.m3u) | 3 | 20 / 29 | 68% |
+| [IPTV-org regional: se_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/se_samsung.m3u) | 3 | 15 / 23 | 65% |
+| [IPTV-org regional: nl_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/nl_samsung.m3u) | 3 | 11 / 17 | 64% |
+| [IPTV-org regional: ru_rt.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru_rt.m3u) | 3 | 9 / 14 | 64% |
+| [IPTV-org regional: ee.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ee.m3u) | 3 | 18 / 31 | 58% |
+| [IPTV-org regional: ca_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ca_samsung.m3u) | 3 | 3 / 6 | 50% |
+| [IPTV-org regional: ng.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ng.m3u) | 3 | 26 / 59 | 44% |
+| [IPTV-org regional: us_local.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_local.m3u) | 3 | 76 / 174 | 43% |
+| [Jayam OTT](https://raw.githubusercontent.com/amazeyourself/m3u/main/jayamott.m3u) | 3 | 21 / 62 | 33% |
+| [IPTV-org regional: bg.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bg.m3u) | 3 | 28 / 89 | 31% |
+| [IPTV-org regional: kz.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/kz.m3u) | 3 | 13 / 44 | 29% |
+| [RunnTV India](https://raw.githubusercontent.com/amazeyourself/m3u/main/runntv.m3u) | 3 | 6 / 22 | 27% |
 | [IPTV-org regional: kp.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/kp.m3u) | 2 | 6 / 6 | 100% |
-| [IPTV-org regional: eh.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/eh.m3u) | 2 | 3 / 3 | 100% |
-| [IPTV-org regional: ru_ntv.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru_ntv.m3u) | 2 | 9 / 10 | 90% |
-| [IPTV-org regional: ir_telewebion.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ir_telewebion.m3u) | 2 | 61 / 69 | 88% |
-| [IPTV-org regional: fi_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fi_samsung.m3u) | 2 | 7 / 8 | 87% |
-| [IPTV-org regional: mn_skygo.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mn_skygo.m3u) | 2 | 44 / 51 | 86% |
-| [IPTV-org regional: sd.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/sd.m3u) | 2 | 6 / 7 | 85% |
+| [IPTV-org regional: no_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/no_samsung.m3u) | 2 | 7 / 8 | 87% |
 | [IPTV-org regional: dz.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/dz.m3u) | 2 | 15 / 19 | 78% |
-| [IPTV-org regional: lb.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/lb.m3u) | 2 | 28 / 38 | 73% |
-| [IPTV-org regional: pr.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/pr.m3u) | 2 | 25 / 36 | 69% |
-| [IPTV-org regional: jo.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/jo.m3u) | 2 | 14 / 21 | 66% |
-| [IPTV-org regional: es_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/es_samsung.m3u) | 2 | 2 / 3 | 66% |
-| [IPTV-org regional: at.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/at.m3u) | 2 | 28 / 45 | 62% |
-| [IPTV-org regional: ve.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ve.m3u) | 2 | 70 / 116 | 60% |
-| [IPTV-org regional: hu.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/hu.m3u) | 2 | 104 / 176 | 59% |
-| [IPTV-org regional: pl.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/pl.m3u) | 2 | 71 / 119 | 59% |
-| [IPTV-org regional: bj.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bj.m3u) | 2 | 8 / 14 | 57% |
-| [IPTV-org regional: aw.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/aw.m3u) | 2 | 8 / 16 | 50% |
-| [IPTV-org regional: nz.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/nz.m3u) | 2 | 7 / 14 | 50% |
-| [IPTV-org regional: gt.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/gt.m3u) | 2 | 30 / 61 | 49% |
-| [IPTV-org regional: gh.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/gh.m3u) | 2 | 7 / 17 | 41% |
+| [IPTV-org regional: om.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/om.m3u) | 2 | 7 / 9 | 77% |
+| [IPTV-org regional: ir_telewebion.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ir_telewebion.m3u) | 2 | 50 / 69 | 72% |
+| [IPTV-org regional: fr_traceplus.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_traceplus.m3u) | 2 | 17 / 26 | 65% |
+| [IPTV-org regional: hu.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/hu.m3u) | 2 | 101 / 176 | 57% |
+| [IPTV-org regional: jo.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/jo.m3u) | 2 | 12 / 21 | 57% |
+| [IPTV-org regional: nz.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/nz.m3u) | 2 | 8 / 14 | 57% |
+| [IPTV-org regional: pl.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/pl.m3u) | 2 | 64 / 119 | 53% |
+| [IPTV-org regional: pr.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/pr.m3u) | 2 | 18 / 36 | 50% |
+| [IPTV-org regional: us_pbs.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_pbs.m3u) | 2 | 8 / 16 | 50% |
+| [IPTV-org regional: ru_ntv.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru_ntv.m3u) | 2 | 5 / 10 | 50% |
+| [IPTV-org regional: id.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/id.m3u) | 2 | 79 / 181 | 43% |
+| [IPTV-org regional: sv.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/sv.m3u) | 2 | 19 / 44 | 43% |
 | [IPTV-org regional: kh.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/kh.m3u) | 2 | 13 / 38 | 34% |
-| [IPTV-org regional: np.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/np.m3u) | 2 | 5 / 22 | 22% |
+| [IPTV-org regional: ua.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ua.m3u) | 2 | 50 / 151 | 33% |
+| [IPTV-org regional: sg.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/sg.m3u) | 2 | 12 / 37 | 32% |
 | [DistroTV International](https://raw.githubusercontent.com/amazeyourself/m3u/main/distrotv.m3u) | 2 | 2 / 9 | 22% |
-| [IPTV-org regional: cn_112114.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn_112114.m3u) | 2 | 2 / 16 | 12% |
-| [IPTV-org regional: us_tubi.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_tubi.m3u) | 1 | 25 / 25 | 100% |
 | [IPTV-org regional: mn.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mn.m3u) | 1 | 7 / 7 | 100% |
-| [IPTV-org regional: mx_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mx_samsung.m3u) | 1 | 6 / 6 | 100% |
-| [IPTV-org regional: ru_tvbricks.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru_tvbricks.m3u) | 1 | 5 / 5 | 100% |
-| [IPTV-org regional: in_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/in_samsung.m3u) | 1 | 4 / 4 | 100% |
 | [IPTV-org regional: br_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/br_samsung.m3u) | 1 | 3 / 3 | 100% |
+| [IPTV-org regional: fr_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_samsung.m3u) | 1 | 2 / 2 | 100% |
 | [IPTV-org regional: td.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/td.m3u) | 1 | 2 / 2 | 100% |
-| [IPTV-org regional: eg.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/eg.m3u) | 1 | 26 / 30 | 86% |
+| [IPTV-org regional: us_tubi.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_tubi.m3u) | 1 | 24 / 25 | 96% |
+| [IPTV-org regional: dk_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/dk_samsung.m3u) | 1 | 7 / 8 | 87% |
+| [IPTV-org regional: us_wowza.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_wowza.m3u) | 1 | 52 / 61 | 85% |
+| [IPTV-org regional: bh.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bh.m3u) | 1 | 6 / 7 | 85% |
 | [IPTV-org regional: my.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/my.m3u) | 1 | 6 / 7 | 85% |
-| [IPTV-org regional: us_wowza.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_wowza.m3u) | 1 | 51 / 61 | 83% |
+| [IPTV-org regional: sd.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/sd.m3u) | 1 | 6 / 7 | 85% |
+| [IPTV-org regional: eg.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/eg.m3u) | 1 | 25 / 30 | 83% |
+| [IPTV-org regional: us_amagi.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_amagi.m3u) | 1 | 5 / 6 | 83% |
 | [IPTV-org regional: in_distro.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/in_distro.m3u) | 1 | 4 / 5 | 80% |
-| [IPTV-org regional: us_cineversetv.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_cineversetv.m3u) | 1 | 17 / 22 | 77% |
-| [IPTV-org regional: ge.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ge.m3u) | 1 | 14 / 20 | 70% |
-| [IPTV-org regional: us_plex.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_plex.m3u) | 1 | 14 / 22 | 63% |
-| [IPTV-org regional: uy.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/uy.m3u) | 1 | 8 / 13 | 61% |
-| [IPTV-org regional: am.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/am.m3u) | 1 | 5 / 9 | 55% |
-| [IPTV-org regional: hn.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/hn.m3u) | 1 | 53 / 97 | 54% |
-| [IPTV-org regional: ir_wnslive.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ir_wnslive.m3u) | 1 | 28 / 54 | 51% |
-| [IPTV-org regional: sk.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/sk.m3u) | 1 | 30 / 63 | 47% |
-| [IPTV-org regional: sv.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/sv.m3u) | 1 | 20 / 44 | 45% |
-| [IPTV-org regional: cy.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cy.m3u) | 1 | 9 / 20 | 45% |
-| [IPTV-org regional: us_pbs.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_pbs.m3u) | 1 | 7 / 16 | 43% |
-| [IPTV-org regional: ng.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ng.m3u) | 1 | 25 / 59 | 42% |
-| [IPTV-org regional: mz.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mz.m3u) | 1 | 4 / 10 | 40% |
-| [IPTV-org regional: be.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/be.m3u) | 1 | 18 / 47 | 38% |
-| [IPTV-org regional: by.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/by.m3u) | 1 | 11 / 30 | 36% |
-| [IPTV-org regional: bd.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bd.m3u) | 1 | 11 / 35 | 31% |
-| [IPTV-org regional: ci.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ci.m3u) | 1 | 7 / 22 | 31% |
-| [IPTV-org regional: no.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/no.m3u) | 1 | 8 / 26 | 30% |
-| [IPTV-org regional: ni.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ni.m3u) | 1 | 7 / 25 | 28% |
-| [IPTV-org regional: uk_bbc.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/uk_bbc.m3u) | 1 | 9 / 37 | 24% |
-| [IPTV-org regional: ba.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ba.m3u) | 1 | 4 / 18 | 22% |
-| [IPTV-org regional: ke.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ke.m3u) | 1 | 7 / 40 | 17% |
-| [APSATTV: ssungpor.m3u](https://www.apsattv.com/ssungpor.m3u) | 1 | 3 / 18 | 16% |
+| [IPTV-org regional: am.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/am.m3u) | 1 | 7 / 9 | 77% |
+| [IPTV-org regional: rw.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/rw.m3u) | 1 | 7 / 9 | 77% |
+| [IPTV-org regional: fi_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fi_samsung.m3u) | 1 | 6 / 8 | 75% |
+| [IPTV-org regional: in_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/in_samsung.m3u) | 1 | 3 / 4 | 75% |
+| [IPTV-org regional: fi.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fi.m3u) | 1 | 23 / 34 | 67% |
+| [IPTV-org regional: es_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/es_samsung.m3u) | 1 | 2 / 3 | 66% |
+| [IPTV-org regional: lb.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/lb.m3u) | 1 | 23 / 37 | 62% |
+| [IPTV-org regional: bj.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bj.m3u) | 1 | 8 / 14 | 57% |
+| [IPTV-org regional: hn.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/hn.m3u) | 1 | 51 / 97 | 52% |
+| [IPTV-org regional: sk.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/sk.m3u) | 1 | 32 / 63 | 50% |
+| [IPTV-org regional: gt.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/gt.m3u) | 1 | 31 / 61 | 50% |
+| [IPTV-org regional: at.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/at.m3u) | 1 | 21 / 45 | 46% |
+| [IPTV-org regional: za.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/za.m3u) | 1 | 11 / 24 | 45% |
+| [IPTV-org regional: aw.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/aw.m3u) | 1 | 7 / 16 | 43% |
+| [IPTV-org regional: ir_wnslive.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ir_wnslive.m3u) | 1 | 23 / 54 | 42% |
+| [IPTV-org regional: eh.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/eh.m3u) | 1 | 1 / 3 | 33% |
+| [IPTV-org regional: ni.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ni.m3u) | 1 | 8 / 25 | 32% |
+| [IPTV-org regional: mz.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mz.m3u) | 1 | 3 / 10 | 30% |
+| [IPTV-org regional: gh.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/gh.m3u) | 1 | 5 / 17 | 29% |
+| [IPTV-org regional: ci.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ci.m3u) | 1 | 6 / 22 | 27% |
+| [IPTV-org regional: be.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/be.m3u) | 1 | 11 / 47 | 23% |
+| [IPTV-org regional: by.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/by.m3u) | 1 | 7 / 30 | 23% |
+| [IPTV-org regional: ke.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ke.m3u) | 1 | 9 / 40 | 22% |
+| [APSATTV: ssungpor.m3u](https://www.apsattv.com/ssungpor.m3u) | 1 | 4 / 18 | 22% |
+| [IPTV-org regional: pk.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/pk.m3u) | 1 | 25 / 124 | 20% |
+| [IPTV-org regional: uk_bbc.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/uk_bbc.m3u) | 1 | 7 / 37 | 18% |
+| [FAST TV Japan](https://raw.githubusercontent.com/amazeyourself/m3u/main/fastvjp.m3u) | 1 | 1 / 19 | 5% |
 | [IPTV-org regional: us_canelatv.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_canelatv.m3u) | 1 | 1 / 27 | 3% |
 | [APSATTV: rewardedtv.m3u](https://www.apsattv.com/rewardedtv.m3u) | 1 | 1 / 89 | 1% |
-| [FAST regional: plutotv_dk.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_dk.m3u) | 0 | 292 / 292 | 100% |
-| [FAST regional: plutotv_ca.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_ca.m3u) | 0 | 258 / 258 | 100% |
-| [FAST regional: plutotv_cl.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_cl.m3u) | 0 | 258 / 258 | 100% |
-| [IPTV-org regional: dk_pluto.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/dk_pluto.m3u) | 0 | 230 / 230 | 100% |
-| [FAST regional: plutotv_no.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_no.m3u) | 0 | 228 / 228 | 100% |
-| [IPTV-org regional: ca_pluto.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ca_pluto.m3u) | 0 | 201 / 201 | 100% |
 | [Free-TV: playlist_mongolia.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_mongolia.m3u8) | 0 | 39 / 39 | 100% |
-| [iptv-org Marathi](https://iptv-org.github.io/iptv/languages/mar.m3u) | 0 | 22 / 22 | 100% |
-| [IPTV-org regional: cn_cctv.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn_cctv.m3u) | 0 | 14 / 14 | 100% |
-| [IPTV-org regional: us_3abn.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_3abn.m3u) | 0 | 10 / 10 | 100% |
-| [Free-TV: playlist_turkmenistan.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_turkmenistan.m3u8) | 0 | 8 / 8 | 100% |
-| [IPTV-org regional: us_vegasplus.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_vegasplus.m3u) | 0 | 8 / 8 | 100% |
+| [Free-TV: playlist_estonia.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_estonia.m3u8) | 0 | 8 / 8 | 100% |
 | [IPTV-org regional: za_freevisiontv.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/za_freevisiontv.m3u) | 0 | 6 / 6 | 100% |
-| [IPTV-org regional: gp.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/gp.m3u) | 0 | 5 / 5 | 100% |
 | [iptv-org Lao](https://iptv-org.github.io/iptv/languages/lao.m3u) | 0 | 5 / 5 | 100% |
-| [IPTV-org regional: ao.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ao.m3u) | 0 | 3 / 3 | 100% |
-| [IPTV-org regional: kn.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/kn.m3u) | 0 | 3 / 3 | 100% |
-| [IPTV-org regional: mc.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mc.m3u) | 0 | 3 / 3 | 100% |
-| [Free-TV: playlist_faroe_islands.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_faroe_islands.m3u8) | 0 | 2 / 2 | 100% |
+| [IPTV-org regional: be_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/be_samsung.m3u) | 0 | 3 / 3 | 100% |
 | [Free-TV: playlist_malta.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_malta.m3u8) | 0 | 2 / 2 | 100% |
-| [Free-TV: playlist_monaco.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_monaco.m3u8) | 0 | 2 / 2 | 100% |
 | [IPTV-org regional: gu.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/gu.m3u) | 0 | 2 / 2 | 100% |
 | [IPTV-org regional: lu_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/lu_samsung.m3u) | 0 | 2 / 2 | 100% |
-| [IPTV-org regional: sr.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/sr.m3u) | 0 | 2 / 2 | 100% |
 | [IPTV-org regional: vg.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/vg.m3u) | 0 | 2 / 2 | 100% |
-| [iptv-org Filipino](https://iptv-org.github.io/iptv/languages/fil.m3u) | 0 | 2 / 2 | 100% |
 | [iptv-org Odia](https://iptv-org.github.io/iptv/languages/ory.m3u) | 0 | 2 / 2 | 100% |
 | [Free-TV: playlist_andorra.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_andorra.m3u8) | 0 | 1 / 1 | 100% |
 | [Free-TV: playlist_dominican_republic.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_dominican_republic.m3u8) | 0 | 1 / 1 | 100% |
@@ -650,354 +610,368 @@ Ranked by verified URLs supplied by no other feed before mirror grouping. Shared
 | [IPTV-org regional: ad.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ad.m3u) | 0 | 1 / 1 | 100% |
 | [IPTV-org regional: ag.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ag.m3u) | 0 | 1 / 1 | 100% |
 | [IPTV-org regional: ba_morescreens.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ba_morescreens.m3u) | 0 | 1 / 1 | 100% |
-| [IPTV-org regional: bb.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bb.m3u) | 0 | 1 / 1 | 100% |
-| [IPTV-org regional: cv.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cv.m3u) | 0 | 1 / 1 | 100% |
-| [IPTV-org regional: de_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/de_samsung.m3u) | 0 | 1 / 1 | 100% |
 | [IPTV-org regional: fo.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fo.m3u) | 0 | 1 / 1 | 100% |
 | [IPTV-org regional: gf.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/gf.m3u) | 0 | 1 / 1 | 100% |
 | [IPTV-org regional: mr.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mr.m3u) | 0 | 1 / 1 | 100% |
 | [IPTV-org regional: mw.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mw.m3u) | 0 | 1 / 1 | 100% |
-| [IPTV-org regional: nc.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/nc.m3u) | 0 | 1 / 1 | 100% |
 | [IPTV-org regional: pg.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/pg.m3u) | 0 | 1 / 1 | 100% |
+| [IPTV-org regional: sl.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/sl.m3u) | 0 | 1 / 1 | 100% |
 | [IPTV-org regional: ss.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ss.m3u) | 0 | 1 / 1 | 100% |
 | [IPTV-org regional: zw.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/zw.m3u) | 0 | 1 / 1 | 100% |
-| [FAST regional: plutotv_se.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_se.m3u) | 0 | 249 / 250 | 99% |
+| [IPTV-org regional: ca_pluto.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ca_pluto.m3u) | 0 | 199 / 201 | 99% |
 | [IPTV-org regional: se_pluto.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/se_pluto.m3u) | 0 | 196 / 197 | 99% |
-| [IPTV-org regional: no_pluto.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/no_pluto.m3u) | 0 | 178 / 179 | 99% |
-| [FAST regional: plutotv_us.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_us.m3u) | 0 | 460 / 466 | 98% |
-| [IPTV-org regional: us_pluto.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_pluto.m3u) | 0 | 387 / 393 | 98% |
-| [FAST regional: plutotv_de.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_de.m3u) | 0 | 204 / 208 | 98% |
-| [Pluto TV All Regions](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_all.m3u) | 0 | 2634 / 2714 | 97% |
-| [FAST regional: plutotv_gb.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_gb.m3u) | 0 | 178 / 183 | 97% |
-| [IPTV-org regional: de_pluto.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/de_pluto.m3u) | 0 | 162 / 168 | 96% |
-| [iptv-org Swedish](https://iptv-org.github.io/iptv/languages/swe.m3u) | 0 | 112 / 116 | 96% |
-| [FAST regional: plutotv_mx.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_mx.m3u) | 0 | 194 / 203 | 95% |
-| [FAST regional: plutotv_ar.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_ar.m3u) | 0 | 188 / 197 | 95% |
-| [IPTV-org regional: in_pishow.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/in_pishow.m3u) | 0 | 88 / 92 | 95% |
+| [IPTV-org regional: no_pluto.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/no_pluto.m3u) | 0 | 176 / 179 | 98% |
+| [IPTV-org regional: us_pluto.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_pluto.m3u) | 0 | 382 / 393 | 97% |
+| [IPTV-org regional: dk_pluto.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/dk_pluto.m3u) | 0 | 225 / 230 | 97% |
+| [FAST regional: plutotv_gb.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_gb.m3u) | 0 | 176 / 183 | 96% |
+| [IPTV-org regional: de_pluto.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/de_pluto.m3u) | 0 | 161 / 168 | 95% |
+| [IPTV-org regional: uk_pluto.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/uk_pluto.m3u) | 0 | 154 / 162 | 95% |
 | [Free-TV: playlist_china.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_china.m3u8) | 0 | 20 / 21 | 95% |
-| [FAST regional: plutotv_br.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_br.m3u) | 0 | 176 / 187 | 94% |
-| [IPTV-org regional: mx_pluto.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mx_pluto.m3u) | 0 | 173 / 183 | 94% |
-| [IPTV-org regional: uk_pluto.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/uk_pluto.m3u) | 0 | 153 / 162 | 94% |
-| [IPTV-org regional: br_pluto.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/br_pluto.m3u) | 0 | 151 / 160 | 94% |
-| [iptv-org Danish](https://iptv-org.github.io/iptv/languages/dan.m3u) | 0 | 104 / 110 | 94% |
-| [iptv-org Norwegian](https://iptv-org.github.io/iptv/languages/nor.m3u) | 0 | 80 / 85 | 94% |
-| [iptv-org Hebrew](https://iptv-org.github.io/iptv/languages/heb.m3u) | 0 | 67 / 72 | 93% |
-| [iptv-org Israel](https://iptv-org.github.io/iptv/countries/il.m3u) | 0 | 69 / 75 | 92% |
-| [iptv-org Relax](https://iptv-org.github.io/iptv/categories/relax.m3u) | 0 | 13 / 14 | 92% |
+| [FAST regional: plutotv_se.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_se.m3u) | 0 | 236 / 250 | 94% |
+| [FAST regional: plutotv_de.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_de.m3u) | 0 | 196 / 208 | 94% |
+| [FAST regional: plutotv_mx.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_mx.m3u) | 0 | 191 / 203 | 94% |
+| [FAST regional: plutotv_fr.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_fr.m3u) | 0 | 138 / 146 | 94% |
+| [FAST regional: plutotv_dk.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_dk.m3u) | 0 | 274 / 292 | 93% |
+| [FAST regional: plutotv_no.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_no.m3u) | 0 | 213 / 228 | 93% |
+| [FAST regional: plutotv_ar.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_ar.m3u) | 0 | 185 / 197 | 93% |
+| [IPTV-org regional: mx_pluto.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mx_pluto.m3u) | 0 | 172 / 183 | 93% |
+| [IPTV-org regional: in_pishow.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/in_pishow.m3u) | 0 | 86 / 92 | 93% |
+| [Pluto TV All Regions](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_all.m3u) | 0 | 2497 / 2714 | 92% |
+| [iptv-org Danish](https://iptv-org.github.io/iptv/languages/dan.m3u) | 0 | 102 / 110 | 92% |
+| [IPTV-org regional: cn_cctv.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn_cctv.m3u) | 0 | 13 / 14 | 92% |
 | [Free-TV: playlist_netherlands.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_netherlands.m3u8) | 0 | 12 / 13 | 92% |
-| [FAST regional: plutotv_es.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_es.m3u) | 0 | 146 / 160 | 91% |
-| [IPTV-org regional: es_pluto.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/es_pluto.m3u) | 0 | 118 / 129 | 91% |
-| [IPTV-org regional: il.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/il.m3u) | 0 | 75 / 82 | 91% |
-| [IPTV-org regional: cn_cgtn.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn_cgtn.m3u) | 0 | 11 / 12 | 91% |
-| [IPTV-org regional: lu.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/lu.m3u) | 0 | 11 / 12 | 91% |
-| [IPTV-org regional: it_pluto.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/it_pluto.m3u) | 0 | 99 / 110 | 90% |
-| [iptv-org Czech](https://iptv-org.github.io/iptv/languages/ces.m3u) | 0 | 89 / 98 | 90% |
-| [IPTV-org regional: cz.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cz.m3u) | 0 | 85 / 94 | 90% |
-| [iptv-org Cooking](https://iptv-org.github.io/iptv/categories/cooking.m3u) | 0 | 56 / 62 | 90% |
-| [iptv-org Weather](https://iptv-org.github.io/iptv/categories/weather.m3u) | 0 | 18 / 20 | 90% |
-| [FAST regional: plutotv_fr.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_fr.m3u) | 0 | 131 / 146 | 89% |
-| [dearbulut Verified Telugu](https://dearbulut.github.io/iptv/playlists/language/tel.m3u) | 0 | 59 / 66 | 89% |
-| [FAST regional: plutotv_it.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_it.m3u) | 0 | 116 / 131 | 88% |
+| [FAST regional: plutotv_us.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_us.m3u) | 0 | 425 / 466 | 91% |
+| [FAST regional: plutotv_br.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_br.m3u) | 0 | 171 / 187 | 91% |
+| [IPTV-org regional: br_pluto.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/br_pluto.m3u) | 0 | 147 / 160 | 91% |
+| [iptv-org Swedish](https://iptv-org.github.io/iptv/languages/swe.m3u) | 0 | 111 / 121 | 91% |
+| [iptv-org Czech](https://iptv-org.github.io/iptv/languages/ces.m3u) | 0 | 90 / 98 | 91% |
+| [IPTV-org regional: it_pluto.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/it_pluto.m3u) | 0 | 100 / 110 | 90% |
+| [iptv-org Norwegian](https://iptv-org.github.io/iptv/languages/nor.m3u) | 0 | 77 / 85 | 90% |
+| [IPTV-org regional: fr_pluto.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_pluto.m3u) | 0 | 114 / 128 | 89% |
+| [IPTV-org regional: es_pluto.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/es_pluto.m3u) | 0 | 114 / 129 | 88% |
 | [Free-TV: playlist_zz_movies.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_zz_movies.m3u8) | 0 | 23 / 26 | 88% |
 | [IPTV-org regional: la.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/la.m3u) | 0 | 8 / 9 | 88% |
-| [dearbulut Verified India](https://dearbulut.github.io/iptv/playlists/country/in.m3u) | 0 | 683 / 780 | 87% |
-| [FAST regional: samsungtvplus_at.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_at.m3u) | 0 | 159 / 181 | 87% |
-| [iptv-org UAE](https://iptv-org.github.io/iptv/countries/ae.m3u) | 0 | 34 / 39 | 87% |
-| [iptv-org Egypt](https://iptv-org.github.io/iptv/countries/eg.m3u) | 0 | 29 / 33 | 87% |
-| [IPTV-org regional: us_30a.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_30a.m3u) | 0 | 14 / 16 | 87% |
-| [iptv-org Philippines](https://iptv-org.github.io/iptv/countries/ph.m3u) | 0 | 14 / 16 | 87% |
+| [FAST regional: plutotv_ca.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_ca.m3u) | 0 | 225 / 258 | 87% |
+| [FAST regional: plutotv_cl.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_cl.m3u) | 0 | 225 / 258 | 87% |
+| [FAST regional: plutotv_it.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_it.m3u) | 0 | 115 / 131 | 87% |
+| [IPTV-org regional: cz.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cz.m3u) | 0 | 82 / 94 | 87% |
 | [Free-TV Arabic News](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_zz_news_ar.m3u8) | 0 | 7 / 8 | 87% |
-| [IPTV-org regional: ye.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ye.m3u) | 0 | 7 / 8 | 87% |
-| [iptv-org Classic](https://iptv-org.github.io/iptv/categories/classic.m3u) | 0 | 76 / 88 | 86% |
-| [iptv-org Punjabi](https://iptv-org.github.io/iptv/languages/pan.m3u) | 0 | 66 / 76 | 86% |
-| [iptv-org Telugu](https://iptv-org.github.io/iptv/languages/tel.m3u) | 0 | 58 / 67 | 86% |
-| [iptv-org Gujarati](https://iptv-org.github.io/iptv/languages/guj.m3u) | 0 | 20 / 23 | 86% |
-| [iptv-org Comedy](https://iptv-org.github.io/iptv/categories/comedy.m3u) | 0 | 159 / 185 | 85% |
-| [iptv-org Turkish](https://iptv-org.github.io/iptv/languages/tur.m3u) | 0 | 152 / 178 | 85% |
-| [IPTV-org regional: gr.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/gr.m3u) | 0 | 67 / 78 | 85% |
-| [Free-TV: playlist_romania.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_romania.m3u8) | 0 | 12 / 14 | 85% |
-| [IPTV-org regional: us_malimartv.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_malimartv.m3u) | 0 | 6 / 7 | 85% |
-| [iptv-org India](https://iptv-org.github.io/iptv/countries/in.m3u) | 0 | 694 / 822 | 84% |
-| [iptv-org Turkey](https://iptv-org.github.io/iptv/countries/tr.m3u) | 0 | 144 / 170 | 84% |
-| [IPTV-org regional: fr_pluto.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_pluto.m3u) | 0 | 107 / 128 | 83% |
-| [IPTV-org regional: it_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/it_samsung.m3u) | 0 | 10 / 12 | 83% |
+| [IPTV-org regional: us_cineversetv.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_cineversetv.m3u) | 0 | 19 / 22 | 86% |
+| [iptv-org Marathi](https://iptv-org.github.io/iptv/languages/mar.m3u) | 0 | 19 / 22 | 86% |
+| [iptv-org Relax](https://iptv-org.github.io/iptv/categories/relax.m3u) | 0 | 12 / 14 | 85% |
+| [iptv-org Comedy](https://iptv-org.github.io/iptv/categories/comedy.m3u) | 0 | 155 / 184 | 84% |
+| [FAST regional: plutotv_es.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_es.m3u) | 0 | 135 / 160 | 84% |
+| [iptv-org Egypt](https://iptv-org.github.io/iptv/countries/eg.m3u) | 0 | 28 / 33 | 84% |
+| [IPTV-org regional: cn_cgtn.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn_cgtn.m3u) | 0 | 10 / 12 | 83% |
+| [Free-TV: playlist_moldova.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_moldova.m3u8) | 0 | 5 / 6 | 83% |
 | [Free-TV: playlist_peru.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_peru.m3u8) | 0 | 5 / 6 | 83% |
-| [IPTV-org regional: mq.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mq.m3u) | 0 | 5 / 6 | 83% |
-| [iptv-org Hindi](https://iptv-org.github.io/iptv/languages/hin.m3u) | 0 | 279 / 337 | 82% |
-| [iptv-org Kannada](https://iptv-org.github.io/iptv/languages/kan.m3u) | 0 | 24 / 29 | 82% |
-| [iptv-org United Kingdom](https://iptv-org.github.io/iptv/countries/uk.m3u) | 0 | 176 / 215 | 81% |
-| [iptv-org Assamese](https://iptv-org.github.io/iptv/languages/asm.m3u) | 0 | 13 / 16 | 81% |
-| [IPTV-org regional: ph.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ph.m3u) | 0 | 9 / 11 | 81% |
-| [iptv-org Arabic](https://iptv-org.github.io/iptv/languages/ara.m3u) | 0 | 372 / 460 | 80% |
-| [iptv-org Greek](https://iptv-org.github.io/iptv/languages/ell.m3u) | 0 | 72 / 89 | 80% |
+| [iptv-org Telugu](https://iptv-org.github.io/iptv/languages/tel.m3u) | 0 | 55 / 67 | 82% |
+| [iptv-org Gujarati](https://iptv-org.github.io/iptv/languages/guj.m3u) | 0 | 19 / 23 | 82% |
+| [IPTV-org regional: tn.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tn.m3u) | 0 | 9 / 11 | 81% |
 | [Free-TV: playlist_lebanon.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_lebanon.m3u8) | 0 | 12 / 15 | 80% |
-| [IPTV-org regional: ma.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ma.m3u) | 0 | 12 / 15 | 80% |
 | [Free-TV Spanish News](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_zz_news_es.m3u8) | 0 | 4 / 5 | 80% |
+| [IPTV-org regional: cu.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cu.m3u) | 0 | 4 / 5 | 80% |
+| [IPTV-org regional: gp.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/gp.m3u) | 0 | 4 / 5 | 80% |
 | [IPTV-org regional: ly.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ly.m3u) | 0 | 4 / 5 | 80% |
-| [iptv-org United States](https://iptv-org.github.io/iptv/countries/us.m3u) | 0 | 1224 / 1532 | 79% |
-| [iptv-org Tamil](https://iptv-org.github.io/iptv/languages/tam.m3u) | 0 | 83 / 105 | 79% |
-| [iptv-org Romanian](https://iptv-org.github.io/iptv/languages/ron.m3u) | 0 | 194 / 247 | 78% |
-| [Free-TV: playlist_zz_vod_it.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_zz_vod_it.m3u8) | 0 | 118 / 151 | 78% |
-| [iptv-org Malayalam](https://iptv-org.github.io/iptv/languages/mal.m3u) | 0 | 65 / 83 | 78% |
-| [iptv-org Outdoor](https://iptv-org.github.io/iptv/categories/outdoor.m3u) | 0 | 58 / 74 | 78% |
-| [IPTV-org regional: se.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/se.m3u) | 0 | 26 / 33 | 78% |
-| [iptv-org Finnish](https://iptv-org.github.io/iptv/languages/fin.m3u) | 0 | 15 / 19 | 78% |
-| [FreeCastHub Education](https://raw.githubusercontent.com/freecasthub/public-iptv/main/education.m3u) | 0 | 34 / 44 | 77% |
-| [Free-TV: playlist_nigeria.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_nigeria.m3u8) | 0 | 7 / 9 | 77% |
-| [iptv-org English](https://iptv-org.github.io/iptv/languages/eng.m3u) | 0 | 2203 / 2874 | 76% |
-| [iptv-org Chile](https://iptv-org.github.io/iptv/countries/cl.m3u) | 0 | 173 / 227 | 76% |
-| [iptv-org Saudi Arabia](https://iptv-org.github.io/iptv/countries/sa.m3u) | 0 | 45 / 59 | 76% |
-| [iptv-org Auto](https://iptv-org.github.io/iptv/categories/auto.m3u) | 0 | 26 / 34 | 76% |
-| [Free-TV: playlist_iran.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_iran.m3u8) | 0 | 20 / 26 | 76% |
-| [iptv-org Animation](https://iptv-org.github.io/iptv/categories/animation.m3u) | 0 | 136 / 180 | 75% |
-| [iptv-org Colombia](https://iptv-org.github.io/iptv/countries/co.m3u) | 0 | 131 / 174 | 75% |
-| [iptv-org Persian](https://iptv-org.github.io/iptv/languages/fas.m3u) | 0 | 129 / 172 | 75% |
-| [IPTV-org regional: us_firetv.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_firetv.m3u) | 0 | 28 / 37 | 75% |
-| [Free-TV: playlist_egypt.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_egypt.m3u8) | 0 | 9 / 12 | 75% |
-| [Free-TV: playlist_estonia.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_estonia.m3u8) | 0 | 6 / 8 | 75% |
-| [Free-TV: playlist_costa_rica.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_costa_rica.m3u8) | 0 | 3 / 4 | 75% |
+| [iptv-org Saudi Arabia](https://iptv-org.github.io/iptv/countries/sa.m3u) | 0 | 47 / 59 | 79% |
+| [iptv-org Kannada](https://iptv-org.github.io/iptv/languages/kan.m3u) | 0 | 23 / 29 | 79% |
+| [iptv-org Hebrew](https://iptv-org.github.io/iptv/languages/heb.m3u) | 0 | 56 / 72 | 77% |
+| [dearbulut Verified Telugu](https://dearbulut.github.io/iptv/playlists/language/tel.m3u) | 0 | 51 / 66 | 77% |
+| [iptv-org Arabic](https://iptv-org.github.io/iptv/languages/ara.m3u) | 0 | 352 / 460 | 76% |
+| [iptv-org Punjabi](https://iptv-org.github.io/iptv/languages/pan.m3u) | 0 | 58 / 76 | 76% |
+| [iptv-org Israel](https://iptv-org.github.io/iptv/countries/il.m3u) | 0 | 57 / 75 | 76% |
+| [iptv-org UAE](https://iptv-org.github.io/iptv/countries/ae.m3u) | 0 | 30 / 39 | 76% |
+| [iptv-org India](https://iptv-org.github.io/iptv/countries/in.m3u) | 0 | 623 / 822 | 75% |
+| [dearbulut Verified India](https://dearbulut.github.io/iptv/playlists/country/in.m3u) | 0 | 591 / 781 | 75% |
+| [iptv-org United Kingdom](https://iptv-org.github.io/iptv/countries/uk.m3u) | 0 | 162 / 215 | 75% |
+| [IPTV-org regional: us_30a.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_30a.m3u) | 0 | 12 / 16 | 75% |
+| [IPTV-org regional: lu.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/lu.m3u) | 0 | 9 / 12 | 75% |
+| [Free-TV: playlist_turkmenistan.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_turkmenistan.m3u8) | 0 | 6 / 8 | 75% |
+| [IPTV-org regional: ye.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ye.m3u) | 0 | 6 / 8 | 75% |
+| [iptv-org Estonian](https://iptv-org.github.io/iptv/languages/est.m3u) | 0 | 6 / 8 | 75% |
 | [IPTV-org regional: is.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/is.m3u) | 0 | 3 / 4 | 75% |
-| [iptv-org Canada](https://iptv-org.github.io/iptv/countries/ca.m3u) | 0 | 198 / 265 | 74% |
-| [iptv-org France](https://iptv-org.github.io/iptv/countries/fr.m3u) | 0 | 183 / 246 | 74% |
-| [iptv-org Switzerland](https://iptv-org.github.io/iptv/countries/ch.m3u) | 0 | 90 / 123 | 73% |
-| [Free-TV: playlist_greece.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_greece.m3u8) | 0 | 33 / 45 | 73% |
-| [FreeCastHub Public News](https://raw.githubusercontent.com/freecasthub/public-iptv/main/news.m3u) | 0 | 22 / 30 | 73% |
-| [iptv-org Entertainment](https://iptv-org.github.io/iptv/categories/entertainment.m3u) | 0 | 666 / 914 | 72% |
-| [iptv-org Documentary](https://iptv-org.github.io/iptv/categories/documentary.m3u) | 0 | 175 / 241 | 72% |
-| [iptv-org Austria](https://iptv-org.github.io/iptv/countries/at.m3u) | 0 | 72 / 99 | 72% |
-| [IPTV-org regional: tn.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tn.m3u) | 0 | 8 / 11 | 72% |
-| [iptv-org Travel](https://iptv-org.github.io/iptv/categories/travel.m3u) | 0 | 46 / 64 | 71% |
-| [Free-TV: playlist_portugal.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_portugal.m3u8) | 0 | 10 / 14 | 71% |
-| [iptv-org Georgian](https://iptv-org.github.io/iptv/languages/kat.m3u) | 0 | 10 / 14 | 71% |
-| [Free-TV: playlist_serbia.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_serbia.m3u8) | 0 | 5 / 7 | 71% |
-| [iptv-org News](https://iptv-org.github.io/iptv/categories/news.m3u) | 0 | 753 / 1074 | 70% |
-| [iptv-org Movies](https://iptv-org.github.io/iptv/categories/movies.m3u) | 0 | 540 / 771 | 70% |
-| [Free-TV: playlist_finland.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_finland.m3u8) | 0 | 19 / 27 | 70% |
-| [iptv-org Burmese](https://iptv-org.github.io/iptv/languages/mya.m3u) | 0 | 12 / 17 | 70% |
-| [iptv-org Singapore](https://iptv-org.github.io/iptv/countries/sg.m3u) | 0 | 7 / 10 | 70% |
-| [iptv-org Religious](https://iptv-org.github.io/iptv/categories/religious.m3u) | 0 | 581 / 841 | 69% |
-| [iptv-org Music](https://iptv-org.github.io/iptv/categories/music.m3u) | 0 | 532 / 769 | 69% |
-| [iptv-org Spain](https://iptv-org.github.io/iptv/countries/es.m3u) | 0 | 225 / 326 | 69% |
-| [IPTV-org regional: fr_persiana.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_persiana.m3u) | 0 | 16 / 23 | 69% |
+| [Free-TV: playlist_zz_vod_it.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_zz_vod_it.m3u8) | 0 | 113 / 151 | 74% |
+| [IPTV-org regional: il.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/il.m3u) | 0 | 61 / 82 | 74% |
+| [IPTV-org regional: ma.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ma.m3u) | 0 | 11 / 15 | 73% |
+| [iptv-org Tamil](https://iptv-org.github.io/iptv/languages/tam.m3u) | 0 | 76 / 105 | 72% |
+| [iptv-org Hindi](https://iptv-org.github.io/iptv/languages/hin.m3u) | 0 | 242 / 337 | 71% |
+| [iptv-org Animation](https://iptv-org.github.io/iptv/categories/animation.m3u) | 0 | 128 / 180 | 71% |
+| [IPTV-org regional: gr.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/gr.m3u) | 0 | 56 / 78 | 71% |
+| [Free-TV: playlist_romania.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_romania.m3u8) | 0 | 10 / 14 | 71% |
+| [IPTV-org regional: us_malimartv.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_malimartv.m3u) | 0 | 5 / 7 | 71% |
+| [iptv-org United States](https://iptv-org.github.io/iptv/countries/us.m3u) | 0 | 1079 / 1537 | 70% |
+| [iptv-org Documentary](https://iptv-org.github.io/iptv/categories/documentary.m3u) | 0 | 169 / 241 | 70% |
+| [iptv-org Auto](https://iptv-org.github.io/iptv/categories/auto.m3u) | 0 | 24 / 34 | 70% |
+| [FreeCastHub Public News](https://raw.githubusercontent.com/freecasthub/public-iptv/main/news.m3u) | 0 | 21 / 30 | 70% |
+| [iptv-org Canada](https://iptv-org.github.io/iptv/countries/ca.m3u) | 0 | 185 / 265 | 69% |
 | [iptv-org Morocco](https://iptv-org.github.io/iptv/countries/ma.m3u) | 0 | 9 / 13 | 69% |
-| [iptv-org Spanish](https://iptv-org.github.io/iptv/languages/spa.m3u) | 0 | 1696 / 2470 | 68% |
-| [iptv-org Vietnamese](https://iptv-org.github.io/iptv/languages/vie.m3u) | 0 | 82 / 120 | 68% |
-| [iptv-org Vietnam](https://iptv-org.github.io/iptv/countries/vn.m3u) | 0 | 76 / 111 | 68% |
-| [iptv-org Thai](https://iptv-org.github.io/iptv/languages/tha.m3u) | 0 | 50 / 73 | 68% |
-| [iptv-org Thailand](https://iptv-org.github.io/iptv/countries/th.m3u) | 0 | 50 / 73 | 68% |
-| [Matt Huisman Freeview NZ](https://i.mjh.nz/nz/raw-tv.m3u8) | 0 | 26 / 38 | 68% |
+| [iptv-org English](https://iptv-org.github.io/iptv/languages/eng.m3u) | 0 | 1974 / 2877 | 68% |
+| [iptv-org Colombia](https://iptv-org.github.io/iptv/countries/co.m3u) | 0 | 120 / 174 | 68% |
+| [iptv-org Austria](https://iptv-org.github.io/iptv/countries/at.m3u) | 0 | 68 / 99 | 68% |
+| [iptv-org Greek](https://iptv-org.github.io/iptv/languages/ell.m3u) | 0 | 61 / 89 | 68% |
+| [iptv-org Classic](https://iptv-org.github.io/iptv/categories/classic.m3u) | 0 | 60 / 88 | 68% |
+| [IPTV-org regional: se.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/se.m3u) | 0 | 26 / 38 | 68% |
 | [iptv-org Japanese](https://iptv-org.github.io/iptv/languages/jpn.m3u) | 0 | 15 / 22 | 68% |
-| [iptv-org Global Master](https://iptv-org.github.io/iptv/index.m3u) | 0 | 7729 / 11369 | 67% |
-| [iptv-org Germany](https://iptv-org.github.io/iptv/countries/de.m3u) | 0 | 190 / 282 | 67% |
-| [iptv-org Hungarian](https://iptv-org.github.io/iptv/languages/hun.m3u) | 0 | 115 / 171 | 67% |
-| [Free-TV: playlist_usa.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_usa.m3u8) | 0 | 19 / 28 | 67% |
-| [iptv-org Kids](https://iptv-org.github.io/iptv/categories/kids.m3u) | 0 | 295 / 445 | 66% |
-| [iptv-org Italian](https://iptv-org.github.io/iptv/languages/ita.m3u) | 0 | 253 / 380 | 66% |
-| [iptv-org Italy](https://iptv-org.github.io/iptv/countries/it.m3u) | 0 | 249 / 377 | 66% |
-| [iptv-org Education](https://iptv-org.github.io/iptv/categories/education.m3u) | 0 | 138 / 209 | 66% |
-| [iptv-org Australia](https://iptv-org.github.io/iptv/countries/au.m3u) | 0 | 53 / 80 | 66% |
-| [IPTV-org regional: md.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/md.m3u) | 0 | 18 / 27 | 66% |
-| [Free-TV: playlist_qatar.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_qatar.m3u8) | 0 | 8 / 12 | 66% |
+| [iptv-org Finnish](https://iptv-org.github.io/iptv/languages/fin.m3u) | 0 | 13 / 19 | 68% |
+| [iptv-org Assamese](https://iptv-org.github.io/iptv/languages/asm.m3u) | 0 | 11 / 16 | 68% |
+| [iptv-org Peru](https://iptv-org.github.io/iptv/countries/pe.m3u) | 0 | 153 / 226 | 67% |
+| [iptv-org Malayalam](https://iptv-org.github.io/iptv/languages/mal.m3u) | 0 | 56 / 83 | 67% |
+| [iptv-org Outdoor](https://iptv-org.github.io/iptv/categories/outdoor.m3u) | 0 | 50 / 74 | 67% |
+| [iptv-org Cooking](https://iptv-org.github.io/iptv/categories/cooking.m3u) | 0 | 42 / 62 | 67% |
+| [iptv-org Movies](https://iptv-org.github.io/iptv/categories/movies.m3u) | 0 | 515 / 772 | 66% |
+| [iptv-org Hungarian](https://iptv-org.github.io/iptv/languages/hun.m3u) | 0 | 114 / 171 | 66% |
+| [iptv-org Switzerland](https://iptv-org.github.io/iptv/countries/ch.m3u) | 0 | 82 / 123 | 66% |
+| [Free-TV: playlist_egypt.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_egypt.m3u8) | 0 | 8 / 12 | 66% |
+| [Free-TV: playlist_nigeria.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_nigeria.m3u8) | 0 | 6 / 9 | 66% |
 | [Free-TV: playlist_venezuela.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_venezuela.m3u8) | 0 | 6 / 9 | 66% |
-| [iptv-org Malay](https://iptv-org.github.io/iptv/languages/msa.m3u) | 0 | 6 / 9 | 66% |
+| [IPTV-org regional: jm.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/jm.m3u) | 0 | 6 / 9 | 66% |
+| [iptv-org Armenian](https://iptv-org.github.io/iptv/languages/hye.m3u) | 0 | 6 / 9 | 66% |
 | [Free-TV: playlist_bulgaria.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_bulgaria.m3u8) | 0 | 4 / 6 | 66% |
-| [Free-TV: playlist_moldova.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_moldova.m3u8) | 0 | 4 / 6 | 66% |
-| [Free-TV: playlist_kazakhstan.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_kazakhstan.m3u8) | 0 | 2 / 3 | 66% |
+| [IPTV-org regional: cw.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cw.m3u) | 0 | 4 / 6 | 66% |
+| [IPTV-org regional: mq.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mq.m3u) | 0 | 4 / 6 | 66% |
+| [IPTV-org regional: mx_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mx_samsung.m3u) | 0 | 4 / 6 | 66% |
+| [Free-TV: playlist_iceland.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_iceland.m3u8) | 0 | 2 / 3 | 66% |
 | [Free-TV: playlist_luxembourg.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_luxembourg.m3u8) | 0 | 2 / 3 | 66% |
-| [Free-TV: playlist_zz_documentaries_en.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_zz_documentaries_en.m3u8) | 0 | 2 / 3 | 66% |
 | [Free-TV: playlist_zz_music_en.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_zz_music_en.m3u8) | 0 | 2 / 3 | 66% |
-| [IPTV-org regional: be_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/be_samsung.m3u) | 0 | 2 / 3 | 66% |
-| [IPTV-org regional: bs.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bs.m3u) | 0 | 2 / 3 | 66% |
-| [IPTV-org regional: bz.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bz.m3u) | 0 | 2 / 3 | 66% |
+| [IPTV-org regional: bi.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bi.m3u) | 0 | 2 / 3 | 66% |
 | [IPTV-org regional: gq.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/gq.m3u) | 0 | 2 / 3 | 66% |
-| [IPTV-org regional: lc.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/lc.m3u) | 0 | 2 / 3 | 66% |
-| [IPTV-org regional: us_frequency.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_frequency.m3u) | 0 | 2 / 3 | 66% |
+| [IPTV-org regional: kn.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/kn.m3u) | 0 | 2 / 3 | 66% |
+| [IPTV-org regional: mt.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mt.m3u) | 0 | 2 / 3 | 66% |
 | [IPTV-org regional: us_tcl.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_tcl.m3u) | 0 | 2 / 3 | 66% |
-| [iptv-org German](https://iptv-org.github.io/iptv/languages/deu.m3u) | 0 | 212 / 324 | 65% |
-| [FreeCastHub Public IPTV](https://raw.githubusercontent.com/freecasthub/public-iptv/main/playlist.m3u) | 0 | 69 / 105 | 65% |
-| [iptv-org Business](https://iptv-org.github.io/iptv/categories/business.m3u) | 0 | 50 / 76 | 65% |
-| [IPTV-org regional: mm.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mm.m3u) | 0 | 13 / 20 | 65% |
-| [iptv-org Sport](https://iptv-org.github.io/iptv/categories/sports.m3u) | 0 | 346 / 537 | 64% |
-| [iptv-org Poland](https://iptv-org.github.io/iptv/countries/pl.m3u) | 0 | 86 / 134 | 64% |
-| [iptv-org Bengali](https://iptv-org.github.io/iptv/languages/ben.m3u) | 0 | 59 / 91 | 64% |
-| [IPTV-org regional: fi.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fi.m3u) | 0 | 22 / 34 | 64% |
+| [iptv-org Entertainment](https://iptv-org.github.io/iptv/categories/entertainment.m3u) | 0 | 601 / 919 | 65% |
+| [iptv-org Spain](https://iptv-org.github.io/iptv/countries/es.m3u) | 0 | 212 / 326 | 65% |
+| [iptv-org France](https://iptv-org.github.io/iptv/countries/fr.m3u) | 0 | 161 / 246 | 65% |
+| [iptv-org Turkish](https://iptv-org.github.io/iptv/languages/tur.m3u) | 0 | 118 / 179 | 65% |
+| [iptv-org Travel](https://iptv-org.github.io/iptv/categories/travel.m3u) | 0 | 42 / 64 | 65% |
+| [IPTV-org regional: fr_persiana.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_persiana.m3u) | 0 | 15 / 23 | 65% |
+| [iptv-org Weather](https://iptv-org.github.io/iptv/categories/weather.m3u) | 0 | 13 / 20 | 65% |
+| [iptv-org Turkey](https://iptv-org.github.io/iptv/countries/tr.m3u) | 0 | 111 / 171 | 64% |
+| [Matt Huisman Freeview NZ](https://i.mjh.nz/nz/raw-tv.m3u8) | 0 | 24 / 37 | 64% |
 | [iptv-org Japan](https://iptv-org.github.io/iptv/countries/jp.m3u) | 0 | 11 / 17 | 64% |
-| [iptv-org Peru](https://iptv-org.github.io/iptv/countries/pe.m3u) | 0 | 144 / 226 | 63% |
-| [iptv-org Polish](https://iptv-org.github.io/iptv/languages/pol.m3u) | 0 | 72 / 114 | 63% |
-| [iptv-org Lifestyle](https://iptv-org.github.io/iptv/categories/lifestyle.m3u) | 0 | 99 / 159 | 62% |
-| [iptv-org Venezuela](https://iptv-org.github.io/iptv/countries/ve.m3u) | 0 | 71 / 114 | 62% |
-| [IPTV-org regional: za.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/za.m3u) | 0 | 15 / 24 | 62% |
-| [Free-TV: playlist_japan.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_japan.m3u8) | 0 | 10 / 16 | 62% |
-| [iptv-org Serbian](https://iptv-org.github.io/iptv/languages/srp.m3u) | 0 | 24 / 39 | 61% |
+| [iptv-org Georgian](https://iptv-org.github.io/iptv/languages/kat.m3u) | 0 | 9 / 14 | 64% |
+| [iptv-org Kids](https://iptv-org.github.io/iptv/categories/kids.m3u) | 0 | 284 / 447 | 63% |
+| [iptv-org Chile](https://iptv-org.github.io/iptv/countries/cl.m3u) | 0 | 144 / 227 | 63% |
+| [iptv-org Persian](https://iptv-org.github.io/iptv/languages/fas.m3u) | 0 | 109 / 172 | 63% |
+| [FreeCastHub Education](https://raw.githubusercontent.com/freecasthub/public-iptv/main/education.m3u) | 0 | 28 / 44 | 63% |
+| [iptv-org Spanish](https://iptv-org.github.io/iptv/languages/spa.m3u) | 0 | 1538 / 2475 | 62% |
+| [iptv-org Romanian](https://iptv-org.github.io/iptv/languages/ron.m3u) | 0 | 153 / 244 | 62% |
+| [iptv-org Bengali](https://iptv-org.github.io/iptv/languages/ben.m3u) | 0 | 57 / 91 | 62% |
+| [iptv-org Uruguay](https://iptv-org.github.io/iptv/countries/uy.m3u) | 0 | 34 / 54 | 62% |
+| [Free-TV: playlist_greece.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_greece.m3u8) | 0 | 28 / 45 | 62% |
+| [IPTV-org regional: us_firetv.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_firetv.m3u) | 0 | 23 / 37 | 62% |
+| [Free-TV: playlist_finland.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_finland.m3u8) | 0 | 17 / 27 | 62% |
+| [IPTV-org regional: md.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/md.m3u) | 0 | 17 / 27 | 62% |
+| [Free-TV: playlist_slovakia.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_slovakia.m3u8) | 0 | 5 / 8 | 62% |
+| [IPTV-org regional: th.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/th.m3u) | 0 | 52 / 84 | 61% |
+| [iptv-org Business](https://iptv-org.github.io/iptv/categories/business.m3u) | 0 | 47 / 76 | 61% |
+| [iptv-org Thailand](https://iptv-org.github.io/iptv/countries/th.m3u) | 0 | 45 / 73 | 61% |
 | [IPTV-org regional: rs.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/rs.m3u) | 0 | 21 / 34 | 61% |
-| [iptv-org French](https://iptv-org.github.io/iptv/languages/fra.m3u) | 0 | 313 / 517 | 60% |
-| [iptv-org Argentina](https://iptv-org.github.io/iptv/countries/ar.m3u) | 0 | 131 / 215 | 60% |
-| [iptv-org Korean](https://iptv-org.github.io/iptv/languages/kor.m3u) | 0 | 48 / 80 | 60% |
-| [IPTV-org regional: pa.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/pa.m3u) | 0 | 14 / 23 | 60% |
-| [IPTV-org regional: cu.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cu.m3u) | 0 | 3 / 5 | 60% |
+| [Free-TV: playlist_iran.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_iran.m3u8) | 0 | 16 / 26 | 61% |
+| [iptv-org Global Master](https://iptv-org.github.io/iptv/index.m3u) | 0 | 6879 / 11377 | 60% |
+| [iptv-org Religious](https://iptv-org.github.io/iptv/categories/religious.m3u) | 0 | 512 / 844 | 60% |
+| [iptv-org Music](https://iptv-org.github.io/iptv/categories/music.m3u) | 0 | 468 / 771 | 60% |
+| [iptv-org Germany](https://iptv-org.github.io/iptv/countries/de.m3u) | 0 | 171 / 282 | 60% |
+| [iptv-org Vietnamese](https://iptv-org.github.io/iptv/languages/vie.m3u) | 0 | 73 / 120 | 60% |
+| [iptv-org Venezuela](https://iptv-org.github.io/iptv/countries/ve.m3u) | 0 | 69 / 114 | 60% |
+| [iptv-org Vietnam](https://iptv-org.github.io/iptv/countries/vn.m3u) | 0 | 66 / 110 | 60% |
+| [iptv-org Thai](https://iptv-org.github.io/iptv/languages/tha.m3u) | 0 | 44 / 73 | 60% |
+| [IPTV-org regional: us_3abn.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_3abn.m3u) | 0 | 6 / 10 | 60% |
 | [iptv-org Malaysia](https://iptv-org.github.io/iptv/countries/my.m3u) | 0 | 3 / 5 | 60% |
-| [iptv-org Culture](https://iptv-org.github.io/iptv/categories/culture.m3u) | 0 | 117 / 197 | 59% |
-| [iptv-org South Korea](https://iptv-org.github.io/iptv/countries/kr.m3u) | 0 | 43 / 72 | 59% |
-| [iptv-org Family](https://iptv-org.github.io/iptv/categories/family.m3u) | 0 | 36 / 62 | 58% |
-| [IPTV-org regional: au.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/au.m3u) | 0 | 32 / 55 | 58% |
-| [iptv-org Uruguay](https://iptv-org.github.io/iptv/countries/uy.m3u) | 0 | 31 / 53 | 58% |
-| [iptv-org Science](https://iptv-org.github.io/iptv/categories/science.m3u) | 0 | 14 / 24 | 58% |
-| [iptv-org Netherlands](https://iptv-org.github.io/iptv/countries/nl.m3u) | 0 | 88 / 153 | 57% |
-| [Free-TV English News](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_zz_news_en.m3u8) | 0 | 22 / 38 | 57% |
-| [IPTV-org regional: ch.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ch.m3u) | 0 | 19 / 33 | 57% |
-| [Free-TV: playlist_albania.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_albania.m3u8) | 0 | 8 / 14 | 57% |
-| [iptv-org Portuguese](https://iptv-org.github.io/iptv/languages/por.m3u) | 0 | 278 / 494 | 56% |
-| [iptv-org Indonesian](https://iptv-org.github.io/iptv/languages/ind.m3u) | 0 | 98 / 173 | 56% |
-| [iptv-org Brazil](https://iptv-org.github.io/iptv/countries/br.m3u) | 0 | 228 / 410 | 55% |
-| [iptv-org Mexico](https://iptv-org.github.io/iptv/countries/mx.m3u) | 0 | 102 / 184 | 55% |
-| [iptv-org Dutch](https://iptv-org.github.io/iptv/languages/nld.m3u) | 0 | 101 / 183 | 55% |
-| [iptv-org Legislative TV](https://iptv-org.github.io/iptv/categories/legislative.m3u) | 0 | 98 / 176 | 55% |
-| [iptv-org Indonesia](https://iptv-org.github.io/iptv/countries/id.m3u) | 0 | 97 / 176 | 55% |
-| [iptv-org Slovak](https://iptv-org.github.io/iptv/languages/slk.m3u) | 0 | 40 / 72 | 55% |
-| [IPTV-org regional: pt.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/pt.m3u) | 0 | 33 / 60 | 55% |
-| [Free-TV: playlist_korea.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_korea.m3u8) | 0 | 10 / 18 | 55% |
-| [Free-TV: playlist_sweden.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_sweden.m3u8) | 0 | 5 / 9 | 55% |
-| [IPTV-org regional: jm.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/jm.m3u) | 0 | 5 / 9 | 55% |
-| [IPTV-org regional: tg.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tg.m3u) | 0 | 6 / 11 | 54% |
-| [Free-TV Italy HD](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_italy.m3u8) | 0 | 231 / 431 | 53% |
-| [IPTV-org regional: xk.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/xk.m3u) | 0 | 7 / 13 | 53% |
-| [iptv-org South Africa](https://iptv-org.github.io/iptv/countries/za.m3u) | 0 | 12 / 23 | 52% |
-| [Free-TV Verified Global HD](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8) | 0 | 1046 / 2016 | 51% |
-| [IPTV-org regional: ug.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ug.m3u) | 0 | 15 / 29 | 51% |
-| [IPTV-org regional: us_abcnews.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_abcnews.m3u) | 0 | 10 / 20 | 50% |
-| [Free-TV: playlist_croatia.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_croatia.m3u8) | 0 | 8 / 16 | 50% |
+| [iptv-org Italian](https://iptv-org.github.io/iptv/languages/ita.m3u) | 0 | 226 / 380 | 59% |
+| [iptv-org News](https://iptv-org.github.io/iptv/categories/news.m3u) | 0 | 628 / 1075 | 58% |
+| [iptv-org Italy](https://iptv-org.github.io/iptv/countries/it.m3u) | 0 | 221 / 377 | 58% |
+| [iptv-org German](https://iptv-org.github.io/iptv/languages/deu.m3u) | 0 | 188 / 324 | 58% |
+| [iptv-org Lifestyle](https://iptv-org.github.io/iptv/categories/lifestyle.m3u) | 0 | 93 / 160 | 58% |
+| [iptv-org Poland](https://iptv-org.github.io/iptv/countries/pl.m3u) | 0 | 78 / 134 | 58% |
+| [iptv-org Serbian](https://iptv-org.github.io/iptv/languages/srp.m3u) | 0 | 23 / 39 | 58% |
+| [iptv-org Burmese](https://iptv-org.github.io/iptv/languages/mya.m3u) | 0 | 10 / 17 | 58% |
+| [IPTV-org regional: us_wcetv.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_wcetv.m3u) | 0 | 7 / 12 | 58% |
+| [iptv-org Education](https://iptv-org.github.io/iptv/categories/education.m3u) | 0 | 120 / 209 | 57% |
+| [FreeCastHub Public IPTV](https://raw.githubusercontent.com/freecasthub/public-iptv/main/playlist.m3u) | 0 | 60 / 105 | 57% |
+| [IPTV-org regional: cr.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cr.m3u) | 0 | 56 / 97 | 57% |
+| [iptv-org Sport](https://iptv-org.github.io/iptv/categories/sports.m3u) | 0 | 309 / 544 | 56% |
+| [iptv-org Australia](https://iptv-org.github.io/iptv/countries/au.m3u) | 0 | 45 / 79 | 56% |
+| [iptv-org Slovak](https://iptv-org.github.io/iptv/languages/slk.m3u) | 0 | 41 / 72 | 56% |
+| [IPTV-org regional: pa.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/pa.m3u) | 0 | 13 / 23 | 56% |
+| [iptv-org Philippines](https://iptv-org.github.io/iptv/countries/ph.m3u) | 0 | 9 / 16 | 56% |
+| [iptv-org Culture](https://iptv-org.github.io/iptv/categories/culture.m3u) | 0 | 109 / 197 | 55% |
+| [Free-TV: playlist_czech_republic.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_czech_republic.m3u8) | 0 | 15 / 27 | 55% |
+| [IPTV-org regional: ge.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ge.m3u) | 0 | 11 / 20 | 55% |
+| [IPTV-org regional: mm.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mm.m3u) | 0 | 11 / 20 | 55% |
+| [Free-TV Brazil HD](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_brazil.m3u8) | 0 | 5 / 9 | 55% |
+| [IPTV-org regional: tt.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tt.m3u) | 0 | 5 / 9 | 55% |
+| [iptv-org Malay](https://iptv-org.github.io/iptv/languages/msa.m3u) | 0 | 5 / 9 | 55% |
+| [iptv-org Argentina](https://iptv-org.github.io/iptv/countries/ar.m3u) | 0 | 117 / 216 | 54% |
+| [IPTV-org regional: ph.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ph.m3u) | 0 | 6 / 11 | 54% |
+| [iptv-org Polish](https://iptv-org.github.io/iptv/languages/pol.m3u) | 0 | 61 / 114 | 53% |
+| [iptv-org Public TV](https://iptv-org.github.io/iptv/categories/public.m3u) | 0 | 25 / 47 | 53% |
+| [iptv-org French](https://iptv-org.github.io/iptv/languages/fra.m3u) | 0 | 272 / 517 | 52% |
+| [iptv-org Brazil](https://iptv-org.github.io/iptv/countries/br.m3u) | 0 | 217 / 410 | 52% |
+| [iptv-org Nepal](https://iptv-org.github.io/iptv/countries/np.m3u) | 0 | 10 / 19 | 52% |
+| [iptv-org Portuguese](https://iptv-org.github.io/iptv/languages/por.m3u) | 0 | 255 / 494 | 51% |
+| [iptv-org Family](https://iptv-org.github.io/iptv/categories/family.m3u) | 0 | 32 / 63 | 50% |
+| [IPTV-org regional: au.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/au.m3u) | 0 | 28 / 55 | 50% |
+| [Free-TV: playlist_usa.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_usa.m3u8) | 0 | 14 / 28 | 50% |
+| [iptv-org Science](https://iptv-org.github.io/iptv/categories/science.m3u) | 0 | 12 / 24 | 50% |
+| [IPTV-org regional: us_plex.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_plex.m3u) | 0 | 11 / 22 | 50% |
+| [Free-TV: playlist_japan.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_japan.m3u8) | 0 | 8 / 16 | 50% |
 | [Free-TV: playlist_turkey.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_turkey.m3u8) | 0 | 8 / 16 | 50% |
-| [Free-TV: playlist_mexico.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_mexico.m3u8) | 0 | 7 / 14 | 50% |
+| [iptv-org Nepali](https://iptv-org.github.io/iptv/languages/nep.m3u) | 0 | 8 / 16 | 50% |
+| [Free-TV: playlist_portugal.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_portugal.m3u8) | 0 | 7 / 14 | 50% |
 | [IPTV-org regional: gn.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/gn.m3u) | 0 | 5 / 10 | 50% |
-| [iptv-org Azerbaijani](https://iptv-org.github.io/iptv/languages/aze.m3u) | 0 | 5 / 10 | 50% |
 | [Free-TV: playlist_somalia.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_somalia.m3u8) | 0 | 4 / 8 | 50% |
-| [FreeCastHub Weather](https://raw.githubusercontent.com/freecasthub/public-iptv/main/weather.m3u) | 0 | 4 / 8 | 50% |
 | [IPTV-org regional: sx.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/sx.m3u) | 0 | 4 / 8 | 50% |
-| [IPTV-org regional: cw.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cw.m3u) | 0 | 3 / 6 | 50% |
-| [IPTV-org regional: us_amagi.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_amagi.m3u) | 0 | 3 / 6 | 50% |
+| [Free-TV: playlist_costa_rica.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_costa_rica.m3u8) | 0 | 2 / 4 | 50% |
+| [IPTV-org regional: gy.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/gy.m3u) | 0 | 2 / 4 | 50% |
 | [IPTV-org regional: ne.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ne.m3u) | 0 | 2 / 4 | 50% |
 | [Free-TV: playlist_chad.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_chad.m3u8) | 0 | 1 / 2 | 50% |
-| [IPTV-org regional: fr_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_samsung.m3u) | 0 | 1 / 2 | 50% |
-| [IPTV-org regional: na.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/na.m3u) | 0 | 1 / 2 | 50% |
-| [iptv-org Russian](https://iptv-org.github.io/iptv/languages/rus.m3u) | 0 | 291 / 590 | 49% |
-| [iptv-org Public TV](https://iptv-org.github.io/iptv/categories/public.m3u) | 0 | 23 / 47 | 48% |
+| [Free-TV: playlist_faroe_islands.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_faroe_islands.m3u8) | 0 | 1 / 2 | 50% |
+| [Free-TV: playlist_monaco.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_monaco.m3u8) | 0 | 1 / 2 | 50% |
+| [IPTV-org regional: sr.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/sr.m3u) | 0 | 1 / 2 | 50% |
+| [iptv-org Filipino](https://iptv-org.github.io/iptv/languages/fil.m3u) | 0 | 1 / 2 | 50% |
+| [Free-TV: playlist_hungary.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_hungary.m3u8) | 0 | 41 / 83 | 49% |
+| [Free-TV Italy HD](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_italy.m3u8) | 0 | 208 / 431 | 48% |
 | [iptv-org Bangladesh](https://iptv-org.github.io/iptv/countries/bd.m3u) | 0 | 18 / 37 | 48% |
-| [iptv-org Russia](https://iptv-org.github.io/iptv/countries/ru.m3u) | 0 | 210 / 451 | 46% |
-| [Free-TV: playlist_poland.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_poland.m3u8) | 0 | 63 / 136 | 46% |
-| [Free-TV: playlist_hungary.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_hungary.m3u8) | 0 | 39 / 83 | 46% |
-| [iptv-org Belgium](https://iptv-org.github.io/iptv/countries/be.m3u) | 0 | 23 / 49 | 46% |
-| [Free-TV: playlist_ukraine.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_ukraine.m3u8) | 0 | 22 / 47 | 46% |
+| [IPTV-org regional: ug.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ug.m3u) | 0 | 14 / 29 | 48% |
+| [Free-TV English News](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_zz_news_en.m3u8) | 0 | 18 / 38 | 47% |
+| [Free-TV Verified Global HD](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8) | 0 | 939 / 2016 | 46% |
+| [iptv-org Dutch](https://iptv-org.github.io/iptv/languages/nld.m3u) | 0 | 85 / 183 | 46% |
+| [iptv-org Legislative TV](https://iptv-org.github.io/iptv/categories/legislative.m3u) | 0 | 81 / 176 | 46% |
+| [IPTV-org regional: uy.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/uy.m3u) | 0 | 6 / 13 | 46% |
+| [IPTV-org regional: xk.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/xk.m3u) | 0 | 6 / 13 | 46% |
+| [iptv-org Mexico](https://iptv-org.github.io/iptv/countries/mx.m3u) | 0 | 84 / 184 | 45% |
 | [iptv-org Nigeria](https://iptv-org.github.io/iptv/countries/ng.m3u) | 0 | 26 / 57 | 45% |
-| [IPTV-org regional: cm.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cm.m3u) | 0 | 9 / 20 | 45% |
-| [Free-TV: playlist_bosnia_and_herzegovina.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_bosnia_and_herzegovina.m3u8) | 0 | 5 / 11 | 45% |
-| [iptv-org Lithuanian](https://iptv-org.github.io/iptv/languages/lit.m3u) | 0 | 5 / 11 | 45% |
-| [Free-TV: playlist_czech_republic.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_czech_republic.m3u8) | 0 | 12 / 27 | 44% |
+| [iptv-org Khmer](https://iptv-org.github.io/iptv/languages/khm.m3u) | 0 | 11 / 24 | 45% |
+| [iptv-org Netherlands](https://iptv-org.github.io/iptv/countries/nl.m3u) | 0 | 68 / 153 | 44% |
 | [iptv-org Croatian](https://iptv-org.github.io/iptv/languages/hrv.m3u) | 0 | 12 / 27 | 44% |
-| [Free-TV Brazil HD](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_brazil.m3u8) | 0 | 4 / 9 | 44% |
-| [IPTV-org regional: tt.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tt.m3u) | 0 | 4 / 9 | 44% |
-| [iptv-org Armenian](https://iptv-org.github.io/iptv/languages/hye.m3u) | 0 | 4 / 9 | 44% |
+| [iptv-org South Africa](https://iptv-org.github.io/iptv/countries/za.m3u) | 0 | 10 / 23 | 43% |
+| [iptv-org Indonesian](https://iptv-org.github.io/iptv/languages/ind.m3u) | 0 | 73 / 173 | 42% |
 | [Free-TV Australia HD](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_australia.m3u8) | 0 | 11 / 26 | 42% |
-| [iptv-org Nepal](https://iptv-org.github.io/iptv/countries/np.m3u) | 0 | 8 / 19 | 42% |
 | [Free-TV: playlist_saudi_arabia.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_saudi_arabia.m3u8) | 0 | 6 / 14 | 42% |
-| [Free-TV: playlist_israel.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_israel.m3u8) | 0 | 3 / 7 | 42% |
-| [iptv-org Khmer](https://iptv-org.github.io/iptv/languages/khm.m3u) | 0 | 10 / 24 | 41% |
+| [IPTV-org regional: bq.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bq.m3u) | 0 | 3 / 7 | 42% |
+| [iptv-org Russian](https://iptv-org.github.io/iptv/languages/rus.m3u) | 0 | 243 / 590 | 41% |
+| [Free-TV: playlist_poland.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_poland.m3u8) | 0 | 56 / 136 | 41% |
+| [Free-TV: playlist_qatar.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_qatar.m3u8) | 0 | 5 / 12 | 41% |
+| [IPTV-org regional: it_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/it_samsung.m3u) | 0 | 5 / 12 | 41% |
+| [iptv-org Latvian](https://iptv-org.github.io/iptv/languages/lav.m3u) | 0 | 5 / 12 | 41% |
+| [iptv-org Indonesia](https://iptv-org.github.io/iptv/countries/id.m3u) | 0 | 72 / 176 | 40% |
+| [iptv-org Korean](https://iptv-org.github.io/iptv/languages/kor.m3u) | 0 | 32 / 80 | 40% |
 | [Free-TV India HD](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_india.m3u8) | 0 | 8 / 20 | 40% |
-| [Matt Huisman Kodi All](https://i.mjh.nz/all/kodi-tv.m3u8) | 0 | 110 / 281 | 39% |
-| [iptv-org Chinese](https://iptv-org.github.io/iptv/languages/zho.m3u) | 0 | 91 / 229 | 39% |
-| [iptv-org Urdu](https://iptv-org.github.io/iptv/languages/urd.m3u) | 0 | 34 / 86 | 39% |
-| [FreeCastHub Sports](https://raw.githubusercontent.com/freecasthub/public-iptv/main/sports.m3u) | 0 | 9 / 23 | 39% |
-| [Samsung TV Plus Canada](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_ca.m3u) | 0 | 113 / 296 | 38% |
-| [iptv-org Ukrainian](https://iptv-org.github.io/iptv/languages/ukr.m3u) | 0 | 53 / 136 | 38% |
-| [iptv-org Bulgarian](https://iptv-org.github.io/iptv/languages/bul.m3u) | 0 | 38 / 98 | 38% |
-| [Free-TV: playlist_chile.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_chile.m3u8) | 0 | 10 / 26 | 38% |
-| [Free-TV Canada HD](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_canada.m3u8) | 0 | 7 / 18 | 38% |
-| [iptv-org Nepali](https://iptv-org.github.io/iptv/languages/nep.m3u) | 0 | 6 / 16 | 37% |
-| [Free-TV: playlist_azerbaijan.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_azerbaijan.m3u8) | 0 | 3 / 8 | 37% |
-| [Free-TV: playlist_slovakia.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_slovakia.m3u8) | 0 | 3 / 8 | 37% |
-| [iptv-org Estonian](https://iptv-org.github.io/iptv/languages/est.m3u) | 0 | 3 / 8 | 37% |
+| [IPTV-org regional: cm.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cm.m3u) | 0 | 8 / 20 | 40% |
+| [IPTV-org regional: us_abcnews.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_abcnews.m3u) | 0 | 8 / 20 | 40% |
+| [iptv-org Slovenian](https://iptv-org.github.io/iptv/languages/slv.m3u) | 0 | 6 / 15 | 40% |
+| [iptv-org Singapore](https://iptv-org.github.io/iptv/countries/sg.m3u) | 0 | 4 / 10 | 40% |
+| [IPTV-org regional: ru_tvbricks.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru_tvbricks.m3u) | 0 | 2 / 5 | 40% |
+| [IPTV-org regional: ch.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ch.m3u) | 0 | 13 / 33 | 39% |
+| [iptv-org Russia](https://iptv-org.github.io/iptv/countries/ru.m3u) | 0 | 172 / 451 | 38% |
+| [iptv-org South Korea](https://iptv-org.github.io/iptv/countries/kr.m3u) | 0 | 28 / 72 | 38% |
+| [Free-TV: playlist_argentina.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_argentina.m3u8) | 0 | 5 / 13 | 38% |
+| [Matt Huisman Kodi All](https://i.mjh.nz/all/kodi-tv.m3u8) | 0 | 104 / 277 | 37% |
+| [iptv-org Bulgarian](https://iptv-org.github.io/iptv/languages/bul.m3u) | 0 | 37 / 98 | 37% |
+| [IPTV-org regional: hr.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/hr.m3u) | 0 | 9 / 24 | 37% |
+| [Free-TV: playlist_croatia.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_croatia.m3u8) | 0 | 6 / 16 | 37% |
+| [FreeCastHub Weather](https://raw.githubusercontent.com/freecasthub/public-iptv/main/weather.m3u) | 0 | 3 / 8 | 37% |
+| [IPTV-org regional: us_vegasplus.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_vegasplus.m3u) | 0 | 3 / 8 | 37% |
+| [Free-TV: playlist_georgia.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_georgia.m3u8) | 0 | 4 / 11 | 36% |
 | [IPTV-org regional: dk.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/dk.m3u) | 0 | 4 / 11 | 36% |
-| [Free-TV: playlist_north_macedonia.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_north_macedonia.m3u8) | 0 | 11 / 31 | 35% |
+| [IPTV-org regional: cy.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cy.m3u) | 0 | 7 / 20 | 35% |
 | [IPTV-org regional: ht.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ht.m3u) | 0 | 7 / 20 | 35% |
-| [IPTV-org regional: af.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/af.m3u) | 0 | 6 / 17 | 35% |
-| [Free-TV: playlist_united_arab_emirates.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_united_arab_emirates.m3u8) | 0 | 12 / 35 | 34% |
-| [Matt Huisman Sydney](https://i.mjh.nz/au/Sydney/raw-tv.m3u8) | 0 | 58 / 172 | 33% |
-| [Matt Huisman Adelaide](https://i.mjh.nz/au/Adelaide/raw-tv.m3u8) | 0 | 57 / 170 | 33% |
-| [Matt Huisman Melbourne](https://i.mjh.nz/au/Melbourne/raw-tv.m3u8) | 0 | 57 / 170 | 33% |
-| [Matt Huisman Hobart](https://i.mjh.nz/au/Hobart/raw-tv.m3u8) | 0 | 56 / 169 | 33% |
-| [Matt Huisman Perth](https://i.mjh.nz/au/Perth/raw-tv.m3u8) | 0 | 56 / 169 | 33% |
-| [IPTV-org regional: hr.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/hr.m3u) | 0 | 8 / 24 | 33% |
+| [Free-TV: playlist_mexico.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_mexico.m3u8) | 0 | 5 / 14 | 35% |
+| [iptv-org Belgium](https://iptv-org.github.io/iptv/countries/be.m3u) | 0 | 17 / 49 | 34% |
+| [IPTV-org regional: bd.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bd.m3u) | 0 | 12 / 35 | 34% |
+| [Free-TV: playlist_chile.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_chile.m3u8) | 0 | 9 / 26 | 34% |
+| [FreeCastHub Sports](https://raw.githubusercontent.com/freecasthub/public-iptv/main/sports.m3u) | 0 | 8 / 23 | 34% |
+| [iptv-org Chinese](https://iptv-org.github.io/iptv/languages/zho.m3u) | 0 | 77 / 229 | 33% |
+| [Free-TV Canada HD](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_canada.m3u8) | 0 | 6 / 18 | 33% |
 | [IPTV-org regional: sn.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/sn.m3u) | 0 | 5 / 15 | 33% |
-| [iptv-org Slovenian](https://iptv-org.github.io/iptv/languages/slv.m3u) | 0 | 5 / 15 | 33% |
-| [iptv-org Latvian](https://iptv-org.github.io/iptv/languages/lav.m3u) | 0 | 4 / 12 | 33% |
 | [Free-TV: playlist_austria.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_austria.m3u8) | 0 | 3 / 9 | 33% |
-| [IPTV-org regional: bf.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bf.m3u) | 0 | 2 / 6 | 33% |
-| [Free-TV: playlist_iceland.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_iceland.m3u8) | 0 | 1 / 3 | 33% |
+| [Free-TV: playlist_sweden.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_sweden.m3u8) | 0 | 3 / 9 | 33% |
+| [Free-TV: playlist_kazakhstan.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_kazakhstan.m3u8) | 0 | 1 / 3 | 33% |
 | [Free-TV: playlist_north_korea.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_north_korea.m3u8) | 0 | 1 / 3 | 33% |
-| [IPTV-org regional: bi.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bi.m3u) | 0 | 1 / 3 | 33% |
-| [IPTV-org regional: mt.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mt.m3u) | 0 | 1 / 3 | 33% |
+| [IPTV-org regional: ao.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ao.m3u) | 0 | 1 / 3 | 33% |
+| [IPTV-org regional: bs.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bs.m3u) | 0 | 1 / 3 | 33% |
+| [IPTV-org regional: bz.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bz.m3u) | 0 | 1 / 3 | 33% |
+| [IPTV-org regional: lc.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/lc.m3u) | 0 | 1 / 3 | 33% |
+| [IPTV-org regional: mc.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mc.m3u) | 0 | 1 / 3 | 33% |
 | [IPTV-org regional: mx_amagi.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mx_amagi.m3u) | 0 | 1 / 3 | 33% |
 | [IPTV-org regional: uk_sportstribal.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/uk_sportstribal.m3u) | 0 | 1 / 3 | 33% |
-| [Matt Huisman Darwin](https://i.mjh.nz/au/Darwin/raw-tv.m3u8) | 0 | 56 / 171 | 32% |
-| [Matt Huisman Brisbane](https://i.mjh.nz/au/Brisbane/raw-tv.m3u8) | 0 | 57 / 179 | 31% |
-| [iptv-org Kazakh](https://iptv-org.github.io/iptv/languages/kaz.m3u) | 0 | 11 / 35 | 31% |
-| [IPTV-org regional: gt_streamhispanatv.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/gt_streamhispanatv.m3u) | 0 | 6 / 19 | 31% |
-| [Free-TV: playlist_argentina.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_argentina.m3u8) | 0 | 4 / 13 | 30% |
-| [IPTV-org regional: lt.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/lt.m3u) | 0 | 3 / 10 | 30% |
+| [IPTV-org regional: us_frequency.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us_frequency.m3u) | 0 | 1 / 3 | 33% |
+| [Matt Huisman Sydney](https://i.mjh.nz/au/Sydney/raw-tv.m3u8) | 0 | 56 / 170 | 32% |
+| [Matt Huisman Adelaide](https://i.mjh.nz/au/Adelaide/raw-tv.m3u8) | 0 | 54 / 168 | 32% |
+| [Matt Huisman Melbourne](https://i.mjh.nz/au/Melbourne/raw-tv.m3u8) | 0 | 54 / 168 | 32% |
+| [Matt Huisman Perth](https://i.mjh.nz/au/Perth/raw-tv.m3u8) | 0 | 54 / 167 | 32% |
+| [Free-TV Germany HD](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_germany.m3u8) | 0 | 11 / 34 | 32% |
+| [Matt Huisman Brisbane](https://i.mjh.nz/au/Brisbane/raw-tv.m3u8) | 0 | 55 / 177 | 31% |
+| [Matt Huisman Darwin](https://i.mjh.nz/au/Darwin/raw-tv.m3u8) | 0 | 53 / 169 | 31% |
+| [Matt Huisman Hobart](https://i.mjh.nz/au/Hobart/raw-tv.m3u8) | 0 | 53 / 167 | 31% |
+| [iptv-org Ukrainian](https://iptv-org.github.io/iptv/languages/ukr.m3u) | 0 | 43 / 136 | 31% |
+| [IPTV-org regional: pt.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/pt.m3u) | 0 | 19 / 60 | 31% |
+| [Free-TV: playlist_united_arab_emirates.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_united_arab_emirates.m3u8) | 0 | 11 / 35 | 31% |
 | [IPTV-org regional: tz.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tz.m3u) | 0 | 3 / 10 | 30% |
-| [IPTV-org regional: kz.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/kz.m3u) | 0 | 13 / 44 | 29% |
-| [Free-TV: playlist_russia.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_russia.m3u8) | 0 | 16 / 57 | 28% |
-| [iptv-org Sinhala](https://iptv-org.github.io/iptv/languages/sin.m3u) | 0 | 4 / 14 | 28% |
-| [IPTV-org regional: bq.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bq.m3u) | 0 | 2 / 7 | 28% |
+| [iptv-org Azerbaijani](https://iptv-org.github.io/iptv/languages/aze.m3u) | 0 | 3 / 10 | 30% |
+| [iptv-org Urdu](https://iptv-org.github.io/iptv/languages/urd.m3u) | 0 | 25 / 86 | 29% |
+| [Free-TV: playlist_ukraine.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_ukraine.m3u8) | 0 | 14 / 47 | 29% |
+| [IPTV-org regional: af.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/af.m3u) | 0 | 5 / 17 | 29% |
+| [Free-TV: playlist_albania.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_albania.m3u8) | 0 | 4 / 14 | 28% |
+| [Free-TV: playlist_israel.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_israel.m3u8) | 0 | 2 / 7 | 28% |
 | [IPTV-org regional: et.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/et.m3u) | 0 | 2 / 7 | 28% |
 | [IPTV-org regional: me.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/me.m3u) | 0 | 2 / 7 | 28% |
 | [Free-TV UK HD](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_uk.m3u8) | 0 | 15 / 54 | 27% |
-| [Free-TV Spain HD](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_spain.m3u8) | 0 | 13 / 48 | 27% |
-| [iptv-org Sri Lanka](https://iptv-org.github.io/iptv/countries/lk.m3u) | 0 | 6 / 22 | 27% |
+| [Free-TV: playlist_bosnia_and_herzegovina.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_bosnia_and_herzegovina.m3u8) | 0 | 3 / 11 | 27% |
 | [Free-TV: playlist_denmark.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_denmark.m3u8) | 0 | 3 / 11 | 27% |
-| [Free-TV: playlist_georgia.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_georgia.m3u8) | 0 | 3 / 11 | 27% |
-| [iptv-org Pakistan](https://iptv-org.github.io/iptv/countries/pk.m3u) | 0 | 28 / 105 | 26% |
-| [Free-TV Germany HD](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_germany.m3u8) | 0 | 9 / 34 | 26% |
-| [Free-TV France HD](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_france.m3u8) | 0 | 7 / 26 | 26% |
+| [iptv-org Lithuanian](https://iptv-org.github.io/iptv/languages/lit.m3u) | 0 | 3 / 11 | 27% |
+| [IPTV-org regional: cd.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cd.m3u) | 0 | 5 / 19 | 26% |
 | [Free-TV: playlist_iraq.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_iraq.m3u8) | 0 | 4 / 15 | 26% |
-| [APSATTV: ssungneth.m3u](https://www.apsattv.com/ssungneth.m3u) | 0 | 13 / 51 | 25% |
-| [IPTV Italia](https://raw.githubusercontent.com/Tundrak/IPTV-Italia/main/iptvitaplus.m3u) | 0 | 13 / 52 | 25% |
-| [IPTV-org regional: mk.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mk.m3u) | 0 | 9 / 35 | 25% |
-| [IPTV-org regional: lk.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/lk.m3u) | 0 | 7 / 28 | 25% |
+| [Free-TV: playlist_north_macedonia.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_north_macedonia.m3u8) | 0 | 8 / 31 | 25% |
 | [IPTV-org regional: ie.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ie.m3u) | 0 | 3 / 12 | 25% |
+| [Free-TV: playlist_azerbaijan.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_azerbaijan.m3u8) | 0 | 2 / 8 | 25% |
 | [IPTV-org regional: uz.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/uz.m3u) | 0 | 2 / 8 | 25% |
 | [iptv-org Uzbek](https://iptv-org.github.io/iptv/languages/uzb.m3u) | 0 | 2 / 8 | 25% |
 | [Free-TV: playlist_kenya.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_kenya.m3u8) | 0 | 1 / 4 | 25% |
-| [IPTV-org regional: gy.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/gy.m3u) | 0 | 1 / 4 | 25% |
 | [IPTV-org regional: va.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/va.m3u) | 0 | 1 / 4 | 25% |
+| [Free-TV France HD](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_france.m3u8) | 0 | 6 / 26 | 23% |
+| [Free-TV: playlist_russia.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_russia.m3u8) | 0 | 13 / 57 | 22% |
+| [Free-TV Spain HD](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_spain.m3u8) | 0 | 11 / 48 | 22% |
+| [iptv-org Kazakh](https://iptv-org.github.io/iptv/languages/kaz.m3u) | 0 | 8 / 35 | 22% |
+| [IPTV-org regional: np.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/np.m3u) | 0 | 5 / 22 | 22% |
 | [Free-TV: playlist_ireland.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_ireland.m3u8) | 0 | 4 / 18 | 22% |
 | [IPTV-org regional: mv.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mv.m3u) | 0 | 3 / 14 | 21% |
+| [iptv-org Sinhala](https://iptv-org.github.io/iptv/languages/sin.m3u) | 0 | 3 / 14 | 21% |
+| [iptv-org Pakistan](https://iptv-org.github.io/iptv/countries/pk.m3u) | 0 | 21 / 105 | 20% |
 | [IPTV-org regional: so.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/so.m3u) | 0 | 2 / 10 | 20% |
-| [Free-TV: playlist_latvia.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_latvia.m3u8) | 0 | 1 / 5 | 20% |
-| [IPTV-org regional: ru_catcast.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru_catcast.m3u) | 0 | 5 / 27 | 18% |
+| [APSATTV: ssungneth.m3u](https://www.apsattv.com/ssungneth.m3u) | 0 | 10 / 51 | 19% |
+| [iptv-org Kenya](https://iptv-org.github.io/iptv/countries/ke.m3u) | 0 | 8 / 41 | 19% |
+| [IPTV-org regional: no.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/no.m3u) | 0 | 5 / 26 | 19% |
+| [iptv-org Sri Lanka](https://iptv-org.github.io/iptv/countries/lk.m3u) | 0 | 4 / 22 | 18% |
+| [IPTV-org regional: tg.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tg.m3u) | 0 | 2 / 11 | 18% |
+| [IPTV-org regional: lk.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/lk.m3u) | 0 | 5 / 28 | 17% |
 | [IPTV-org regional: lv.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/lv.m3u) | 0 | 3 / 17 | 17% |
 | [IPTV-org regional: tj.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tj.m3u) | 0 | 3 / 17 | 17% |
 | [IPTV-org regional: hk.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/hk.m3u) | 0 | 4 / 24 | 16% |
+| [Free-TV: playlist_korea.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_korea.m3u8) | 0 | 3 / 18 | 16% |
 | [Free-TV: playlist_cyprus.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_cyprus.m3u8) | 0 | 1 / 6 | 16% |
 | [Free-TV: playlist_switzerland.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_switzerland.m3u8) | 0 | 1 / 6 | 16% |
+| [IPTV-org regional: bf.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bf.m3u) | 0 | 1 / 6 | 16% |
 | [IPTV-org regional: cg.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cg.m3u) | 0 | 1 / 6 | 16% |
 | [IPTV-org regional: ml.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ml.m3u) | 0 | 1 / 6 | 16% |
-| [IPTV-org regional: cd.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cd.m3u) | 0 | 3 / 19 | 15% |
-| [iptv-org Kenya](https://iptv-org.github.io/iptv/countries/ke.m3u) | 0 | 6 / 41 | 14% |
-| [FAST regional: samsungtvplus_ch.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_ch.m3u) | 0 | 24 / 192 | 12% |
-| [Free-TV: playlist_belarus.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_belarus.m3u8) | 0 | 2 / 18 | 11% |
-| [Samsung TV Plus All Regions](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_all.m3u) | 0 | 297 / 2708 | 10% |
+| [IPTV-org regional: mk.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mk.m3u) | 0 | 5 / 35 | 14% |
+| [Free-TV: playlist_serbia.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_serbia.m3u8) | 0 | 1 / 7 | 14% |
+| [IPTV Italia](https://raw.githubusercontent.com/Tundrak/IPTV-Italia/main/iptvitaplus.m3u) | 0 | 6 / 52 | 11% |
+| [IPTV-org regional: ba.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ba.m3u) | 0 | 2 / 18 | 11% |
 | [APSATTV: ssungden.m3u](https://www.apsattv.com/ssungden.m3u) | 0 | 2 / 20 | 10% |
 | [APSATTV: ssungfin.m3u](https://www.apsattv.com/ssungfin.m3u) | 0 | 2 / 19 | 10% |
 | [APSATTV: ssungire.m3u](https://www.apsattv.com/ssungire.m3u) | 0 | 2 / 20 | 10% |
-| [Free-TV: playlist_lithuania.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_lithuania.m3u8) | 0 | 1 / 10 | 10% |
+| [IPTV-org regional: gt_streamhispanatv.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/gt_streamhispanatv.m3u) | 0 | 2 / 19 | 10% |
+| [IPTV-org regional: lt.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/lt.m3u) | 0 | 1 / 10 | 10% |
 | [IPTV-org regional: si.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/si.m3u) | 0 | 1 / 10 | 10% |
-| [IPTV-org regional: tw.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tw.m3u) | 0 | 5 / 52 | 9% |
+| [IPTV-org regional: ru_catcast.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru_catcast.m3u) | 0 | 2 / 27 | 7% |
+| [IPTV-org regional: tw.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tw.m3u) | 0 | 3 / 52 | 5% |
 | [APSATTV: ssungnor.m3u](https://www.apsattv.com/ssungnor.m3u) | 0 | 1 / 20 | 5% |
-| [APSATTV: igocast.m3u](https://www.apsattv.com/igocast.m3u) | 0 | 1 / 25 | 4% |
+| [Free-TV: playlist_belarus.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_belarus.m3u8) | 0 | 1 / 18 | 5% |
 | [Samsung TV Plus Mexico](https://www.apsattv.com/ssungmex.m3u) | 0 | 1 / 31 | 3% |
 | [AKASH Go Bangladesh](https://raw.githubusercontent.com/amazeyourself/m3u/main/akashgo.m3u) | 0 | 1 / 45 | 2% |
-| [Samsung TV Plus India](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_in.m3u) | 0 | 1 / 204 | 0% |
 | [APSATTV: freemoviesplus.m3u](https://www.apsattv.com/freemoviesplus.m3u) | 0 | 0 / 16 | 0% |
+| [APSATTV: igocast.m3u](https://www.apsattv.com/igocast.m3u) | 0 | 0 / 25 | 0% |
 | [APSATTV: rok.m3u](https://www.apsattv.com/rok.m3u) | 0 | 0 / 328 | 0% |
 | [APSATTV: ssungbelg.m3u](https://www.apsattv.com/ssungbelg.m3u) | 0 | 0 / 11 | 0% |
 | [APSATTV: ssunglux.m3u](https://www.apsattv.com/ssunglux.m3u) | 0 | 0 / 10 | 0% |
@@ -1005,13 +979,19 @@ Ranked by verified URLs supplied by no other feed before mirror grouping. Shared
 | [Dish D2H India](https://raw.githubusercontent.com/amazeyourself/m3u/main/dishd2h.m3u) | 0 | 0 / 7 | 0% |
 | [FAST regional: plex_au.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plex_au.m3u) | 0 | 0 / 294 | 0% |
 | [FAST regional: plex_ca.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plex_ca.m3u) | 0 | 0 / 465 | 0% |
+| [FAST regional: plex_es.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plex_es.m3u) | 0 | 0 / 265 | 0% |
 | [FAST regional: plex_fr.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plex_fr.m3u) | 0 | 0 / 237 | 0% |
+| [FAST regional: plex_gb.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plex_gb.m3u) | 0 | 0 / 369 | 0% |
 | [FAST regional: plex_us.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plex_us.m3u) | 0 | 0 / 707 | 0% |
+| [FAST regional: samsungtvplus_at.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_at.m3u) | 0 | 0 / 181 | 0% |
+| [FAST regional: samsungtvplus_ch.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_ch.m3u) | 0 | 0 / 192 | 0% |
 | [FAST regional: samsungtvplus_kr.m3u](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_kr.m3u) | 0 | 0 / 153 | 0% |
 | [Free-TV: playlist_armenia.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_armenia.m3u8) | 0 | 0 / 3 | 0% |
 | [Free-TV: playlist_belgium.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_belgium.m3u8) | 0 | 0 / 10 | 0% |
 | [Free-TV: playlist_hong_kong.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_hong_kong.m3u8) | 0 | 0 / 5 | 0% |
 | [Free-TV: playlist_indonesia.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_indonesia.m3u8) | 0 | 0 / 3 | 0% |
+| [Free-TV: playlist_latvia.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_latvia.m3u8) | 0 | 0 / 5 | 0% |
+| [Free-TV: playlist_lithuania.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_lithuania.m3u8) | 0 | 0 / 10 | 0% |
 | [Free-TV: playlist_macau.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_macau.m3u8) | 0 | 0 / 5 | 0% |
 | [Free-TV: playlist_montenegro.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_montenegro.m3u8) | 0 | 0 / 4 | 0% |
 | [Free-TV: playlist_norway.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_norway.m3u8) | 0 | 0 / 5 | 0% |
@@ -1020,10 +1000,15 @@ Ranked by verified URLs supplied by no other feed before mirror grouping. Shared
 | [Free-TV: playlist_taiwan.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_taiwan.m3u8) | 0 | 0 / 3 | 0% |
 | [Free-TV: playlist_trinidad.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_trinidad.m3u8) | 0 | 0 / 6 | 0% |
 | [Free-TV: playlist_zz_documentaries_ar.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_zz_documentaries_ar.m3u8) | 0 | 0 / 1 | 0% |
+| [Free-TV: playlist_zz_documentaries_en.m3u8](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_zz_documentaries_en.m3u8) | 0 | 0 / 3 | 0% |
 | [IPTV-org regional: at_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/at_samsung.m3u) | 0 | 0 / 4 | 0% |
+| [IPTV-org regional: bb.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bb.m3u) | 0 | 0 / 1 | 0% |
 | [IPTV-org regional: bn.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bn.m3u) | 0 | 0 / 2 | 0% |
 | [IPTV-org regional: ch_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ch_samsung.m3u) | 0 | 0 / 1 | 0% |
+| [IPTV-org regional: cn_112114.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn_112114.m3u) | 0 | 0 / 16 | 0% |
 | [IPTV-org regional: cn_yeslivetv.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn_yeslivetv.m3u) | 0 | 0 / 1 | 0% |
+| [IPTV-org regional: cv.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cv.m3u) | 0 | 0 / 1 | 0% |
+| [IPTV-org regional: de_samsung.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/de_samsung.m3u) | 0 | 0 / 1 | 0% |
 | [IPTV-org regional: er.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/er.m3u) | 0 | 0 / 1 | 0% |
 | [IPTV-org regional: fr_bfm.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_bfm.m3u) | 0 | 0 / 15 | 0% |
 | [IPTV-org regional: gm.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/gm.m3u) | 0 | 0 / 1 | 0% |
@@ -1032,10 +1017,11 @@ Ranked by verified URLs supplied by no other feed before mirror grouping. Shared
 | [IPTV-org regional: mo.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mo.m3u) | 0 | 0 / 10 | 0% |
 | [IPTV-org regional: mt_smashplus.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mt_smashplus.m3u) | 0 | 0 / 23 | 0% |
 | [IPTV-org regional: mx_multimedios.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/mx_multimedios.m3u) | 0 | 0 / 9 | 0% |
+| [IPTV-org regional: na.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/na.m3u) | 0 | 0 / 2 | 0% |
+| [IPTV-org regional: nc.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/nc.m3u) | 0 | 0 / 1 | 0% |
 | [IPTV-org regional: ru_15plusmg.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru_15plusmg.m3u) | 0 | 0 / 2 | 0% |
 | [IPTV-org regional: ru_tvteleport.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru_tvteleport.m3u) | 0 | 0 / 109 | 0% |
 | [IPTV-org regional: si_xploretv.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/si_xploretv.m3u) | 0 | 0 / 5 | 0% |
-| [IPTV-org regional: sl.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/sl.m3u) | 0 | 0 / 1 | 0% |
 | [IPTV-org regional: sm.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/sm.m3u) | 0 | 0 / 2 | 0% |
 | [IPTV-org regional: so_premiumfree.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/so_premiumfree.m3u) | 0 | 0 / 3 | 0% |
 | [IPTV-org regional: th_v2hcdn.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/th_v2hcdn.m3u) | 0 | 0 / 8 | 0% |
@@ -1043,8 +1029,12 @@ Ranked by verified URLs supplied by no other feed before mirror grouping. Shared
 | [IPTV-org regional: vc.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/vc.m3u) | 0 | 0 / 1 | 0% |
 | [IPTV-org regional: ws.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ws.m3u) | 0 | 0 / 1 | 0% |
 | [Ratchagar OTT](https://raw.githubusercontent.com/amazeyourself/m3u/main/ratchagarott.m3u) | 0 | 0 / 2 | 0% |
+| [Roku Channel All](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/roku_all.m3u) | 0 | 0 / 258 | 0% |
+| [Samsung TV Plus All Regions](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_all.m3u) | 0 | 0 / 2708 | 0% |
+| [Samsung TV Plus Canada](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_ca.m3u) | 0 | 0 / 296 | 0% |
 | [Samsung TV Plus France](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_fr.m3u) | 0 | 0 / 192 | 0% |
 | [Samsung TV Plus Germany](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_de.m3u) | 0 | 0 / 222 | 0% |
+| [Samsung TV Plus India](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_in.m3u) | 0 | 0 / 204 | 0% |
 | [Samsung TV Plus Italy](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_it.m3u) | 0 | 0 / 197 | 0% |
 | [Samsung TV Plus Spain](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_es.m3u) | 0 | 0 / 194 | 0% |
 | [Samsung TV Plus UK](https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_gb.m3u) | 0 | 0 / 284 | 0% |

@@ -3,7 +3,7 @@
 http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
 #EXTINF:-1 tvg-id="AL24News.dz@SD" tvg-name="AL24 News" tvg-logo="https://i.imgur.com/vyVEXYL.png" tvg-country="DZ" tvg-language="Arabic" group-title="News",AL24 News
 https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8
-#EXTINF:-1 tvg-id="AmouYazidTV.dz@SD" tvg-name="Amou Yazid TV" tvg-logo="https://i.imgur.com/L8UPGPC.png" tvg-country="DZ" tvg-language="French" group-title="Kids",Amou Yazid TV [1080p]
+#EXTINF:-1 tvg-id="AmouYazidTV.dz@SD" tvg-name="Amou Yazid TV" tvg-logo="https://i.imgur.com/L8UPGPC.png" tvg-country="DZ" tvg-language="Arabic" group-title="Kids",Amou Yazid TV [1080p]
 http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
 #EXTINF:-1 tvg-id="BahiaTV.dz@SD" tvg-name="Bahia TV" tvg-logo="https://i.imgur.com/RvfNxIw.png" tvg-country="DZ" tvg-language="Arabic" group-title="General",Bahia TV [1080p]
 http://edge01.cdn.omxx.net/live/ar/dz/xx/bahia/index.m3u8
@@ -20,10 +20,16 @@ http://edge01.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8
 #EXTINF:-1 tvg-id="OneTV.dz@SD" tvg-name="One TV" tvg-logo="https://i.imgur.com/wluVKm3.png" tvg-country="DZ" tvg-language="Arabic" group-title="Entertainment",One TV [1080p]
 http://edge01.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8
 #EXTINF:-1 tvg-id="TV2.dz@SD" tvg-name="TV2" tvg-logo="https://i.imgur.com/VEb631f.png" tvg-country="DZ" tvg-language="Arabic" group-title="General",TV2 [1080p]
-http://edge01.cdn.omxx.net/live/ar/dz/xx/canal_algerie/index.m3u8
-#EXTINF:-1 tvg-id="TV2.dz@SD" tvg-name="TV2 [Mirror 2]" tvg-logo="https://i.imgur.com/VEb631f.png" tvg-country="DZ" tvg-language="Arabic" group-title="General",TV2 [Mirror 2] [1080p]
 http://185.9.2.18/chid_347/index.m3u8
+#EXTINF:-1 tvg-id="TV2.dz@SD" tvg-name="TV2 [Mirror 2]" tvg-logo="https://i.imgur.com/VEb631f.png" tvg-country="DZ" tvg-language="Arabic" group-title="General",TV2 [Mirror 2] [1080p]
+http://edge01.cdn.omxx.net/live/ar/dz/xx/canal_algerie/index.m3u8
 #EXTINF:-1 tvg-id="TV2.dz@SD" tvg-name="TV2 [Mirror 3]" tvg-logo="https://i.imgur.com/VEb631f.png" tvg-country="DZ" tvg-language="Arabic" group-title="General",TV2 [Mirror 3] [480p]
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/canal_algerie/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="TV3.dz@SD" tvg-name="TV3" tvg-logo="https://i.imgur.com/EQTGCbm.png" tvg-country="DZ" tvg-language="Arabic" group-title="News",TV3 [1080p]
 http://edge01.cdn.omxx.net/live/ar/dz/xx/a3/index.m3u8
+#EXTINF:-1 tvg-id="NileDrama.eg@SD" tvg-name="TV7" tvg-logo="https://i.imgur.com/FasJFMM.png" tvg-country="DZ" tvg-language="Arabic" group-title="Education",TV7 [480p]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/109.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://entv.dz/
+#EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%20Win64%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%20like%20Gecko%29%20Chrome%2F109.0.0.0%20Safari%2F537.36&Referer=https%3A%2F%2Fentv.dz%2F
+#EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%20Win64%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%20like%20Gecko%29%20Chrome%2F109.0.0.0%20Safari%2F537.36&Referer=https%3A%2F%2Fentv.dz%2F
+http://185.9.2.18/chid_352/index.m3u8

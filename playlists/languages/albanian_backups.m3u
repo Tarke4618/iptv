@@ -1,15 +1,11 @@
 #EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz"
-#EXTINF:-1 tvg-id="21 Mix" tvg-name="21 Mix" tvg-logo="https://i.imgur.com/6AVnREY.png" tvg-country="XK" tvg-language="Albanian" group-title="ALBANIA",21 Mix
-https://t2.tvmak.com/tv/RTV21MIX.m3u8
 #EXTINF:-1 tvg-id="21 Plus" tvg-name="21 Plus" tvg-logo="https://i.imgur.com/MGhTraO.png" tvg-country="XK" tvg-language="Albanian" group-title="ALBANIA",21 Plus
 https://t2.tvmak.com/tv/RTV21PLUS.m3u8
 #EXTINF:-1 tvg-id="A2CNN.al@SD" tvg-name="A2 CNN" tvg-logo="https://i.imgur.com/TgO3Lzi.png" tvg-country="AL" tvg-language="Albanian" group-title="News",A2 CNN [720p]
 https://livea2cnn.digicom.al/live/smil:a2cnnweb.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlbUKTV.uk@SD" tvg-name="Alb UK TV" tvg-logo="https://i.imgur.com/TMg4Kxi.png" tvg-country="UK" tvg-language="Albanian" group-title="General",Alb UK TV [1080p]
 http://albuk.dyndns.tv:1935/albuk/albuk.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="AlbKanaleMusicTV.al@HD" tvg-name="AlbKanale Music TV HD" tvg-logo="https://i.imgur.com/JdKxscs.png" tvg-country="AL" tvg-language="Albanian" group-title="Music",AlbKanale Music TV HD [1080p]
-https://albportal.net/albkanalemusic.m3u8
-#EXTINF:-1 tvg-id="AlbKanaleMusicTV.al@HD" tvg-name="AlbKanale Music TV HD [Mirror 2]" tvg-logo="https://i.imgur.com/JdKxscs.png" tvg-country="AL" tvg-language="Albanian" group-title="Music",AlbKanale Music TV HD [Mirror 2] [1080p]
+#EXTINF:-1 tvg-id="AlbKanaleMusicTV.al@HD" tvg-name="AlbKanale Music TV" tvg-logo="https://i.imgur.com/JdKxscs.png" tvg-country="AL" tvg-language="Albanian" group-title="Music",AlbKanale Music TV [1080p]
 https://secured.albportal.net:2083/AlbKanaleMusicTv/index.m3u8
 #EXTINF:-1 tvg-id="BangBang.al" tvg-name="Bang Bang" tvg-logo="https://image-cdn.metaxplay.tv/cmsMediaImage/202409/5150_720p_f_16x9.webp?v=1725344997" tvg-country="AL" tvg-language="Albanian" group-title="BF | Action",Bang Bang [1080p]
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=6629bed24b8b28d5d80979f1&AV_CHANNEL_NAME=BANG-BANG&AV_CONTENT_LANGUAGE=en&AV_CONTENT_RATING=TV-PG&cb=MX_CACHEBUSTER&AV_APPPKGNAME=MX_APP_BUNDLE&AV_APPNAME=MX_APP_NAME&AV_APPSTOREURL=MX_APP_STORE_URL&AV_WIDTH=MX_WIDTH&AV_HEIGHT=MX_HEIGHT&AV_LANGUAGE=MX_DEVICE_LANGUAGE&AV_IFA_TYPE=MX_IFA_TYPE&AV_CATEGORY=IAB1-5&AV_TITLE=BANG-BANG&AV_EPISODE=MX_CONTENT_EPISODE&AV_CONTENT_GENRE=Action&AV_GDPR=MX_GDPR&AV_CONSENT=MX_CONSENT&AV_COPPA=MX_COPPA&AV_IDFA=MX_IFA&AV_CCPA=MX_US_PRIVACY&AV_CONTENT_CHANNEL=BANG-BANG&AV_CUSTOM17=Google--520678__86__5150__0__0__0____MP&AV_CUSTOM18=MX_GIVN&AV_CUSTOM19=pn%3D2v2lTwj4%26context%3Dmid-5150
@@ -18,8 +14,6 @@ https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/6a
 #EXTINF:-1 tvg-id="BangBang.al@SD" tvg-name="Bang Bang [Mirror 3]" tvg-logo="https://i.imgur.com/lpS2PpS.png" tvg-country="AL" tvg-language="Albanian" group-title="Kids",Bang Bang [Mirror 3] [480p]
 http://edge01.cdn.omxx.net/live/al/al/unit/bang_bang/index.m3u8
 #EXTINF:-1 tvg-id="CNA.al@SD" tvg-name="CNA" tvg-logo="https://codeit.al/wp-content/uploads/2020/08/cna.png" tvg-country="AL" tvg-language="Albanian" group-title="News",CNA
-https://live1.mediadesk.al/cnatvlive.m3u8
-#EXTINF:-1 tvg-id="CNA.al@SD" tvg-name="CNA [Mirror 2]" tvg-logo="https://codeit.al/wp-content/uploads/2020/08/cna.png" tvg-country="AL" tvg-language="Albanian" group-title="News",CNA [Mirror 2]
 https://live1.mediadesk.al/cnatv.php
 #EXTINF:-1 tvg-id="Cufo.al@SD" tvg-name="Cufo" tvg-logo="https://i.imgur.com/GbBHtwD.png" tvg-country="AL" tvg-language="Albanian" group-title="Kids",Cufo [480p]
 http://edge01.cdn.omxx.net/live/al/al/unit/cufo/index.m3u8
@@ -27,35 +21,27 @@ http://edge01.cdn.omxx.net/live/al/al/unit/cufo/index.m3u8
 https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8
 #EXTINF:-1 tvg-id="EuronewsAlbania.al" tvg-name="Euronews Albania" tvg-logo="https://i.imgur.com/Skf6vdi.png" tvg-country="AL" tvg-language="Albanian" group-title="News",Euronews Albania [720p]
 https://gjirafa-video-live.gjirafa.net/gjvideo-live/2dw-zuf-1c9-pxu/index.m3u8
-#EXTINF:-1 tvg-id="FieriTv.al@HD" tvg-name="Fieri Tv" tvg-logo="https://raw.githubusercontent.com/biptv/fieri-tv-logo/main/120.png" tvg-country="AL" tvg-language="Albanian" group-title="General",Fieri Tv [720p]
-https://live.fieritv.com/hls/fieritv/index.m3u8
 #EXTINF:-1 tvg-id="Istogu Channel" tvg-name="Istogu Channel" tvg-logo="https://i.imgur.com/V16R8Cx.jpg" tvg-country="XK" tvg-language="Albanian" group-title="ALBANIA",Istogu Channel
 https://t2.tvmak.com/tv/ISTOGUchannel.m3u8
 #EXTINF:-1 tvg-id="KanalDDrama.tr@SD" tvg-name="Kanal D Drama" tvg-logo="https://i.imgur.com/WIeZMKT.png" tvg-country="TR" tvg-language="Albanian" group-title="Entertainment",Kanal D Drama [1080p]
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-samsungspain/playlist.m3u8
-#EXTINF:-1 tvg-id="KanalDDrama.tr@SD" tvg-name="Kanal D Drama [Mirror 2]" tvg-logo="https://i.imgur.com/WIeZMKT.png" tvg-country="TR" tvg-language="Albanian" group-title="Entertainment",Kanal D Drama [Mirror 2] [480p]
-http://190.93.224.42/KANAL-D-DRAMA/index.m3u8
-#EXTINF:-1 tvg-id="KanalDDrama.tr@SD" tvg-name="Kanal D Drama [Mirror 3]" tvg-logo="https://i.imgur.com/WIeZMKT.png" tvg-country="TR" tvg-language="Albanian" group-title="Entertainment",Kanal D Drama [Mirror 3]
+#EXTINF:-1 tvg-id="KanalDDrama.tr@SD" tvg-name="Kanal D Drama [Mirror 2]" tvg-logo="https://i.imgur.com/WIeZMKT.png" tvg-country="TR" tvg-language="Albanian" group-title="Entertainment",Kanal D Drama [Mirror 2]
 http://38.250.174.39:8199/play/a03r/index.m3u8
 #EXTINF:-1 tvg-id="Kohavision.xk@SD" tvg-name="Kohavision" tvg-logo="https://i.imgur.com/LOi9yma.png" tvg-country="XK" tvg-language="Albanian" group-title="News",Kohavision
 https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/lj9-pxm-o53-rp0/tracks-v4a1/mono.m3u8
 #EXTINF:-1 tvg-id="MRT2" tvg-name="MRT2" tvg-logo="https://i.imgur.com/vOhFPtI.png" tvg-country="MK" tvg-language="Albanian" group-title="ALBANIA",MRT2
 https://t2.tvmak.com/tv/MRT2.m3u8
-#EXTINF:-1 tvg-id="News24.al" tvg-name="News 24 Ⓢ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/News_24_%28Albania%29.svg/960px-News_24_%28Albania%29.svg.png" tvg-country="AL" tvg-language="Albanian" group-title="Albania",News 24 Ⓢ [1080p]
-https://tv.balkanweb.com/news24/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="News24.al@SD" tvg-name="News 24 Albania" tvg-logo="https://i.imgur.com/eG33jue.png" tvg-country="AL" tvg-language="Albanian" group-title="News",News 24 Albania [1080p]
+http://tv.balkanweb.com:8081/news24/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="ntv.al@SD" tvg-name="ntv" tvg-logo="https://i.imgur.com/gtZLzxq.png" tvg-country="AL" tvg-language="Albanian" group-title="News",ntv [720p]
 https://protokolldns.xyz/ntv.l.i.v.e5547892023/index.m3u8
 #EXTINF:-1 tvg-id="OraNews.al@SD" tvg-name="Ora News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Ora_News_%28Albania%29.svg/960px-Ora_News_%28Albania%29.svg.png" tvg-country="AL" tvg-language="Albanian" group-title="News",Ora News
 https://live1.mediadesk.al/oranews.m3u8
-#EXTINF:-1 tvg-id="RTK1.xk@SD" tvg-name="RTK 1" tvg-logo="https://i.imgur.com/KTcWcO6.png" tvg-country="XK" tvg-language="Albanian" group-title="Undefined",RTK 1 [1080p]
-http://edge01.cdn.omxx.net/live/al/al/unit/rtk_1/index.m3u8
-#EXTINF:-1 tvg-id="RTK2.xk@SD" tvg-name="RTK 2" tvg-logo="https://i.imgur.com/g6k6xyO.png" tvg-country="XK" tvg-language="Albanian" group-title="Undefined",RTK 2 [1080p]
-http://edge01.cdn.omxx.net/live/al/al/unit/rtk_2/index.m3u8
 #EXTINF:-1 tvg-id="RTK3.xk@SD" tvg-name="RTK 3" tvg-logo="https://i.imgur.com/Ut9VcT3.png" tvg-country="XK" tvg-language="Albanian" group-title="Undefined",RTK 3 [720p]
 https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/rtk3/index.m3u8
 #EXTINF:-1 tvg-id="RTSH1.al@SD" tvg-name="RTSH 1" tvg-logo="https://i.imgur.com/Y8wotC4.png" tvg-country="AL" tvg-language="Albanian" group-title="General",RTSH 1 [1080p]
 http://edge01.cdn.omxx.net/live/al/al/unit/rtsh_1/index.m3u8
-#EXTINF:-1 tvg-id="RTSH2.al@SD" tvg-name="RTSH 2" tvg-logo="https://i.imgur.com/AZ43XZn.png" tvg-country="AL" tvg-language="Albanian" group-title="General",RTSH 2 [720p]
+#EXTINF:-1 tvg-id="RTSH2.al@SD" tvg-name="RTSH 2" tvg-logo="https://i.imgur.com/AZ43XZn.png" tvg-country="AL" tvg-language="Albanian" group-title="General",RTSH 2 [1080p]
 http://edge01.cdn.omxx.net/live/al/al/unit/rtsh_2/index.m3u8
 #EXTINF:-1 tvg-id="RTVPendimi.ch@SD" tvg-name="RTV Pendimi" tvg-logo="https://i.ibb.co/tD48GMD/RTV-Pendimi.png" tvg-country="CH" tvg-language="Albanian" group-title="Religious",RTV Pendimi
 https://www.rtvpendimi.com:19360/tvpendimi/tvpendimi.m3u8
@@ -63,20 +49,16 @@ https://www.rtvpendimi.com:19360/tvpendimi/tvpendimi.m3u8
 https://gjirafa-video-live.gjirafa.net/gjvideo-live/2cz-npl-jfn-9he/tracks-v2a1/mono.m3u8
 #EXTINF:-1 tvg-id="Syri.al@SD" tvg-name="Syri" tvg-logo="https://i.imgur.com/EEHyKdL.jpeg" tvg-country="AL" tvg-language="Albanian" group-title="News",Syri
 https://stream.syritv.al/live/syritv/playlist.m3u8
-#EXTINF:-1 tvg-id="TopEstradaTV.mk@SD" tvg-name="TopEstrada TV" tvg-logo="https://i.imgur.com/0Dh1FJZ.png" tvg-country="MK" tvg-language="Albanian" group-title="Music",TopEstrada TV [720p]
-http://live.topestrada.com/live/topestrada/playlist.m3u8
 #EXTINF:-1 tvg-id="TringTring.al@SD" tvg-name="Tring Tring" tvg-logo="https://i.imgur.com/VrXyMt5.png" tvg-country="AL" tvg-language="Albanian" group-title="Kids",Tring Tring [720p]
 http://edge01.cdn.omxx.net/live/al/al/unit/tring_tring/index.m3u8
-#EXTINF:-1 tvg-id="TropojaTelevizion.al@SD" tvg-name="Tropoja Televizion" tvg-logo="https://i.imgur.com/D3hNOVS.png" tvg-country="AL" tvg-language="Albanian" group-title="General",Tropoja Televizion [1080p]
-https://live.prostream.al/al/smil:tropojatv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TV21.mk" tvg-name="TV 21 Ⓢ Ⓖ" tvg-logo="https://i.imgur.com/IC1f4h3.png" tvg-country="MK" tvg-language="Albanian" group-title="North Macedonia",TV 21 Ⓢ Ⓖ
 https://t2.tvmak.com/tv/TV21MK.m3u8?QScgsh2FfM
 #EXTINF:-1 tvg-id="TV7Albania.al" tvg-name="TV 7 Albania" tvg-logo="https://i.imgur.com/k9WqPLZ.png" tvg-country="AL" tvg-language="Albanian" group-title="Albania",TV 7 Albania [1080p]
 https://rpn3.bozztv.com/albaniatv/Med7-TV7Tirana/index.m3u8
 #EXTINF:-1 tvg-id="TVArta.xk@SD" tvg-name="TV Arta" tvg-logo="https://i.imgur.com/MAhJkK9.png" tvg-country="XK" tvg-language="Albanian" group-title="News",TV Arta [720p]
 https://gjirafa-video-live.gjirafa.net/gjvideo-live/mps-vgx-u9p-qv1/index.m3u8
-#EXTINF:-1 tvg-id="TV Era" tvg-name="TV Era" tvg-logo="https://i.imgur.com/VA3iIP0.png" tvg-country="MK" tvg-language="Albanian" group-title="ALBANIA",TV Era
-https://t2.tvmak.com/tv/TVERA.m3u8
+#EXTINF:-1 tvg-id="TVDielli.xk@SD" tvg-name="TV Dielli" tvg-logo="https://i.imgur.com/kLl3ar5.png" tvg-country="XK" tvg-language="Albanian" group-title="Undefined",TV Dielli [720p]
+http://stream.tvdielli.com:8081/dielli/index.m3u8
 #EXTINF:-1 tvg-id="TVJohaniter.al@SD" tvg-name="TV Johaniter" tvg-logo="https://i.imgur.com/Zo9lJgP.png" tvg-country="AL" tvg-language="Albanian" group-title="General",TV Johaniter [720p]
 https://protokolldns.xyz/johaniterweb44547dsd/index.m3u8
 #EXTINF:-1 tvg-id="TV Kopliku" tvg-name="TV Kopliku" tvg-logo="https://i.imgur.com/OkPElIb.png" tvg-country="AL" tvg-language="Albanian" group-title="ALBANIA",TV Kopliku
