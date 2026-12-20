@@ -5,10 +5,12 @@ https://restr2.bgtv.bg/agro/hls/agro.m3u8
 https://shift03.isp.bg/BNT1_HD/index.m3u8
 #EXTINF:-1 tvg-id="BNT1.bg@SD" tvg-name="BNT 1 [Mirror 2]" tvg-logo="https://i.imgur.com/7JU9b5j.png" tvg-country="BG" tvg-language="Bulgarian" group-title="General",BNT 1 [Mirror 2] [480p]
 http://edge01.cdn.omxx.net/live/bg/bg/unit/bnt_1/index.m3u8
-#EXTINF:-1 tvg-id="BNT2.bg@SD" tvg-name="BNT 2" tvg-logo="https://i.imgur.com/FyTUr9Q.png" tvg-country="BG" tvg-language="Bulgarian" group-title="General",BNT 2 [480p]
+#EXTINF:-1 tvg-id="BNT2.bg@SD" tvg-name="BNT 2" tvg-logo="https://i.imgur.com/FyTUr9Q.png" tvg-country="BG" tvg-language="Bulgarian" group-title="General",BNT 2 [1080p]
 http://edge01.cdn.omxx.net/live/bg/bg/unit/bnt_2/index.m3u8
 #EXTINF:-1 tvg-id="BNT3.bg@SD" tvg-name="BNT 3" tvg-logo="https://i.imgur.com/pPpSJ4u.png" tvg-country="BG" tvg-language="Bulgarian" group-title="General",BNT 3 [1080p]
 https://shift03.isp.bg/BNT3_HD/index.m3u8
+#EXTINF:-1 tvg-id="BNT3.bg@SD" tvg-name="BNT 3 [Mirror 2]" tvg-logo="https://i.imgur.com/pPpSJ4u.png" tvg-country="BG" tvg-language="Bulgarian" group-title="General",BNT 3 [Mirror 2] [1080p]
+http://edge01.cdn.omxx.net/live/bg/bg/unit/bnt_3/index.m3u8
 #EXTINF:-1 tvg-id="BNT4.bg@SD" tvg-name="BNT 4" tvg-logo="https://i.imgur.com/Lw8b3yu.png" tvg-country="BG" tvg-language="Bulgarian" group-title="General",BNT 4 [480p]
 https://shift03.isp.bg/BNT4_HD/index.m3u8
 #EXTINF:-1 tvg-id="BNT4.bg@SD" tvg-name="BNT 4 [Mirror 2]" tvg-logo="https://i.imgur.com/Lw8b3yu.png" tvg-country="BG" tvg-language="Bulgarian" group-title="General",BNT 4 [Mirror 2] [480p]
@@ -19,12 +21,10 @@ http://85.11.189.178:8080/bTV/index.m3u8
 https://tv.city.bg/play/tshls/citytv/index.m3u8
 #EXTINF:-1 tvg-id="CodeFashionTV.bg@SD" tvg-name="Code Fashion TV" tvg-logo="https://i.imgur.com/mVc2g64.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Lifestyle",Code Fashion TV [1080p]
 https://cdn2.invivo.bg/Codefashion_5500/index.m3u8
-#EXTINF:-1 tvg-id="CodeHealthTV.bg@SD" tvg-name="Code Health TV" tvg-logo="https://i.imgur.com/NXBMzGV.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Lifestyle",Code Health TV [1080p]
-https://cdn2.invivo.bg/codehealth_test/index.m3u8
+#EXTINF:-1 tvg-id="DiemaSport.bg@SD" tvg-name="Diema Sport" tvg-logo="https://i.imgur.com/NFsWTVp.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Sports",Diema Sport [1080p]
+https://cdn.bulgariatv.workers.dev/diemasport.m3u8
 #EXTINF:-1 tvg-id="DSTV.bg@SD" tvg-name="DSTV" tvg-logo="https://i.imgur.com/YMgzzkf.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Music",DSTV
 http://46.249.95.140:8081/hls/data.m3u8
-#EXTINF:-1 tvg-id="HopeChannelBulgaria.bg@SD" tvg-name="Hope Channel Bulgaria" tvg-logo="https://i.imgur.com/bxzeEML.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Religious",Hope Channel Bulgaria [1080p]
-https://hc1.hopetv.bg/live/hopetv_all.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="LightChannel.bg@SD" tvg-name="Light Channel" tvg-logo="https://i.imgur.com/S3Fbf8T.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Religious",Light Channel [480p]
 https://streamer1.streamhost.org/salive/GMIlcbgM/playlist.m3u8
 #EXTINF:-1 tvg-id="Live7TV.bg@SD" tvg-name="Live 7 TV" tvg-logo="https://i.imgur.com/1VIWMNy.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Culture",Live 7 TV [720p]
@@ -52,8 +52,6 @@ https://streamer103.neterra.tv/tiankov-folk/live.m3u8
 https://streamer103.neterra.tv/tiankov-orient/live.m3u8
 #EXTINF:-1 tvg-id="TravelTV.bg@SD" tvg-name="Travel TV" tvg-logo="https://i.imgur.com/5xllfed.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Travel",Travel TV [480p]
 https://streamer103.neterra.tv/travel/live.m3u8
-#EXTINF:-1 tvg-id="TV1.bg@SD" tvg-name="TV 1" tvg-logo="https://i.imgur.com/YLDp5u3.png" tvg-country="BG" tvg-language="Bulgarian" group-title="General",TV 1 [720p]
-https://tv1.cloudcdn.bg/temp/livestream.m3u8
 #EXTINF:-1 tvg-id="TVSpravedlivaBulgariya.bg@SD" tvg-name="TV Spravedliva Bulgariya" tvg-logo="https://tvsb.bg/theme/images/logo.png" tvg-country="BG" tvg-language="Bulgarian" group-title="General",TV Spravedliva Bulgariya
 https://tv.tvsb.bg/112.m3u8
 #EXTINF:-1 tvg-id="TVZagora.bg@SD" tvg-name="TV Zagora" tvg-logo="https://i.imgur.com/DvBboqe.png" tvg-country="BG" tvg-language="Bulgarian" group-title="General",TV Zagora

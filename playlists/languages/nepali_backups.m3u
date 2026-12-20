@@ -157,8 +157,6 @@ http://maxotts.maxdigitaltv.com/x-media/C707/master.m3u8
 http://maxotts.maxdigitaltv.com/x-media/C8/master.m3u8
 #EXTINF:-1 tvg-id="182" tvg-name="HIMSHIKHAR TV" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel-logo-C172-1773138284.png" tvg-country="NP" tvg-language="Nepali" group-title="Nepali Channels",HIMSHIKHAR TV
 http://maxotts.maxdigitaltv.com/x-media/C172/master.m3u8
-#EXTINF:-1 tvg-id="20047" tvg-name="HISTORY TV" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_197_1729084112_thumb.png" tvg-country="NP" tvg-language="Nepali" group-title="Infotainment",HISTORY TV
-http://maxotts.maxdigitaltv.com/x-media/C202/master.m3u8
 #EXTINF:-1 tvg-id="34344" tvg-name="HOLLYWOOD CINEMA" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_108_1729066562_thumb.png" tvg-country="NP" tvg-language="Nepali" group-title="Movies",HOLLYWOOD CINEMA
 http://maxotts.maxdigitaltv.com/x-media/C136/master.m3u8
 #EXTINF:-1 tvg-id="508" tvg-name="HOLLYWOOD MOVIESS HD" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_114_1729066842_thumb.png" tvg-country="NP" tvg-language="Nepali" group-title="Movies",HOLLYWOOD MOVIESS HD
@@ -215,8 +213,6 @@ http://maxotts.maxdigitaltv.com/x-media/C268/master.m3u8
 http://maxotts.maxdigitaltv.com/x-media/C168/master.m3u8
 #EXTINF:-1 tvg-id="20345" tvg-name="MEGA TV" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_151_1744700608_thumb.png" tvg-country="NP" tvg-language="Nepali" group-title="Nepali Channels",MEGA TV
 http://maxotts.maxdigitaltv.com/x-media/C242/master.m3u8
-#EXTINF:-1 tvg-id="MithilaNepalTV.np@SD" tvg-name="Mithila Nepal TV" tvg-logo="https://i.ibb.co/CWn3fH9/1689333550464.jpg" tvg-country="NP" tvg-language="Nepali" group-title="General",Mithila Nepal TV [1080p]
-http://150.107.205.212:1935/live/mithila/playlist.m3u8?DVR=
 #EXTINF:-1 tvg-id="23007" tvg-name="MITHILA TV" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel-logo-C249-1761722307.png" tvg-country="NP" tvg-language="Nepali" group-title="Nepali Channels",MITHILA TV
 http://maxotts.maxdigitaltv.com/x-media/C249/master.m3u8
 #EXTINF:-1 tvg-id="51" tvg-name="MOUNTAIN TV" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_23_1729065269_thumb.png" tvg-country="NP" tvg-language="Nepali" group-title="Nepali Channels",MOUNTAIN TV
@@ -231,15 +227,15 @@ http://maxotts.maxdigitaltv.com/x-media/C170/master.m3u8
 http://maxotts.maxdigitaltv.com/x-media/C184/master.m3u8
 #EXTINF:-1 tvg-id="232323" tvg-name="NEPA TV" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_224_1744707844_thumb.png" tvg-country="NP" tvg-language="Nepali" group-title="Nepali Channels",NEPA TV
 http://maxotts.maxdigitaltv.com/x-media/C670/master.m3u8
-#EXTINF:-1 tvg-id="Nepal1.in" tvg-name="Nepal 1" tvg-logo="https://dtil.tmsimg.com/assets/s143584_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Nepali" group-title="Entertainment",Nepal 1 [720p]
+#EXTINF:-1 tvg-id="Nepal1.in@SD" tvg-name="Nepal 1" tvg-logo="https://dtil.tmsimg.com/assets/s143584_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Nepali" group-title="Entertainment",Nepal 1 [720p]
 https://mumt05.tangotv.in/87NeALx2NEPAL1/index.m3u8
-#EXTINF:-1 tvg-id="380" tvg-name="Nepal 1 [Mirror 2]" tvg-logo="https://dtil.tmsimg.com/assets/s143584_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Nepali" group-title="Entertainment",Nepal 1 [Mirror 2] [480p]
+#EXTINF:-1 tvg-id="Nepal1.in@SD" tvg-name="Nepal 1 [Mirror 2]" tvg-logo="https://i.ibb.co/bMZpdbYJ/Nepal-1.png" tvg-country="IN" tvg-language="Nepali" group-title="Entertainment",Nepal 1 [Mirror 2] [480p]
+https://cdn.pishow.tv/ott/live/1490/master.m3u8
+#EXTINF:-1 tvg-id="380" tvg-name="Nepal 1 [Mirror 3]" tvg-logo="https://dtil.tmsimg.com/assets/s143584_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Nepali" group-title="Entertainment",Nepal 1 [Mirror 3] [480p]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F147.0.0.0%20Safari%2F537.36
 #EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F147.0.0.0%20Safari%2F537.36
 https://fta.ektv.in/live/380/master.m3u8
-#EXTINF:-1 tvg-id="Nepal1.in@SD" tvg-name="Nepal 1 [Mirror 3]" tvg-logo="https://i.ibb.co/bMZpdbYJ/Nepal-1.png" tvg-country="IN" tvg-language="Nepali" group-title="Entertainment",Nepal 1 [Mirror 3] [480p]
-https://cdn.pishow.tv/ott/live/1490/master.m3u8
 #EXTINF:-1 tvg-id="23005" tvg-name="NEPAL MANDAL HD" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_52_1729077736_thumb.png" tvg-country="NP" tvg-language="Nepali" group-title="Nepali Channels",NEPAL MANDAL HD
 http://maxotts.maxdigitaltv.com/x-media/C145/master.m3u8
 #EXTINF:-1 tvg-id="3332" tvg-name="NEPAL NETWORK 4K" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_222_1744706005_thumb.png" tvg-country="NP" tvg-language="Nepali" group-title="Nepali Channels",NEPAL NETWORK 4K
@@ -320,6 +316,8 @@ http://maxotts.maxdigitaltv.com/x-media/C248/master.m3u8
 http://maxotts.maxdigitaltv.com/x-media/C31/master.m3u8
 #EXTINF:-1 tvg-id="19678" tvg-name="SAGARMATHA" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_30_1729066733_thumb.png" tvg-country="NP" tvg-language="Nepali" group-title="Nepali Channels",SAGARMATHA
 http://maxotts.maxdigitaltv.com/x-media/C12/master.m3u8
+#EXTINF:-1 tvg-id="303042" tvg-name="SAMATA TV" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_10_1729063798_thumb.png" tvg-country="NP" tvg-language="Nepali" group-title="Nepali Channels",SAMATA TV
+http://maxotts.maxdigitaltv.com/x-media/C208/master.m3u8
 #EXTINF:-1 tvg-id="20111" tvg-name="SANGEET BHOJPURI" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_131_1729067647_thumb.png" tvg-country="NP" tvg-language="Nepali" group-title="Music",SANGEET BHOJPURI
 http://maxotts.maxdigitaltv.com/x-media/C256/master.m3u8
 #EXTINF:-1 tvg-id="303020" tvg-name="SANSKAR" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_205_1729084527_thumb.png" tvg-country="NP" tvg-language="Nepali" group-title="Devotional",SANSKAR
@@ -392,8 +390,6 @@ http://maxotts.maxdigitaltv.com/x-media/C279/master.m3u8
 http://maxotts.maxdigitaltv.com/x-media/C78/master.m3u8
 #EXTINF:-1 tvg-id="17575" tvg-name="TV TODAY" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_37_1729068923_thumb.png" tvg-country="NP" tvg-language="Nepali" group-title="Nepali Channels",TV TODAY
 http://maxotts.maxdigitaltv.com/x-media/C6/master.m3u8
-#EXTINF:-1 tvg-id="TVTodayJanakpur.np@SD" tvg-name="TV Today Janakpur" tvg-logo="https://i.imgur.com/5fZF69m.png" tvg-country="NP" tvg-language="Nepali" group-title="Entertainment;General",TV Today Janakpur
-https://tvtoday.rpmc.com.np/hls/bipashatech/1_2/index.m3u8
 #EXTINF:-1 tvg-id="86" tvg-name="TV5 MONDE HD" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_191_1729084721_thumb.png" tvg-country="NP" tvg-language="Nepali" group-title="News",TV5 MONDE HD
 http://maxotts.maxdigitaltv.com/x-media/C67/master.m3u8
 #EXTINF:-1 tvg-id="23038" tvg-name="VENUS ENTERTAINMENT" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_72_1739945507_thumb.png" tvg-country="NP" tvg-language="Nepali" group-title="Entertainment",VENUS ENTERTAINMENT
