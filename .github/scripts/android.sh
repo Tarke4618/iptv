@@ -18,11 +18,19 @@ if [[ "$1" == build ]]; then
   python3 src-tauri/android/install.py
   cargo tauri icon src-tauri/icons/icon.png --output "$RUNNER_TEMP/icons"
   cp -R "$RUNNER_TEMP/icons/android/." src-tauri/gen/android/app/src/main/res/
-  cargo tauri android build --ci --apk --target aarch64 --config "{\"bundle\":{\"android\":{\"versionCode\":$((6000000 + GITHUB_RUN_NUMBER))}}}"
+  # Tauri writes both Gradle version properties only if `version` is set.
+  # Otherwise the APK silently defaults to versionName=1.0 and versionCode=1.
+  version=$(cargo metadata --locked --no-deps --format-version 1 | jq -er '.packages[] | select(.name == "iptv-app") | .version')
+  code=$((6000000 + GITHUB_RUN_NUMBER))
+  config=$(jq -cn --arg version "$version" --argjson code "$code" \
+    '{version: $version, bundle: {android: {versionCode: $code}}}')
+  cargo tauri android build --ci --apk --target aarch64 --config "$config"
   git diff --exit-code -- Cargo.lock
   unsigned=$(find src-tauri/gen/android/app/build/outputs/apk -name '*-release-unsigned.apk' -print -quit)
   test -s "$unsigned"
   "$tools/zipalign" -P 16 -f 4 "$unsigned" "$apk"
+  "$tools/aapt" dump badging "$apk" > "$RUNNER_TEMP/apk-badging.txt"
+  grep -F "package: name='io.github.tarke4618.iptv' versionCode='$code' versionName='$version'" "$RUNNER_TEMP/apk-badging.txt"
   exit 0
 fi
 
