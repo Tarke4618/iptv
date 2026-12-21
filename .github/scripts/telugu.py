@@ -179,7 +179,9 @@ def title(row):
         name = re.sub(r"^\d{3} ", "", name)
     elif source in {"YuppTV FAST", "Ashoka Digital India"} and row["tvg"].isdigit():
         name = name.removeprefix(row["tvg"] + " ")
+    # TDTChannels' "etv" is the Catalan station, unrelated to ETV Telugu.
     if (row["category"].startswith("BR |") or source == "APSATTV: brlg.m3u"
+            or row["tvg"] == "Xarxa_ETV.TV"
             or name.casefold() in {"dat news", "gujarat first news"}
             or name in {"SVBC 2", "SVBC 3", "SVBC 4"}):
         return ""

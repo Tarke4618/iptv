@@ -17,12 +17,14 @@ import telugu
 
 class TeluguTest(unittest.TestCase):
     def test_legacy_news_matches_and_station_spellings(self):
-        def title(name, source="EKTV India"):
-            return telugu.title(dict(name=name, category="", tvg="925", streams=[dict(source=source)]))
+        def title(name, source="EKTV India", tvg="925"):
+            return telugu.title(dict(name=name, category="", tvg=tvg, streams=[dict(source=source)]))
 
         self.assertEqual(title("T News"), "T News")
         self.assertFalse(title("925 DAT NEWS", "Ashoka Digital India"))
         self.assertFalse(title("Gujarat First News"))
+        self.assertFalse(title("etv", "TDTChannels Television", "Xarxa_ETV.TV"))
+        self.assertEqual(title("ETV Telugu HD"), "ETV Telugu HD")
         self.assertEqual(title("ABN Andhra Jyothi"), title("ABN Andhra Jyoti"))
         self.assertEqual(title("Mahaa Bhakthi"), title("Mahaa Bhakti"))
 
