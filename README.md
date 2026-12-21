@@ -4,6 +4,8 @@
 
 [All channels](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/all.m3u) · [News](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/categories/news.m3u) · [Performance & feed health](playlists/REPORT.md) · [Coverage history](playlists/coverage.json) · [App & CLI guide](GUIDE.md) · [Downloads](https://github.com/Tarke4618/iptv/releases/latest)
 
+**Telugu:** [Playback-tested M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/telugu_tested.m3u) · [Telugu audio and documentary channels](GUIDE.md#watch-in-telugu)
+
 ## By Language
 
 | Playlist | Verified streams | Raw M3U | With backups |
@@ -327,8 +329,8 @@
 | Live Sports | 1220 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/sports_live.m3u) | — |
 | Telugu Hub | 206 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/telugu_hub.m3u) | — |
 | Telugu Hub + Backups | 230 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/telugu_hub_backups.m3u) | — |
-| Telugu Multi-Audio | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/telugu_multi_audio.m3u) | — |
 | All Channels + Backups | 32260 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/with_backups.m3u) | — |
+| Telugu · Playback tested | 63 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/telugu_tested.m3u) | — |
 
 ## Source Statistics
 
