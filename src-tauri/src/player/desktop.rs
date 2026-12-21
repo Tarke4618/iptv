@@ -65,7 +65,8 @@ impl Mpv {
                 ("input-vo-keyboard", "yes"),
                 ("idle", "yes"),
                 ("force-window", "immediate"),
-                ("network-timeout", "6"),
+                ("network-timeout", "5"),
+                ("cache-pause-wait", "0.5"),
                 ("cache-secs", "8"),
                 ("demuxer-max-bytes", "24MiB"),
                 ("demuxer-max-back-bytes", "4MiB"),
@@ -174,29 +175,45 @@ impl Drop for Mpv {
 pub(super) struct Player(Arc<AtomicUsize>);
 
 impl Player {
+    #[cfg(test)]
+    pub(super) fn cancel(&self) {
+        self.0.fetch_add(1, Ordering::SeqCst);
+    }
+
     pub(super) fn run(
         &self,
         name: &str,
         streams: &[Stream],
         low: bool,
-        notify: impl Fn(String),
+        telugu: bool,
+        mut notify: impl FnMut(usize, &str, &str),
     ) -> Result<()> {
         let session = self.0.fetch_add(1, Ordering::SeqCst) + 1;
         let mpv = Mpv::new()?;
+        if telugu {
+            mpv.option("alang", "tel,te,te-IN,Telugu,తెలుగు")?;
+        }
         for reduced in [low, true].into_iter().take(if low { 1 } else { 2 }) {
             for (index, stream) in streams.iter().enumerate() {
                 if self.0.load(Ordering::Relaxed) != session {
                     return Ok(());
                 }
+                if reduced && stream.prefer_low && !low {
+                    continue;
+                }
+                let reduced = reduced || stream.prefer_low;
                 let mode = if reduced { " · Low bandwidth" } else { "" };
                 let message = format!("{name} · Stream {}/{}{mode}", index + 1, streams.len());
-                notify(message.clone());
-                mpv.cmd(&["show-text", &message, "3000"])?;
+                notify(index, "opening", &message);
+                mpv.cmd(&["show-text", &message, "1800"])?;
                 mpv.load(stream, reduced)?;
                 let mut changed = Instant::now();
                 let mut poll = Instant::now();
                 let mut position = None;
                 let mut started = false;
+                let mut ready = false;
+                let mut playing = false;
+                let mut skipped = false;
                 loop {
                     if self.0.load(Ordering::Relaxed) != session {
                         return Ok(());
@@ -209,25 +226,58 @@ impl Player {
                         6 => started = true, // START_FILE
                         7 if started && !event.data.is_null() => {
                             match unsafe { *event.data.cast::<c_int>() } {
+                                2 => {
+                                    skipped = true;
+                                    break;
+                                } // user requested Next
                                 3 => return Ok(()), // user quit
                                 5 => continue,      // redirect
                                 _ => break,         // EOF or load error
                             }
                         }
-                        21 => changed = Instant::now(), // PLAYBACK_RESTART
+                        21 if started => {
+                            ready = true;
+                        }
                         _ => {}
                     }
-                    if poll.elapsed() >= Duration::from_millis(600) {
+                    if poll.elapsed() >= Duration::from_millis(350) {
                         poll = Instant::now();
                         let next = mpv.property(c"time-pos");
-                        if next != position || mpv.property(c"pause").as_deref() == Some("yes") {
+                        // PLAYBACK_RESTART and a running clock can also mean
+                        // audio-only playback after the video decoder failed.
+                        if ready
+                            && !playing
+                            && next.is_some()
+                            && (stream.height == 0
+                                || mpv
+                                    .property(c"video-params/w")
+                                    .is_some_and(|width| width.parse::<u32>().is_ok_and(|w| w > 0)))
+                        {
+                            playing = true;
+                            notify(index, "playing", "");
+                        }
+                        if (playing && next != position)
+                            || mpv.property(c"pause").as_deref() == Some("yes")
+                        {
                             changed = poll;
                             position = next;
                         }
-                        if changed.elapsed() > Duration::from_secs(12) {
+                        // A paused player is intentional. A frozen clock while
+                        // playing has a much smaller budget with a spare route.
+                        let budget = if streams.len() == 1 {
+                            10
+                        } else if playing {
+                            3
+                        } else {
+                            6
+                        };
+                        if changed.elapsed() > Duration::from_secs(budget) {
                             break;
                         }
                     }
+                }
+                if !skipped {
+                    notify(index, "failed", "");
                 }
             }
         }

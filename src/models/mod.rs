@@ -4,6 +4,8 @@ use std::sync::LazyLock;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Channel {
+    #[serde(skip)]
+    pub station: crate::identity::StationKey,
     pub stream_url: String,
     pub name: String,
     pub tvg_id: String,
@@ -16,6 +18,10 @@ pub struct Channel {
     pub is_external: bool,
     pub is_fast: bool,
     pub explicit_telugu: bool,
+    /// A multilingual directory entry is a reason to probe this URL, not
+    /// evidence of a Telugu track. Persist the hint in the parsed feed cache.
+    #[serde(default)]
+    pub probe_telugu: bool,
     pub height: u32,
     pub quality_tag: String,
     pub latency_ms: u64,
@@ -59,6 +65,7 @@ impl Channel {
     #[allow(dead_code)]
     pub fn new(stream_url: String, name: String, source_name: String) -> Self {
         Self {
+            station: Default::default(),
             stream_url,
             name,
             tvg_id: String::new(),
@@ -71,6 +78,7 @@ impl Channel {
             is_external: false,
             is_fast: false,
             explicit_telugu: false,
+            probe_telugu: false,
             height: 0,
             quality_tag: String::new(),
             latency_ms: 0,
@@ -104,7 +112,17 @@ impl Channel {
         if self.country.is_empty() && !other.country.is_empty() {
             self.country = other.country.clone();
         }
-        if self.language.is_empty() && !other.language.is_empty() {
+        // A dedicated feed can identify a route that was guessed from the
+        // country alone. A multilingual feed's first language can still be
+        // different, even when the list also includes Telugu.
+        if self.language.is_empty()
+            || (other.explicit_telugu
+                && !other.probe_telugu
+                && other.language == "Telugu"
+                && !self.explicit_telugu
+                && matches!(self.language.as_str(), "Unknown" | "Hindi")
+                && self.dedup_key() == other.dedup_key())
+        {
             self.language = other.language.clone();
         }
         if self.category.is_empty() && !other.category.is_empty() {
@@ -116,6 +134,7 @@ impl Channel {
         if other.explicit_telugu {
             self.explicit_telugu = true;
         }
+        self.probe_telugu |= other.probe_telugu;
         if other.is_fast {
             self.is_fast = true;
         }
@@ -278,6 +297,25 @@ pub fn name_quality_score(name: &str) -> i32 {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn dedicated_telugu_feed_corrects_country_fallback_on_the_same_route() {
+        let mut general = Channel::new(
+            "https://cdn.test/live".into(),
+            "Mojo TV".into(),
+            "global".into(),
+        );
+        general.language = "Hindi".into();
+        let mut dedicated = general.clone();
+        dedicated.explicit_telugu = true;
+        dedicated.language = "Telugu".into();
+        general.merge(&dedicated);
+        assert_eq!(general.language, "Telugu");
+        general.language = "Tamil".into();
+        general.explicit_telugu = false;
+        general.merge(&dedicated);
+        assert_eq!(general.language, "Tamil");
+    }
 
     #[test]
     fn test_normalize_preserves_distinguishing_tokens() {

@@ -35,6 +35,7 @@ def stamp(value):
 
 
 def name_key(text):
+    text = text.replace("+", " plus ")
     text = re.sub(r"\s*(\[[^]]*]|\([^)]*\)|\b(?:hd|sd|uhd|fhd|4k)\b)", "", text.casefold())
     return "".join(c for c in text if c.isalnum())
 
@@ -108,7 +109,9 @@ def match(stations, sources):
         if key not in ids:
             key = key.split("@")[0]
         if key not in ids:
-            options = names.get(name_key(station["name"]), set())
+            options = set()
+            for label in [station["name"], *station.get("aliases", [])]:
+                options.update(names.get(name_key(label), ()))
             country = station["country"].lower()
             if country:
                 options = {x for x in options if "." not in x or x.endswith("." + country)}

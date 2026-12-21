@@ -69,10 +69,15 @@ impl M3UParser {
         let mut channels = self.fetch_feed(source, lang_classifier).await?;
         // Apply language filtering after loading the cached entries. A user can
         // change their filters without re-fetching the source.
-        if self.config.only_matching_external_languages
-            && !source.telugu_only
-            && !source.always_keep
-        {
+        if !source.telugu_only && !source.always_keep {
+            self.filter_languages(&mut channels);
+        }
+        info!("Parsed {} channels from {}", channels.len(), source.name);
+        Ok(channels)
+    }
+
+    fn filter_languages(&self, channels: &mut Vec<Channel>) {
+        if self.config.only_matching_external_languages {
             let allowed_langs: Vec<_> = self
                 .config
                 .languages
@@ -85,8 +90,6 @@ impl M3UParser {
                 allowed_langs.is_empty() || allowed_langs.iter().any(|l| lang_blob.contains(l))
             });
         }
-        info!("Parsed {} channels from {}", channels.len(), source.name);
-        Ok(channels)
     }
 
     async fn parse_response(
@@ -140,6 +143,7 @@ pub(crate) fn parse_m3u_text(
 
     let re_extinf_id = regex::Regex::new(r#"(?i)tvg-id="([^"]*)""#).unwrap();
     let re_extinf_name = regex::Regex::new(r#"(?i)tvg-name="([^"]*)""#).unwrap();
+    let re_number = regex::Regex::new(r#"(?i)tvg-chno="(\d+)""#).unwrap();
     let re_extinf_logo = regex::Regex::new(r#"(?i)tvg-logo="([^"]*)""#).unwrap();
     let re_extinf_lang = regex::Regex::new(r#"(?i)tvg-language="([^"]*)""#).unwrap();
     let re_extinf_cntry = regex::Regex::new(r#"(?i)tvg-country="([^"]*)""#).unwrap();
@@ -173,7 +177,7 @@ pub(crate) fn parse_m3u_text(
                 .map(|m| m.as_str().trim().to_string())
                 .filter(|s| !s.is_empty())
                 .unwrap_or_else(|| source.default_language.clone());
-            let country = re_extinf_cntry
+            let mut country = re_extinf_cntry
                 .captures(line)
                 .and_then(|c| c.get(1))
                 .map(|m| m.as_str().trim().to_string())
@@ -202,6 +206,32 @@ pub(crate) fn parse_m3u_text(
                     c == ',' && !quoted
                 })
                 .map_or("", |(_, title)| title.trim());
+            // LG India and YuppTV prefix the display name with a channel
+            // number. Keep real station names like "10 TV" and "99TV".
+            let title = if let Some((number, name)) = title.split_once(' ')
+                && !number.is_empty()
+                && number.bytes().all(|b| b.is_ascii_digit())
+                && ((source.name == "APSATTV LG Channels India" && number.len() == 3)
+                    || re_number.captures(line).is_some_and(|c| {
+                        &c[1] == number
+                            && re_extinf_name.captures(line).is_some_and(|n| &n[1] == name)
+                    })) {
+                name
+            } else {
+                title
+            };
+            // M3U.cl repeats a few channels across regions and marks the
+            // actual country in the title, e.g. "Rewind ✪ | CL".
+            let title = if base.host_str() == Some("www.m3u.cl")
+                && let Some((station, region)) = title.rsplit_once(" | ")
+                && region.len() == 2
+                && region.bytes().all(|c| c.is_ascii_uppercase())
+            {
+                country = region.into();
+                station.trim_end_matches('✪').trim_end()
+            } else {
+                title
+            };
             let mut clean_title = clean_text(&re_bracket.replace_all(title, ""));
             if !valid_name(&clean_title)
                 && let Some(name) = re_extinf_name.captures(line).and_then(|caps| caps.get(1))
@@ -210,6 +240,7 @@ pub(crate) fn parse_m3u_text(
             }
 
             current = Some(Channel {
+                station: Default::default(),
                 stream_url: String::new(),
                 name: clean_title,
                 tvg_id,
@@ -222,6 +253,7 @@ pub(crate) fn parse_m3u_text(
                 is_external: true,
                 is_fast: source.is_fast,
                 explicit_telugu: source.telugu_only,
+                probe_telugu: false,
                 height: 0,
                 quality_tag: String::new(),
                 latency_ms: 0,
@@ -290,6 +322,11 @@ pub(crate) fn parse_m3u_text(
             {
                 let mut ch = current.take().unwrap();
                 ch.stream_url = url.into();
+                if let Some(ua) = merged_headers.get_mut("User-Agent")
+                    && let Some(value) = ua.strip_prefix("#EXTVLCOPT:http-user-agent=")
+                {
+                    *ua = value.trim().to_owned();
+                }
                 ch.extra_headers = merged_headers;
 
                 // Validate name
@@ -346,7 +383,7 @@ fn split_pipe_headers(raw: &str) -> (String, HashMap<String, String>) {
     }
 }
 
-fn is_usable_hls_url(url: &str, skip_raw_ip: bool) -> bool {
+pub(crate) fn is_usable_hls_url(url: &str, skip_raw_ip: bool) -> bool {
     let low = url.to_lowercase();
     if !low.starts_with("http://") && !low.starts_with("https://") {
         return false;
@@ -492,6 +529,56 @@ fn clean_text(text: &str) -> String {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn a_telugu_first_language_list_is_still_a_probe_hint_after_caching() {
+        let base = Url::parse("https://example.org/channel-list").unwrap();
+        let text = "#EXTM3U\n#EXTINF:-1 tvg-language=\"tel-IN;eng\",Nature\n/live.m3u8\n";
+        let mut rows = parse_m3u_text(text, &base, &Default::default(), false).unwrap();
+        LanguageClassifier::from_catalog(Default::default()).classify_channel(&mut rows[0]);
+        let cached: Channel =
+            serde_json::from_slice(&serde_json::to_vec(&rows[0]).unwrap()).unwrap();
+        assert_eq!(cached.language, "Telugu");
+        assert!(cached.probe_telugu);
+        assert!(cached.audio_tracks.is_empty());
+    }
+
+    #[test]
+    fn provider_numbers_do_not_split_telugu_mirrors() {
+        let base = Url::parse("https://example.org/tv.m3u").unwrap();
+        let feed = ExternalSource {
+            name: "APSATTV LG Channels India".into(),
+            ..Default::default()
+        };
+        let text = "#EXTM3U\n#EXTINF:-1,220 TV9 Telugu\n/a\n#EXTINF:-1,10 TV\n/b\n";
+        let rows = parse_m3u_text(text, &base, &feed, false).unwrap();
+        assert_eq!(rows[0].name, "TV9 Telugu");
+        assert_eq!(rows[1].name, "10 TV");
+        let text = "#EXTM3U\n#EXTINF:-1 tvg-chno=\"92\" tvg-name=\"Tolly TV\",92 Tolly TV\n\
+            #EXTVLCOPT:http-user-agent=#EXTVLCOPT:http-user-agent=MyPlayer\n/c\n";
+        let rows = parse_m3u_text(text, &base, &Default::default(), false).unwrap();
+        assert_eq!(rows[0].name, "Tolly TV");
+        assert_eq!(rows[0].extra_headers["User-Agent"], "MyPlayer");
+    }
+
+    #[test]
+    fn regional_titles_override_directory_country_without_changing_other_feeds() {
+        let source = ExternalSource {
+            default_country: "PE".into(),
+            ..Default::default()
+        };
+        let text = "#EXTM3U\n#EXTINF:-1, Rewind ✪ | CL\nhttps://cdn.test/live.m3u8?PlaylistM3UCL\n";
+        for (host, name, region) in [
+            ("www.m3u.cl", "Rewind", "CL"),
+            ("example.org", "Rewind ✪ | CL", "PE"),
+        ] {
+            let base = Url::parse(&format!("https://{host}/lista/PE.m3u")).unwrap();
+            let rows = parse_m3u_text(text, &base, &source, false).unwrap();
+            assert_eq!(rows[0].name, name);
+            assert_eq!(rows[0].country, region);
+            assert!(rows[0].stream_url.ends_with("?PlaylistM3UCL"));
+        }
+    }
 
     #[test]
     fn reads_quoted_metadata_relative_streams_and_case_sensitive_headers() {

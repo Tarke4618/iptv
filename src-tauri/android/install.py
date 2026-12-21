@@ -8,6 +8,9 @@ src = app / "src/main"
 plugin = src / "java/io/github/tarke4618/iptv/PlayerPlugin.kt"
 plugin.parent.mkdir(parents=True, exist_ok=True)
 shutil.copyfile(here / plugin.name, plugin)
+banner = src / "res/drawable-xhdpi/tv_banner.png"
+banner.parent.mkdir(parents=True, exist_ok=True)
+shutil.copyfile(here / banner.name, banner)
 gradle = app / "build.gradle.kts"
 text = gradle.read_text()
 if "androidx.media3:" not in text:
@@ -20,6 +23,17 @@ if "androidx.media3:" not in text:
     gradle.write_text(text)
 manifest = src / "AndroidManifest.xml"
 text = manifest.read_text()
+for feature in ("android.hardware.touchscreen", "android.software.leanback"):
+    if feature not in text:
+        text = text.replace("<application", f'<uses-feature android:name="{feature}" android:required="false"/>\n    <application', 1)
+if "android:banner=" not in text:
+    text = text.replace("<application", '<application android:banner="@drawable/tv_banner"', 1)
+if "android.permission.ACCESS_NETWORK_STATE" not in text:
+    text = text.replace("<application", """<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <application""", 1)
+if "android.intent.category.LEANBACK_LAUNCHER" not in text:
+    launcher = '<category android:name="android.intent.category.LAUNCHER"'
+    text = text.replace(launcher, '<category android:name="android.intent.category.LEANBACK_LAUNCHER" />\n                ' + launcher, 1)
 if ".PlayerActivity" not in text:
     text = text.replace("</application>", """    <activity
             android:name=".PlayerActivity"
@@ -29,5 +43,5 @@ if ".PlayerActivity" not in text:
             android:configChanges="screenSize|smallestScreenSize|screenLayout|orientation|keyboardHidden"/>
     </application>""")
     assert ".PlayerActivity" in text
-    manifest.write_text(text)
+manifest.write_text(text)
 (app / "player.pro").write_text("-keep class io.github.tarke4618.iptv.PlayerPlugin { *; }\n")

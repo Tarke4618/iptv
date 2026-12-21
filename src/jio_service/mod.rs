@@ -234,6 +234,7 @@ impl JioTvService {
         let category = ch.get("category").and_then(|c| c.as_str())?.to_string();
 
         Some(Channel {
+            station: Default::default(),
             stream_url,
             name,
             tvg_id: String::new(),
@@ -246,6 +247,7 @@ impl JioTvService {
             is_external: false,
             is_fast: false,
             explicit_telugu: false,
+            probe_telugu: false,
             height: 0,
             quality_tag: String::new(),
             latency_ms: 0,

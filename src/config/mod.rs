@@ -17,6 +17,11 @@ pub struct Config {
     pub external_m3u_sources: Vec<ExternalSource>,
     #[serde(default)]
     pub playlist_directories: Vec<ExternalSource>,
+    #[serde(default)]
+    pub iptv_org_streams: bool,
+    /// Reviewed corrections keyed by exact provider TVG ID.
+    #[serde(default)]
+    pub station_overrides: std::collections::BTreeMap<String, crate::identity::Correction>,
     pub countries: Vec<String>,
     pub languages: Vec<String>,
     pub categories: Vec<String>,

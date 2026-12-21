@@ -5,7 +5,9 @@ import gzip
 import hashlib
 import json
 import os
+import re
 from pathlib import Path
+from urllib.parse import urlsplit
 
 
 PUBLIC_ROOT = "https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/"
@@ -57,6 +59,37 @@ def validate(root, prune):
         if (len(ids) != data["stations"]["count"] or len(ids) != len(rows)
                 or len(urls) != len(backups) or set(urls) != backups):
             raise ValueError("App catalog disagrees with verified playlists")
+        redirects = [old for row in rows for old in row.get("previous", [])]
+        if len(redirects) != len(set(redirects)) or ids.intersection(redirects):
+            raise ValueError("Ambiguous station ID redirect")
+        if tested := data["special"].get("telugu_tested"):
+            stations = {r["id"]: r for r in rows}
+            chosen, multi = set(), set()
+            for station, indices in tested["routes"].items():
+                row = stations.get(station, {})
+                routes = row.get("streams", [])
+                if (not indices or len(set(indices)) != len(indices)
+                        or any(type(i) is not int or not 0 <= i < len(routes) for i in indices)):
+                    raise ValueError("Invalid Telugu playback route")
+                for i in indices:
+                    audio = set(routes[i].get("audio", []))
+                    if (row["language"] != "Telugu" or routes[i].get("probe_telugu") or len(audio) > 1) and "Telugu" not in audio:
+                        raise ValueError("Missing Telugu audio on a multilingual station")
+                for i in indices:
+                    if len(set(routes[i].get("audio", []))) > 1:
+                        multi.add(routes[i]["url"])
+                        break
+                chosen.add(routes[indices[0]]["url"])
+            if not chosen or chosen != read_playlist(root / tested["path"], tested["count"]):
+                raise ValueError("Telugu playback choices disagree with the M3U")
+            audio_list = data["special"]["telugu_multi_audio"]
+            if multi != read_playlist(root / audio_list["path"], audio_list["count"]):
+                raise ValueError("Telugu multi-audio choices disagree with the tested tracks")
+        if "with_backups" in data["stations"]:
+            spares = [row for row in rows if len(row["streams"]) > 1]
+            diverse = sum(len({urlsplit(s["url"]).hostname for s in r["streams"]}) > 1 for r in spares)
+            if len(spares) != data["stations"]["with_backups"] or diverse != data["stations"]["multiple_hosts"]:
+                raise ValueError("Backup coverage disagrees with station bundle")
         if "guide" in data:
             guide = data["guide"]
             check(guide, "guide.jsonl.gz")
@@ -99,6 +132,13 @@ def validate(root, prune):
                     raise ValueError(f"{backup}: inconsistent backup set")
     if languages != main:
         raise ValueError("Language groups do not cover the main playlist")
+    for label, code in data.get("country_aliases", {}).items():
+        slug = re.sub(r"[^a-zA-Z0-9_-]+", "_", label).lower()
+        path = f"countries/{slug}.m3u"
+        target = data["countries"][code]["path"]
+        if path in files or (root / path).read_bytes() != (root / target).read_bytes():
+            raise ValueError(f"Inconsistent country alias: {path}")
+        files.add(path)
     # Only CI owns these generated directories. Local CLI runs keep user files intact.
     if prune:
         for group in GROUPS:

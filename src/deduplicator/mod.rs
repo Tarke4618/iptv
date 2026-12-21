@@ -1,4 +1,4 @@
-use crate::models::{Channel, name_quality_score, normalize_channel_key};
+use crate::models::{Channel, name_quality_score};
 use std::collections::{BTreeMap, HashSet};
 
 pub struct Deduplicator {
@@ -19,21 +19,17 @@ impl Deduplicator {
     }
 
     /// Preserve extra working mirrors for the backup playlists without flooding all.m3u.
-    pub(crate) fn group(&self, channels: Vec<Channel>) -> (Vec<Channel>, Vec<Channel>) {
+    pub(crate) fn group(&self, mut channels: Vec<Channel>) -> (Vec<Channel>, Vec<Channel>) {
         if !self.enabled {
             return (channels, Vec::new());
         }
 
+        if channels.iter().any(|ch| ch.station.id.is_empty()) {
+            crate::identity::prepare(&mut channels, &Default::default(), true);
+        }
         let mut grouped = BTreeMap::<_, Vec<Channel>>::new();
         for ch in channels {
-            let mut key = normalize_channel_key(&ch.name);
-            if key.is_empty() {
-                key = ch.stream_url.clone();
-            }
-            grouped
-                .entry((key, ch.language.clone(), ch.country.clone()))
-                .or_default()
-                .push(ch);
+            grouped.entry(ch.station.id.clone()).or_default().push(ch);
         }
 
         let mut output = Vec::new();
@@ -79,15 +75,38 @@ impl Deduplicator {
                     .then_with(|| a.stream_url.cmp(&b.stream_url))
             });
 
+            // Prefer an independent host for the first failover. URL count
+            // alone overstates resilience when every variant shares an origin.
+            let mut hosts = HashSet::new();
+            let mut repeats = Vec::new();
+            let mut independent = Vec::new();
+            for mirror in mirrors {
+                let host = url::Url::parse(&mirror.stream_url)
+                    .ok()
+                    .and_then(|u| u.host_str().map(str::to_owned));
+                if hosts.insert(host) {
+                    independent.push(mirror);
+                } else {
+                    repeats.push(mirror);
+                }
+            }
+            let mut mirrors = independent;
+            mirrors.append(&mut repeats);
+
             // Pick best title
             let best_title = mirrors
                 .iter()
-                .max_by_key(|m| name_quality_score(&m.name))
+                .max_by_key(|m| (m.station.corrected_title, name_quality_score(&m.name)))
                 .map(|m| m.name.clone())
                 .unwrap_or_else(|| mirrors[0].name.clone());
 
             // Merge metadata from all mirrors into the best one
             let mut best = mirrors[0].clone();
+            for ch in &mirrors {
+                if ch.name != best_title {
+                    best.station.aliases.push(ch.name.clone());
+                }
+            }
             best.name = best_title.clone();
 
             for mirror in &mirrors[1..] {
@@ -103,7 +122,9 @@ impl Deduplicator {
                 if best.language.is_empty() && !mirror.language.is_empty() {
                     best.language = mirror.language.clone();
                 }
-                if best.category.is_empty() && !mirror.category.is_empty() {
+                if (best.category.is_empty() || best.category == "Unclassified")
+                    && !mirror.category.is_empty()
+                {
                     best.category = mirror.category.clone();
                 }
             }
@@ -129,5 +150,29 @@ impl Deduplicator {
         }
 
         (output, backups)
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn independent_backup_precedes_a_second_copy_from_the_same_host() {
+        let rows = [("a", 1080), ("a", 720), ("b", 480), ("a", 360)].map(|(host, height)| {
+            let mut row = Channel::new(
+                format!("https://{host}.test/{height}"),
+                "News".into(),
+                String::new(),
+            );
+            row.height = height;
+            row
+        });
+        let (main, extra) = Deduplicator::new(true).group(rows.into());
+        assert_eq!(
+            main.iter().map(|row| row.height).collect::<Vec<_>>(),
+            [1080, 480, 720]
+        );
+        assert_eq!(extra[0].height, 360);
     }
 }

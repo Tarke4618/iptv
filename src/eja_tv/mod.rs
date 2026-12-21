@@ -575,6 +575,7 @@ async fn crawl_task(
             items.insert(
                 full_url.to_string(),
                 Channel {
+                    station: Default::default(),
                     stream_url: full_url.to_string(),
                     name,
                     tvg_id: String::new(),
@@ -587,6 +588,7 @@ async fn crawl_task(
                     is_external: false,
                     is_fast: false,
                     explicit_telugu: false,
+                    probe_telugu: false,
                     height: 0,
                     quality_tag: String::new(),
                     latency_ms: 0,

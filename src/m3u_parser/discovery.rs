@@ -146,7 +146,7 @@ impl M3UParser {
         classifier: &LanguageClassifier,
         eja_channels: Vec<Channel>,
     ) -> (Vec<Channel>, SourceInventory) {
-        self.collect_parallel(classifier, async { Ok(eja_channels) })
+        self.collect_parallel(classifier, false, async { Ok(eja_channels) })
             .await
             .expect("preloaded channels")
     }
@@ -154,6 +154,7 @@ impl M3UParser {
     pub(crate) async fn collect_parallel(
         &self,
         classifier: &LanguageClassifier,
+        include_routes: bool,
         crawler: impl Future<Output = Result<Vec<Channel>>>,
     ) -> Result<(Vec<Channel>, SourceInventory)> {
         let import = async {
@@ -183,12 +184,27 @@ impl M3UParser {
             }
             (channels, inventory)
         };
-        let ((feeds, mut inventory), eja_channels) = tokio::join!(import, crawler);
+        let routes = async {
+            if !include_routes {
+                return Vec::new();
+            }
+            crate::IPTVOrgCatalog::streams(self.config.skip_raw_ip_streams)
+                .await
+                .unwrap_or_else(|e| {
+                    warn!("Structured stream directory unavailable: {e}");
+                    Vec::new()
+                })
+        };
+        let ((feeds, mut inventory), eja_channels, mut routes) =
+            tokio::join!(import, crawler, routes);
         let mut channels = HashMap::with_capacity(feeds.len());
         inventory.record(
             "eja.tv".into(),
             "https://eja.tv/".into(),
-            eja_channels?,
+            eja_channels.unwrap_or_else(|e| {
+                warn!("EJA unavailable: {e}");
+                Vec::new()
+            }),
             &mut channels,
         );
         for (url, ch) in feeds {
@@ -196,6 +212,22 @@ impl M3UParser {
                 .entry(url)
                 .and_modify(|old| old.merge(&ch))
                 .or_insert(ch);
+        }
+        if include_routes {
+            for ch in &mut routes {
+                if let Some(existing) = channels.get(&ch.stream_url) {
+                    ch.language.clone_from(&existing.language);
+                } else {
+                    classifier.classify_channel(ch);
+                }
+            }
+            self.filter_languages(&mut routes);
+            inventory.record(
+                "IPTV-org stream directory".into(),
+                "https://iptv-org.github.io/api/streams.json".into(),
+                routes,
+                &mut channels,
+            );
         }
 
         let mut channels: Vec<_> = channels.into_values().collect();
@@ -297,7 +329,15 @@ impl SourceInventory {
         merged: &mut HashMap<String, Channel>,
     ) {
         let mut candidates = HashSet::new();
-        for ch in batch {
+        for mut ch in batch {
+            // The directory's attribution marker alone isn't another backup.
+            // Retain it on new URLs; never strip signed or other query fields.
+            if url.starts_with("https://www.m3u.cl/")
+                && let Some(bare) = ch.stream_url.strip_suffix("?PlaylistM3UCL")
+                && merged.contains_key(bare)
+            {
+                ch.stream_url = bare.to_owned();
+            }
             candidates.insert(ch.stream_url.clone());
             merged
                 .entry(ch.stream_url.clone())

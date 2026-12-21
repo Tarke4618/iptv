@@ -76,9 +76,19 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           # Keep the original priorities and count only one round of probes in stream health.
-          git restore --source="$GITHUB_SHA" -- playlists/all.m3u cache/health_cache.json
+          git restore --source="$GITHUB_SHA" -- playlists/all.m3u playlists/index.json playlists/channels.json.gz cache/health_cache.json
           ./target/release/iptv-aggregator --config config.json --write-readme \
             --max-workers 256 --max-verify-seconds 600
+
+      - name: Check Telugu playback with audio and video
+        timeout-minutes: 15
+        run: |
+          if ! command -v ffmpeg >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y --no-install-recommends ffmpeg
+          fi
+          python3 tests/test_telugu.py
+          python3 .github/scripts/telugu.py --publish --readme README.md
 
       - name: Match and compress XMLTV listings
         run: python3 .github/scripts/guide.py

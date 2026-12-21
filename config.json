@@ -3,6 +3,8 @@
   "max_verify_seconds": 220,
   "max_workers": 620,
   "verify_streams": true,
+  "iptv_org_streams": true,
+  "station_overrides": {},
   "deduplicate_channels": true,
   "tag_stream_info": true,
   "skip_raw_ip_streams": false,
@@ -65,6 +67,48 @@
       "name": "TDTChannels Television",
       "url": "https://www.tdtchannels.com/lists/tv.m3u8",
       "always_keep": true
+    },
+    {
+      "name": "M3U.cl Chile",
+      "url": "https://www.m3u.cl/lista/CL.m3u",
+      "default_country": "CL",
+      "default_language": "Spanish"
+    },
+    {
+      "name": "M3U.cl Argentina",
+      "url": "https://www.m3u.cl/lista/AR.m3u",
+      "default_country": "AR",
+      "default_language": "Spanish"
+    },
+    {
+      "name": "M3U.cl Colombia",
+      "url": "https://www.m3u.cl/lista/CO.m3u",
+      "default_country": "CO",
+      "default_language": "Spanish"
+    },
+    {
+      "name": "M3U.cl Peru",
+      "url": "https://www.m3u.cl/lista/PE.m3u",
+      "default_country": "PE",
+      "default_language": "Spanish"
+    },
+    {
+      "name": "M3U.cl Mexico",
+      "url": "https://www.m3u.cl/lista/MX.m3u",
+      "default_country": "MX",
+      "default_language": "Spanish"
+    },
+    {
+      "name": "M3U.cl Brazil",
+      "url": "https://www.m3u.cl/lista/BR.m3u",
+      "default_country": "BR",
+      "default_language": "Portuguese"
+    },
+    {
+      "name": "M3U.cl Ecuador",
+      "url": "https://www.m3u.cl/lista/EC.m3u",
+      "default_country": "EC",
+      "default_language": "Spanish"
     },
     {
       "name": "iptv-org India",
@@ -1390,6 +1434,14 @@
       "default_language": "Telugu"
     },
     {
+      "name": "Open TV Atlas Telugu",
+      "url": "https://iman-py.github.io/open-tv-atlas/playlists/tel/all.m3u",
+      "telugu_only": true,
+      "always_keep": true,
+      "default_country": "India",
+      "default_language": "Telugu"
+    },
+    {
       "name": "dearbulut Verified India",
       "url": "https://dearbulut.github.io/iptv/playlists/country/in.m3u",
       "telugu_only": false,
@@ -1867,7 +1919,9 @@
     "raj musix telugu", "vissa", "vanitha", "prime9", "99tv", "6tv",
     "cvr", "svbc", "bhakti", "subhagruha", "calvary", "aradana",
     "kushi", "teluguone", "dd yadagiri", "dd saptagiri", "studio n",
-    "telangana", "andhra", "hyderabad", "amaravati", "vizag"
+    "telangana", "andhra", "hyderabad", "amaravati", "vizag",
+    "sony bbc earth", "history tv18", "discovery telugu", "nat geo", "natgeo",
+    "animal planet", "telugu audio", "bal bharat", "sony yay", "pogo telugu"
   ],
   "custom_searches": [
     "cricket", "discovery", "national geographic", "history", "cartoon",

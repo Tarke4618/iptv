@@ -125,9 +125,15 @@ async fn save_playlist(app: AppHandle, path: String, local: bool) -> Result<bool
 }
 
 #[tauri::command]
-async fn save_custom(app: AppHandle, ids: Vec<String>, local: bool) -> Result<bool, String> {
+async fn save_custom(
+    app: AppHandle,
+    ids: Vec<String>,
+    local: bool,
+    telugu: bool,
+    routes: std::collections::BTreeMap<String, usize>,
+) -> Result<bool, String> {
     let path = catalog::path(&app, local)?;
-    let content = catalog::blocking(move || catalog::export(&path, &ids)).await?;
+    let content = catalog::blocking(move || catalog::export(&path, &ids, telugu, &routes)).await?;
     save_file(app, "my-channels.m3u".into(), content).await
 }
 
@@ -171,8 +177,13 @@ pub fn run() {
             save_custom,
             catalog::sync_catalog,
             catalog::search_catalog,
+            catalog::resolve_ids,
             catalog::channel_info,
+            catalog::backup_coverage,
             logos::logo,
+            player::open_provider,
+            player::voice_search,
+            player::preload_channel,
             player::play
         ])
         .run(tauri::generate_context!())

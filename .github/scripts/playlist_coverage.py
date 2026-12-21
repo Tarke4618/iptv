@@ -45,6 +45,7 @@ def report(index, row, history):
         elapsed=json.loads(Path("playlists/health.json").read_bytes())["elapsed_seconds"],
         productive=sum(s["alive"] > 0 for s in sources.values()),
         programs=index["guide"]["programs"],
+        **{k: index["stations"][k] for k in ("with_backups", "multiple_hosts") if k in index.get("stations", {})},
         **metrics,
     )
     elapsed = [r["elapsed"] for r in history[-7:]]
@@ -62,6 +63,14 @@ def report(index, row, history):
         lines.append(f"| [{r['run_id']}]({link}) | {r['elapsed']} | {r['import_ms']/1000:.1f} "
                      f"| {r['verify_ms']/1000:.1f} | {r['checked']}/{r['candidates']} "
                      f"| {r['cached_feeds']} | {r['productive']} | {r['published']} | {r['news']} | {r['programs']} |")
+    if "with_backups" in row:
+        lines += ["", "## Discovery and recovery", "",
+                  "| Run | New URLs | Recovered | Lower rendition | Stations with backups | Multiple hosts | Access denied | Throttled |",
+                  "|---|---:|---:|---:|---:|---:|---:|---:|"]
+        for r in reversed(history):
+            if "with_backups" in r:
+                lines.append(f"| {r['run_id']} | {r['discovered_urls']} | {r['recovered_urls']} | {r['repaired']} "
+                             f"| {r['with_backups']} | {r['multiple_hosts']} | {r['restricted']} | {r['throttled']} |")
     lines += ["", "## Feed diagnostics", "",
               "Feeds with no verified streams are retried each refresh. Zero imports may indicate an unavailable feed. "
               "Shared coverage means all verified URLs also appeared elsewhere.", ""]

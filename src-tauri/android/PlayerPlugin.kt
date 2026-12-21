@@ -5,10 +5,14 @@ import android.app.PictureInPictureParams
 import android.content.Intent
 import android.content.pm.PackageManager
 import android.graphics.Color
+import android.net.ConnectivityManager
+import android.net.NetworkCapabilities
 import android.os.Build
 import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
+import android.os.SystemClock
+import android.speech.RecognizerIntent
 import android.view.Gravity
 import android.view.KeyEvent
 import android.view.View
@@ -18,6 +22,7 @@ import android.widget.FrameLayout
 import android.widget.LinearLayout
 import android.widget.TextView
 import android.widget.Toast
+import androidx.activity.result.ActivityResult
 import androidx.media3.common.MediaItem
 import androidx.media3.common.MimeTypes
 import androidx.media3.common.PlaybackException
@@ -25,17 +30,53 @@ import androidx.media3.common.Player
 import androidx.media3.common.util.UnstableApi
 import androidx.media3.datasource.DefaultHttpDataSource
 import androidx.media3.exoplayer.ExoPlayer
+import androidx.media3.exoplayer.DefaultLoadControl
 import androidx.media3.exoplayer.hls.HlsMediaSource
 import androidx.media3.ui.PlayerView
+import app.tauri.annotation.ActivityCallback
 import app.tauri.annotation.Command
 import app.tauri.annotation.TauriPlugin
 import app.tauri.plugin.Invoke
+import app.tauri.plugin.JSObject
 import app.tauri.plugin.Plugin
 import org.json.JSONArray
 import org.json.JSONObject
 
 @TauriPlugin
 class PlayerPlugin(private val host: Activity) : Plugin(host) {
+    @Command
+    fun openGuide(invoke: Invoke) {
+        val url = JSONObject(invoke.getRawArgs()).getString("url")
+        host.runOnUiThread {
+            try {
+                host.startActivity(Intent(Intent.ACTION_VIEW, android.net.Uri.parse(url)))
+                invoke.resolve()
+            } catch (e: Exception) {
+                invoke.reject("Could not open provider", e)
+            }
+        }
+    }
+
+    @Command
+    fun listen(invoke: Invoke) {
+        val intent = Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH)
+            .putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
+            .putExtra(RecognizerIntent.EXTRA_PROMPT, "Search channels and shows")
+        host.runOnUiThread {
+            try {
+                startActivityForResult(invoke, intent, "speechResult")
+            } catch (e: Exception) {
+                invoke.reject("Speech recognition unavailable", e)
+            }
+        }
+    }
+
+    @ActivityCallback
+    fun speechResult(invoke: Invoke, result: ActivityResult) {
+        val words = result.data?.getStringArrayListExtra(RecognizerIntent.EXTRA_RESULTS)?.firstOrNull()
+        invoke.resolve(JSObject().apply { put("text", words.orEmpty()) })
+    }
+
     @Command
     fun play(invoke: Invoke) {
         val args = invoke.getRawArgs()
@@ -60,8 +101,47 @@ class PlayerActivity : Activity(), Player.Listener {
     private var player: ExoPlayer? = null
     private var index = 0
     private var low = false
+    private var telugu = false
     private val handler = Handler(Looper.getMainLooper())
-    private val stalled = Runnable { advance() }
+    private val history by lazy { getSharedPreferences("tune", MODE_PRIVATE) }
+    private lateinit var network: String
+    private var startedAt = 0L
+    private var lastProgress = 0L
+    private var lastPosition = -1L
+    private var playing = false
+    private var videoReady = false
+    private val failed = Runnable {
+        if (player?.playWhenReady == true) advance()
+    }
+
+    private fun key(stream: JSONObject) = "$network:${stream.getString("url").hashCode()}"
+
+    private val monitor = object : Runnable {
+        override fun run() {
+            val engine = player ?: return
+            val now = SystemClock.elapsedRealtime()
+            val position = engine.currentPosition
+            if (!engine.playWhenReady || engine.playbackSuppressionReason != Player.PLAYBACK_SUPPRESSION_REASON_NONE) {
+                lastProgress = now
+            } else if (videoReady && engine.isPlaying && position != lastPosition) {
+                lastProgress = now
+                if (!playing) {
+                    playing = true
+                    val k = key(streams.getJSONObject(index))
+                    history.edit().putLong(k, System.currentTimeMillis()).putLong("$k:ms", now-startedAt).apply()
+                }
+            } else if (now - lastProgress > when {
+                    streams.length() == 1 -> 10000L
+                    playing -> 3000L
+                    else -> 6000L
+                }) {
+                advance()
+                return
+            }
+            lastPosition = position
+            handler.postDelayed(this, 400)
+        }
+    }
 
     override fun onCreate(state: Bundle?) {
         super.onCreate(state)
@@ -69,6 +149,33 @@ class PlayerActivity : Activity(), Player.Listener {
         stationName = channel.getString("name")
         streams = channel.getJSONArray("streams")
         low = channel.getBoolean("low")
+        telugu = channel.optBoolean("telugu")
+        val cm = getSystemService(CONNECTIVITY_SERVICE) as ConnectivityManager
+        val caps = cm.getNetworkCapabilities(cm.activeNetwork)
+        network = when {
+            caps?.hasTransport(NetworkCapabilities.TRANSPORT_WIFI) == true -> "wifi"
+            caps?.hasTransport(NetworkCapabilities.TRANSPORT_CELLULAR) == true -> "mobile"
+            else -> "other"
+        }
+        val now = System.currentTimeMillis()
+        val cleanup = history.edit()
+        history.all.forEach { (k, value) ->
+            if (!k.endsWith(":ms") && value is Long && now - kotlin.math.abs(value) > 604800000L)
+                cleanup.remove(k).remove("$k:ms")
+        }
+        cleanup.apply()
+        if (!channel.optBoolean("manual")) {
+            val ranked = (0 until streams.length()).map { streams.getJSONObject(it) }.sortedBy {
+                val k = key(it)
+                val seen = history.getLong(k, 0L)
+                when {
+                    seen > now-604800000L -> history.getLong("$k:ms", 0L).coerceAtMost(9000L)
+                    seen < 0 && now+seen < 600000L -> 20000L
+                    else -> 10000L
+                }
+            }
+            streams = JSONArray(ranked)
+        }
         window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
         window.decorView.systemUiVisibility = View.SYSTEM_UI_FLAG_FULLSCREEN or
             View.SYSTEM_UI_FLAG_HIDE_NAVIGATION or View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY
@@ -103,7 +210,15 @@ class PlayerActivity : Activity(), Player.Listener {
 
     override fun onStart() {
         super.onStart()
-        player = ExoPlayer.Builder(this).build().also {
+        val buffers = DefaultLoadControl.Builder()
+            .setBufferDurationsMs(5000, 24000, 750, 1500).build()
+        player = ExoPlayer.Builder(this).setLoadControl(buffers).build().also {
+            if (telugu) {
+                it.trackSelectionParameters = it.trackSelectionParameters.buildUpon()
+                    .setPreferredAudioLanguages("te", "tel", "te-IN")
+                    .setPreferredAudioLabels("Telugu", "తెలుగు", "tel", "te")
+                    .build()
+            }
             view.player = it
             it.addListener(this)
         }
@@ -112,8 +227,15 @@ class PlayerActivity : Activity(), Player.Listener {
 
     private fun load() {
         val engine = player ?: return
-        handler.removeCallbacks(stalled)
+        handler.removeCallbacks(failed)
+        handler.removeCallbacks(monitor)
+        startedAt = SystemClock.elapsedRealtime()
+        lastProgress = startedAt
+        lastPosition = -1L
+        playing = false
         val stream = streams.getJSONObject(index)
+        // A running audio clock alone isn't a successful tune for a TV stream.
+        videoReady = stream.optInt("height") == 0
         val headers = mutableMapOf<String, String>()
         stream.optJSONObject("headers")?.let { obj ->
             obj.keys().forEach { key -> headers[key] = obj.getString(key) }
@@ -123,18 +245,20 @@ class PlayerActivity : Activity(), Player.Listener {
             .setUserAgent(headers.remove("User-Agent") ?: "Mozilla/5.0")
             .setDefaultRequestProperties(headers)
         engine.trackSelectionParameters = engine.trackSelectionParameters.buildUpon()
-            .setForceLowestBitrate(low).build()
+            .setForceLowestBitrate(low || stream.optBoolean("prefer_low")).build()
         val item = MediaItem.Builder().setUri(stream.getString("url"))
             .setMimeType(MimeTypes.APPLICATION_M3U8).build()
-        label.text = "$stationName · ${index+1}/${streams.length()}"
+        val quality = if (low || stream.optBoolean("prefer_low")) " · Low" else ""
+        label.text = "$stationName · ${index+1}/${streams.length()}$quality"
         engine.setMediaSource(HlsMediaSource.Factory(http).createMediaSource(item))
         engine.prepare()
         engine.play()
-        handler.postDelayed(stalled, 12000)
+        handler.postDelayed(monitor, 400)
     }
 
     private fun advance() {
         if (player == null || isFinishing) return
+        history.edit().putLong(key(streams.getJSONObject(index)), -System.currentTimeMillis()).apply()
         if (++index >= streams.length()) {
             index = 0
             if (low) {
@@ -148,18 +272,18 @@ class PlayerActivity : Activity(), Player.Listener {
     }
 
     override fun onPlayerError(error: PlaybackException) {
-        handler.removeCallbacks(stalled)
-        handler.post(stalled)
+        handler.removeCallbacks(failed)
+        handler.post(failed)
+    }
+
+    override fun onRenderedFirstFrame() {
+        videoReady = true
     }
 
     override fun onPlaybackStateChanged(state: Int) {
-        when (state) {
-            Player.STATE_READY -> handler.removeCallbacks(stalled)
-            Player.STATE_BUFFERING -> {
-                handler.removeCallbacks(stalled)
-                handler.postDelayed(stalled, 12000)
-            }
-            Player.STATE_ENDED -> handler.post(stalled)
+        if (state == Player.STATE_ENDED) {
+            handler.removeCallbacks(failed)
+            handler.post(failed)
         }
     }
 
@@ -184,7 +308,8 @@ class PlayerActivity : Activity(), Player.Listener {
 
     override fun dispatchKeyEvent(event: KeyEvent): Boolean {
         if (event.action == KeyEvent.ACTION_DOWN && event.keyCode == KeyEvent.KEYCODE_MEDIA_NEXT) {
-            advance()
+            index = (index + 1) % streams.length()
+            load()
             return true
         }
         return super.dispatchKeyEvent(event)

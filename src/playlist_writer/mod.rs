@@ -1,5 +1,5 @@
 use anyhow::{Result, ensure};
-use serde::Serialize;
+use serde::{Deserialize, Serialize};
 use std::cmp::Reverse;
 use std::collections::{BTreeMap, HashMap, HashSet};
 use std::fmt::Write;
@@ -56,11 +56,48 @@ struct Index<'a> {
     metrics: &'a crate::BuildMetrics,
     languages: Listings,
     countries: Listings,
+    country_aliases: BTreeMap<String, String>,
     categories: Listings,
     searches: Listings,
     special: Listings,
     geoblocked: Listings,
     sources: BTreeMap<&'a str, &'a SourceStat>,
+    source_history: BTreeMap<String, Vec<[usize; 2]>>,
+}
+
+#[derive(Default, Deserialize)]
+#[serde(default)]
+struct Previous {
+    verified: bool,
+    countries: BTreeMap<String, serde::de::IgnoredAny>,
+    country_aliases: BTreeMap<String, String>,
+    sources: BTreeMap<String, SourceStat>,
+    source_history: BTreeMap<String, Vec<[usize; 2]>>,
+}
+
+impl Previous {
+    // Match on URL, so a renamed feed keeps its own baseline. Only completed
+    // verified builds count; zero imports are distinct from zero passing checks.
+    fn history(&self, current: &HashMap<String, SourceStat>) -> BTreeMap<String, Vec<[usize; 2]>> {
+        let mut history = BTreeMap::new();
+        if self.verified {
+            let prior = self
+                .sources
+                .values()
+                .map(|s| (&s.url, s))
+                .collect::<HashMap<_, _>>();
+            for (name, source) in current {
+                if let Some(old) = prior.get(&source.url) {
+                    let mut points = vec![[old.alive, old.imported]];
+                    if let Some(older) = self.source_history.get(&old.source) {
+                        points.extend(older.iter().take(5));
+                    }
+                    history.insert(name.clone(), points);
+                }
+            }
+        }
+        history
+    }
 }
 
 // Group by the actual on-disk slug, not the publisher's capitalization or punctuation.
@@ -145,6 +182,11 @@ impl PlaylistWriter {
             "Refusing to replace playlists with an empty build"
         );
         let root = options.output_dir.join("playlists");
+        let previous: Previous = tokio::fs::read(root.join("index.json"))
+            .await
+            .ok()
+            .and_then(|data| serde_json::from_slice(&data).ok())
+            .unwrap_or_default();
         let mut languages = Groups::new();
         let mut countries = Groups::new();
         let mut categories = Groups::new();
@@ -170,6 +212,13 @@ impl PlaylistWriter {
             add(&mut languages, &ch.language, ch, false);
             add(&mut countries, &ch.country, ch, false);
             add(&mut categories, &ch.category, ch, false);
+            // Keep publisher-specific subscriptions (e.g. "Sports & Outdoors")
+            // alongside their normalized category.
+            if !ch.station.category_label.is_empty()
+                && safe_filename(&ch.station.category_label) != safe_filename(&ch.category)
+            {
+                add(&mut categories, &ch.station.category_label, ch, false);
+            }
             let text = format!("{} {}", ch.name, ch.category).to_lowercase();
             for term in &terms {
                 if text.contains(term) {
@@ -182,11 +231,11 @@ impl PlaylistWriter {
             if ch.country.eq_ignore_ascii_case("IN") || ch.country.eq_ignore_ascii_case("India") {
                 india.push(ch);
             }
-            if ch.language == "Telugu" {
+            if offers_telugu(ch) {
                 telugu.push(ch);
-                if ch.audio_tracks.len() > 1 {
-                    telugu_audio.push(ch);
-                }
+            }
+            if multilingual_telugu(ch) {
+                telugu_audio.push(ch);
             }
             // Preserve the combined URL and include each explicit subcategory too.
             if ch.category.contains([';', ',']) {
@@ -212,11 +261,54 @@ impl PlaylistWriter {
         }
 
         let languages = self.write_groups(&root, "languages", languages).await?;
+        // Preserve existing M3U subscriptions while exposing a single region
+        // in the catalog. Derive both paths locally, never from an old URL.
+        let mut country_aliases = BTreeMap::new();
+        let mut written_slugs = HashSet::new();
+        let old_labels = previous
+            .countries
+            .keys()
+            .chain(previous.country_aliases.keys())
+            .chain(
+                channels
+                    .iter()
+                    .chain(extra)
+                    .map(|ch| &ch.station.country_label),
+            );
+        for name in old_labels {
+            if name.is_empty() || country_aliases.contains_key(name) {
+                continue;
+            }
+            let code = crate::identity::country(name);
+            if code == *name {
+                continue;
+            }
+            let slug = safe_filename(name);
+            if let Some(group) = countries.get(&safe_filename(&code))
+                && !countries.contains_key(&slug)
+                && written_slugs.insert(slug.clone())
+            {
+                self.write_m3u(&root.join(format!("countries/{slug}.m3u")), &group.main)
+                    .await?;
+                country_aliases.insert(name.clone(), code);
+            }
+        }
         let countries = self.write_groups(&root, "countries", countries).await?;
         let categories = self.write_groups(&root, "categories", categories).await?;
         let searches = self.write_groups(&root, "searches", searches).await?;
+        // A fourth mirror can be the only one with the regional dub. Keep
+        // that station discoverable even in the smaller Telugu Hub.
+        let mut covered: HashSet<_> = telugu.iter().map(|ch| &ch.station.id).collect();
         let mut telugu_backups = telugu.clone();
-        telugu_backups.extend(extra.iter().filter(|ch| ch.language == "Telugu"));
+        for ch in extra.iter().filter(|ch| offers_telugu(ch)) {
+            telugu_backups.push(ch);
+            if covered.insert(&ch.station.id) {
+                telugu.push(ch);
+            }
+            if multilingual_telugu(ch) {
+                telugu_audio.push(ch);
+            }
+        }
         let mut special = Listings::new();
         for (key, title, list) in [
             ("external_verified", "External Feeds", external),
@@ -266,10 +358,12 @@ impl PlaylistWriter {
             metrics: &self.metrics,
             languages,
             countries,
+            country_aliases,
             categories,
             searches,
             special,
             geoblocked,
+            source_history: previous.history(source_stats),
             sources: source_stats
                 .iter()
                 .map(|(name, stats)| (name.as_str(), stats))
@@ -365,6 +459,13 @@ impl PlaylistWriter {
                 write!(content, " [{}]", attribute(&ch.quality_tag))?;
             }
             content.push('\n');
+            if matches!(
+                path.file_name().and_then(|n| n.to_str()),
+                Some("telugu_hub.m3u" | "telugu_hub_backups.m3u" | "telugu_multi_audio.m3u")
+            ) && ch.audio_tracks.iter().any(|t| t.language == "Telugu")
+            {
+                content.push_str("#EXTVLCOPT:audio-language=tel,te,Telugu\n");
+            }
             let mut kodi = Vec::new();
             for (header, option) in [
                 ("User-Agent", "user-agent"),
@@ -509,6 +610,21 @@ fn generate_tvg_id(name: &str) -> String {
     SEP.replace_all(&name.to_lowercase(), ".")
         .trim_matches('.')
         .to_owned()
+}
+
+fn offers_telugu(ch: &Channel) -> bool {
+    (ch.language == "Telugu" && !ch.probe_telugu)
+        || ch.audio_tracks.iter().any(|t| t.language == "Telugu")
+}
+
+fn multilingual_telugu(ch: &Channel) -> bool {
+    ch.audio_tracks.iter().any(|t| t.language == "Telugu")
+        && ch.audio_tracks.iter().any(|t| {
+            !matches!(
+                t.language.as_str(),
+                "" | "Telugu" | "Und" | "Unknown" | "Undefined"
+            )
+        })
 }
 
 fn is_sports_channel(ch: &Channel) -> bool {

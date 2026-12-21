@@ -102,6 +102,7 @@ impl M3UParser {
         let key = crate::fingerprint(source.url.as_bytes());
         let revision = crate::fingerprint(&serde_json::to_vec(&(
             env!("CARGO_PKG_VERSION"),
+            4, // parser and language classification revision
             source,
             self.config.skip_raw_ip_streams,
             classifier.revision(),

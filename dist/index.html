@@ -3,12 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#0b1017">
+  <meta name="theme-color" content="#0b0d0f">
   <title>IPTV Aggregator</title>
   <link rel="stylesheet" href="style.css">
-  <link rel="icon" href="signal.svg">
+  <link rel="stylesheet" href="home.css">
+  <link rel="icon" href="mark.svg">
+  <link rel="preload" href="art/manrope.woff2" as="font" type="font/woff2" crossorigin>
   <script defer src="app.js"></script>
+  <script defer src="search.js"></script>
+  <script defer src="playback.js"></script>
   <script defer src="watch.js"></script>
+  <script defer src="home.js"></script>
 </head>
 <body>
   <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -34,52 +39,81 @@
     <symbol id="settings" viewBox="0 0 24 24"><path d="M3 7h7m4 0h7M3 17h11m4 0h3"/><circle cx="12" cy="7" r="2.5"/><circle cx="16" cy="17" r="2.5"/></symbol>
     <symbol id="dots" viewBox="0 0 24 24"><path stroke-width="4" d="M5 12h.1m6.9 0h.1m6.9 0h.1"/></symbol>
     <symbol id="bell" viewBox="0 0 24 24"><path d="M5 17h14l-1-3v-4a6 6 0 0 0-12 0v4zM10 20q2 2 4 0"/></symbol>
+    <symbol id="mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10a7 7 0 0 0 14 0m-7 7v5m-4 0h8"/></symbol>
+    <symbol id="heart" viewBox="0 0 24 24"><path d="M12 21 3.6 12.5C-1 7 6-1 12 6 18-1 25 7 20.4 12.5Z"/></symbol>
+    <symbol id="left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+    <symbol id="right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.25"/></symbol>
+    <symbol id="tune" viewBox="0 0 24 24"><path d="M4 11v2m4-7v12m4-16v20m4-15v10m4-7v4"/></symbol>
+    <symbol id="pip" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M12 12h7v5h-7z"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="M5 5v14l11-7zM19 5v14"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
   </svg>
   <header>
     <div class="wrap bar">
-      <div class="brand"><svg aria-hidden="true"><use href="#tv"/></svg> IPTV <span>Aggregator</span></div>
-      <div class="actions">
-        <select id="origin" aria-label="Playlist library" hidden>
-          <option value="public">Published</option>
-          <option value="local">On device</option>
-        </select>
+      <button class="brand" data-tab="home" aria-label="IPTV Aggregator home"><img src="mark.svg" alt="">IPTV</button>
+      <nav id="primary" aria-label="Main navigation">
+        <button data-tab="home" aria-pressed="true">Home</button>
+        <button data-tab="channels" aria-pressed="false">Live TV</button>
+        <button data-tab="guide" aria-pressed="false">TV Guide</button>
+        <button data-tab="featured" aria-pressed="false">Playlists</button>
+        <button data-tab="favorites" aria-pressed="false">Favorites</button>
+      </nav>
+      <div class="actions tools">
+        <div class="search" role="search">
+          <svg aria-hidden="true"><use href="#search"/></svg>
+          <input id="query" list="suggestions" type="search" autocomplete="off" aria-label="Search channels and shows" placeholder="Search channels and shows">
+          <datalist id="suggestions"></datalist>
+          <button class="square" id="voice" hidden aria-label="Voice search" title="Voice search"><svg><use href="#mic"/></svg></button>
+        </div>
         <button class="square" id="refresh" aria-label="Refresh library" title="Refresh library"><svg><use href="#sync"/></svg></button>
         <button class="square" id="preferences" aria-label="Preferences" title="Preferences"><svg><use href="#settings"/></svg></button>
-        <button class="primary" id="build" hidden><svg><use href="#add"/></svg>Build playlist</button>
       </div>
     </div>
   </header>
   <main class="wrap">
     <div id="progress" role="status" hidden></div>
     <div id="error" role="alert" hidden></div>
-    <section class="hero" aria-labelledby="headline">
+    <section id="home" aria-label="Home">
+      <div id="spotlight" class="spotlight loading" aria-label="Featured channels">
+        <div id="feature"></div>
+        <div id="slides" hidden>
+          <div id="positions"></div>
+          <button id="prev" class="round" aria-label="Previous featured channel"><svg><use href="#left"/></svg></button>
+          <button id="next-slide" class="round" aria-label="Next featured channel"><svg><use href="#right"/></svg></button>
+        </div>
+      </div>
+      <div id="shelves"></div>
+    </section>
+    <section class="hero" id="collection" aria-labelledby="headline" hidden>
       <img class="earth" src="signal.svg" alt="">
       <div class="hero-content">
         <div class="eyebrow" id="status">Loading library…</div>
         <h1 id="headline">All channels</h1>
         <p id="summary"></p>
         <div class="actions" id="hero-actions"></div>
+        <div class="actions" id="device-actions">
+          <select id="origin" aria-label="Playlist library" hidden>
+            <option value="public">Published</option><option value="local">On device</option>
+          </select>
+          <button class="primary" id="build" hidden><svg><use href="#add"/></svg>Build playlist</button>
+        </div>
       </div>
     </section>
-    <section aria-labelledby="library">
+    <section id="catalog" aria-labelledby="library" hidden>
       <div class="heading">
-        <h2 id="library">Library</h2>
-        <label class="search">
-          <svg aria-hidden="true"><use href="#search"/></svg>
-          <input id="query" list="suggestions" type="search" autocomplete="off" aria-label="Search playlists and sources" placeholder="Search playlists and sources">
-          <datalist id="suggestions"></datalist>
-        </label>
+        <h2 id="library">Playlists</h2>
+        <button id="search-help" hidden><svg><use href="#info"/></svg>Search tips</button>
       </div>
       <nav aria-label="Library sections" id="tabs">
         <button data-tab="featured" aria-pressed="true">Featured</button>
-        <button data-tab="channels"><svg><use href="#tv"/></svg>Channels</button>
-        <button data-tab="guide"><svg><use href="#guide"/></svg>TV guide</button>
         <button data-tab="languages">Languages</button>
         <button data-tab="countries">Countries</button>
         <button data-tab="categories">Categories</button>
         <button data-tab="sources">Sources</button>
         <button data-tab="saved"><svg><use href="#star"/></svg>Saved</button>
       </nav>
+      <div id="diagnostics" hidden></div>
       <div id="filters" hidden>
         <select id="list" aria-label="Channel list"></select>
         <select id="day" aria-label="Guide day" hidden></select>
@@ -91,16 +125,19 @@
           <option value="1080">Full HD+</option><option value="2160">4K</option>
         </select>
         <select id="score" aria-label="Reliability">
-          <option value="0">Any reliability</option><option value="90">90%+ reliable</option>
-          <option value="99">99%+ reliable</option>
+          <option value="0">Any pass rate</option><option value="90">90%+ passed</option>
+          <option value="99">99%+ passed</option>
         </select>
+        <select id="mirrormin" aria-label="Backup streams"><option value="0">Any backups</option><option value="1">1+ backup</option><option value="2">2+ backups</option><option value="3">3+ backups</option></select>
         <button id="reset">Reset</button>
       </div>
       <div id="showing" hidden>
         <span id="matches" role="status"></span>
+        <button id="telugu-providers" hidden><svg><use href="#audio"/></svg>Telugu TV providers</button>
         <button id="export" hidden><svg><use href="#download"/></svg>Export list</button>
         <button id="reminders" hidden>Reminders</button>
       </div>
+      <div id="provider-match" hidden></div>
       <div id="viewport" hidden tabindex="0" aria-label="Channel results">
         <div id="stations"></div>
       </div>
@@ -115,6 +152,61 @@
   </main>
   <footer class="wrap"><span id="updated"></span><span id="version"></span></footer>
   <div id="toast" role="status" hidden></div>
+  <dialog id="providers" aria-labelledby="providers-title"><form method="dialog">
+    <div class="heading"><h2 id="providers-title">Watch in Telugu</h2><button class="square" aria-label="Close providers"><svg><use href="#close"/></svg></button></div>
+    <h3>Live Telugu editions on JioTV</h3>
+    <p>These channels open in JioTV. You may need its app and an eligible plan in India.</p>
+    <div class="provider-links">
+      <button type="button" id="history-tv18" data-jio="history-tv18-hd-telugu/577">History TV18 HD</button>
+      <button type="button" id="discovery-hd" data-jio="discovery-hd-telugu/3446">Discovery HD</button>
+      <button type="button" data-jio="discovery-telugu/576">Discovery</button>
+      <button type="button" id="animal-planet" data-jio="animal-planet-hd-telugu/3182">Animal Planet HD</button>
+    </div>
+    <h3>On demand in Telugu</h3>
+    <div class="provider-links">
+      <button type="button" id="bbc-earth" data-url="https://www.sonyliv.com/listing/sony-bbc-earth-shows-in-telugu-55926_9853">Sony BBC Earth shows · Sony LIV</button>
+      <button type="button" id="nat-geo" data-url="https://www.youtube.com/playlist?list=PLX88nCtzCgiSsobwKUGL-4oK8dkvGc7V8">Nat Geo India clips · YouTube</button>
+    </div>
+    <h3>HD channels with Telugu audio</h3>
+    <p>On your TV, tune to the channel and choose Audio → Telugu (తెలుగు). Numbers and audio choices depend on your plan.</p>
+    <table>
+      <thead><tr><th>Channel</th><th>Airtel</th><th>Sun Direct</th></tr></thead>
+      <tbody>
+        <tr data-link="bbc-earth"><td>Sony BBC Earth</td><td>439</td><td>955</td></tr>
+        <tr data-link="nat-geo"><td>National Geographic</td><td>423</td><td>953</td></tr>
+        <tr data-link="nat-geo"><td>Nat Geo Wild</td><td>435</td><td>959</td></tr>
+        <tr data-link="history-tv18"><td>History TV18</td><td>429</td><td>960</td></tr>
+        <tr data-link="discovery-hd"><td>Discovery</td><td>421</td><td>951</td></tr>
+        <tr data-link="animal-planet"><td>Animal Planet</td><td>427</td><td>957</td></tr>
+        <tr><td>Sony PIX</td><td>248</td><td>916</td></tr>
+        <tr data-link="cartoon-network"><td>Cartoon Network HD+</td><td>452</td><td>949</td></tr>
+        <tr><td>Disney Channel</td><td>459</td><td>—</td></tr>
+        <tr><td>Sansad TV 1</td><td>375</td><td>961</td></tr>
+        <tr><td>Sansad TV 2</td><td>—</td><td>962</td></tr>
+      </tbody>
+    </table>
+    <h3>Kids in Telugu on JioTV</h3>
+    <div class="provider-links">
+      <button type="button" id="cartoon-network" data-jio="cartoon-network-hd--telugu/1080">Cartoon Network HD+</button>
+      <button type="button" data-jio="pogo-telugu/1883">Pogo</button>
+      <button type="button" data-jio="nick-telugu/543">Nick</button>
+      <button type="button" data-jio="sonic-telugu/1242">Sonic</button>
+    </div>
+    <p>Other JioTV listings · Telugu audio unconfirmed. Check the audio menu.</p>
+    <div class="provider-links">
+      <button type="button" data-jio="sony-bbc-earth-sd/823">Sony BBC Earth SD</button>
+      <button type="button" data-jio="national-geographic-hd/1335">National Geographic HD</button>
+      <button type="button" data-jio="nat-geo-wild-hd/1332">Nat Geo Wild HD</button>
+    </div>
+    <button>Close</button>
+  </form></dialog>
+  <dialog id="tips"><form method="dialog"><h2>Search live TV</h2>
+    <p>Search a channel, show, language or source. Combine terms with filters. Try:</p>
+    <div id="examples"></div>
+    <p>Use event: to search titles in the next 7 days. Put a channel name in quotes to skip filters.</p>
+    <p>Search Telugu for channels and dubs, or audio:Telugu for explicitly labelled tracks. A pass rate shows recent checks, not guaranteed uptime.</p>
+    <button>Close</button>
+  </form></dialog>
   <dialog id="manual"><form method="dialog">
     <label>Copy this URL into your player<input readonly aria-label="Playlist URL"></label>
     <button class="primary">Done</button>
@@ -124,6 +216,11 @@
     <label>Theme<select id="theme"><option value="dark">Dark</option><option value="light">Light</option><option value="amoled">AMOLED</option></select></label>
     <label><input type="checkbox" id="lite"> Low memory · skip logos and preloading</label>
     <label><input type="checkbox" id="low"> Prefer low bandwidth playback</label>
+    <label>Home language<select id="preferred"><option value="">All languages</option></select></label>
+    <p>Choosing Telugu also selects Telugu audio when available.</p>
+    <label><input type="checkbox" id="compact"> Compact layout</label>
+    <label><input type="checkbox" id="tv-mode"> TV mode · larger controls</label>
+    <label id="preview-setting"><input type="checkbox" id="previews"> Muted previews on hover or focus</label>
     <p>Desktop player: F fullscreen, P mini-player, A audio, S subtitles, Esc close.</p>
     <button class="primary">Done</button>
   </form></dialog>
@@ -141,8 +238,13 @@
     <div id="alert-list"></div><button>Done</button>
   </form></dialog>
   <dialog id="web-player" aria-labelledby="web-title"><form method="dialog">
-    <h2 id="web-title"></h2><video controls playsinline></video><p id="playback-state"></p>
-    <div class="actions"><button type="button" id="open-m3u">Save M3U</button><button>Close</button></div>
+    <div class="heading"><h2 id="web-title"></h2><button class="square" aria-label="Close player"><svg><use href="#close"/></svg></button></div>
+    <video controls playsinline></video><p id="playback-state" role="status"></p>
+    <div class="actions"><select id="audio-track" hidden aria-label="Audio track"></select>
+      <button type="button" id="next-stream"><svg><use href="#next"/></svg>Next stream</button>
+      <button type="button" id="pip-mode" hidden><svg><use href="#pip"/></svg>Mini player</button>
+      <button type="button" id="open-m3u"><svg><use href="#download"/></svg>Save M3U</button>
+      <button type="button" id="retry" hidden>Retry</button></div>
   </form></dialog>
 </body>
 </html>

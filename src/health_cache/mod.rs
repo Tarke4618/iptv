@@ -92,6 +92,12 @@ impl HealthCache {
             .is_some_and(|r| r.history & 0b111 != 0)
     }
 
+    pub(crate) fn was_offline(&self, url: &str) -> bool {
+        self.data
+            .get(&crate::fingerprint(url.as_bytes()))
+            .is_some_and(|r| r.history != 0 && r.history & 1 == 0)
+    }
+
     pub fn mark_alive(&self, url: &str) {
         self.observe(url, Some(0));
     }

@@ -21,6 +21,7 @@ async fn published_files_follow_the_flags_and_the_index() {
     let checks = Arc::new(AtomicUsize::new(0));
     let count = checks.clone();
     let publisher = tokio::spawn(async move {
+        let packet = "G".repeat(188);
         loop {
             let (mut socket, _) = server.accept().await.unwrap();
             let mut request = String::new();
@@ -37,12 +38,25 @@ async fn published_files_follow_the_flags_and_the_index() {
                         "#EXTINF:-1 tvg-language=\"tel\" group-title=\"News\",తెలుగు వార్తలు\n/b\n",
                         "#EXTINF:-1 tvg-language=\"Telugu\" group-title=\"News\",తెలుగు వార్తలు\n/c\n",
                         "#EXTINF:-1 tvg-language=\"tel\" group-title=\"News\",తెలుగు వార్తలు\n/d\n",
-                        "#EXTINF:-1 tvg-language=\"eng\" group-title=\"News;Sports\",News Network\n/e\n",
+                        "#EXTINF:-1 tvg-id=\"News.in\" tvg-country=\"India\" tvg-language=\"eng\" group-title=\"News;Sports\",News Network\n/e\n",
                         "#EXTINF:-1 tvg-language=\"eng\",Not available\n/missing\n"
                     ),
                 ),
                 "/missing" => ("404 Not Found", ""),
-                "/media.ts" => ("200 OK", "media"),
+                "/e" => {
+                    count.fetch_add(1, Ordering::Relaxed);
+                    (
+                        "200 OK",
+                        concat!(
+                            "#EXTM3U\n#EXT-X-MEDIA:GROUP-ID=\"a\",TYPE=AUDIO,NAME=\"Spanish\",LANGUAGE=\"es-MX\",DEFAULT=YES\n",
+                            "#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID=\"a\",NAME=\"తెలుగు\",LANGUAGE=\"te-IN\",URI=\"telugu.m3u8\"\n",
+                            "#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID=\"unused\",NAME=\"Hindi\",LANGUAGE=\"hin\"\n",
+                            "#EXT-X-STREAM-INF:BANDWIDTH=100,AUDIO=\"a\"\nvideo.m3u8\n"
+                        ),
+                    )
+                }
+                "/video.m3u8" | "/telugu.m3u8" => ("200 OK", "#EXTM3U\n#EXTINF:2,\nmedia.ts\n"),
+                "/media.ts" => ("200 OK", packet.as_str()),
                 _ => {
                     count.fetch_add(1, Ordering::Relaxed);
                     ("200 OK", "#EXTM3U\n#EXTINF:2,\nmedia.ts\n")
@@ -60,6 +74,14 @@ async fn published_files_follow_the_flags_and_the_index() {
         ..Default::default()
     }];
     config.playlist_directories.clear();
+    config.station_overrides.insert(
+        "News.in".into(),
+        iptv_aggregator::identity::Correction {
+            name: "News World".into(),
+            aliases: vec!["Noticias".into()],
+            ..Default::default()
+        },
+    );
     let config_path = tmp.path().join("config.json");
     fs::write(&config_path, serde_json::to_vec(&config).unwrap()).unwrap();
     let run = |flags: &[&str]| {
@@ -99,6 +121,10 @@ async fn published_files_follow_the_flags_and_the_index() {
     assert_eq!(idx["metrics"]["checked"], 6);
     assert_eq!(idx["metrics"]["live"], 5);
     assert_eq!(idx["stations"]["count"], 2);
+    assert_eq!(idx["stations"]["with_backups"], 1);
+    assert_eq!(idx["stations"]["multiple_hosts"], 0);
+    assert_eq!(idx["country_aliases"]["India"], "IN");
+    assert_eq!(read("countries/india.m3u"), read("countries/in.m3u"));
     let compressed = fs::read(root.join("playlists/channels.json.gz")).unwrap();
     let stations: Vec<Value> =
         serde_json::from_reader(flate2::read::GzDecoder::new(&compressed[..])).unwrap();
@@ -106,6 +132,25 @@ async fn published_files_follow_the_flags_and_the_index() {
     assert_eq!(tel["streams"].as_array().unwrap().len(), 4);
     assert_eq!(tel["streams"][0]["checks"], 1);
     assert_eq!(tel["streams"][0]["score"], 100);
+    let news = stations.iter().find(|s| s["name"] == "News World").unwrap();
+    assert_eq!(news["language"], "English");
+    assert_eq!(
+        news["streams"][0]["audio"],
+        serde_json::json!(["Spanish", "Telugu"])
+    );
+    assert_eq!(idx["special"]["telugu_hub"]["count"], 4);
+    assert_eq!(idx["special"]["telugu_multi_audio"]["count"], 1);
+    assert!(
+        read("special/telugu_multi_audio.m3u")
+            .contains("#EXTVLCOPT:audio-language=tel,te,Telugu\n")
+    );
+    assert!(
+        news["aliases"]
+            .as_array()
+            .unwrap()
+            .contains(&Value::from("Noticias"))
+    );
+    assert_eq!(news["previous"].as_array().unwrap().len(), 1);
     for (name, expected) in [
         ("all.m3u", 4),
         ("categories/news.m3u", 4),
@@ -119,10 +164,30 @@ async fn published_files_follow_the_flags_and_the_index() {
     }
     assert!(!tmp.path().join("cache").exists());
     assert!(root.join("cache/health_cache.json").is_file());
+    config
+        .station_overrides
+        .get_mut("News.in")
+        .unwrap()
+        .language = "Spanish".into();
+    fs::write(&config_path, serde_json::to_vec(&config).unwrap()).unwrap();
+    run(&[]);
+    assert_eq!(
+        index()["source_history"]["Test"][0],
+        serde_json::json!([5, 6])
+    );
+    let next: Vec<Value> = serde_json::from_reader(flate2::read::GzDecoder::new(
+        fs::File::open(root.join("playlists/channels.json.gz")).unwrap(),
+    ))
+    .unwrap();
+    let corrected = next.iter().find(|s| s["name"] == "News World").unwrap();
+    assert_eq!(corrected["language"], "Spanish");
+    assert_ne!(news["id"], corrected["id"]);
+    let previous = corrected["previous"].as_array().unwrap();
+    assert!(previous.contains(&news["id"]) && previous.contains(&news["previous"][0]));
     config.verify_streams = false;
     fs::write(config_path, serde_json::to_vec(&config).unwrap()).unwrap();
     run(&[]);
-    assert_eq!(checks.load(Ordering::Relaxed), 5);
+    assert_eq!(checks.load(Ordering::Relaxed), 10);
     assert_eq!(index()["verified"], false);
     publisher.abort();
 }

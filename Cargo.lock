@@ -774,6 +774,12 @@ dependencies = [
 ]
 
 [[package]]
+name = "deunicode"
+version = "1.6.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "abd57806937c9cc163efc8ea3910e00a62e2aeb0b8119f1793a978088f8f6b04"
+
+[[package]]
 name = "digest"
 version = "0.11.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1845,12 +1851,14 @@ dependencies = [
  "chrono",
  "clap",
  "dashmap",
+ "deunicode",
  "flate2",
  "futures-util",
  "indicatif",
  "mimalloc",
  "regex",
  "reqwest",
+ "rust_iso3166",
  "scraper",
  "serde",
  "serde_json",
@@ -3081,6 +3089,17 @@ dependencies = [
  "hashlink",
  "libsqlite3-sys",
  "smallvec",
+]
+
+[[package]]
+name = "rust_iso3166"
+version = "0.2.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "14527538ee75e1937267e5d9c9808bce0680e6051d4ee05eb9efca77e6ee801a"
+dependencies = [
+ "js-sys",
+ "phf",
+ "wasm-bindgen",
 ]
 
 [[package]]

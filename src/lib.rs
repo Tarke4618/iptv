@@ -9,6 +9,7 @@ pub mod deduplicator;
 pub mod eja_tv;
 pub mod geo_blocked;
 pub mod health_cache;
+pub mod identity;
 pub mod iptv_org;
 pub mod jio_service;
 pub mod language_classifier;
@@ -97,6 +98,13 @@ pub struct BuildMetrics {
     pub import_ms: u64,
     pub verify_ms: u64,
     pub peak_workers: usize,
+    pub discovered_urls: usize,
+    pub recovered_urls: usize,
+    pub restricted: usize,
+    pub throttled: usize,
+    pub missing: usize,
+    pub repaired: usize,
+    pub backup_candidates: usize,
 }
 
 #[derive(Default)]
@@ -166,18 +174,26 @@ pub async fn run_build(
         .with_feed_cache(root.join("cache/feeds"));
     let crawler = EjaTvCrawler::new(config.clone(), classifier.clone());
     let (mut channels, inventory) = parser
-        .collect_parallel(&classifier, async {
-            if options.feeds_only {
-                Ok(Vec::new())
-            } else {
-                crawler.crawl_all().await
-            }
-        })
+        .collect_parallel(
+            &classifier,
+            config.iptv_org_streams && !options.feeds_only,
+            async {
+                if options.feeds_only {
+                    Ok(Vec::new())
+                } else {
+                    crawler.crawl_all().await
+                }
+            },
+        )
         .await?;
     for channel in &mut channels {
         classifier.enrich_channel(channel);
     }
-    drop(classifier);
+    let mut corrections = config.station_overrides.clone();
+    for fix in corrections.values_mut() {
+        fix.language = classifier.normalize_language(&fix.language);
+    }
+    identity::prepare(&mut channels, &corrections, config.deduplicate_channels);
     let mut metrics = BuildMetrics {
         import_ms: start_time.elapsed().as_millis() as u64,
         cached_feeds: parser.cache_hits(),
@@ -207,7 +223,15 @@ pub async fn run_build(
             .await?;
         metrics.verify_ms = start.elapsed().as_millis() as u64;
         metrics.live = channels.len();
+        for ch in &mut channels {
+            for track in &mut ch.audio_tracks {
+                if !track.language.is_empty() {
+                    track.language = classifier.normalize_language(&track.language);
+                }
+            }
+        }
     }
+    drop(classifier);
     ensure!(
         !channels.is_empty(),
         "No usable streams found. Previous playlists were kept."

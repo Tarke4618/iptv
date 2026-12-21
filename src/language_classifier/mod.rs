@@ -3,6 +3,17 @@ use crate::models::Channel;
 use dashmap::DashSet;
 use std::collections::HashMap;
 
+pub(crate) fn telugu_label(value: &str) -> bool {
+    let code = value
+        .trim()
+        .split(['-', '_', ' ', '('])
+        .next()
+        .unwrap_or_default();
+    ["te", "tel", "Telugu", "తెలుగు"]
+        .iter()
+        .any(|v| code.eq_ignore_ascii_case(v))
+}
+
 #[derive(Clone)]
 pub struct LanguageClassifier {
     // Language detection patterns (positive keywords)
@@ -183,6 +194,7 @@ impl LanguageClassifier {
                 "aradana".to_string(),
                 "kushi tv".to_string(),
                 "teluguone".to_string(),
+                "tolly tv".to_string(),
                 "dd yadagiri".to_string(),
                 "dd saptagiri".to_string(),
             ],
@@ -646,6 +658,16 @@ impl LanguageClassifier {
     }
 
     pub fn classify_channel(&self, channel: &mut Channel) {
+        // Preserve multilingual hints before selecting the primary language.
+        let mut tags = channel
+            .language
+            .split([';', ',', '|'])
+            .map(str::trim)
+            .filter(|t| !t.is_empty());
+        if tags.clone().any(telugu_label) {
+            channel.explicit_telugu = true;
+            channel.probe_telugu |= tags.any(|tag| !telugu_label(tag));
+        }
         (channel.language, channel.country) = self.classify_with_id(
             &channel.name,
             &channel.language,
@@ -716,6 +738,15 @@ impl LanguageClassifier {
             }
         }
         let country_lower = country.to_lowercase();
+        // These are separate language editions of the same Indian broadcaster.
+        if matches!(country_lower.as_str(), "in" | "india") {
+            match name_lower.trim() {
+                "svbc 2" => return finish("Tamil".into()),
+                "svbc 3" => return finish("Kannada".into()),
+                "svbc 4" => return finish("Hindi".into()),
+                _ => {}
+            }
+        }
 
         // 3. Score each language based on positive patterns
         let mut scores: HashMap<String, i32> = HashMap::new();
@@ -769,7 +800,7 @@ impl LanguageClassifier {
         match tag {
             "en" => "English".into(),
             "hi" => "Hindi".into(),
-            "te" => "Telugu".into(),
+            "te" | "tel" | "తెలుగు" => "Telugu".into(),
             "ta" => "Tamil".into(),
             "ml" => "Malayalam".into(),
             "kn" => "Kannada".into(),
@@ -949,8 +980,8 @@ impl LanguageClassifier {
 }
 
 fn keyword(text: &str, pattern: &str) -> bool {
-    // Short station names such as RT and ETV must not match "sports" and "NetVision".
-    if pattern.len() > 3 {
+    // "T News" is a station, not the suffix of "Entertainment News" or "SBT News".
+    if pattern.len() > 3 && pattern != "t news" {
         return text.contains(pattern);
     }
     text.match_indices(pattern).any(|(i, _)| {
@@ -998,5 +1029,14 @@ mod tests {
             "Italian"
         );
         assert_eq!(classifier.classify("ETV", "", "News", "IN").0, "Telugu");
+        assert_eq!(classifier.classify("T News", "", "", "IN").0, "Telugu");
+        assert_eq!(
+            classifier
+                .classify("SBT News", "", "Entertainment News", "BR")
+                .0,
+            "Portuguese"
+        );
+        assert_eq!(classifier.classify("SVBC 2", "", "", "IN").0, "Tamil");
+        assert_eq!(classifier.classify("SVBC 3", "", "", "India").0, "Kannada");
     }
 }

@@ -10,7 +10,7 @@ const names = {
 };
 const groups = { languages: "Language", countries: "Country", categories: "Category", special: "Collection", searches: "Search", sources: "Source" };
 const region = typeof Intl.DisplayNames === "function" && new Intl.DisplayNames(["en"], { type: "region" });
-let tab = "featured", limit = 40, local = false, busy = false, discovered = null;
+let tab = "home", limit = 40, local = false, busy = false, discovered = null;
 let entries = [], library = null, webRoot = base, timer;
 let saved = new Set();
 try { saved = new Set(JSON.parse(localStorage.getItem("saved") || "[]")); } catch { /* private window */ }
@@ -90,9 +90,10 @@ function button(symbol, label, handler, style = "square") {
   btn.append(icon(symbol));
   if (style !== "square") btn.append(label);
   btn.onclick = async () => {
-    btn.disabled = true;
+    if (btn.hasAttribute("aria-busy")) return;
+    btn.setAttribute("aria-busy","true");
     try { await handler(); } catch (e) { fail(e); }
-    finally { btn.disabled = false; }
+    finally { btn.removeAttribute("aria-busy"); }
   };
   return btn;
 }
@@ -102,7 +103,7 @@ function actions(item, hero = false) {
   const source = item.group === "sources";
   if (!local || source) {
     controls.append(button(hero ? "link" : "copy", hero ? "Copy URL" : `Copy URL for ${item.name}`,
-      () => copy(item.url), hero ? "primary" : "square"));
+      () => copy(!native && item.path && !source ? webRoot+item.path : item.url), hero ? "primary" : "square"));
   }
   if (!source && item.count !== 0) {
     controls.append(button("download", hero ? "Download" : `Download ${item.name}`,
@@ -139,26 +140,47 @@ function row(original, searching) {
   let desc = item.count == null ? "M3U playlist" : `${fmt(item.count)} stream${item.count === 1 ? "" : "s"}`;
   if (item.group === "sources") {
     desc = item.imported == null ? new URL(item.url).hostname :
+      !library.verified ? `${fmt(item.imported)} imported · Unverified` :
       `${fmt(item.alive)} verified · ${fmt(item.imported)} imported · ${fmt(item.exclusive_verified || 0)} exclusive`;
   } else if (searching || tab === "saved") {
     desc = `${groups[item.group]} · ${desc}`;
   }
   info.append(element("strong", item.name), element("small", desc));
+  const history=item.group==="sources" && library.verified && library.source_history?.[item.source];
+  if (history?.length) {
+    const values=[[item.alive,item.imported],...history].reverse();
+    const trend=values.map(([alive,n])=>n ? `${Math.floor(100*alive/n)}%` : "—");
+    const line=element("small",`Yield  ${trend.join(" → ")}`,"trend");
+    line.title="Verified / imported for the last builds, oldest first. A dash means zero imports.";
+    info.append(line);
+  }
   const card = element("article", null, "row");
   card.append(tile, info, actions(item));
   return card;
 }
 
 function render() {
+  const home = tab === "home";
+  const section = ["channels","guide","favorites"].includes(tab) ? tab : home ? "home" : "featured";
+  $("home").hidden = !home;
+  $("catalog").hidden = home;
+  $("collection").hidden = $("tabs").hidden = section !== "featured";
+  $("diagnostics").hidden = tab !== "sources";
+  $("search-help").hidden = section === "featured";
+  $("library").textContent = ({channels:"Live TV",guide:"TV Guide",favorites:"Favorites"})[tab] || "Playlists";
+  for (const btn of $("primary").children) btn.setAttribute("aria-pressed",btn.dataset.tab===section);
+  for (const btn of $("tabs").children) btn.setAttribute("aria-pressed",btn.dataset.tab===tab);
   if (watch.render()) return;
+  if (home) { if (library) homePage.render(); return; }
+  if (tab === "sources" && library) dashboard(library);
   const q = $("query").value.trim().toLowerCase();
   let results;
   if (q && tab === "featured") {
     results = entries;
   } else if (tab === "featured") {
-    results = ["special/sports_live", "categories/News", "special/fast_movies_tv", "categories/Music",
+    results = ["special/telugu_tested", "special/telugu_multi_audio", "special/telugu_hub_backups", "special/sports_live", "categories/News", "special/fast_movies_tv", "categories/Music",
       "special/hd_1080p", "special/multi_audio", "categories/Movies", "special/with_backups"]
-      .map(key => entries.find(item => item.id.toLowerCase() === key.toLowerCase())).filter(Boolean);
+      .map(key => entries.find(item => item.id.toLowerCase() === key.toLowerCase())).filter(item=>item?.count);
   } else if (tab === "saved") {
     results = entries.filter(item => saved.has(item.key));
   } else if (tab === "sources" && discovered) {
@@ -180,6 +202,35 @@ function render() {
   }
 }
 
+let pendingCoverage;
+function dashboard(data) {
+  const m=data.metrics || {}, s=data.stations || {};
+  if (data.verified && data.stations && s.with_backups==null && pendingCoverage!==s) {
+    pendingCoverage=s;
+    watch.coverage().then(stats=>{
+      if (library!==data) return;
+      Object.assign(s,stats);
+      if (tab==="sources") dashboard(data);
+    }).catch(()=>{ if (pendingCoverage===s) pendingCoverage=null; });
+  }
+  const counters=[
+    ["Productive feeds",Object.values(data.sources).filter(row=>row.alive>0).length],
+    ["URLs checked",m.checked],["Verified URLs",m.live],["New to rotation",m.discovered_urls],
+    ["Recovered",m.recovered_urls],["Renditions rescued",m.repaired],
+    ["With backups",s.with_backups],["Multiple hosts",s.multiple_hosts],
+    ["Single stream",s.with_backups!=null ? s.count-s.with_backups : null],
+    ["Access denied",m.restricted],["Throttled",m.throttled],["Not found",m.missing],
+    ["Backup targets",m.backup_candidates],["No imports",Object.values(data.sources).filter(row=>!row.imported).length],
+    ["No verified URLs",Object.values(data.sources).filter(row=>row.imported && !row.alive).length]
+  ];
+  const items=counters.filter(([,v])=>v!=null && data.verified).map(([label,value])=>{
+    const item=element("div");
+    item.append(element("small",label), element("strong",fmt(value)));
+    return item;
+  });
+  $("diagnostics").replaceChildren(...items);
+}
+
 function display(data, onDevice) {
   if (!data?.special?.all || !data.total_channels) throw new Error("No playlists in this library.");
   const list = [];
@@ -195,22 +246,37 @@ function display(data, onDevice) {
     list.push(...items);
   }
   entries = list;
+  for (const [label,code] of Object.entries(data.country_aliases||{})) {
+    const old=`${base}countries/${label.replace(/[^a-zA-Z0-9_-]+/g,"_").toLowerCase()}.m3u`;
+    if (data.countries[code] && saved.delete(old)) saved.add(data.countries[code].url);
+  }
   library = data;
   local = onDevice;
   discovered = null;
   $("origin").value = local ? "local" : "public";
   $("status").textContent = `${local ? "On device" : "Published"} · ${data.verified === false ? "Unverified" : "Verified"} M3U`;
-  $("summary").textContent = `${fmt(data.total_channels)}\u00a0streams  ·  ${Object.keys(data.languages).length}\u00a0languages  ·  ${Object.keys(data.countries).length}\u00a0regions`;
+  watch.catalog(data);
+  $("summary").textContent = `${fmt(data.total_channels)}\u00a0streams  ·  ${Object.keys(data.languages).length}\u00a0languages  ·  ${$("country").options.length-1}\u00a0regions`;
   $("hero-actions").replaceChildren(...actions(entries.find(item => item.id === "special/all"), true).children);
   if (data.stations) {
-    $("hero-actions").prepend(button("play","Watch live", () => $("tabs").querySelector('[data-tab="channels"]').click(),"primary"));
+    $("hero-actions").prepend(button("play","Watch live", () => navigate("channels"),"primary"));
     $("hero-actions").querySelector('[title="Copy URL"]')?.classList.replace("primary","secondary");
   }
   $("updated").textContent = data.generated_at ? `Updated ${new Date(data.generated_at).toLocaleString()}` : "Scheduled every 12 hours";
   $("version").textContent = `IPTV Aggregator ${data.version}`;
-  watch.catalog(data);
-  render();
+  if (openTelugu) showTelugu();
+  else render();
 }
+
+let openTelugu=location.hash==="#telugu";
+function showTelugu() {
+  openTelugu=false;
+  navigate("channels",{filters:library.special.telugu_tested ? {list:"telugu"} : {language:"Telugu"}});
+}
+window.addEventListener("hashchange",()=>{
+  openTelugu=location.hash==="#telugu";
+  if (openTelugu && library) showTelugu();
+});
 
 async function load(onDevice = false, background = false) {
   if (busy) return;
@@ -232,7 +298,8 @@ async function load(onDevice = false, background = false) {
     if (background && (local || busy)) return;
     if (!data?.special?.all || !data.total_channels) throw new Error("Empty catalog");
     if (!onDevice) watch.store("index", { data, webRoot });
-    if (background && library?.generated_at === data.generated_at) {
+    if (background && library?.generated_at === data.generated_at &&
+        library.special.telugu_tested?.checked_at===data.special.telugu_tested?.checked_at) {
       $("status").textContent = "Published · Verified M3U";
     } else display(data, onDevice);
   } catch (e) {
@@ -245,20 +312,51 @@ async function load(onDevice = false, background = false) {
 
 $("refresh").onclick = () => load(local);
 $("origin").onchange = () => load($("origin").value === "local");
-$("query").oninput = () => { limit = 40; render(); };
+$("telugu-providers").onclick=()=>$("providers").showModal();
+for (const link of document.querySelectorAll("#providers [data-jio], #providers [data-url]")) {
+  link.append(icon("link"));
+  link.onclick=async()=>{
+    const url=link.dataset.url || `https://www.jiotv.com/live-channel/${link.dataset.jio}`;
+    if (!native) window.open(url,"_blank","noopener,noreferrer");
+    else {
+      try { await native.invoke("open_provider",{url}); }
+      catch { $("providers").close(); await copy(url); }
+    }
+  };
+}
+$("query").oninput = () => {
+  const text=$("query").value;
+  if (["home","channels"].includes(tab) && /^(event|program):/i.test(text)) navigate("guide",{text,filters:{day:"week"}});
+  else if (tab==="home" && text) navigate("channels",{text});
+  else {limit = 40; render();}
+};
 $("backups").onchange = render;
 $("more").onclick = () => { limit += 60; render(); };
-$("tabs").onclick = e => {
-  const next = e.target.closest("[data-tab]");
-  if (!next) return;
-  tab = next.dataset.tab;
-  for (const btn of $("tabs").children) btn.setAttribute("aria-pressed", btn === next);
-  $("query").value = "";
-  $("query").placeholder = ({featured:"Search playlists and sources", channels:"Channel, language or source", guide:"Search programs and channels"})[tab] || `Search ${tab}`;
-  $("query").setAttribute("aria-label",$("query").placeholder);
+function navigate(next, options={}) {
+  playback.stopPreview();
+  tab = next;
+  watch.resetFilters();
+  if (next==="favorites") $("list").value="0";
+  for (const [name,value] of Object.entries(options.filters||{})) $(name).value=value;
+  $("query").value = options.text || "";
+  searchLabel();
   limit = 40;
+  window.scrollTo(0,0);
   render();
-};
+}
+function searchLabel() {
+  const label=({home:"Search channels and shows", featured:"Search playlists and sources", channels:"Search channels and shows", guide:"Search programs and channels"})[tab] || `Search ${tab}`;
+  $("query").placeholder=matchMedia("(max-width: 610px)").matches ? "Search" : label;
+  $("query").setAttribute("aria-label",label);
+}
+window.addEventListener("resize",searchLabel);
+searchLabel();
+document.querySelector("header").addEventListener("click",onNavigate);
+$("tabs").addEventListener("click",onNavigate);
+function onNavigate(e) {
+  const next=e.target.closest("[data-tab]");
+  if (next) navigate(next.dataset.tab);
+}
 if (native) {
   $("origin").hidden = $("build").hidden = false;
   $("build").onclick = async () => {
@@ -284,7 +382,7 @@ if (native) {
 }
 window.addEventListener("DOMContentLoaded", () => {
   const cache = watch.read("index", null);
-  if (cache?.data?.special?.all) {
+  if (cache?.data?.special?.all && (!openTelugu || cache.data.special.telugu_tested)) {
     webRoot = cache.webRoot;
     display(cache.data,false);
     $("status").textContent = "Cached · Published library";

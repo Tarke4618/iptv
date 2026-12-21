@@ -44,8 +44,11 @@ impl Lane {
 }
 
 pub(super) struct Schedule {
+    telugu: Lane,
     returning: Lane,
     discovery: Lane,
+    repair: Lane,
+    pub(super) backup_candidates: usize,
     active: Vec<usize>,
     limits: Vec<usize>,
     streak: Vec<usize>,
@@ -54,20 +57,46 @@ pub(super) struct Schedule {
 
 impl Schedule {
     pub(super) fn new(channels: Vec<Channel>, previous: &HashSet<String>) -> Self {
-        let mut hosts = HashMap::<String, (VecDeque<Channel>, VecDeque<Channel>)>::new();
+        let mut hosts = HashMap::<String, [VecDeque<Channel>; 4]>::new();
         let total = channels.len();
         let mut returning_count = 0;
+        let mut backup_candidates = 0;
+        let mut coverage = HashMap::<String, HashSet<String>>::new();
+        for ch in &channels {
+            if !ch.station.id.is_empty()
+                && previous.contains(&ch.stream_url)
+                && let Ok(url) = Url::parse(&ch.stream_url)
+                && let Some(host) = url.host_str()
+            {
+                coverage
+                    .entry(ch.station.id.clone())
+                    .or_default()
+                    .insert(host.into());
+            }
+        }
+        let mut targeted = HashSet::new();
         for ch in channels {
             let host = Url::parse(&ch.stream_url)
                 .ok()
                 .and_then(|u| u.host_str().map(str::to_owned))
                 .unwrap_or_default();
-            let (returning, discovery) = hosts.entry(host).or_default();
-            if previous.contains(&ch.stream_url) {
+            let needs_backup = coverage
+                .get(&ch.station.id)
+                .is_some_and(|known| known.len() == 1 && !known.contains(&host));
+            let [returning, discovery, repair, telugu] = hosts.entry(host).or_default();
+            let lane = if previous.contains(&ch.stream_url) {
                 returning_count += 1;
-                returning.push_back(ch);
+                returning
+            } else if needs_backup && targeted.insert(ch.station.id.clone()) {
+                backup_candidates += 1;
+                repair
             } else {
-                discovery.push_back(ch);
+                discovery
+            };
+            if ch.language == "Telugu" || ch.explicit_telugu || ch.probe_telugu {
+                telugu.push_back(ch);
+            } else {
+                lane.push_back(ch);
             }
         }
 
@@ -77,16 +106,27 @@ impl Schedule {
             hosts.len()
         );
         let mut schedule = Self {
+            telugu: Lane::default(),
             returning: Lane::default(),
             discovery: Lane::default(),
+            repair: Lane::default(),
+            backup_candidates,
             active: vec![0; hosts.len()],
             limits: vec![PER_HOST; hosts.len()],
             streak: vec![0; hosts.len()],
             started: 0,
         };
         let mut queues: Vec<_> = hosts.into_values().collect();
-        queues.sort_unstable_by_key(|(r, d)| std::cmp::Reverse(r.len() + d.len()));
-        for (host, (returning, discovery)) in queues.into_iter().enumerate() {
+        queues.sort_unstable_by_key(|q| {
+            std::cmp::Reverse(q.iter().map(VecDeque::len).sum::<usize>())
+        });
+        for (host, [returning, discovery, repair, telugu]) in queues.into_iter().enumerate() {
+            if !telugu.is_empty() {
+                schedule.telugu.push(HostQueue {
+                    host,
+                    channels: telugu,
+                });
+            }
             if !returning.is_empty() {
                 schedule.returning.push(HostQueue {
                     host,
@@ -99,24 +139,45 @@ impl Schedule {
                     channels: discovery,
                 });
             }
+            if !repair.is_empty() {
+                schedule.repair.push(HostQueue {
+                    host,
+                    channels: repair,
+                });
+            }
         }
         schedule
     }
 
     pub(super) fn next(&mut self) -> Option<(usize, Channel)> {
+        // Give Telugu routes an early turn even on a short on-device build.
+        // The host budget is shared with the other lanes, including retries.
+        if self.started.is_multiple_of(5)
+            && let Some(job) = self.telugu.next(&mut self.active, &self.limits, false)
+        {
+            self.started += 1;
+            return Some(job);
+        }
         // Give every fourth start to discovery. Either queue can use an idle slot
         // if the other is exhausted or its remaining hosts are at capacity.
-        let (first, second) = if self.started % DISCOVERY_INTERVAL == DISCOVERY_INTERVAL - 1 {
-            (&mut self.discovery, &mut self.returning)
+        let (first, second, third) = if self.started % DISCOVERY_INTERVAL == DISCOVERY_INTERVAL - 1
+        {
+            if (self.started / DISCOVERY_INTERVAL).is_multiple_of(2) {
+                (&mut self.repair, &mut self.discovery, &mut self.returning)
+            } else {
+                (&mut self.discovery, &mut self.repair, &mut self.returning)
+            }
         } else {
-            (&mut self.returning, &mut self.discovery)
+            (&mut self.returning, &mut self.repair, &mut self.discovery)
         };
         // Keep high-volume CDNs busy without having to cycle through thousands
         // of smaller hosts first. Use an interval coprime with discovery.
         let bulk = self.started.is_multiple_of(3);
         let job = first
             .next(&mut self.active, &self.limits, bulk)
-            .or_else(|| second.next(&mut self.active, &self.limits, bulk))?;
+            .or_else(|| second.next(&mut self.active, &self.limits, bulk))
+            .or_else(|| third.next(&mut self.active, &self.limits, bulk))
+            .or_else(|| self.telugu.next(&mut self.active, &self.limits, bulk))?;
         self.started += 1;
         Some(job)
     }
@@ -175,6 +236,41 @@ mod tests {
             String::new(),
             String::new(),
         )
+    }
+
+    #[test]
+    fn telugu_starts_early_but_shares_host_backpressure() {
+        let mut channels: Vec<_> = (0..16).map(|i| channel("busy.test", i)).collect();
+        let past = channels.iter().map(|c| c.stream_url.clone()).collect();
+        for row in &mut channels[10..] {
+            row.language = "Telugu".into();
+        }
+        let mut schedule = Schedule::new(channels, &past);
+        assert_eq!(schedule.next().unwrap().1.language, "Telugu");
+        assert_eq!(schedule.next().unwrap().1.language, "");
+        assert_eq!(std::iter::from_fn(|| schedule.next()).count(), PER_HOST - 2);
+    }
+
+    #[test]
+    fn targets_one_missing_host_without_starving_new_stations() {
+        let mut channels: Vec<_> = (0..7).map(|n| channel("cdn.test", n)).collect();
+        channels[0].station.id = "news".into();
+        let past = channels.iter().map(|ch| ch.stream_url.clone()).collect();
+        channels.push(channel("new.test", 1));
+        for n in 2..4 {
+            let mut ch = channel("new.test", n);
+            ch.station.id = "news".into();
+            channels.push(ch);
+        }
+        let mut schedule = Schedule::new(channels, &past);
+        assert_eq!(schedule.backup_candidates, 1);
+        let mut order = Vec::new();
+        while let Some((host, ch)) = schedule.next() {
+            order.push(ch.stream_url);
+            schedule.finished(host, true, false);
+        }
+        assert_eq!(order[3], "https://new.test/2");
+        assert_eq!(order[7], "https://new.test/1");
     }
 
     #[test]
