@@ -1,3 +1,5 @@
 #EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz"
-#EXTINF:-1 tvg-id="BNC (Black News Channel)" tvg-name="BNC" tvg-logo="https://image.xumo.com/v1/channels/channel/9999960/248x140.png?type=channelTile" tvg-country="United States" tvg-language="English" group-title="USA REDBOX",BNC [1080p]
+#EXTINF:-1 tvg-id="BNC (Black News Channel)" tvg-name="BNC" tvg-logo="https://image.xumo.com/v1/channels/channel/9999960/248x140.png?type=channelTile" tvg-country="US" tvg-language="English" group-title="USA REDBOX",BNC [1080p]
 http://redbox-blacknewschannel-xumo.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Shout! Factory TV" tvg-name="Shout! Factory TV [Mirror 3]" tvg-logo="http://image.xumo.com/v1/channels/channel/9999265/300x300.png?type=smartCast_channelTile" tvg-country="US" tvg-language="English" group-title="USA REDBOX",Shout! Factory TV [Mirror 3]
+http://shoutfactory-redbox.amagi.tv/playlist.m3u8

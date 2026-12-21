@@ -1,13 +1,13 @@
 #EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz"
-#EXTINF:-1 tvg-id="US4900004KP" tvg-name="Amazon Live" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4900004KP_20261204T021928SQUARE.png" tvg-country="United States" tvg-language="English" group-title="Home & Food",Amazon Live [1080p]
-https://jmp2.uk/stvp-US4900004KP
-#EXTINF:-1 tvg-id="AmazonSat.br@SD" tvg-name="Amazon Sat" tvg-logo="https://i.imgur.com/7rjCS5i.png" tvg-country="BR" tvg-language="Portuguese" group-title="Undefined",Amazon Sat
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6afb4420edcb10e3905207ea" tvg-name="Amazon Live" tvg-logo="https://provider-static.plex.tv/epg/cms/production/0b23dd28-70b0-4b3e-a23e-ca0c799f8b53/7062_-_US_-_Amazon_Live_x_Plex_Partnership_Logo_Full_ColorWHTTEXT.png" tvg-country="US" tvg-language="English" group-title="United States",Amazon Live [1080p]
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6afb4420edcb10e3905207ea/?X-Plex-Token=kmvy52C7837vyZMvTGW5
+#EXTINF:-1 tvg-id="AmazonSat.br@SD" tvg-name="Amazon Sat" tvg-logo="https://i.imgur.com/7rjCS5i.png" tvg-country="BR" tvg-language="Portuguese" group-title="Unclassified",Amazon Sat
 https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
 #EXTINF:-1 tvg-id="AmazonicaTV.pe@SD" tvg-name="Amazonica TV" tvg-logo="https://i.imgur.com/22ebHAX.jpeg" tvg-country="PE" tvg-language="Spanish" group-title="General",Amazonica TV [480p]
 https://live-evg8.tv360.bitel.com.pe/bitel/amazonicatvSRT/playlist.m3u8
+#EXTINF:-1 tvg-id="AmazonicaTV.pe@SD" tvg-name="Amazonica TV [Mirror 2]" tvg-logo="https://i.imgur.com/22ebHAX.jpeg" tvg-country="PE" tvg-language="Spanish" group-title="General",Amazonica TV [Mirror 2]
+https://videoserver.tmcreativos.com:19360/amazonicatv/amazonicatv.m3u8
 #EXTINF:-1 tvg-id="Teleamazonas.ec@Quito" tvg-name="Teleamazonas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Teleamazonas_Logo.png/960px-Teleamazonas_Logo.png" tvg-country="EC" tvg-language="Spanish" group-title="General",Teleamazonas [1080p]
 http://45.224.97.181:9999/Teleamazonas/index.m3u8
 #EXTINF:-1 tvg-id="Teleamazonas.ec@Quito" tvg-name="Teleamazonas [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Teleamazonas_Logo.png/960px-Teleamazonas_Logo.png" tvg-country="EC" tvg-language="Spanish" group-title="General",Teleamazonas [Mirror 2] [1080p]
 http://157.100.248.242:8080/TeleamazonasHD/index.m3u8
-#EXTINF:-1 tvg-id="tv.adorador.gospel" tvg-name="Tv Adorador Gospel" tvg-logo="https://redeitv.online/roku/imgcanais/tv-adorador-gospel.jpg?alt=media&token=fdf0f1fd-f5bc-4077-b8f8-a9c8490f57eb" tvg-country="United States" tvg-language="English" group-title="Amazonas",Tv Adorador Gospel
-https://stmv1.voxtvhd.com.br/tvadoradorgospel/tvadoradorgospel/playlist.m3u8
