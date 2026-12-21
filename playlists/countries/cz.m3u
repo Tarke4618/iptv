@@ -12,6 +12,10 @@ https://dash4.antik.sk/live/test_barrandov_plus_atk_1200/playlist.m3u8
 http://88.212.15.50/live/test_cinemax_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="Cinemax2.cz@Czechia" tvg-name="Cinemax 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Cinemax_2_%282016%29.png/960px-Cinemax_2_%282016%29.png" tvg-country="CZ" tvg-language="Czech" group-title="Movies",Cinemax 2
 http://88.212.15.50/live/test_cinemax2_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="Cinemax2.cz@Romania" tvg-name="Cinemax 2 Romania" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Cinemax_2_%282016%29.png/960px-Cinemax_2_%282016%29.png" tvg-country="CZ" tvg-language="Czech" group-title="Movies",Cinemax 2 Romania
+https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/xmas2/usergendxt1v8klq6rnd.m3u8
+#EXTINF:-1 tvg-id="Cinemax.cz@Romania" tvg-name="Cinemax Romania" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png" tvg-country="CZ" tvg-language="Czech" group-title="Movies",Cinemax Romania
+https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/xmas1/usergendx27y41s0rnd.m3u8
 #EXTINF:-1 tvg-id="CNNPrimaNews.cz@SD" tvg-name="CNN Prima News" tvg-logo="https://i.imgur.com/elZyUjX.png" tvg-country="CZ" tvg-language="Czech" group-title="News",CNN Prima News
 http://88.212.15.50/live/test_cnn_pirma_news/playlist.m3u8
 #EXTINF:-1 tvg-id="CT24.cz@SD" tvg-name="CT24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/%C4%8CT24_logo.png/960px-%C4%8CT24_logo.png" tvg-country="CZ" tvg-language="Czech" group-title="News",CT24
@@ -34,9 +38,9 @@ http://88.212.15.50/live/test_disney_junior/playlist.m3u8
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
 #EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
 https://antik.streaming.tivio.studio/channels/IxLi19VRasgu94bIaXbH/index.m3u8
-#EXTINF:-1 tvg-id="ElektrikaTV.cz@SD" tvg-name="Elektrika TV" tvg-logo="https://i.imgur.com/OLd5od5.png" tvg-country="CZ" tvg-language="Czech" group-title="Undefined",Elektrika TV [1080p]
+#EXTINF:-1 tvg-id="ElektrikaTV.cz@SD" tvg-name="Elektrika TV" tvg-logo="https://i.imgur.com/OLd5od5.png" tvg-country="CZ" tvg-language="Czech" group-title="Undefined",Elektrika TV
 https://rtmp.elektrika.cz/live/myStream.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="Elektrika TV" tvg-name="Elektrika TV [Mirror 2]" tvg-logo="https://i.imgur.com/rl09RVe.png" tvg-country="CZ" tvg-language="Czech" group-title="CZECH REPUBLIC",Elektrika TV [Mirror 2] [1080p]
+#EXTINF:-1 tvg-id="Elektrika TV" tvg-name="Elektrika TV [Mirror 2]" tvg-logo="https://i.imgur.com/rl09RVe.png" tvg-country="CZ" tvg-language="Czech" group-title="CZECH REPUBLIC",Elektrika TV [Mirror 2]
 http://rtmp.elektrika.cz/live/myStream.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="Eurosport4KCzechia.cz@UHD" tvg-name="Eurosport 4K Czechia" tvg-logo="https://web02.antik.sk/assets/img/channels/645a85b97a8257d6702639d6e540fe5b.svg" tvg-country="CZ" tvg-language="Czech" group-title="Sports",Eurosport 4K Czechia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
@@ -126,10 +130,14 @@ https://sktv.mxnticek.eu/new/stream.php?ch=NovaAction
 https://sktv.mxnticek.eu/new/stream.php?ch=NovaCinema
 #EXTINF:-1 tvg-id="NovaFun.cz" tvg-name="Nova Fun" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-fun-cz.png" tvg-country="CZ" tvg-language="Czech" group-title="Czech Republic",Nova Fun [480p]
 https://sktv.mxnticek.eu/new/stream.php?ch=NovaFun
+#EXTINF:-1 tvg-id="NovaGold.cz" tvg-name="Nova Gold" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-gold-cz.png" tvg-country="CZ" tvg-language="Czech" group-title="Czech Republic",Nova Gold [480p]
+https://sktv.mxnticek.eu/new/stream.php?ch=NovaGold
 #EXTINF:-1 tvg-id="NovaLady.cz" tvg-name="Nova Lady" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-lady-cz.png" tvg-country="CZ" tvg-language="Czech" group-title="Czech Republic",Nova Lady [480p]
 https://sktv.mxnticek.eu/new/stream.php?ch=NovaLady
 #EXTINF:-1 tvg-id="OckoBlack.cz@SD" tvg-name="Ocko Black" tvg-logo="https://i.imgur.com/5rw9tWy.png" tvg-country="CZ" tvg-language="Czech" group-title="Music",Ocko Black
 https://dash2.antik.sk/live/test_ocko_black/playlist.m3u8
+#EXTINF:-1 tvg-id="Ocko Gold" tvg-name="Ocko Gold" tvg-logo="https://i.imgur.com/g1uaYwu.jpg" tvg-country="CZ" tvg-language="Czech" group-title="CZECH REPUBLIC",Ocko Gold [480p]
+https://ocko-live-dash.ssl.cdn.cra.cz/cra_live2/ocko_gold.stream.1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="OckoStar.cz@SD" tvg-name="Ocko Star" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/%C3%93%C4%8Dko_Star_logo.png/960px-%C3%93%C4%8Dko_Star_logo.png" tvg-country="CZ" tvg-language="Czech" group-title="Music",Ocko Star
 https://dash4.antik.sk/live/test_ocko_star/playlist.m3u8
 #EXTINF:-1 tvg-id="PlzenTV.cz@SD" tvg-name="Plzeň TV" tvg-logo="https://i.imgur.com/TxLKSqL.png" tvg-country="CZ" tvg-language="Czech" group-title="General",Plzeň TV
@@ -166,8 +174,6 @@ http://88.212.15.50/live/prima_zoom_avc_25p/playlist.m3u8
 https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
 #EXTINF:-1 tvg-id="RetroMusicTV.cz" tvg-name="Retro Music TV Ⓢ" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/retro-cz.png" tvg-country="CZ" tvg-language="Czech" group-title="Czech Republic",Retro Music TV Ⓢ [720p]
 https://stream.mediawork.cz/retrotv/smil:retrotv2.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="SlagerMuzika.cz@SD" tvg-name="Slager Muzika" tvg-logo="https://i.imgur.com/hKdXwrW.png" tvg-country="CZ" tvg-language="Czech" group-title="Music",Slager Muzika
-https://stream-23.mazana.tv/slagrmuzika.m3u8s
 #EXTINF:-1 tvg-id="SlagerOriginal.cz@SD" tvg-name="Slager Original" tvg-logo="https://i.imgur.com/0YjeWcq.png" tvg-country="CZ" tvg-language="Czech" group-title="Music",Slager Original
 https://stream-13.mazana.tv/slagroriginal.m3u8s
 #EXTINF:-1 tvg-id="Spektrum.cz@SD" tvg-name="Spektrum" tvg-logo="https://i.imgur.com/F5Uosum.png" tvg-country="CZ" tvg-language="Czech" group-title="Documentary",Spektrum
@@ -203,8 +209,10 @@ http://88.212.15.50/live/test_travel_channel_hd_hevc/playlist.m3u8
 http://88.212.15.50/live/test_barrandov/playlist.m3u8
 #EXTINF:-1 tvg-id="TVBrno1.cz@SD" tvg-name="TV Brno 1" tvg-logo="https://i.imgur.com/8Xm3WSn.png" tvg-country="CZ" tvg-language="Czech" group-title="General",TV Brno 1 [1080p]
 https://stream.polar.cz/tvbrno1/tvbrno1live-1/playlist.m3u8
-#EXTINF:-1 tvg-id="TVNoe.cz@SD" tvg-name="TV Noe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Noe-logo-2016.png/500px-Noe-logo-2016.png" tvg-country="CZ" tvg-language="Czech" group-title="Undefined",TV Noe
+#EXTINF:-1 tvg-id="TVNoe.cz@SD" tvg-name="TV Noe+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Noe-logo-2016.png/500px-Noe-logo-2016.png" tvg-country="CZ" tvg-language="Czech" group-title="Undefined",TV Noe+
 https://n105.quickmedia.tv/noetv/live/noetv/Ifd4_1_4/chunks_dvr_timeshift-0-7200.m3u8
+#EXTINF:-1 tvg-id="TVNoePlus.cz@SD" tvg-name="TV Noe+ [Mirror 2]" tvg-logo="https://i.imgur.com/p4FtFUl.png" tvg-country="CZ" tvg-language="Czech" group-title="General",TV Noe+ [Mirror 2]
+https://n105.quickmedia.tv/noetvplus/live/noetvplus/Shz3_1_1/chunks_dvr_timeshift-0-7200.m3u8
 #EXTINF:-1 tvg-id="tvnova.cz" tvg-name="TV Nova Ⓢ" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-cz.png" tvg-country="CZ" tvg-language="English" group-title="Czech Republic",TV Nova Ⓢ [480p]
 https://sktv.mxnticek.eu/new/stream.php?ch=Nova
 #EXTINF:-1 tvg-id="TVPaprika.cz@SD" tvg-name="TV Paprika" tvg-logo="https://i.imgur.com/NSabYyT.png" tvg-country="CZ" tvg-language="Czech" group-title="Lifestyle",TV Paprika
@@ -212,6 +220,8 @@ https://sktv.mxnticek.eu/new/stream.php?ch=Nova
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F120.0.0.0%20Safari%2F537.36
 #EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F120.0.0.0%20Safari%2F537.36
 http://88.212.15.50/live/test_parpika_tv_sd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="UpNetwork.cz@SD" tvg-name="Up Network" tvg-logo="https://i.imgur.com/cwlHDjh.png" tvg-country="CZ" tvg-language="Czech" group-title="Undefined",Up Network
+https://dash.antik.sk/live/test_upnetwork/playlist.m3u8
 #EXTINF:-1 tvg-id="ViasatExplore.cz@SD" tvg-name="Viasat Explore" tvg-logo="https://i.imgur.com/DyT5pKB.png" tvg-country="CZ" tvg-language="Czech" group-title="Documentary",Viasat Explore
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F120.0.0.0%20Safari%2F537.36
@@ -231,10 +241,14 @@ http://88.212.15.50/live/test_viasat_nature_atk_tv/playlist.m3u8
 https://stream.polar.cz/vctv/vctvlive-1/playlist.m3u8
 #EXTINF:-1 tvg-id="WarnerTV.cz@SD" tvg-name="Warner TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/c7/WarnerTV_2021.svg/revision/latest/scale-to-width-down/1000?cb=20230818123400" tvg-country="CZ" tvg-language="Czech" group-title="Movies",Warner TV
 http://88.212.15.50/live/warner_tv/index.m3u8
-#EXTINF:-1 tvg-id="YachtingTV.cz@SD" tvg-name="Yachting TV" tvg-logo="https://i.imgur.com/YxO60B1.png" tvg-country="CZ" tvg-language="English" group-title="Lifestyle",Yachting TV [1080p]
+#EXTINF:-1 tvg-id="YachtingTV.cz@SD" tvg-name="Yachting Tv" tvg-logo="https://i.imgur.com/YxO60B1.png" tvg-country="CZ" tvg-language="English" group-title="Lifestyle",Yachting Tv [1080p]
 https://streams2.sofast.tv/vglive-sk-461164/index.m3u8
+#EXTINF:-1 tvg-id="YachtingTV.cz" tvg-name="Yachting Tv [Mirror 2]" tvg-logo="https://image-cdn.metaxplay.tv/cmsMediaImage/202504/13695_720p_f_16x9.webp?v=1744278856" tvg-country="CZ" tvg-language="English" group-title="BD | Travel",Yachting Tv [Mirror 2] [1080p]
+https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=67f8e16f3ae1f85b0d0a9a89&AV_CHANNEL_NAME=YACHTING-TV&AV_CONTENT_LANGUAGE=en&AV_CONTENT_RATING=TV-G&cb=MX_CACHEBUSTER&AV_APPPKGNAME=MX_APP_BUNDLE&AV_APPNAME=MX_APP_NAME&AV_APPSTOREURL=MX_APP_STORE_URL&AV_WIDTH=MX_WIDTH&AV_HEIGHT=MX_HEIGHT&AV_LANGUAGE=MX_DEVICE_LANGUAGE&AV_IFA_TYPE=MX_IFA_TYPE&AV_CATEGORY=IAB20&AV_TITLE=YACHTING-TV&AV_EPISODE=MX_CONTENT_EPISODE&AV_CONTENT_GENRE=Travel&AV_GDPR=MX_GDPR&AV_CONSENT=MX_CONSENT&AV_COPPA=MX_COPPA&AV_IDFA=MX_IFA&AV_CCPA=MX_US_PRIVACY&AV_CONTENT_CHANNEL=YACHTING-TV&AV_CUSTOM17=Google--520678__86__13695__0__0__0____MP&AV_CUSTOM18=MX_GIVN&AV_CUSTOM19=pn%3D2v2lTwj4%26context%3Dmid-13695
 #EXTINF:-1 tvg-id="Ocko.cz" tvg-name="Óčko" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ocko-cz.png" tvg-country="CZ" tvg-language="Czech" group-title="Music",Óčko [480p]
 https://ocko-live.ssl.cdn.cra.cz/channels/ocko/playlist.m3u8
+#EXTINF:-1 tvg-id="Ocko.cz@SD" tvg-name="Óčko [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/%C3%93%C4%8Dko_logo_2012.png/960px-%C3%93%C4%8Dko_logo_2012.png" tvg-country="CZ" tvg-language="Czech" group-title="Music",Óčko [Mirror 2] [480p]
+https://ocko-live-dash.ssl.cdn.cra.cz/cra_live2/ocko.stream.1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="OckoExpres.cz@SD" tvg-name="Óčko Expres" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/%C3%93%C4%8Dko_Expres_logo.png/960px-%C3%93%C4%8Dko_Expres_logo.png" tvg-country="CZ" tvg-language="Czech" group-title="Music",Óčko Expres [480p]
 https://ocko-live.ssl.cdn.cra.cz/channels/ocko_expres/playlist.m3u8
 #EXTINF:-1 tvg-id="OckoGold.cz@SD" tvg-name="Óčko Gold" tvg-logo="https://i.imgur.com/nrWNyLc.jpg" tvg-country="CZ" tvg-language="Czech" group-title="Music",Óčko Gold [480p]
