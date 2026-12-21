@@ -220,8 +220,10 @@ def edition_order(row, label):
             not re.match(r"^\d+ ", row["name"]))
 
 
-def doc_order(row):
-    return (row["language"] == "English", not re.match(r"^\d+ ", row["name"]), len(row["streams"]))
+def doc_order(entry):
+    row, _, labels = entry
+    return (len(labels) >= 2, row["language"] == "English", not re.match(r"^\d+ ", row["name"]),
+            len(row["streams"]))
 
 
 def select(rows, hints, budget=360):
@@ -243,7 +245,9 @@ def select(rows, hints, budget=360):
                 priority = (0 if history or "Telugu" in labels or "sansad" in title.lower()
                             else 1 if direct or title in {"Rally TV", "Silk Way", "NHK World Premium"}
                             else 2 if doc or family or len(labels) >= 2 else 3)
-                if (family or doc) and i >= 3 and not history:
+                # A network's only matching edition may be a fourth or later
+                # mirror. Check those curated masters before the broad scan.
+                if doc and i >= 3 and not (family or history):
                     priority += 1
                 candidates.append((priority, i, row, family, history, bool(doc), hinted))
 
@@ -290,8 +294,9 @@ def select(rows, hints, budget=360):
             if doc:
                 name = re.sub(r"^\d+ | hd$", "", row["name"].casefold()).replace(" ", "")
                 old = docs.get(name)
-                if not old or doc_order(row) > doc_order(old[0]):
-                    docs[name] = row, i, labels
+                entry = row, i, labels
+                if not old or doc_order(entry) > doc_order(old):
+                    docs[name] = entry
             print(row["name"], i, labels or family or "video + audio", flush=True)
     return {
         "multilingual_tested": list(multi.values()),

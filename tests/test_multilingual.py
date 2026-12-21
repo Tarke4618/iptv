@@ -100,6 +100,28 @@ class Languages(unittest.TestCase):
         self.assertEqual(m.edition(svbc, "https://player.mslivestream.net/telugu/master.m3u8"), ("SVBC", "Telugu"))
         self.assertIsNone(m.edition(svbc, URL))
 
+    def test_edition_on_later_mirror_precedes_directory_scan(self):
+        feed = "https://live.france24.com/hls/F24_FR_HI_HLS/master_2300.m3u8"
+        french = dict(id="fr", name="France 24 French", tvg="France24.fr@French", language="French",
+                      country="FR", streams=[{"url": URL + str(i)} for i in range(4)] + [{"url": feed}])
+        other = dict(id="a", name="Example", tvg="Other", language="English", country="GB",
+                     streams=[{"url": URL}])
+        with patch.object(m, "ThreadPoolExecutor") as pool:
+            pool.return_value.__enter__.return_value.map.side_effect = map
+            with patch.object(m, "manifest", return_value=None) as fetch:
+                m.select([other, french], {URL})
+        self.assertEqual([call.args[0] for call in fetch.call_args_list], [feed, URL])
+
+    def test_documentaries_prefer_switchable_audio(self):
+        row = dict(id="a", tvg="DiscoveryChannelLatinAmerica.us", name="Discovery Channel Latin America",
+                   language="Spanish", country="US", streams=[{"url": URL}, {"url": URL.replace("master", "other")}])
+        with patch.object(m, "manifest", side_effect=lambda url: (url, MASTER)), \
+                patch.object(m, "verify_audio", side_effect=lambda master, _: [] if master[0] == URL
+                             else ["English", "Spanish"]), patch.object(m, "verify_program", return_value=True):
+            result = m.select([row], set())
+        self.assertEqual(result["documentaries_tested"], [(row, 1, ["English", "Spanish"])])
+        self.assertEqual(result["multilingual_tested"], result["documentaries_tested"])
+
     def test_history_editions_use_the_language_probed_on_each_rendition(self):
         root = "https://cdn.amagi.tv/"
         row = dict(id="history", tvg="HistoryTV18.in@HD", name="History TV18 HD",

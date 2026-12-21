@@ -1,5 +1,7 @@
 //! Load the stable libmpv client ABI only when the user starts watching.
 //! One worker owns the handle and consumes its events until the window closes.
+mod audio;
+
 use crate::catalog::Stream;
 use anyhow::{Context, Result, bail, ensure};
 use libloading::Library;
@@ -118,7 +120,7 @@ impl Mpv {
                     "p",
                     "cycle ontop; cycle border; cycle-values window-scale 0.3 0.75",
                 ),
-                ("a", "cycle audio"),
+                ("a", "script-message iptv-audio"),
                 ("s", "cycle sub"),
                 ("z", "script-message iptv-fit"),
                 ("ENTER", "cycle fullscreen"),
@@ -169,7 +171,7 @@ impl Mpv {
         }
     }
 
-    fn load(&self, stream: &Stream, low: bool) -> Result<()> {
+    fn load(&self, stream: &Stream, low: bool, program: Option<&audio::Program>) -> Result<()> {
         self.option("hls-bitrate", if low { "min" } else { "max" })?;
         self.option(
             "user-agent",
@@ -190,7 +192,25 @@ impl Mpv {
             .collect::<Vec<_>>()
             .join(",");
         self.option("http-header-fields", &fields)?;
-        self.cmd(&["loadfile", &stream.url, "replace"])
+        // Use libmpv's memory stream for a paired HLS manifest. Restrict
+        // nested resources to HTTPS and restore normal probing on failover.
+        let split = program.is_some();
+        self.option("demuxer-lavf-hacks", if split { "no" } else { "yes" })?;
+        self.option("demuxer-lavf-format", if split { "hls" } else { "" })?;
+        self.option(
+            "demuxer-lavf-o",
+            if split {
+                "protocol_whitelist=[https,tls,tcp],http_multiple=0"
+            } else {
+                ""
+            },
+        )?;
+        let manifest = program.map(audio::Program::manifest);
+        self.cmd(&[
+            "loadfile",
+            manifest.as_deref().unwrap_or(&stream.url),
+            "replace",
+        ])
     }
 
     fn fit(&self, mode: Fit, previous: &mut Option<bool>) -> Result<()> {
@@ -239,6 +259,7 @@ impl Player {
         let session = self.0.fetch_add(1, Ordering::SeqCst) + 1;
         let mpv = Mpv::new()?;
         let mut fit = Fit::Smart;
+        let mut switched = None;
         if !codes.is_empty() {
             mpv.option("alang", &codes.join(","))?;
         }
@@ -251,11 +272,18 @@ impl Player {
                     continue;
                 }
                 let reduced = reduced || stream.prefer_low;
+                let preferred = switched.as_deref().unwrap_or(codes);
+                let mut program = audio::Program::open(stream, reduced, preferred);
+                // After an explicit track change, skip mirrors without that
+                // language and retry the matching program at a lower bitrate.
+                if switched.is_some() && program.is_none() {
+                    continue;
+                }
                 let mode = if reduced { " · Low bandwidth" } else { "" };
                 let message = format!("{name} · Stream {}/{}{mode}", index + 1, streams.len());
                 notify(index, "opening", &message);
                 mpv.cmd(&["show-text", &message, "1800"])?;
-                mpv.load(stream, reduced)?;
+                mpv.load(stream, reduced, program.as_ref())?;
                 let mut changed = Instant::now();
                 let mut poll = Instant::now();
                 let mut position = None;
@@ -295,12 +323,37 @@ impl Player {
                             // SAFETY: event.data and its count string pointers are
                             // owned by mpv until the next mpv_wait_event call.
                             let msg = unsafe { &*event.data.cast::<Message>() };
-                            if msg.count == 1 && unsafe { CStr::from_ptr(*msg.args) } == c"iptv-fit"
-                            {
-                                let (next, label) = fit.next();
-                                fit = next;
-                                mpv.fit(fit, &mut cropped)?;
-                                mpv.cmd(&["show-text", label, "1400"])?;
+                            if msg.count != 1 {
+                                continue;
+                            }
+                            match unsafe { CStr::from_ptr(*msg.args) }.to_bytes() {
+                                b"iptv-fit" => {
+                                    let (next, label) = fit.next();
+                                    fit = next;
+                                    mpv.fit(fit, &mut cropped)?;
+                                    mpv.cmd(&["show-text", label, "1400"])?;
+                                }
+                                b"iptv-audio" if started => {
+                                    if let Some(active) = program.as_mut() {
+                                        active.next();
+                                        let track = active.track();
+                                        switched =
+                                            Some(vec![track.language.clone(), track.name.clone()]);
+                                        let label =
+                                            format!("Audio: {} ({})", track.name, track.language);
+                                        mpv.cmd(&["show-text", &label, "2400"])?;
+                                        mpv.option("alang", active.language())?;
+                                        mpv.cmd(&["loadfile", &active.manifest(), "replace"])?;
+                                        // Ignore END_FILE from the previous language until
+                                        // START_FILE arrives for this one.
+                                        (started, ready, playing) = (false, false, false);
+                                        position = None;
+                                        changed = Instant::now();
+                                    } else {
+                                        mpv.cmd(&["cycle", "audio"])?;
+                                    }
+                                }
+                                _ => {}
                             }
                         }
                         21 if started => {
@@ -319,6 +372,8 @@ impl Player {
                         if ready
                             && !playing
                             && next.is_some()
+                            && (program.is_none()
+                                || mpv.property(c"audio-params/samplerate").is_some())
                             && (stream.height == 0
                                 || mpv
                                     .property(c"video-params/w")
@@ -335,7 +390,9 @@ impl Player {
                         }
                         // A paused player is intentional. A frozen clock while
                         // playing has a much smaller budget with a spare route.
-                        let budget = if streams.len() == 1 {
+                        let budget = if !playing && program.is_some() {
+                            16
+                        } else if streams.len() == 1 {
                             10
                         } else if playing {
                             3
@@ -364,4 +421,42 @@ fn smart_fit_preserves_large_aspect_differences() {
     assert!(!Fit::Smart.crop(0., 0.));
     assert!(!Fit::Contain.crop(1.8, 1.81));
     assert!(Fit::Fill.crop(1.33, 1.8));
+}
+
+#[test]
+#[ignore = "requires libmpv, a display, IPTV_TEST_SPLIT_HLS and IPTV_TEST_LANGUAGE"]
+fn mpv_plays_two_languages_from_one_group() -> Result<()> {
+    let url = std::env::var("IPTV_TEST_SPLIT_HLS")?;
+    let code = std::env::var("IPTV_TEST_LANGUAGE")?;
+    let stream: Stream = serde_json::from_value(serde_json::json!({
+        "url":url, "audio":[code,"other"], "height":720, "score":100,
+        "checks":1, "successes":1, "latency":0
+    }))?;
+    let mut program = audio::Program::open(&stream, true, std::slice::from_ref(&code))
+        .context("No matching split audio group")?;
+    let player = Mpv::new()?;
+    player.option("mute", "yes")?;
+    for _ in 0..2 {
+        let expected = program.language();
+        player.option("alang", expected)?;
+        let start = Instant::now();
+        player.load(&stream, true, Some(&program))?;
+        loop {
+            ensure!(
+                start.elapsed() < Duration::from_secs(16),
+                "No playback for {expected}"
+            );
+            // SAFETY: Read only the event ID before calling wait again.
+            if unsafe { (*(player.wait)(player.handle, 0.2)).id } == 21 {
+                break;
+            }
+        }
+        let lang = player.property(c"current-tracks/audio/lang");
+        assert_eq!(lang.as_deref(), Some(expected));
+        assert!(player.property(c"audio-params/samplerate").is_some());
+        assert!(player.property(c"video-params/w").is_some());
+        println!("Decoded {expected} with video in {:?}", start.elapsed());
+        program.next();
+    }
+    Ok(())
 }

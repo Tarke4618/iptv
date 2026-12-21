@@ -492,11 +492,50 @@ fn stream_request(client: &Client, channel: &Channel, origin: &Url, target: Url)
 }
 
 #[derive(Clone)]
-struct Variant {
-    bandwidth: u64,
-    url: Url,
+pub struct Variant {
+    pub bandwidth: u64,
+    pub url: Url,
     height: u32,
-    tracks: Arc<Vec<AudioTrack>>,
+    pub tracks: Arc<Vec<AudioTrack>>,
+}
+
+/// Return only complete, independent HLS audio groups in bitrate order.
+/// Leave in-band audio, alternate camera angles and subtitle groups to
+/// the player's original master so that no associated tracks are lost.
+pub async fn split_audio_variants(response: reqwest::Response) -> Result<Vec<Variant>> {
+    let response = response.error_for_status()?;
+    let base = response.url().clone();
+    let text = crate::m3u_parser::read_text(response, 256 * 1024).await?;
+    split_audio(&text, &base)
+}
+
+fn split_audio(text: &str, base: &Url) -> Result<Vec<Variant>> {
+    ensure!(
+        text.trim_start_matches('\u{feff}')
+            .trim_start()
+            .starts_with("#EXTM3U")
+            && ![
+                "#EXT-X-SESSION-KEY:",
+                "#EXT-X-DEFINE:",
+                "SUBTITLES=",
+                "VIDEO="
+            ]
+            .iter()
+            .any(|tag| text.contains(tag)),
+        "Use the original master"
+    );
+    Ok(parse_master_playlist(text, base)
+        .0
+        .into_iter()
+        .filter(|v| {
+            v.bandwidth > 0
+                && v.url.scheme() == "https"
+                && v.tracks.len() >= 2
+                && v.tracks
+                    .iter()
+                    .all(|track| track.uri.starts_with("https://"))
+        })
+        .collect())
 }
 
 static MEDIA_URI: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"URI="([^"]*)""#).unwrap());
@@ -637,6 +676,36 @@ mod tests {
     use super::*;
     use tokio::io::{AsyncBufReadExt, AsyncWriteExt, BufReader};
     use tokio::net::TcpListener;
+
+    #[test]
+    fn split_audio_keeps_quality_and_audio_groups_together() {
+        let base = Url::parse("https://example.test/live/master.m3u8").unwrap();
+        let master = r#"#EXTM3U
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="main",LANGUAGE="en",URI="en.m3u8"
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="main",LANGUAGE="te",URI="/te.m3u8"
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="other",LANGUAGE="hi",URI="hi.m3u8"
+#EXT-X-STREAM-INF:BANDWIDTH=54000,AUDIO="main"
+hd.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=16000,AUDIO="other"
+other.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=12000,AUDIO="main"
+sd.m3u8
+"#;
+        let variants = split_audio(master, &base).unwrap();
+        assert_eq!(variants.len(), 2);
+        assert_eq!(variants[0].url.path(), "/live/sd.m3u8");
+        assert_eq!(variants[1].tracks.len(), 2);
+        assert_eq!(variants[1].tracks[1].uri, "https://example.test/te.m3u8");
+        for uri in ["http://other.test/te.m3u8", "file:///tmp/te.m3u8", ""] {
+            assert!(
+                split_audio(&master.replace("/te.m3u8", uri), &base)
+                    .unwrap()
+                    .is_empty()
+            );
+        }
+        let subtitles = master.replace("BANDWIDTH=", "SUBTITLES=\"cc\",BANDWIDTH=");
+        assert!(split_audio(&subtitles, &base).is_err());
+    }
 
     #[test]
     fn expired_signed_entry_urls_do_not_pass_on_cached_media() {

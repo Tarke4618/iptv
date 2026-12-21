@@ -157,13 +157,16 @@ const playback = (() => {
       const untested=active.tested ? queue.findIndex((r,i)=>i>=cursor && !r.tested) : -1;
       queue.splice(untested<0?queue.length:untested,0,{...active,reduced:true,retry:true});
     }
-    function next(failure=false) {
+    function next(failure=false,wasPlaying=false) {
       if (failure && active) {
         record(active.stream,false,0);
-        // A live window can fail before the master even loads. Give a tested
-        // route one fresh window, after other tested mirrors, before untested
-        // hosts. Don't add a third attempt after a low-rendition retry.
-        if (active.tested && !active.retry && !queue.slice(cursor).some(r=>r.index===active.index)) retryLow();
+        // Keep startup attempts bounded. A successful low-bandwidth tune can
+        // still fail later, after the listener has changed audio languages.
+        if (active.tested && !active.retry && !queue.slice(cursor).some(r=>r.index===active.index)) {
+          retryLow();
+        } else if (active.tested && wasPlaying && cursor===queue.length && !active.reconnect) {
+          queue.push({...active,reduced:true,retry:true,reconnect:true});
+        }
       }
       stop();
       if (closed || !dialog.open) return;
@@ -222,7 +225,7 @@ const playback = (() => {
           audioMenu.blur();
         };
       }
-      function failover() { if (current(id)) next(true); }
+      function failover() { if (current(id)) next(true,playing); }
       function play() {
         if (!current(id)) return;
         video.play().catch(e=>{
@@ -301,7 +304,7 @@ const playback = (() => {
         // A single-rendition broadcast can start on a damaged GOP. A retry
         // should start one media segment closer to live, even at the same rate.
         hls=new Hls({maxBufferLength:15,backBufferLength:5,capLevelToPlayerSize:true,
-          startLevel:reduced||regional?0:-1,liveSyncDurationCount:active.retry?2:3});
+          startLevel:reduced||regional||stream.audio?.length>1?0:-1,liveSyncDurationCount:active.retry?2:3});
         hls.on(Hls.Events.ERROR,(_,data)=>{
           if (!current(id) || !data.fatal) return;
           if (direct && !playing && data.type===Hls.ErrorTypes.NETWORK_ERROR && !data.response?.code) {

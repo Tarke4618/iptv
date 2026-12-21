@@ -110,6 +110,7 @@ class PlayerActivity : Activity(), Player.Listener {
     private var low = false
     private var languages = emptyArray<String>()
     private var requireDub = false
+    private var selectedLanguage = false
     private val handler = Handler(Looper.getMainLooper())
     private val history by lazy { getSharedPreferences("tune", MODE_PRIVATE) }
     private lateinit var network: String
@@ -204,7 +205,13 @@ class PlayerActivity : Activity(), Player.Listener {
         audioDialog = AlertDialog.Builder(this).setTitle("Audio language")
             .setSingleChoiceItems(names.toTypedArray(), choices.indexOfFirst { it.selected }) { dialog, i ->
                 val track = choices[i]
-                if (track.code.isNotBlank() && track.code != "und") languages = arrayOf(track.code)
+                if (track.code.isNotBlank() && track.code != "und") {
+                    languages = arrayOf(track.code, track.title)
+                    selectedLanguage = true
+                } else {
+                    languages = arrayOf(track.title)
+                    selectedLanguage = track.title.isNotBlank()
+                }
                 chooseTrack(engine, track)
                 dialog.dismiss()
             }
@@ -221,7 +228,8 @@ class PlayerActivity : Activity(), Player.Listener {
         firstSelection = false
         val preferred = choices.firstOrNull { track -> languages.any(track::matches) }
         if (preferred != null && !preferred.selected) chooseTrack(engine, preferred)
-        else if (preferred == null && requireDub && (streams.getJSONObject(index).optJSONArray("audio")?.length() ?: 0) > 1) {
+        else if (preferred == null && (selectedLanguage ||
+                requireDub && (streams.getJSONObject(index).optJSONArray("audio")?.length() ?: 0) > 1)) {
             handler.removeCallbacks(failed)
             handler.post(failed)
         }
