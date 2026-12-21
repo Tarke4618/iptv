@@ -61,8 +61,11 @@ out="artifacts/iptv-app-android-arm64${suffix}.apk"
 unset STORE_PASSWORD KEY_PASSWORD
 "$tools/apksigner" verify --verbose --print-certs "$out" | tee "$RUNNER_TEMP/apk-signers.txt"
 if [[ "$1" == sign ]]; then
-  actual=$(awk '/^Signer #[0-9]+ certificate SHA-256 digest:/ {print $NF}' "$RUNNER_TEMP/apk-signers.txt")
-  if [[ ! "$actual" =~ ^[0-9a-fA-F]{64}$ || "${actual,,}" != "${ANDROID_CERT_SHA256,,}" ]]; then
+  # SDK 37 reports "V3.0 Signer:" instead of "Signer #1". Require a single
+  # signer and the same certificate for every signature scheme it reports.
+  actual=$(awk '/ certificate SHA-256 digest: / {print tolower($NF)}' "$RUNNER_TEMP/apk-signers.txt" | sort -u)
+  if ! grep -Fxq 'Number of signers: 1' "$RUNNER_TEMP/apk-signers.txt" ||
+     [[ ! "$actual" =~ ^[0-9a-f]{64}$ || "$actual" != "${ANDROID_CERT_SHA256,,}" ]]; then
     echo "::error::Android signing certificate differs from the expected release certificate."
     exit 1
   fi
