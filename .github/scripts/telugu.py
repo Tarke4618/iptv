@@ -172,20 +172,23 @@ def check(stream, require_track=False):
 
 def title(row):
     name = row["name"]
-    # Legacy bundles include provider channel numbers and several false
-    # matches for "T News" in Brazilian entertainment listings.
+    # Legacy bundles matched "T News" within "DAT News", "Gujarat First
+    # News" and Brazilian entertainment listings.
     source = row["streams"][0]["source"]
     if source == "APSATTV LG Channels India":
         name = re.sub(r"^\d{3} ", "", name)
     elif source in {"YuppTV FAST", "Ashoka Digital India"} and row["tvg"].isdigit():
         name = name.removeprefix(row["tvg"] + " ")
     if (row["category"].startswith("BR |") or source == "APSATTV: brlg.m3u"
+            or name.casefold() in {"dat news", "gujarat first news"}
             or name in {"SVBC 2", "SVBC 3", "SVBC 4"}):
         return ""
     return {
         "6TV": "6 TV Telugu",
+        "ABN Andhra Jyothi": "ABN Andhra Jyoti",
         "ABN Andhrajyothy": "ABN Andhra Jyoti",
         "DD Sapthagiri": "DD Saptagiri",
+        "Mahaa Bhakthi": "Mahaa Bhakti",
         "Mahaa Maxx": "Mahaa Max",
         "SVBC Sri Venkateswara Bhakti Channel": "SVBC",
         "TeluguOne TV": "Telugu One",
