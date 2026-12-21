@@ -1,0 +1,153 @@
+"""Test direct audio groups, separate broadcasts and the published route map."""
+
+import gzip
+import hashlib
+import io
+import json
+import subprocess
+import sys
+import tempfile
+import time
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / ".github/scripts"))
+import multilingual as m
+from validate_playlists import validate_collections
+
+
+MASTER = """#EXTM3U
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="main",NAME="English, stereo",LANGUAGE="en-GB",URI="english.m3u8"
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="main",NAME="Telugu",LANGUAGE="eng",URI="second.m3u8"
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="main",NAME="Hindi",LANGUAGE="hin",URI="hindi.m3u8"
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="main",NAME="Commentary",LANGUAGE="und",URI="comment.m3u8"
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="other",NAME="తెలుగు",LANGUAGE="te-IN",URI="te.m3u8"
+#EXT-X-STREAM-INF:BANDWIDTH=23456,AUDIO="main"
+v.m3u8
+"""
+URL = "https://cdn.example/live/master.m3u8"
+
+
+class Languages(unittest.TestCase):
+    def test_labels_belong_to_one_video_group(self):
+        variants = list(m.variants(URL, MASTER))
+        self.assertEqual(variants, [("https://cdn.example/live/v.m3u8", {
+            "English": "https://cdn.example/live/english.m3u8",
+            "Hindi": "https://cdn.example/live/hindi.m3u8",
+        })])
+        for change in (MASTER.replace("hin", "eng"), MASTER.replace("hindi.m3u8", "english.m3u8"),
+                       MASTER.replace('AUDIO="main"', 'AUDIO="other"')):
+            self.assertEqual(list(m.variants(URL, change)), [])
+
+    def test_decode_under_the_selected_label(self):
+        master = MASTER.replace('GROUP-ID="other"', 'GROUP-ID="main"')
+        with patch.object(m, "sample", side_effect=lambda u, k: not u.endswith("/te.m3u8")):
+            self.assertEqual(m.verify_audio((URL, master), time.monotonic()+2), ["Hindi", "English"])
+        with patch.object(m, "sample", side_effect=lambda u, k: k == "a"):
+            self.assertFalse(m.verify_audio((URL, master), time.monotonic()+2))
+        with patch.object(m, "sample", side_effect=lambda u, k: k == "v" or u.endswith("/english.m3u8")):
+            self.assertFalse(m.verify_audio((URL, master), time.monotonic()+2))
+
+    def test_public_masters(self):
+        self.assertTrue(m.public(URL))
+        for url in ["https://localhost/live", "https://127.0.0.1/live", "https://user@cdn.example/file",
+                    "https://jmp2.uk/redirect", URL+"?hdnts=exp=1", URL+"?token=secret", URL+"\nother",
+                    "http://cdn.example/live", URL+"?%74oken=secret", "https://test.local./live",
+                    URL+"?X-Amz-Signature=secret"]:
+            self.assertFalse(m.public(url))
+
+    def test_manifest_requires_clear_live_hls(self):
+        for content in [b"<!doctype html>", b"#EXTM3U\n#EXT-X-SESSION-KEY:METHOD=SAMPLE-AES",
+                        b"#EXTM3U\n#EXT-X-KEY:METHOD=AES-128", b"#EXTM3U\n#EXT-X-ENDLIST",
+                        b"#EXTM3U\n#EXT-X-PLAYLIST-TYPE:VOD", b"#EXTM3U\n" + b"x" * 262144]:
+            with patch.object(m, "build_opener") as opener:
+                response = io.BytesIO(content)
+                response.url = URL
+                opener.return_value.open.return_value = response
+                self.assertIsNone(m.manifest(URL))
+        with patch.object(m, "build_opener") as opener:
+            clear = "#EXTM3U\r\n#EXT-X-KEY:METHOD=NONE\r\n#EXTINF:6,\r\nvideo.ts\r\n"
+            response = io.BytesIO(clear.encode())
+            response.url = URL
+            opener.return_value.open.return_value = response
+            self.assertEqual(m.manifest(URL), (URL, clear))
+
+    def test_silence_and_frozen_frames(self):
+        def check(kind, output):
+            with patch.object(m, "manifest", return_value=(URL, "#EXTM3U\n#EXTINF:4,\nchunk.ts")), \
+                    patch.object(m.subprocess, "run", return_value=subprocess.CompletedProcess([], 0, output)):
+                return m.sample(URL, kind)
+
+        self.assertFalse(check("a", b"\0\0" * 48000))
+        self.assertFalse(check("a", b"\0\0\x40\0" * 12))
+        self.assertTrue(check("a", b"\0\0\x40\0" * 24000))
+        frozen = b"".join(f"0, {i}, {i}, 1, 100, 0xabcd\n".encode() for i in range(12))
+        self.assertFalse(check("v", frozen))
+        self.assertTrue(check("v", frozen.replace(b"abcd", b"1234", 1)))
+
+    def test_muxed_rendition_and_separate_tracks(self):
+        master = MASTER + "#EXT-X-STREAM-INF:BANDWIDTH=8877\nhd.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2000\nsd.m3u8\n"
+        url = "https://cdn.example/live/sd.m3u8"
+        with patch.object(m, "manifest", return_value=(url, "#EXTM3U\n#EXTINF:4,\nchunk.ts")) as manifest, \
+                patch.object(m.telugu, "check", return_value=True) as decode:
+            self.assertTrue(m.verify_program((URL, master)))
+            manifest.assert_called_once_with(url)
+            decode.assert_called_once_with({"url": url}, https_only=True)
+
+    def test_edition_is_not_a_dub(self):
+        svbc = {"tvg": "SVBC.in@SD", "name": "SVBC"}
+        self.assertEqual(m.edition(svbc, "https://player.mslivestream.net/telugu/master.m3u8"), ("SVBC", "Telugu"))
+        self.assertIsNone(m.edition(svbc, URL))
+
+    def test_history_editions_use_the_language_probed_on_each_rendition(self):
+        root = "https://cdn.amagi.tv/"
+        row = dict(id="history", tvg="HistoryTV18.in@HD", name="History TV18 HD",
+                   language="English", country="IN",
+                   streams=[{"url": root + "one.m3u8"}, {"url": root + "two.m3u8"}])
+
+        def manifest(url):
+            if url.endswith("-low.m3u8"):
+                return url, "#EXTM3U\n#EXTINF:6,\nchunk.ts\n"
+            return url, f"#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=2000\n{url[:-5]}-low.m3u8\n"
+
+        feeds = {root + "one-low.m3u8": "English", root + "two-low.m3u8": "Hindi"}
+        with patch.object(m, "manifest", side_effect=manifest), \
+                patch.object(m, "history_language", side_effect=feeds.get):
+            result = m.select([row], set())
+        self.assertEqual(result["multilingual_tested"], [])
+        self.assertEqual(result["editions_tested"], [(row, 0, ["English"]), (row, 1, ["Hindi"])])
+        self.assertEqual([s["audio"] for s in row["streams"]], [["English"], ["Hindi"]])
+
+    def test_route_specific_export(self):
+        station = {"id": "a", "name": "News", "streams": [
+            {"url": URL+"?english", "audio": ["English"]},
+            {"url": URL+"?hindi", "audio": ["Hindi"]},
+            {"url": URL, "audio": ["Hindi", "English"]},
+        ]}
+        data = {"stations": {}, "special": {"all": {"url": "https://example.org/all.m3u"}}}
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "special").mkdir()
+            (root / "all.m3u").write_text("#EXTM3U\n")
+            m.write(root, data, [station], {
+                "multilingual_tested": [(station, 2, ["Hindi", "English"])],
+                "editions_tested": [(station, 0, ["English"]), (station, 1, ["Hindi"])],
+                "documentaries_tested": [],
+            }, None)
+            bundle = (root / "channels.json.gz").read_bytes()
+            self.assertEqual(data["stations"]["sha256"], hashlib.sha256(bundle).hexdigest())
+            validate_collections(root, data, json.loads(gzip.decompress(bundle)))
+            path = root / "special/editions_tested.m3u"
+            m3u = path.read_text()
+            path.write_text(m3u.replace('tvg-language="English"', 'tvg-language="Telugu"'))
+            with self.assertRaisesRegex(ValueError, "M3U language mismatch"):
+                validate_collections(root, data, [station])
+            path.write_text(m3u)
+            data["special"]["multilingual_tested"]["routes"]["a"] = [1]
+            with self.assertRaisesRegex(ValueError, "switchable"):
+                validate_collections(root, data, [station])
+
+
+if __name__ == "__main__":
+    unittest.main()

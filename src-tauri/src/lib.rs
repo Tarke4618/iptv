@@ -181,7 +181,6 @@ pub fn run() {
             catalog::channel_info,
             catalog::backup_coverage,
             logos::logo,
-            player::open_provider,
             player::voice_search,
             player::preload_channel,
             player::play

@@ -319,7 +319,11 @@ impl PlaylistWriter {
             ("fast_movies_tv", "FAST Movies & Live TV", fast),
             ("sports_live", "Live Sports", sports),
             ("hd_1080p", "HD & 4K", hd),
-            ("multi_audio", "Multi-Audio Tracks", audio),
+            (
+                "multi_audio",
+                "Alternate tracks · May repeat a language",
+                audio,
+            ),
         ] {
             let path = format!("special/{key}.m3u");
             let count = self.write_m3u(&root.join(&path), &list).await?;

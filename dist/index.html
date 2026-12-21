@@ -7,10 +7,12 @@
   <title>IPTV Aggregator</title>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="player.css">
   <link rel="icon" href="mark.svg">
   <link rel="preload" href="art/manrope.woff2" as="font" type="font/woff2" crossorigin>
   <script defer src="app.js"></script>
   <script defer src="search.js"></script>
+  <script defer src="player.js"></script>
   <script defer src="playback.js"></script>
   <script defer src="watch.js"></script>
   <script defer src="home.js"></script>
@@ -35,6 +37,12 @@
     <symbol id="lang-icon" viewBox="0 0 24 24"><path d="M2 6h13M8 3v3m5 0q-2 8-10 12M5 9q2 4 6 6m1 6 5-12 5 12m-8-4h6"/></symbol>
     <symbol id="link" viewBox="0 0 24 24"><path d="M10 14l4-4m-2-3 3-3a4 4 0 0 1 6 6l-3 3m-6 4-3 3a4 4 0 0 1-6-6l3-3"/></symbol>
     <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4l13 8-13 8z"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14M16 5v14"/></symbol>
+    <symbol id="fit" viewBox="0 0 24 24"><path d="M7 3H3v4m14-4h4v4M7 21H3v-4m14 4h4v-4"/><rect x="6" y="8" width="12" height="8" rx="1.5"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M8 21H3v-5m13 5h5v-5"/></symbol>
+    <symbol id="shrink" viewBox="0 0 24 24"><path d="M3 8h5V3m13 5h-5V3M3 16h5v5m13-5h-5v5"/></symbol>
+    <symbol id="volume" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 9a5 5 0 0 1 0 6m3-9a9 9 0 0 1 0 12"/></symbol>
+    <symbol id="silent" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 9l6 6m0-6-6 6"/></symbol>
     <symbol id="guide" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4m8-4v4M3 10h18M7 14h3m4 0h3M7 17h3"/></symbol>
     <symbol id="settings" viewBox="0 0 24 24"><path d="M3 7h7m4 0h7M3 17h11m4 0h3"/><circle cx="12" cy="7" r="2.5"/><circle cx="16" cy="17" r="2.5"/></symbol>
     <symbol id="dots" viewBox="0 0 24 24"><path stroke-width="4" d="M5 12h.1m6.9 0h.1m6.9 0h.1"/></symbol>
@@ -133,11 +141,9 @@
       </div>
       <div id="showing" hidden>
         <span id="matches" role="status"></span>
-        <button id="telugu-providers" hidden><svg><use href="#audio"/></svg>Telugu TV providers</button>
         <button id="export" hidden><svg><use href="#download"/></svg>Export list</button>
         <button id="reminders" hidden>Reminders</button>
       </div>
-      <div id="provider-match" hidden></div>
       <div id="viewport" hidden tabindex="0" aria-label="Channel results">
         <div id="stations"></div>
       </div>
@@ -152,59 +158,11 @@
   </main>
   <footer class="wrap"><span id="updated"></span><span id="version"></span></footer>
   <div id="toast" role="status" hidden></div>
-  <dialog id="providers" aria-labelledby="providers-title"><form method="dialog">
-    <div class="heading"><h2 id="providers-title">Watch in Telugu</h2><button class="square" aria-label="Close providers"><svg><use href="#close"/></svg></button></div>
-    <h3>Live Telugu editions on JioTV</h3>
-    <p>These channels open in JioTV. You may need its app and an eligible plan in India.</p>
-    <div class="provider-links">
-      <button type="button" id="history-tv18" data-jio="history-tv18-hd-telugu/577">History TV18 HD</button>
-      <button type="button" id="discovery-hd" data-jio="discovery-hd-telugu/3446">Discovery HD</button>
-      <button type="button" data-jio="discovery-telugu/576">Discovery</button>
-      <button type="button" id="animal-planet" data-jio="animal-planet-hd-telugu/3182">Animal Planet HD</button>
-    </div>
-    <h3>On demand in Telugu</h3>
-    <div class="provider-links">
-      <button type="button" id="bbc-earth" data-url="https://www.sonyliv.com/listing/sony-bbc-earth-shows-in-telugu-55926_9853">Sony BBC Earth shows · Sony LIV</button>
-      <button type="button" id="nat-geo" data-url="https://www.youtube.com/playlist?list=PLX88nCtzCgiSsobwKUGL-4oK8dkvGc7V8">Nat Geo India clips · YouTube</button>
-    </div>
-    <h3>HD channels with Telugu audio</h3>
-    <p>On your TV, tune to the channel and choose Audio → Telugu (తెలుగు). Numbers and audio choices depend on your plan.</p>
-    <table>
-      <thead><tr><th>Channel</th><th>Airtel</th><th>Sun Direct</th></tr></thead>
-      <tbody>
-        <tr data-link="bbc-earth"><td>Sony BBC Earth</td><td>439</td><td>955</td></tr>
-        <tr data-link="nat-geo"><td>National Geographic</td><td>423</td><td>953</td></tr>
-        <tr data-link="nat-geo"><td>Nat Geo Wild</td><td>435</td><td>959</td></tr>
-        <tr data-link="history-tv18"><td>History TV18</td><td>429</td><td>960</td></tr>
-        <tr data-link="discovery-hd"><td>Discovery</td><td>421</td><td>951</td></tr>
-        <tr data-link="animal-planet"><td>Animal Planet</td><td>427</td><td>957</td></tr>
-        <tr><td>Sony PIX</td><td>248</td><td>916</td></tr>
-        <tr data-link="cartoon-network"><td>Cartoon Network HD+</td><td>452</td><td>949</td></tr>
-        <tr><td>Disney Channel</td><td>459</td><td>—</td></tr>
-        <tr><td>Sansad TV 1</td><td>375</td><td>961</td></tr>
-        <tr><td>Sansad TV 2</td><td>—</td><td>962</td></tr>
-      </tbody>
-    </table>
-    <h3>Kids in Telugu on JioTV</h3>
-    <div class="provider-links">
-      <button type="button" id="cartoon-network" data-jio="cartoon-network-hd--telugu/1080">Cartoon Network HD+</button>
-      <button type="button" data-jio="pogo-telugu/1883">Pogo</button>
-      <button type="button" data-jio="nick-telugu/543">Nick</button>
-      <button type="button" data-jio="sonic-telugu/1242">Sonic</button>
-    </div>
-    <p>Other JioTV listings · Telugu audio unconfirmed. Check the audio menu.</p>
-    <div class="provider-links">
-      <button type="button" data-jio="sony-bbc-earth-sd/823">Sony BBC Earth SD</button>
-      <button type="button" data-jio="national-geographic-hd/1335">National Geographic HD</button>
-      <button type="button" data-jio="nat-geo-wild-hd/1332">Nat Geo Wild HD</button>
-    </div>
-    <button>Close</button>
-  </form></dialog>
   <dialog id="tips"><form method="dialog"><h2>Search live TV</h2>
     <p>Search a channel, show, language or source. Combine terms with filters. Try:</p>
     <div id="examples"></div>
     <p>Use event: to search titles in the next 7 days. Put a channel name in quotes to skip filters.</p>
-    <p>Search Telugu for channels and dubs, or audio:Telugu for explicitly labelled tracks. A pass rate shows recent checks, not guaranteed uptime.</p>
+    <p>Search “multi audio” for tested streams with switchable languages, or “audio:Telugu” for a labelled track. Language editions are separate broadcasts.</p>
     <button>Close</button>
   </form></dialog>
   <dialog id="manual"><form method="dialog">
@@ -217,15 +175,16 @@
     <label><input type="checkbox" id="lite"> Low memory · skip logos and preloading</label>
     <label><input type="checkbox" id="low"> Prefer low bandwidth playback</label>
     <label>Home language<select id="preferred"><option value="">All languages</option></select></label>
-    <p>Choosing Telugu also selects Telugu audio when available.</p>
+    <p>The player prefers this audio language when available.</p>
     <label><input type="checkbox" id="compact"> Compact layout</label>
     <label><input type="checkbox" id="tv-mode"> TV mode · larger controls</label>
     <label id="preview-setting"><input type="checkbox" id="previews"> Muted previews on hover or focus</label>
-    <p>Desktop player: F fullscreen, P mini-player, A audio, S subtitles, Esc close.</p>
+    <p>Desktop player: F fullscreen, P mini-player, A audio, S subtitles, Z change fit, Esc close.</p>
     <button class="primary">Done</button>
   </form></dialog>
   <dialog id="station"><form method="dialog">
     <h2 id="station-name"></h2><p id="station-info"></p>
+    <div id="station-tracks" hidden></div>
     <div id="playing-now"></div>
     <div id="mirrors"></div>
     <div id="list-editor"></div>
@@ -237,14 +196,35 @@
     <p>Leave this app open to see program reminders.</p>
     <div id="alert-list"></div><button>Done</button>
   </form></dialog>
-  <dialog id="web-player" aria-labelledby="web-title"><form method="dialog">
-    <div class="heading"><h2 id="web-title"></h2><button class="square" aria-label="Close player"><svg><use href="#close"/></svg></button></div>
-    <video controls playsinline></video><p id="playback-state" role="status"></p>
-    <div class="actions"><select id="audio-track" hidden aria-label="Audio track"></select>
-      <button type="button" id="next-stream"><svg><use href="#next"/></svg>Next stream</button>
-      <button type="button" id="pip-mode" hidden><svg><use href="#pip"/></svg>Mini player</button>
-      <button type="button" id="open-m3u"><svg><use href="#download"/></svg>Save M3U</button>
-      <button type="button" id="retry" hidden>Retry</button></div>
-  </form></dialog>
+  <dialog id="web-player" aria-labelledby="web-title">
+    <div id="player-stage">
+    <div id="screen">
+      <video playsinline></video>
+      <div class="player-top">
+        <div class="now-playing"><h2 id="web-title"></h2><p id="playback-state" role="status"></p></div>
+        <button id="open-m3u" aria-label="Save M3U" title="Save M3U"><svg><use href="#download"/></svg></button>
+        <button id="pip-mode" hidden aria-label="Mini player" title="Mini player"><svg><use href="#pip"/></svg></button>
+        <button id="leave-player" aria-label="Close player" title="Close player (Esc)"><svg><use href="#close"/></svg></button>
+      </div>
+      <div id="buffering" role="status" aria-label="Buffering"></div>
+      <button id="retry" hidden><svg><use href="#sync"/></svg>Retry</button>
+      <div class="player-bottom">
+        <input type="range" id="live-position" aria-label="Live time shift" step="0.1" min="0" max="1" value="1">
+        <div class="player-tools">
+          <button id="toggle-video" aria-label="Play" autofocus><svg><use href="#play"/></svg></button>
+          <button id="toggle-mute" aria-label="Mute"><svg><use href="#volume"/></svg></button>
+          <input id="loudness" type="range" min="0" max="1" step=".05" value="1" aria-label="Volume">
+          <button id="go-live" title="Jump to live" aria-label="Jump to live">Live</button>
+          <span id="resolution"></span>
+          <select id="audio-track" hidden aria-label="Audio track" title="Audio track"></select>
+          <select id="captions" hidden aria-label="Subtitles" title="Subtitles"></select>
+          <button id="next-stream" aria-label="Next stream" title="Next stream"><svg><use href="#next"/></svg></button>
+          <button id="fit-mode" title="Picture size (Z)"><svg><use href="#fit"/></svg><span>Smart</span></button>
+          <button id="fullscreen" aria-label="Fullscreen" title="Fullscreen (F)"><svg><use href="#expand"/></svg></button>
+        </div>
+      </div>
+    </div>
+    </div>
+  </dialog>
 </body>
 </html>

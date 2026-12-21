@@ -6,7 +6,7 @@ const base = "https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/";
 const fmt = n => n.toLocaleString();
 const names = {
   sports_live: "Live Sports", fast_movies_tv: "FAST Movies & Live TV",
-  hd_1080p: "HD & 4K", multi_audio: "Multi-Audio Tracks", with_backups: "All Channels + Backups"
+  hd_1080p: "HD & 4K", multi_audio: "Alternate tracks · May repeat a language", with_backups: "All Channels + Backups"
 };
 const groups = { languages: "Language", countries: "Country", categories: "Category", special: "Collection", searches: "Search", sources: "Source" };
 const region = typeof Intl.DisplayNames === "function" && new Intl.DisplayNames(["en"], { type: "region" });
@@ -178,7 +178,7 @@ function render() {
   if (q && tab === "featured") {
     results = entries;
   } else if (tab === "featured") {
-    results = ["special/telugu_tested", "special/telugu_multi_audio", "special/telugu_hub_backups", "special/sports_live", "categories/News", "special/fast_movies_tv", "categories/Music",
+    results = ["special/telugu_tested", "special/multilingual_tested", "special/editions_tested", "special/documentaries_tested", "special/telugu_multi_audio", "special/telugu_hub_backups", "special/sports_live", "categories/News", "special/fast_movies_tv", "categories/Music",
       "special/hd_1080p", "special/multi_audio", "categories/Movies", "special/with_backups"]
       .map(key => entries.find(item => item.id.toLowerCase() === key.toLowerCase())).filter(item=>item?.count);
   } else if (tab === "saved") {
@@ -264,18 +264,22 @@ function display(data, onDevice) {
   }
   $("updated").textContent = data.generated_at ? `Updated ${new Date(data.generated_at).toLocaleString()}` : "Scheduled every 12 hours";
   $("version").textContent = `IPTV Aggregator ${data.version}`;
-  if (openTelugu) showTelugu();
+  if (openCollection) showCollection();
   else render();
 }
 
-let openTelugu=location.hash==="#telugu";
-function showTelugu() {
-  openTelugu=false;
-  navigate("channels",{filters:library.special.telugu_tested ? {list:"telugu"} : {language:"Telugu"}});
+const linkedCollection=()=>["#telugu","#multilingual","#editions","#documentaries"].includes(location.hash) ? location.hash.slice(1) : "";
+let openCollection=linkedCollection();
+function showCollection() {
+  const list=openCollection;
+  openCollection="";
+  if (library.special[`${list}_tested`]?.count) navigate("channels",{filters:{list}});
+  else if (list==="telugu") navigate("channels",{filters:{language:"Telugu"}});
+  else {navigate("channels");notice("This collection is unavailable in the current library.");}
 }
 window.addEventListener("hashchange",()=>{
-  openTelugu=location.hash==="#telugu";
-  if (openTelugu && library) showTelugu();
+  openCollection=linkedCollection();
+  if (openCollection && library) showCollection();
 });
 
 async function load(onDevice = false, background = false) {
@@ -298,7 +302,8 @@ async function load(onDevice = false, background = false) {
     if (background && (local || busy)) return;
     if (!data?.special?.all || !data.total_channels) throw new Error("Empty catalog");
     if (!onDevice) watch.store("index", { data, webRoot });
-    if (background && library?.generated_at === data.generated_at &&
+    if (background && library?.generated_at === data.generated_at && library.stations?.sha256===data.stations?.sha256 &&
+        library.special.multilingual_tested?.checked_at===data.special.multilingual_tested?.checked_at &&
         library.special.telugu_tested?.checked_at===data.special.telugu_tested?.checked_at) {
       $("status").textContent = "Published · Verified M3U";
     } else display(data, onDevice);
@@ -312,18 +317,6 @@ async function load(onDevice = false, background = false) {
 
 $("refresh").onclick = () => load(local);
 $("origin").onchange = () => load($("origin").value === "local");
-$("telugu-providers").onclick=()=>$("providers").showModal();
-for (const link of document.querySelectorAll("#providers [data-jio], #providers [data-url]")) {
-  link.append(icon("link"));
-  link.onclick=async()=>{
-    const url=link.dataset.url || `https://www.jiotv.com/live-channel/${link.dataset.jio}`;
-    if (!native) window.open(url,"_blank","noopener,noreferrer");
-    else {
-      try { await native.invoke("open_provider",{url}); }
-      catch { $("providers").close(); await copy(url); }
-    }
-  };
-}
 $("query").oninput = () => {
   const text=$("query").value;
   if (["home","channels"].includes(tab) && /^(event|program):/i.test(text)) navigate("guide",{text,filters:{day:"week"}});
@@ -382,7 +375,7 @@ if (native) {
 }
 window.addEventListener("DOMContentLoaded", () => {
   const cache = watch.read("index", null);
-  if (cache?.data?.special?.all && (!openTelugu || cache.data.special.telugu_tested)) {
+  if (cache?.data?.special?.all && (!openCollection || cache.data.special[`${openCollection}_tested`])) {
     webRoot = cache.webRoot;
     display(cache.data,false);
     $("status").textContent = "Cached · Published library";

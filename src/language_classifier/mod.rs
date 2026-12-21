@@ -115,6 +115,13 @@ impl LanguageClassifier {
         m.insert("czech".to_string(), "ces".to_string());
         m.insert("hungarian".to_string(), "hun".to_string());
         for (name, code) in [
+            ("swahili", "swa"),
+            ("yoruba", "yor"),
+            ("hausa", "hau"),
+            ("twi", "twi"),
+            ("kazakh", "kaz"),
+            ("kyrgyz", "kir"),
+            ("uzbek", "uzb"),
             ("bhojpuri", "bho"),
             ("nepali", "nep"),
             ("malay", "msa"),
@@ -850,6 +857,13 @@ impl LanguageClassifier {
             "ms" | "may" => "Malay".into(),
             "ne" => "Nepali".into(),
             "si" => "Sinhala".into(),
+            "sw" => "Swahili".into(),
+            "yo" => "Yoruba".into(),
+            "ha" => "Hausa".into(),
+            "tw" => "Twi".into(),
+            "kk" => "Kazakh".into(),
+            "ky" => "Kyrgyz".into(),
+            "uz" => "Uzbek".into(),
             _ => title_case(self.iso_to_name.get(tag).map_or(tag, String::as_str)),
         }
     }

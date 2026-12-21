@@ -177,10 +177,16 @@ const homePage=(()=>{
       const regional=showTelugu ? await watch.teluguPicks() : [];
       if (version!==generation || tab!=="home") return;
       const checked=watch.testedIds();
-      const [recent,favorites,top]=await Promise.all([
+      const liveCollections=["multilingual","editions","documentaries"];
+      const [recent,favorites,top,...sets]=await Promise.all([
         watch.recent.length?watch.picks({ids:watch.recent.slice(0,16)}):[],
         watch.favorites().length?watch.picks({ids:watch.favorites().slice(-16).reverse()}):[],
-        language==="Telugu" && regional.length ? [] : featured.length<10 || language?watch.picks({ranked:true,language}):[]
+        language==="Telugu" && regional.length ? [] : featured.length<10 || language?watch.picks({ranked:true,language}):[],
+        ...liveCollections.map(key=>{
+          const ids=watch.collectionIds(key).sort((a,b)=>
+            Number(watch.checkedLanguages(b).includes(language))-Number(watch.checkedLanguages(a).includes(language)));
+          return ids.length?watch.picks({ids:ids.slice(0,14)}):[];
+        })
       ]);
       if (version!==generation || tab!=="home") return;
       const regionalRows=new Map();
@@ -213,8 +219,10 @@ const homePage=(()=>{
       shelf("Your favorites",favorites.map(row=>({row})),{list:"0"});
       shelf(checked.length?"Telugu · Playback tested":"Live in Telugu",highlights.slice(0,15),
         checked.length?{list:"telugu"}:{language:"Telugu"});
-      if (language==="Telugu") target.append(button("audio","Telugu documentaries & kids · TV providers",
-        ()=>$("providers").showModal(),"provider-guide"));
+      const headings=["Switch audio language","Language editions","Live documentaries"];
+      sets.forEach((rows,i)=>{
+        shelf(headings[i],rows.map(row=>({row})),{list:liveCollections[i]});
+      });
       const selected=resolve(picks);
       const showTop=language || selected.length<5;
       if (language==="Telugu" && highlights.length) {

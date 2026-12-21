@@ -4,12 +4,14 @@
 const searchTools = (() => {
   const regions=new Map([["uk","GB"],["usa","US"],["uae","AE"],["great britain","GB"]]);
   const languages=new Map();
+  const audioCodes=new Map();
   const languageNames=typeof Intl.DisplayNames==="function" && new Intl.DisplayNames(["en"],{type:"language"});
   function language(value) {
     const key=value.trim().toLowerCase();
     if (/^(?:te|tel|telugu|తెలుగు)(?:$|[-_ (])/.test(key)) return "Telugu";
     if (languages.has(key)) return languages.get(key);
     const code=key.split(/[-_]/)[0];
+    if (audioCodes.has(code)) return audioCodes.get(code);
     if (languageNames && /^[a-z]{2,3}$/.test(code)) return languageNames.of(code)||value;
     return value;
   }
@@ -40,6 +42,11 @@ const searchTools = (() => {
       regions.set(name,code);
     languages.clear();
     for (const lang of Object.keys(data.languages)) languages.set(lang.toLowerCase(),lang);
+    audioCodes.clear();
+    for (const [lang,codes] of Object.entries(data.audio_codes||{})) {
+      languages.set(lang.toLowerCase(),lang);
+      for (const code of codes) audioCodes.set(code,lang);
+    }
     if (data.special.telugu_tested || data.special.telugu_hub?.count) languages.set("telugu","Telugu");
     for (const [name,lang] of Object.entries(localNames)) if (languages.has(lang.toLowerCase())) languages.set(name,lang);
   }
@@ -60,6 +67,7 @@ const searchTools = (() => {
       return q;
     }
     if (!text || /^".*"$/.test(text)) { q.text=text.replace(/^"|"$/g,""); return q; }
+    text=text.replace(/\b(?:multi[- ]?(?:audio|lingual|language)|dual[- ]?audio)\b/g,()=>{q.multilingual=true;return " ";});
     const quality={"4k":2160,"uhd":2160,"2160p":2160,"1080p":1080,"fhd":1080,"full hd":1080,"720p":720,"hd":720};
     text=text.replace(/\b(full hd|fhd|uhd|hd|4k|2160p|1080p|720p)\b/g,(_,key)=>{
       q.height=Math.max(q.height||0,quality[key]); return " ";
@@ -91,11 +99,11 @@ const searchTools = (() => {
       }
       keep.push(word);
     }
-    q.text=keep.join(" ").replace(/\bnatgeo\b/g,"nat geo").replace(/\bhistory tv 18\b/g,"history tv18");
+    q.text=keep.join(" ").replace(/\bnat ?geo\b/g,"national geographic").replace(/\bhistory tv 18\b/g,"history tv18");
     return q;
   }
   $("search-help").onclick=()=>$("tips").showModal();
-  for (const text of ["Telugu news in HD","audio:Telugu","Sports with 2 backups","language:English 1080p","country:IN music","audio:Spanish","event:football"]) {
+  for (const text of ["Multi audio","Telugu news in HD","audio:Telugu","Sports with 2 backups","language:English 1080p","country:IN music","audio:Spanish","event:football"]) {
     const sample=element("button",text);
     sample.type="button";
     sample.onclick=()=>{

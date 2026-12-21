@@ -1,10 +1,10 @@
 # Verified Multi-Source Global IPTV Playlists (Rust v6.0.0)
 
-**Last synced:** `21 Dec 2026, 04:59 UTC` · **Streams:** `26433`
+**Last synced:** `21 Dec 2026, 04:59 UTC` · **Streams:** `26440`
 
 [All channels](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/all.m3u) · [News](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/categories/news.m3u) · [Performance & feed health](playlists/REPORT.md) · [Coverage history](playlists/coverage.json) · [App & CLI guide](GUIDE.md) · [Downloads](https://github.com/Tarke4618/iptv/releases/latest)
 
-**Telugu:** [Playback-tested M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/telugu_tested.m3u) · [Telugu audio and documentary channels](GUIDE.md#watch-in-telugu)
+**Telugu:** [Playback-tested M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/telugu_tested.m3u) · [Audio selection and live channels](GUIDE.md#watch-in-telugu)
 
 ## By Language
 
@@ -38,7 +38,7 @@
 | Dhivehi | 3 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/dhivehi.m3u) | [3 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/dhivehi_backups.m3u) |
 | Dutch | 141 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/dutch.m3u) | [141 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/dutch_backups.m3u) |
 | Egyptian Arabic | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/egyptian_arabic.m3u) | [1 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/egyptian_arabic_backups.m3u) |
-| English | 14980 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/english.m3u) | [19687 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/english_backups.m3u) |
+| English | 14982 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/english.m3u) | [19689 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/english_backups.m3u) |
 | Estonian | 8 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/estonian.m3u) | [8 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/estonian_backups.m3u) |
 | Filipino | 5 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/filipino.m3u) | [5 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/filipino_backups.m3u) |
 | Finnish | 27 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/finnish.m3u) | [27 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/finnish_backups.m3u) |
@@ -104,7 +104,7 @@
 | Slovenian | 4 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/slovenian.m3u) | [4 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/slovenian_backups.m3u) |
 | Somali | 5 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/somali.m3u) | [5 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/somali_backups.m3u) |
 | Spanish | 2643 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/spanish.m3u) | [2900 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/spanish_backups.m3u) |
-| Swahili | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/swahili.m3u) | [1 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/swahili_backups.m3u) |
+| Swahili | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/swahili.m3u) | [2 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/swahili_backups.m3u) |
 | Swati | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/swati.m3u) | [1 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/swati_backups.m3u) |
 | Swedish | 23 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/swedish.m3u) | [23 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/swedish_backups.m3u) |
 | Tajik | 3 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/tajik.m3u) | [3 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/tajik_backups.m3u) |
@@ -116,7 +116,7 @@
 | Turkmen | 16 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/turkmen.m3u) | [16 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/turkmen_backups.m3u) |
 | Uighur | 3 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/uighur.m3u) | [3 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/uighur_backups.m3u) |
 | Ukrainian | 96 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/ukrainian.m3u) | [96 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/ukrainian_backups.m3u) |
-| Urdu | 56 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/urdu.m3u) | [60 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/urdu_backups.m3u) |
+| Urdu | 60 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/urdu.m3u) | [64 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/urdu_backups.m3u) |
 | Uzbek | 22 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/uzbek.m3u) | [22 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/uzbek_backups.m3u) |
 | Vietnamese | 102 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/vietnamese.m3u) | [102 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/vietnamese_backups.m3u) |
 | Wolof | 4 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/wolof.m3u) | [4 streams](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/wolof_backups.m3u) |
@@ -184,7 +184,7 @@
 | FO | 2 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/fo.m3u) | — |
 | FR | 298 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/fr.m3u) | — |
 | France | 178 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/france.m3u) | — |
-| GB | 6 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/gb.m3u) | — |
+| GB | 13 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/gb.m3u) | — |
 | GE | 15 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/ge.m3u) | — |
 | GF | 1 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/gf.m3u) | — |
 | GH | 6 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/gh.m3u) | — |
@@ -320,17 +320,20 @@
 
 | Playlist | Verified streams | Raw M3U | With backups |
 | :--- | ---: | :--- | :--- |
-| All Channels | 26433 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/all.m3u) | — |
-| External Feeds | 22357 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/external_verified.m3u) | — |
+| All Channels | 26440 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/all.m3u) | — |
+| External Feeds | 22364 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/external_verified.m3u) | — |
 | FAST Movies & Live TV | 14185 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/fast_movies_tv.m3u) | — |
-| HD & 4K | 18888 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/hd_1080p.m3u) | — |
+| HD & 4K | 18895 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/hd_1080p.m3u) | — |
 | India | 2628 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/india_all.m3u) | — |
-| Multi-Audio Tracks | 582 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/multi_audio.m3u) | — |
+| Alternate tracks · May repeat a language | 589 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/multi_audio.m3u) | — |
 | Live Sports | 1220 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/sports_live.m3u) | — |
 | Telugu Hub | 206 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/telugu_hub.m3u) | — |
 | Telugu Hub + Backups | 230 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/telugu_hub_backups.m3u) | — |
-| All Channels + Backups | 32260 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/with_backups.m3u) | — |
+| All Channels + Backups | 32267 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/with_backups.m3u) | — |
 | Telugu · Playback tested | 63 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/telugu_tested.m3u) | — |
+| Multi-audio · Playback tested | 13 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/multilingual_tested.m3u) | — |
+| Language editions · Playback tested | 20 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/editions_tested.m3u) | — |
+| Documentaries · Playback tested | 11 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/documentaries_tested.m3u) | — |
 
 ## Source Statistics
 
@@ -520,6 +523,7 @@ Ranked by verified URLs supplied by no other feed before mirror grouping. Shared
 | [IPTV-org regional: ee.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ee.m3u) | 7 | 25 / 31 | 80% |
 | [IPTV-org regional: ec.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ec.m3u) | 7 | 68 / 99 | 68% |
 | [VV Solutions](https://raw.githubusercontent.com/amazeyourself/m3u/main/vvsolutions.m3u) | 7 | 9 / 21 | 42% |
+| [Multilingual live broadcasts](https://raw.githubusercontent.com/Tarke4618/iptv/main/sources/multilingual.m3u) | 7 | 7 / 7 | 100% |
 | [IPTV-org regional: tr.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tr.m3u) | 6 | 161 / 182 | 88% |
 | [IPTV-org regional: th.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/th.m3u) | 6 | 64 / 84 | 76% |
 | [IPTV-org regional: nl.m3u](https://raw.githubusercontent.com/iptv-org/iptv/master/streams/nl.m3u) | 6 | 131 / 208 | 62% |

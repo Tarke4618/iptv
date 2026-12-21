@@ -22,7 +22,10 @@ Use the `iptv-app` files in [Releases](https://github.com/Tarke4618/iptv/release
 - Try `Telugu news in HD`, `sports with 2 backups`, `country:IN music`, `language:English 1080p`, `audio:Spanish` or `event:football`. `event:` and `program:` open a seven-day title search. Put a whole channel name in quotes to skip filter parsing. Audio searches need a freshly generated catalog with declared HLS tracks; choose the desired track in the player.
 - Press **Play** to watch or **…** to select a mirror, copy a stream URL, view upcoming programs or add a channel to a custom list. One channel may have multiple verified URLs. A percentage summarizes up to 50 recent checks of the primary stream, not guaranteed uptime. Check the sample count in **…**.
 - A load error, unexpected end or sustained stall advances to a backup. The player remembers working routes and startup times locally for up to seven days, and deprioritizes failures for ten minutes. A manual mirror choice takes precedence. With no prior preference, the native app can race up to three manifests for 650 ms and reuse a recent preflight on focus. The browser can probe spare manifests while the buffer is low. Where available, the player can retry at a lower bitrate. Startup and recovery time depend on the stream and network.
-- **Desktop:** F or Enter toggles fullscreen, P toggles the floating mini-player, A cycles audio, S cycles subtitles, Space pauses and Esc closes the player. **Android:** use the Media3 controls for tracks and subtitles, **Next** for a mirror, **PiP** where available, and Back to return to the library.
+- **Desktop:** F or Enter toggles fullscreen, P toggles the floating mini-player, A cycles audio, S cycles subtitles, Z changes picture size, Space pauses and Esc closes the player.
+- **Android:** starting playback opens a landscape player that follows either horizontal orientation. **Audio** appears when multiple tracks are available. **Next** switches mirrors and **PiP** opens a floating window on supported devices. Close or press Back to return to the library. The library keeps its own orientation.
+- **Picture size:** tap **Smart** to cycle through **Fit** (entire picture), **Fill** (crop to fill the screen) and **Smart**. Smart fills small gaps when it can crop at most 4% from each edge. With a wider difference, it shows the whole image. All modes preserve proportions. Android and the browser remember your choice.
+- **Mobile browser:** playback requests landscape fullscreen. When the browser restricts rotation, the player rotates inside the page. Tap the picture to show controls. Use the live bar to seek within the available window, or **Live** to catch up.
 - **♥** saves a channel to **Favorites**. In **Live TV**, use the list selector to browse custom lists or recent channels. **Export list** saves the available channels in that list as an M3U file. In **…**, uncheck a channel to remove it from a list. Empty custom lists can be deleted.
 - **TV guide** shows local times. Pick **On now**, a day or **Next 7 days**; search for a title or channel. The guide includes only listings matched to channels from current XMLTV data. Select a bell for an upcoming program. Reminders are saved locally and shown while the app is open.
 - **Preferences** offers dark, light and AMOLED themes, a compact layout, TV mode with larger controls, low memory mode and low bandwidth playback. Use arrow keys or a directional remote to move between controls and Enter to select. Low memory skips artwork, logos, preloading and automatic guide searches. Low bandwidth disables previews and preloading. The native app saves the published catalog and previously opened guide locally and checks for updates in the background. The logo cache holds at most 800 images or 12 MiB of image data. Live video and fresh downloads require connectivity.
@@ -33,38 +36,29 @@ To preview the web library from a checkout, run `python3 -m http.server 8000 --b
 
 Open **Live TV → Channel list → Telugu · Playback tested** or visit `http://127.0.0.1:8000/dist/#telugu` in the checkout preview. **Save Telugu M3U** exports [one tested stream per channel](playlists/special/telugu_tested.m3u). The app keeps the other passing streams as backups. Open **…** to see the last test time, host and available audio for each stream.
 
-Set **Preferences → Home language → Telugu** to prefer Telugu audio automatically. Search `Telugu` to include both Telugu stations and channels with a Telugu audio option. `audio:Telugu` or `audio:te` requires a labelled track and can miss dedicated channels with unlabelled audio. If needed, change the track in the browser's **Audio track** menu, press **A** on desktop, or use the Android player's settings. Some browsers can't switch tracks embedded in the same video stream; use **Save M3U** with a player that supports them.
+Set **Preferences → Home language → Telugu** to prefer Telugu audio automatically. Search `Telugu` to include both Telugu stations and channels with a Telugu audio option. `audio:Telugu` or `audio:te` requires a labelled track and can miss dedicated channels with unlabelled audio. If needed, use the browser's **Audio track** menu, press **A** on desktop, or tap **Audio** on Android. Some browsers can't switch tracks embedded in the same video stream; use **Save M3U** with a player that supports them.
 
 ### Documentaries and other multilingual channels
 
-Search `Sony BBC Earth`, `History TV 18`, `Discovery` or `NatGeo`, or open **Telugu TV providers** in the Telugu list. The numbers below are HD listings from [Airtel Digital TV](https://www.epgschedule.com/airtel-digital-tv-hd-4k-channels) and [Sun Direct](https://www.epgschedule.com/sun-direct-hd-4k-channels), checked 21 December 2026. Tune to the channel and choose **Audio → Telugu (తెలుగు)** on the TV receiver. Availability and numbering can change by package and region.
+Use the **Published** library. Tap a channel on Home or choose a collection in **Live TV → Channel list**. Each plays directly in the app.
 
-| HD channel | Airtel | Sun Direct | Telugu viewing online |
-| --- | ---: | ---: | --- |
-| Sony BBC Earth | 439 | 955 | [Sony LIV shows, on demand](https://www.sonyliv.com/listing/sony-bbc-earth-shows-in-telugu-55926_9853) |
-| History TV18 | 429 | 960 | [JioTV live](https://www.jiotv.com/live-channel/history-tv18-hd-telugu/577) |
-| Discovery | 421 | 951 | [JioTV HD](https://www.jiotv.com/live-channel/discovery-hd-telugu/3446) · [SD](https://www.jiotv.com/live-channel/discovery-telugu/576) |
-| National Geographic | 423 | 953 | [National Geographic India clips, on demand](https://www.youtube.com/playlist?list=PLX88nCtzCgiSsobwKUGL-4oK8dkvGc7V8) |
-| Nat Geo Wild | 435 | 959 | Check the provider's audio menu |
-| Animal Planet | 427 | 957 | [JioTV live](https://www.jiotv.com/live-channel/animal-planet-hd-telugu/3182) |
-| Sony PIX | 248 | 916 | — |
-| Cartoon Network HD+ | 452 | 949 | [JioTV live](https://www.jiotv.com/live-channel/cartoon-network-hd--telugu/1080) |
-| Disney Channel | 459 | — | — |
-| Sansad TV 1 | 375 | 961 | — |
-| Sansad TV 2 | — | 962 | — |
+- **Switch audio language** / [Multi-audio](playlists/special/multilingual_tested.m3u): search `multi audio` or `multi audio Hindi`. Each listed stream has at least two distinct, labelled languages in the same audio group. Open **…** to start with a specific language or use the audio control during playback. A channel may carry the same programme audio on several tracks at certain times.
+- [Language editions](playlists/special/editions_tested.m3u): separate broadcasts such as TV9 and SVBC in Telugu and other languages. Programmes can differ. When a station has several editions under one name, such as History TV18 HD, select the edition under **…** before playing.
+- [Live documentaries](playlists/special/documentaries_tested.m3u): direct streams that passed a picture and sound check. The language menu depends on each broadcast. A regional channel name alone does not confirm Telugu audio.
 
-JioTV also lists [Pogo](https://www.jiotv.com/live-channel/pogo-telugu/1883), [Nick](https://www.jiotv.com/live-channel/nick-telugu/543) and [Sonic](https://www.jiotv.com/live-channel/sonic-telugu/1242) in Telugu. Provider pages open externally and may need the provider's app, sign-in and an eligible Indian plan. The scheduled checks do not test subscription playback. Only direct streams that pass the playback check enter the tested M3U.
+The `#multilingual`, `#editions` and `#documentaries` links in the checkout preview open these collections. Availability depends on the latest successful tests and your network. The broader **Alternate tracks** playlist can include commentary, audio description and multiple encodings of the same language.
 
 ### Check playback from your own network
 
-With Python 3.10+ and FFmpeg (including `ffprobe`) installed, run the first command from the repository root to create a personal snapshot. Use the second instead to refresh a local checkout's tested list, app index and README.
+With Python 3.10+ and FFmpeg (including `ffprobe`) installed, run the first command from the repository root to create a personal snapshot. To refresh all four tested collections, the app index and the README in a checkout, run the second and third commands in order.
 
 ```sh
 python3 .github/scripts/telugu.py --output my-telugu.m3u
 python3 .github/scripts/telugu.py --publish --readme README.md
+python3 .github/scripts/multilingual.py --readme README.md
 ```
 
-The scheduled refresh runs this extra check after generating the main catalog. It requests a four-second sample and requires changing video frames and audio samples. Dedicated stations use their catalog language. For multilingual candidates the checker looks for a Telugu label on the actual stream and decodes that track with video from the same HLS program. This checks labels and playback, not spoken-language recognition. [Telugu Multi-Audio](playlists/special/telugu_multi_audio.m3u) requires another distinct language alongside Telugu and can be empty. The broader [Telugu Hub with backups](playlists/special/telugu_hub_backups.m3u) uses the lighter stream checks.
+The scheduled refresh requests four-second samples with changing video and audio. The multi-audio checker opens the video rendition and decodes each labelled audio track from its HLS group. The Telugu checker uses the catalog language for dedicated stations. For multilingual candidates it requires a Telugu label on the stream and decodes that track with video from the same HLS program. Neither check identifies speech. [Telugu Multi-Audio](playlists/special/telugu_multi_audio.m3u) requires another distinct language alongside Telugu and can be empty. The broader [Telugu Hub with backups](playlists/special/telugu_hub_backups.m3u) uses the lighter stream checks.
 
 ## Command line
 
@@ -82,7 +76,6 @@ The five `iptv-aggregator` executables are CLI builds: Linux GNU and musl, Windo
 - Discovery combines the configured directories, seven M3U.cl regional playlists and, when `iptv_org_streams` is enabled, the public [IPTV-org stream directory](https://iptv-org.github.io/api/streams.json). It prioritizes alternate hosts for stations with one known host. A failed high rendition can be rescued by a fresh segment check on the lowest rendition. `prefer_low` records this result for the apps. HTTP 401/403 count as access denials; only 451 enters the regional restriction list.
 - Per-host concurrency grows after fast successes and backs off on throttling. `max_workers` and `max_verify_seconds` are ceilings. The index reports actual checks, cache hits, time per phase and peak workers. The device builder uses lower worker limits. Feed yield is measured before grouping; overlapping feed counts cannot be added.
 - `playlists/channels.json.gz` groups the same verified URLs for the apps. To generate the compact seven-day guide after a build, run `python3 .github/scripts/guide.py` from a directory containing the corresponding `config.json` and `playlists/` output, adjusting the script path if needed.
-- The optional JioTV library adapter is separate from public playlist builds. It needs provider credentials (`JIO_CLIENT_SECRET`) and an interactive account login via `request_otp` followed by `login_otp`.
 
 ### Correct a station
 

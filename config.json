@@ -4,7 +4,11 @@
   "max_workers": 620,
   "verify_streams": true,
   "iptv_org_streams": true,
-  "station_overrides": {},
+  "station_overrides": {
+    "DW.de@Espanol": { "language": "Spanish" },
+    "France24.fr@Spanish": { "language": "Spanish" },
+    "France24.fr@English": { "language": "English" }
+  },
   "deduplicate_channels": true,
   "tag_stream_info": true,
   "skip_raw_ip_streams": false,
@@ -40,6 +44,11 @@
     }
   ],
   "external_m3u_sources": [
+    {
+      "name": "Multilingual live broadcasts",
+      "url": "https://raw.githubusercontent.com/Tarke4618/iptv/main/sources/multilingual.m3u",
+      "always_keep": true
+    },
     {
       "name": "iptv-org Global Master",
       "url": "https://iptv-org.github.io/iptv/index.m3u",

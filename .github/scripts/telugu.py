@@ -27,15 +27,25 @@ REGIONAL = re.compile(
 TELUGU = re.compile(r"^(?:telugu|తెలుగు|tel|te)(?:$|[-_ (])", re.I)
 FACTUAL = re.compile(r"docu|wild|science|earth|travel|explor|epic|factual|nature|outdoor|animal|adventure|history|infotainment|^TLC\b", re.I)
 # Never count a rendition label such as "Stereo" or "Audio 2" as a language.
-AUDIO_LANGUAGES = {
-    alias: name
-    for name, codes in {
+LANGUAGE_CODES = {
+        "Yoruba": "yo yor", "Hausa": "ha hau", "Swahili": "sw swa", "Twi": "tw twi",
+        "Indonesian": "id ind",
+        "Telugu": "te tel", "Russian": "ru rus", "Turkish": "tr tur", "Italian": "it ita",
+        "Kazakh": "kk kaz", "Kyrgyz": "ky kir", "Uzbek": "uz uzb", "Ukrainian": "uk ukr",
+        "Dutch": "nl nld dut", "Finnish": "fi fin", "Swedish": "sv swe", "Irish": "ga gle",
+        "Danish": "da dan", "Catalan": "ca cat", "Polish": "pl pol", "Greek": "el ell gre",
+        "Chinese": "zh zho chi cmn", "Korean": "ko kor", "Czech": "cs ces cze",
+        "Hungarian": "hu hun", "Romanian": "ro ron rum", "Croatian": "hr hrv",
+        "Bulgarian": "bg bul", "Lithuanian": "lt lit", "Maltese": "mt mlt",
+        "Estonian": "et est", "Latvian": "lv lav", "Slovak": "sk slk slo", "Slovenian": "sl slv",
         "English": "en eng", "Hindi": "hi hin", "Tamil": "ta tam", "Kannada": "kn kan",
         "Malayalam": "ml mal", "Marathi": "mr mar", "Urdu": "ur urd", "Bengali": "bn ben bangla",
         "Gujarati": "gu guj", "Punjabi": "pa pan", "Odia": "or ori ory", "Assamese": "as asm",
         "Nepali": "ne nep", "Sinhala": "si sin", "Spanish": "es spa", "French": "fr fra fre",
         "German": "de deu ger", "Arabic": "ar ara", "Portuguese": "pt por", "Japanese": "ja jpn",
-    }.items() for alias in [name.casefold(), *codes.split()]
+}
+AUDIO_LANGUAGES = {
+    alias: name for name, codes in LANGUAGE_CODES.items() for alias in [name.casefold(), *codes.split()]
 }
 
 
@@ -131,12 +141,13 @@ def track_label(tags):
     return key, tags.get(key, "")
 
 
-def check(stream, require_track=False):
+def check(stream, require_track=False, *, https_only=False):
     url, headers = stream["url"], playback_headers(stream)
     if (not usable(url) or headers.keys() - {"User-Agent", "Referer", "Origin"}
             or any(re.search(r"[\r\n\0]", value) for value in (url, *headers.values()))):
         return None
-    options = ["-protocol_whitelist", "http,https,tcp,tls,crypto", "-rw_timeout", "5000000",
+    protocols = "https,tls,tcp" if https_only else "http,https,tcp,tls,crypto"
+    options = ["-protocol_whitelist", protocols, "-rw_timeout", "5000000",
                "-user_agent", headers.get("User-Agent", "Mozilla/5.0")]
     if url.startswith("https:"):
         options += ["-tls_verify", "1"]
@@ -362,7 +373,7 @@ def main():
                                for item in [entry, data["special"]["telugu_tested"]] if item["count"])
             text = text.replace("\n\n## Source Statistics", f"\n{listings}\n## Source Statistics")
             note = (f'**Telugu:** [Playback-tested M3U]({data["special"]["telugu_tested"]["url"]})'
-                    ' · [Telugu audio and documentary channels](GUIDE.md#watch-in-telugu)')
+                    ' · [Audio selection and live channels](GUIDE.md#watch-in-telugu)')
             text = re.sub(r"^\*\*Telugu:\*\* .*\n\n", "", text, flags=re.M)
             args.readme.write_text(text.replace("## By Language", f"{note}\n\n## By Language"), encoding="utf-8")
         print(f"Playback-tested Telugu multi-audio: {len(multi)}")

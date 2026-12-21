@@ -19,6 +19,35 @@ struct Event {
 }
 
 type Handle = *mut c_void;
+
+#[derive(Clone, Copy, Default)]
+enum Fit {
+    #[default]
+    Smart,
+    Contain,
+    Fill,
+}
+
+impl Fit {
+    fn next(self) -> (Self, &'static str) {
+        match self {
+            Self::Smart => (Self::Contain, "Fit · Entire picture"),
+            Self::Contain => (Self::Fill, "Fill · Crop to screen"),
+            Self::Fill => (Self::Smart, "Smart fit"),
+        }
+    }
+
+    fn crop(self, image: f64, window: f64) -> bool {
+        match self {
+            Self::Smart => {
+                image > 0. && window > 0. && image.min(window) / image.max(window) >= 0.92
+            }
+            Self::Contain => false,
+            Self::Fill => true,
+        }
+    }
+}
+
 struct Mpv {
     handle: Handle,
     set: unsafe extern "C" fn(Handle, *const c_char, *const c_char) -> c_int,
@@ -72,6 +101,8 @@ impl Mpv {
                 ("demuxer-max-back-bytes", "4MiB"),
                 ("hwdec", "auto-safe"),
                 ("window-scale", "0.75"),
+                ("autofit-larger", "95%x95%"),
+                ("keepaspect", "yes"),
                 ("keep-open", "no"),
                 ("tls-verify", "yes"),
                 ("title", "IPTV Aggregator • Live"),
@@ -89,6 +120,7 @@ impl Mpv {
                 ),
                 ("a", "cycle audio"),
                 ("s", "cycle sub"),
+                ("z", "script-message iptv-fit"),
                 ("ENTER", "cycle fullscreen"),
                 ("ESC", "quit"),
                 ("NEXT", "stop"),
@@ -160,6 +192,22 @@ impl Mpv {
         self.option("http-header-fields", &fields)?;
         self.cmd(&["loadfile", &stream.url, "replace"])
     }
+
+    fn fit(&self, mode: Fit, previous: &mut Option<bool>) -> Result<()> {
+        let number = |key: &CStr| {
+            self.property(key)
+                .and_then(|s| s.parse::<f64>().ok())
+                .unwrap_or_default()
+        };
+        let image = number(c"dwidth") / number(c"dheight");
+        let window = number(c"osd-width") / number(c"osd-height");
+        let crop = mode.crop(image, window);
+        if *previous != Some(crop) {
+            self.cmd(&["set", "panscan", if crop { "1" } else { "0" }])?;
+            *previous = Some(crop);
+        }
+        Ok(())
+    }
 }
 
 impl Drop for Mpv {
@@ -185,13 +233,14 @@ impl Player {
         name: &str,
         streams: &[Stream],
         low: bool,
-        telugu: bool,
+        codes: &[String],
         mut notify: impl FnMut(usize, &str, &str),
     ) -> Result<()> {
         let session = self.0.fetch_add(1, Ordering::SeqCst) + 1;
         let mpv = Mpv::new()?;
-        if telugu {
-            mpv.option("alang", "tel,te,te-IN,Telugu,తెలుగు")?;
+        let mut fit = Fit::Smart;
+        if !codes.is_empty() {
+            mpv.option("alang", &codes.join(","))?;
         }
         for reduced in [low, true].into_iter().take(if low { 1 } else { 2 }) {
             for (index, stream) in streams.iter().enumerate() {
@@ -214,6 +263,7 @@ impl Player {
                 let mut ready = false;
                 let mut playing = false;
                 let mut skipped = false;
+                let mut cropped = None;
                 loop {
                     if self.0.load(Ordering::Relaxed) != session {
                         return Ok(());
@@ -235,6 +285,24 @@ impl Player {
                                 _ => break,         // EOF or load error
                             }
                         }
+                        16 if !event.data.is_null() => {
+                            // MPV_EVENT_CLIENT_MESSAGE (mpv_event_client_message).
+                            #[repr(C)]
+                            struct Message {
+                                count: c_int,
+                                args: *const *const c_char,
+                            }
+                            // SAFETY: event.data and its count string pointers are
+                            // owned by mpv until the next mpv_wait_event call.
+                            let msg = unsafe { &*event.data.cast::<Message>() };
+                            if msg.count == 1 && unsafe { CStr::from_ptr(*msg.args) } == c"iptv-fit"
+                            {
+                                let (next, label) = fit.next();
+                                fit = next;
+                                mpv.fit(fit, &mut cropped)?;
+                                mpv.cmd(&["show-text", label, "1400"])?;
+                            }
+                        }
                         21 if started => {
                             ready = true;
                         }
@@ -242,6 +310,9 @@ impl Player {
                     }
                     if poll.elapsed() >= Duration::from_millis(350) {
                         poll = Instant::now();
+                        if ready {
+                            mpv.fit(fit, &mut cropped)?;
+                        }
                         let next = mpv.property(c"time-pos");
                         // PLAYBACK_RESTART and a running clock can also mean
                         // audio-only playback after the video decoder failed.
@@ -283,4 +354,14 @@ impl Player {
         }
         bail!("No working stream for {name} on this network")
     }
+}
+
+#[test]
+fn smart_fit_preserves_large_aspect_differences() {
+    assert!(Fit::Smart.crop(16.0 / 9.0, 1.85));
+    assert!(!Fit::Smart.crop(4.0 / 3.0, 16.0 / 9.0));
+    assert!(!Fit::Smart.crop(16.0 / 9.0, 20.0 / 9.0));
+    assert!(!Fit::Smart.crop(0., 0.));
+    assert!(!Fit::Contain.crop(1.8, 1.81));
+    assert!(Fit::Fill.crop(1.33, 1.8));
 }

@@ -182,29 +182,16 @@ button.round { padding:0; width:40px; height:40px; border-radius:50%; background
 #collection { margin-top:6px; background:linear-gradient(115deg,#1e3026,#11232b); color:white }
 #collection .primary { background:#c0fa55; color:#18210b }
 #collection .secondary { color:#f2f7fa }
-.row, #prefs, #station, #alerts, #web-player, #tips, #manual, #providers { background:var(--panel); color:var(--ink); border-color:var(--line) }
-#providers { width:min(94vw,570px) }
-#providers h3 { margin:5px 0 0; font-size:1.04rem }
-#providers table { border-collapse:collapse; font-size:.87rem; text-align:right }
-#providers :is(td,th) { padding:6px 0; border-bottom:1px solid var(--line); font-variant-numeric:tabular-nums }
-#providers :is(td,th):first-child { text-align:left }
-#providers .provider-links { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr)); gap:6px }
-.provider-links button { justify-content:space-between; text-align:left; padding:8px 12px; font-size:.88rem; white-space:normal }
-.provider-links button svg { width:16px; flex:none }
-#provider-match { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; margin:12px 0; padding:14px 16px; background:var(--panel); border:1px solid var(--line); border-radius:14px }
-#provider-match small { display:block; margin-top:5px; color:var(--muted) }
-#provider-match button { text-align:left; white-space:normal; font-size:.9rem }
-#shelves .provider-guide { margin-top:20px; white-space:normal; text-align:left }
+.row, #prefs, #station, #alerts, #tips, #manual { background:var(--panel); color:var(--ink); border-color:var(--line) }
+#station-tracks { display:flex; flex-wrap:wrap; gap:8px }
+#station-tracks strong { flex-basis:100%; font-size:.88rem }
+#station-tracks button { padding:6px 12px; min-height:40px }
 .channel .square:last-child { background:var(--accent); color:var(--accent-ink) }
 .channel .tile { font-size:.97rem; font-weight:800; background:#333c45; color:#e2edf6; overflow:hidden }
 .channel .tile span { padding:3px }
 #viewport { height:max(340px,calc(100dvh - 300px)) }
 dialog { border-radius:18px; max-height:88dvh }
 dialog::backdrop { background:#000b; backdrop-filter:blur(5px) }
-#web-player { padding:18px }
-#web-player video { background:#000; aspect-ratio:16/9; border-radius:12px; max-height:max(130px,calc(88dvh - 196px)) }
-#web-player .actions { flex-wrap:wrap }
-#audio-track { max-width:100%; margin:0 }
 dialog .heading { flex-direction:row }
 #toast { z-index:5; text-align:center }
 @media(max-width:1180px) {
@@ -294,8 +281,6 @@ dialog .heading { flex-direction:row }
   .watching h2 { display:block }
   .watching #catalog .heading { margin-top:10px }
   #viewport { height:max(300px,calc(100dvh - 320px)) }
-  #web-player { padding:12px }
-  #web-player .actions button { padding:0 8px; font-size:.79rem }
   #prefs select { max-width:54% }
 }
 @media(max-width:390px) {

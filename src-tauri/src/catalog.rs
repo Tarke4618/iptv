@@ -351,12 +351,9 @@ fn search(db: &Connection, q: Query) -> Result<Value> {
         }
         order = "s.start,c.rowid";
     }
-    let telugu = format!("(c.language='Telugu' OR {TELUGU_AUDIO})");
-    if q.language == "Telugu" {
-        clauses.push(&telugu);
-    } else if !q.language.is_empty() {
-        clauses.push("c.language=?");
-        args.push(q.language.into());
+    if !q.language.is_empty() {
+        clauses.push("(c.language=? OR EXISTS(SELECT 1 FROM json_each(c.streams) route, json_each(route.value,'$.audio') track WHERE track.value=? COLLATE NOCASE))");
+        args.extend([q.language.clone().into(), q.language.into()]);
     }
     if !q.country.is_empty() {
         clauses.push("c.country=?");
@@ -675,6 +672,16 @@ mod tests {
         assert_eq!(matches["rows"][0]["id"], "a");
         assert_eq!(matches["rows"][0]["language"], "English");
         assert_eq!(matches["rows"][0]["telugu_audio"], true);
+        let spanish = search(
+            &db,
+            Query {
+                language: "Spanish".into(),
+                ids: Some(vec!["b".into(), "a".into()]),
+                ..Default::default()
+            },
+        )?;
+        assert_eq!(spanish["total"], 1);
+        assert_eq!(spanish["rows"][0]["id"], "a");
         let export = String::from_utf8(export(&path, &["a".into()], true, &BTreeMap::new())?)?;
         assert!(
             export.contains("#EXTVLCOPT:audio-language=tel,te,Telugu\nhttps://cdn.example/two\n")

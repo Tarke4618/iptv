@@ -56,6 +56,8 @@ const playback = (() => {
     history[key]={ok,ms:Math.round(ms),at:Date.now(),reduced,host:tuningKey(new URL(stream.url).hostname)};
     watch.store("tuning",Object.fromEntries(Object.entries(history).slice(-300)));
   }
+  const hasAudio=(stream,audio)=>!!audio && !!stream.audio?.some(tag=>
+    searchTools.language(tag).toLowerCase()===audio.toLowerCase());
   function rank(streams,manual,id,audio) {
     const history=watch.read("tuning",{}),now=Date.now();
     const tested=watch.testedRoutes(id);
@@ -73,8 +75,9 @@ const playback = (() => {
       if (h && !h.ok && now-h.at<600000) cost=20000;
       if (failures.get(tuningKey(new URL(stream.url).hostname))>=2) cost+=11000;
       const reduced=manual===null && h?.ok && h.reduced && now-h.at<600000;
-      const matchesAudio=!!audio && stream.audio?.some(tag=>searchTools.language(tag).toLowerCase()===audio.toLowerCase());
+      const matchesAudio=hasAudio(stream,audio);
       if (matchesAudio) cost-=40000;
+      if (position>=0 && watch.checkedLanguages(id).length>1) cost-=35000;
       return {stream,index,cost:index===manual?-Infinity:cost,reduced,tested:position>=0,matchesAudio};
     }).sort((a,b)=>a.cost-b.cost);
   }
@@ -88,10 +91,10 @@ const playback = (() => {
     const streams=native ? await native.invoke("channel_info",{local,id:row.id}) : row.streams;
     if (generation!==session) return;
     const ordered=rank(streams,manual,row.id,audio);
-    // An English-only backup is not a replacement for the requested dub.
-    // A manual selection can still open any mirror from the details sheet.
+    // Don't switch to a differently dubbed feed during automatic recovery.
     const telugu=audio==="Telugu";
-    const requireDub=telugu && row.language!=="Telugu" && manual===null && ordered.some(r=>r.matchesAudio);
+    let requireDub=!!audio && (manual===null || ordered[0].matchesAudio) &&
+      (audio!==row.language || watch.checkedLanguages(row.id).length>1) && ordered.some(r=>r.matchesAudio);
     if (native) {
       const progress=new native.Channel();
       let started=performance.now();
@@ -104,17 +107,17 @@ const playback = (() => {
         if (message) notice(message);
       };
       const order=ordered.some(r=>r.cost!==10000) ? ordered.map(r=>r.index) : null;
-      const options={order,manual:manual!==null,low,telugu,requireDub};
+      const codes=library.audio_codes?.[audio] || (telugu?["te","tel","te-IN"]:[]);
+      const options={order,manual:manual!==null,low,audio,codes,requireDub};
       native.invoke("play",{local,id:row.id,options,progress}).catch(e=>{ if (session===generation) fail(e); });
       return;
     }
-    const routes=requireDub ? ordered.filter(r=>r.matchesAudio) : ordered;
-
     const dialog=$("web-player"),video=dialog.querySelector("video"),status=$("playback-state");
     const audioMenu=$("audio-track");
     let preferredAudio=audio;
     let hls, timer, standby, attempt=0, cursor=0, active, closed=false, missingDub=false;
-    let queue=[...routes];
+    const routes=()=>requireDub ? ordered.filter(r=>hasAudio(r.stream,preferredAudio)) : ordered.slice();
+    let queue=routes();
     const stop=()=>{
       attempt++;
       clearInterval(timer);
@@ -152,7 +155,7 @@ const playback = (() => {
     }
     function retryLow() {
       const untested=active.tested ? queue.findIndex((r,i)=>i>=cursor && !r.tested) : -1;
-      queue.splice(untested<0?queue.length:untested,0,{...active,reduced:true});
+      queue.splice(untested<0?queue.length:untested,0,{...active,reduced:true,retry:true});
     }
     function next(failure=false) {
       if (failure && active) {
@@ -160,18 +163,20 @@ const playback = (() => {
         // A live window can fail before the master even loads. Give a tested
         // route one fresh window, after other tested mirrors, before untested
         // hosts. Don't add a third attempt after a low-rendition retry.
-        if (active.tested && !active.reduced && !queue.slice(cursor).some(r=>r.index===active.index)) retryLow();
+        if (active.tested && !active.retry && !queue.slice(cursor).some(r=>r.index===active.index)) retryLow();
       }
       stop();
       if (closed || !dialog.open) return;
       active=queue[cursor++];
-      $("next-stream").disabled=cursor>=queue.length;
+      $("next-stream").hidden=cursor>=queue.length;
       if (!active) {
         $("retry").hidden=false;
-        status.textContent=missingDub ? "This browser couldn't select Telugu audio. Save M3U to open in your player." :
+        controls.busy(false);
+        status.textContent=missingDub ? `This browser couldn't select ${preferredAudio} audio.` :
           "No stream played in this browser. Retry or open the M3U in your player.";
         return;
       }
+      controls.busy(true);
       const id=attempt,stream=active.stream;
       const reduced=low || active.reduced || stream.prefer_low;
       const number=active.index+1;
@@ -187,22 +192,34 @@ const playback = (() => {
           const code=track.lang||track.language||"";
           return searchTools.language(/^(und|unknown)?$/i.test(code) ? track.name||track.label||"" : code);
         };
-        if (list.length && requireDub) selectable=list.some(track=>language(track)==="Telugu");
+        if (list.length && requireDub && stream.audio.length>1)
+          selectable=list.some(track=>language(track)===preferredAudio);
         if (audioMenu.hidden) return;
         const names=list.map((t,i)=>{
           const lang=searchTools.language(t.lang||t.language||"");
           const label=t.name||t.label||"";
-          return lang && label && lang!==label ? `${lang} · ${label}` : lang||label||`Track ${i+1}`;
+          if ((t.lang||t.language)==="mul") return label||"Original";
+          if ((t.lang||t.language)==="zxx") return label||"No commentary";
+          if (lang==="fl") return "Floor";
+          if (lang==="reg") return "Regional";
+          return lang && !/^(und|unknown)$/i.test(t.lang||t.language) ? lang : label||`Track ${i+1}`;
         });
-        audioMenu.replaceChildren(...names.map((name,i)=>new Option(name,i)));
+        audioMenu.replaceChildren(...names.map((name,i)=>new Option(
+          names.indexOf(name)!==names.lastIndexOf(name) ? `${name} · ${i+1}` : name,i)));
         const match=list.findIndex((track,i)=>preferredAudio &&
           (preferredAudio==="Telugu" ? language(track)==="Telugu" :
           [names[i],track.name,track.label,language(track)].some(name=>name && name.toLowerCase()===preferredAudio.toLowerCase())));
         audioMenu.selectedIndex=match>=0 ? match : Math.max(0,index);
         if (match>=0 && match!==index) select(match);
         audioMenu.onchange=()=>{
-          preferredAudio=names[audioMenu.selectedIndex];
+          preferredAudio=language(list[audioMenu.selectedIndex])||names[audioMenu.selectedIndex];
+          requireDub=hasAudio(stream,preferredAudio);
+          // A language chosen in the player also applies to later retries.
+          queue=queue.filter((r,i)=>i<cursor || !requireDub || hasAudio(r.stream,preferredAudio));
+          $("next-stream").hidden=cursor>=queue.length;
+          selectable=true;
           select(audioMenu.selectedIndex);
+          audioMenu.blur();
         };
       }
       function failover() { if (current(id)) next(true); }
@@ -210,12 +227,12 @@ const playback = (() => {
         if (!current(id)) return;
         video.play().catch(e=>{
           if (!current(id) || e.name==="AbortError") return;
-          if (e.name==="NotAllowedError") { blocked=true; status.textContent="Press Play to start"; }
+          if (e.name==="NotAllowedError") { blocked=true; controls.busy(false);status.textContent="Press Play to start"; }
           else failover();
         });
       }
       function confirm() {
-        if (!selectable && preferredAudio==="Telugu") {
+        if (!selectable && preferredAudio) {
           // Some browsers expose only the first in-band TS track. An English
           // default is not a successful tune for a requested Telugu dub.
           missingDub=true;
@@ -281,7 +298,10 @@ const playback = (() => {
       loadHls().then(Hls=>{
         if (!current(id)) return;
         if (!Hls?.isSupported()) throw new Error("HLS not supported");
-        hls=new Hls({maxBufferLength:15,backBufferLength:5,capLevelToPlayerSize:true,startLevel:reduced||regional?0:-1});
+        // A single-rendition broadcast can start on a damaged GOP. A retry
+        // should start one media segment closer to live, even at the same rate.
+        hls=new Hls({maxBufferLength:15,backBufferLength:5,capLevelToPlayerSize:true,
+          startLevel:reduced||regional?0:-1,liveSyncDurationCount:active.retry?2:3});
         hls.on(Hls.Events.ERROR,(_,data)=>{
           if (!current(id) || !data.fatal) return;
           if (direct && !playing && data.type===Hls.ErrorTypes.NETWORK_ERROR && !data.response?.code) {
@@ -301,7 +321,7 @@ const playback = (() => {
             if (reduced) hls.currentLevel=0;
             else retryLow();
           }
-          $("next-stream").disabled=cursor>=queue.length;
+          $("next-stream").hidden=cursor>=queue.length;
           play();
         });
         hls.loadSource(stream.url);
@@ -311,19 +331,19 @@ const playback = (() => {
         if (direct) { hls?.destroy();hls=null;builtIn();return; }
         stop();
         $("retry").hidden=false;
+        controls.busy(false);
         status.textContent=`${e.message} Use Save M3U to open in your player.`;
       });
     }
     $("web-title").textContent=row.name;
-    $("open-m3u").onclick=()=>save([{...row,streams:[(active||routes[0]).stream]}]);
+    $("open-m3u").onclick=()=>save([{...row,streams:[(active||routes()[0]).stream]}]);
     $("next-stream").onclick=()=>next();
     $("pip-mode").hidden=!document.pictureInPictureEnabled;
     $("pip-mode").onclick=()=> (document.pictureInPictureElement ? document.exitPictureInPicture() :
       video.requestPictureInPicture()).catch(()=>{status.textContent="Mini player needs a playing video.";});
     $("retry").hidden=true;
-    $("retry").onclick=()=>{ $("retry").hidden=true; missingDub=false;queue=[...routes];cursor=0;next(); };
-    dialog.onclose=()=>{closed=true;stop();};
-    dialog.showModal();
+    $("retry").onclick=()=>{ $("retry").hidden=true; missingDub=false;queue=routes();cursor=0;next(); };
+    const controls=openScreen(video,()=>{closed=true;stop();});
     next();
   }
 

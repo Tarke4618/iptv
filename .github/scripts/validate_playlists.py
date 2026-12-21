@@ -14,7 +14,7 @@ PUBLIC_ROOT = "https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/"
 GROUPS = ("languages", "countries", "categories", "special", "geoblocked", "searches")
 
 
-def read_playlist(path, expected):
+def read_playlist(path, expected, *, languages=None):
     with path.open(encoding="utf-8") as file:
         if not file.readline().startswith("#EXTM3U"):
             raise ValueError(f"{path}: missing header")
@@ -26,9 +26,14 @@ def read_playlist(path, expected):
                 continue
             if line.startswith("#EXTINF:") and not pending:
                 pending = True
+                if languages is not None:
+                    tag = re.search(r' tvg-language="([^"]*)"', line.partition(",")[0])
+                    labels = tag[1].split(";") if tag else []
             elif line.startswith("#") and not line.startswith(("#EXTM3U", "#EXTINF:")):
                 continue
             elif pending and line.lower().startswith(("http://", "https://")) and line not in streams:
+                if languages is not None and languages.get(line) != labels:
+                    raise ValueError(f"{path}:{number}: M3U language mismatch")
                 streams.add(line)
                 pending = False
             else:
@@ -36,6 +41,45 @@ def read_playlist(path, expected):
         if pending or len(streams) != expected:
             raise ValueError(f"{path}: expected {expected} complete streams, found {len(streams)}")
     return streams
+
+
+def validate_collections(root, data, rows):
+    stations = {row["id"]: row["streams"] for row in rows}
+    names = {"multilingual_tested", "editions_tested", "documentaries_tested"}
+    if not names.intersection(data["special"]):
+        return  # Older catalogs predate all three collections.
+    for name in sorted(names):
+        entry = data["special"].get(name)
+        if (not entry or set(entry["routes"]) != set(entry["languages"]) or not entry.get("checked_at")
+                or not set(entry.get("titles", {})).issubset(entry["routes"])):
+            raise ValueError(f"{name}: incomplete playback metadata")
+        expected = {}
+        for key, indices in entry["routes"].items():
+            streams = stations.get(key, [])
+            languages = entry["languages"][key]
+            if (not indices or len(set(indices)) != len(indices)
+                    or any(type(i) is not int or not 0 <= i < len(streams) for i in indices)):
+                raise ValueError(f"{name}: invalid route")
+            if len(set(languages)) != len(languages) or not all(data["audio_codes"].get(t) for t in languages):
+                raise ValueError(f"{name}: missing or repeated language")
+            if name == "multilingual_tested" and (len(languages) < 2 or len(indices) != 1
+                                                  or streams[indices[0]].get("audio") != languages):
+                raise ValueError(f"{name}: switchable languages must share one stream")
+            if name == "editions_tested" and (len(languages) != len(indices)
+                                              or len(indices) > 1 and any(
+                                                  streams[i].get("audio") != [label]
+                                                  for i, label in zip(indices, languages))):
+                raise ValueError(f"{name}: edition language mismatch")
+            if name == "documentaries_tested" and (len(indices) != 1 or
+                    languages and streams[indices[0]].get("audio") != languages):
+                raise ValueError(f"{name}: documentary audio mismatch")
+            for j, i in enumerate(indices):
+                url = streams[i]["url"]
+                if not url.startswith("https://") or url in expected:
+                    raise ValueError(f"{name}: invalid direct stream")
+                expected[url] = [languages[j]] if name == "editions_tested" else languages
+        if set(expected) != read_playlist(root / entry["path"], entry["count"], languages=expected):
+            raise ValueError(f"{name}: station choices disagree with the M3U")
 
 
 def validate(root, prune):
@@ -62,6 +106,7 @@ def validate(root, prune):
         redirects = [old for row in rows for old in row.get("previous", [])]
         if len(redirects) != len(set(redirects)) or ids.intersection(redirects):
             raise ValueError("Ambiguous station ID redirect")
+        validate_collections(root, data, rows)
         if tested := data["special"].get("telugu_tested"):
             stations = {r["id"]: r for r in rows}
             chosen, multi = set(), set()

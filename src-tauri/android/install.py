@@ -43,5 +43,8 @@ if ".PlayerActivity" not in text:
             android:configChanges="screenSize|smallestScreenSize|screenLayout|orientation|keyboardHidden"/>
     </application>""")
     assert ".PlayerActivity" in text
+activity = 'android:name=".PlayerActivity"'
+if 'android:screenOrientation=' not in text.split(activity, 1)[1].split(">", 1)[0]:
+    text = text.replace(activity, activity + '\n            android:screenOrientation="sensorLandscape"', 1)
 manifest.write_text(text)
 (app / "player.pro").write_text("-keep class io.github.tarke4618.iptv.PlayerPlugin { *; }\n")

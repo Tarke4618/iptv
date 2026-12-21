@@ -2,20 +2,20 @@
   "version": "6.0.0",
   "generated_at": "2026-12-21T04:59:54.171149752Z",
   "verified": true,
-  "total_channels": 26433,
+  "total_channels": 26440,
   "stations": {
-    "count": 20181,
-    "bytes": 4515443,
-    "sha256": "cae6f6a053cf02ec6c1953d93c6b7d042a167beba2e7a9f3266866a6de20f2d9"
+    "count": 20185,
+    "bytes": 3058938,
+    "sha256": "0f4d7e70dcac8ace90a0f44879d3079d13c4f0e7cb96f39b8d586f00ae34bd84"
   },
   "metrics": {
-    "candidates": 49444,
-    "checked": 47052,
-    "live": 32260,
+    "candidates": 49451,
+    "checked": 47059,
+    "live": 32267,
     "skipped": 2149,
     "cached_feeds": 708,
-    "import_ms": 35403,
-    "verify_ms": 600217,
+    "import_ms": 35572,
+    "verify_ms": 605093,
     "peak_workers": 256
   },
   "languages": {
@@ -247,9 +247,9 @@
       "title": "English",
       "path": "languages/english.m3u",
       "url": "https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/english.m3u",
-      "count": 14980,
+      "count": 14982,
       "backups_url": "https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/english_backups.m3u",
-      "backups_count": 19687
+      "backups_count": 19689
     },
     "Estonian": {
       "title": "Estonian",
@@ -775,9 +775,9 @@
       "title": "Swahili",
       "path": "languages/swahili.m3u",
       "url": "https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/swahili.m3u",
-      "count": 1,
+      "count": 2,
       "backups_url": "https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/swahili_backups.m3u",
-      "backups_count": 1
+      "backups_count": 2
     },
     "Swati": {
       "title": "Swati",
@@ -871,9 +871,9 @@
       "title": "Urdu",
       "path": "languages/urdu.m3u",
       "url": "https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/urdu.m3u",
-      "count": 56,
+      "count": 60,
       "backups_url": "https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/languages/urdu_backups.m3u",
-      "backups_count": 60
+      "backups_count": 64
     },
     "Uzbek": {
       "title": "Uzbek",
@@ -1267,7 +1267,7 @@
       "title": "GB",
       "path": "countries/gb.m3u",
       "url": "https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/countries/gb.m3u",
-      "count": 6
+      "count": 13
     },
     "GE": {
       "title": "GE",
@@ -5013,7 +5013,7 @@
       "title": "Religious",
       "path": "categories/religious.m3u",
       "url": "https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/categories/religious.m3u",
-      "count": 795
+      "count": 802
     },
     "Retro": {
       "title": "Retro",
@@ -6121,13 +6121,13 @@
       "title": "All Channels",
       "path": "all.m3u",
       "url": "https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/all.m3u",
-      "count": 26433
+      "count": 26440
     },
     "external_verified": {
       "title": "External Feeds",
       "path": "special/external_verified.m3u",
       "url": "https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/external_verified.m3u",
-      "count": 22357
+      "count": 22364
     },
     "fast_movies_tv": {
       "title": "FAST Movies & Live TV",
@@ -6139,7 +6139,7 @@
       "title": "HD & 4K",
       "path": "special/hd_1080p.m3u",
       "url": "https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/hd_1080p.m3u",
-      "count": 18888
+      "count": 18895
     },
     "india_all": {
       "title": "India",
@@ -6148,10 +6148,10 @@
       "count": 2628
     },
     "multi_audio": {
-      "title": "Multi-Audio Tracks",
+      "title": "Alternate tracks · May repeat a language",
       "path": "special/multi_audio.m3u",
       "url": "https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/multi_audio.m3u",
-      "count": 582
+      "count": 589
     },
     "sports_live": {
       "title": "Live Sports",
@@ -6181,7 +6181,7 @@
       "title": "All Channels + Backups",
       "path": "special/with_backups.m3u",
       "url": "https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/with_backups.m3u",
-      "count": 32260
+      "count": 32267
     },
     "telugu_tested": {
       "title": "Telugu · Playback tested",
@@ -6466,6 +6466,330 @@
       "titles": {
         "syzRCPVwgYwJ4rb5A5sTUQ": "Zee Telugu",
         "cAPCNxg4uHcR0xB5Egd1jA": "అశోక తెలుగు"
+      }
+    },
+    "multilingual_tested": {
+      "title": "Multi-audio · Playback tested",
+      "count": 13,
+      "path": "special/multilingual_tested.m3u",
+      "url": "https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/multilingual_tested.m3u",
+      "checked_at": "2026-12-21T14:02:25+00:00",
+      "routes": {
+        "71G3ggiJUXIZCgL42ykC7Q": [
+          2
+        ],
+        "V858DZLeME8mvav59PLklA": [
+          0
+        ],
+        "eBLSp73XGuGC4BbFfeZoPA": [
+          0
+        ],
+        "JURlyS2E2B1cMrBmX9V8GQ": [
+          0
+        ],
+        "ElcvG4ZughU0R9BNRsZthg": [
+          0
+        ],
+        "mFdlQSTe8Ie_3DVrHXoTXg": [
+          0
+        ],
+        "d_oqWUs2WErR7UNpR3aLpg": [
+          0
+        ],
+        "6r_g4WZATyAQ5xGTl2C1sQ": [
+          0
+        ],
+        "KM5Y8zJIesVuOtlWAaLa8A": [
+          0
+        ],
+        "lIeKZEUoiwJ9hU5Q4phYEQ": [
+          0
+        ],
+        "SfjF5vV6eMVvHxM3UISX7Q": [
+          1
+        ],
+        "yhnSgB9IVm-igQVDPnQOAA": [
+          1
+        ],
+        "-l8P6cEP1wyNmd9GO10sWg": [
+          1
+        ]
+      },
+      "languages": {
+        "71G3ggiJUXIZCgL42ykC7Q": [
+          "Hindi",
+          "English"
+        ],
+        "V858DZLeME8mvav59PLklA": [
+          "English",
+          "Urdu",
+          "Bengali",
+          "Indonesian",
+          "Tamil",
+          "Malayalam"
+        ],
+        "eBLSp73XGuGC4BbFfeZoPA": [
+          "English",
+          "Urdu",
+          "Arabic",
+          "Bengali",
+          "Tamil",
+          "Malayalam"
+        ],
+        "JURlyS2E2B1cMrBmX9V8GQ": [
+          "English",
+          "Japanese"
+        ],
+        "ElcvG4ZughU0R9BNRsZthg": [
+          "English",
+          "Japanese",
+          "German",
+          "Spanish"
+        ],
+        "mFdlQSTe8Ie_3DVrHXoTXg": [
+          "English",
+          "Russian",
+          "Kazakh",
+          "Kyrgyz",
+          "Uzbek",
+          "Turkish"
+        ],
+        "d_oqWUs2WErR7UNpR3aLpg": [
+          "English",
+          "Portuguese"
+        ],
+        "6r_g4WZATyAQ5xGTl2C1sQ": [
+          "Ukrainian",
+          "Russian"
+        ],
+        "KM5Y8zJIesVuOtlWAaLa8A": [
+          "English",
+          "Urdu",
+          "French",
+          "German",
+          "Arabic",
+          "Bengali"
+        ],
+        "lIeKZEUoiwJ9hU5Q4phYEQ": [
+          "English",
+          "Urdu",
+          "French",
+          "German",
+          "Arabic",
+          "Russian",
+          "Swedish",
+          "Spanish"
+        ],
+        "SfjF5vV6eMVvHxM3UISX7Q": [
+          "English",
+          "French",
+          "Swahili",
+          "Yoruba"
+        ],
+        "yhnSgB9IVm-igQVDPnQOAA": [
+          "English",
+          "Yoruba",
+          "Twi",
+          "Hausa"
+        ],
+        "-l8P6cEP1wyNmd9GO10sWg": [
+          "English",
+          "Urdu",
+          "French",
+          "German",
+          "Arabic",
+          "Bengali",
+          "Spanish"
+        ]
+      },
+      "titles": {}
+    },
+    "editions_tested": {
+      "title": "Language editions · Playback tested",
+      "count": 20,
+      "path": "special/editions_tested.m3u",
+      "url": "https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/editions_tested.m3u",
+      "checked_at": "2026-12-21T14:02:25+00:00",
+      "routes": {
+        "fIVaJbyUcbKm7wb9Sx2huw": [
+          0,
+          1
+        ],
+        "AeBrvWyr-yzhRZtl0mp5sw": [
+          0
+        ],
+        "_eYfjoqyqOFmoJyYoKaRHw": [
+          0
+        ],
+        "OScpAo6SwiIXIiq-1bL3CA": [
+          0
+        ],
+        "UGR0juo6E-cHVMrTjoieew": [
+          0
+        ],
+        "28bEWUZdaT8t0Qf0nbDunA": [
+          0
+        ],
+        "bYVQGyGDMlrosiw8S5kuZg": [
+          1
+        ],
+        "mTsEScgNssA94c4Y8qAK8A": [
+          2
+        ],
+        "B9QjffbrOUMm7FBEaQuEBw": [
+          0
+        ],
+        "63x3Tz0hx3_gpyOdhlR0YQ": [
+          0
+        ],
+        "1e2oIEW9XSeQMcIJglwS6g": [
+          0
+        ],
+        "dNhv24Hc8ZEuSf8qADg8qQ": [
+          0
+        ],
+        "5REmAIpfnUF-mzEt2Oj9pQ": [
+          0
+        ],
+        "1qHXmTRHEjo-jB3fl5dQJA": [
+          0
+        ],
+        "2fagXEZJZu7WXlZOltUIeQ": [
+          0
+        ],
+        "BPMVTYCdWZy69tfOu8RMDg": [
+          0
+        ],
+        "FoAwO_hgd_QqOcNb-LKhfQ": [
+          0
+        ],
+        "eLN_Gv4vw-7J7B8gIH0siw": [
+          0
+        ],
+        "2AVWFsfXl8tBodetUR-c-w": [
+          4
+        ]
+      },
+      "languages": {
+        "fIVaJbyUcbKm7wb9Sx2huw": [
+          "English",
+          "Hindi"
+        ],
+        "AeBrvWyr-yzhRZtl0mp5sw": [
+          "Arabic"
+        ],
+        "_eYfjoqyqOFmoJyYoKaRHw": [
+          "English"
+        ],
+        "OScpAo6SwiIXIiq-1bL3CA": [
+          "Spanish"
+        ],
+        "UGR0juo6E-cHVMrTjoieew": [
+          "Russian"
+        ],
+        "28bEWUZdaT8t0Qf0nbDunA": [
+          "Spanish"
+        ],
+        "bYVQGyGDMlrosiw8S5kuZg": [
+          "Arabic"
+        ],
+        "mTsEScgNssA94c4Y8qAK8A": [
+          "English"
+        ],
+        "B9QjffbrOUMm7FBEaQuEBw": [
+          "Tamil"
+        ],
+        "63x3Tz0hx3_gpyOdhlR0YQ": [
+          "Kannada"
+        ],
+        "1e2oIEW9XSeQMcIJglwS6g": [
+          "Hindi"
+        ],
+        "dNhv24Hc8ZEuSf8qADg8qQ": [
+          "Telugu"
+        ],
+        "5REmAIpfnUF-mzEt2Oj9pQ": [
+          "Bengali"
+        ],
+        "1qHXmTRHEjo-jB3fl5dQJA": [
+          "Hindi"
+        ],
+        "2fagXEZJZu7WXlZOltUIeQ": [
+          "Gujarati"
+        ],
+        "BPMVTYCdWZy69tfOu8RMDg": [
+          "Kannada"
+        ],
+        "FoAwO_hgd_QqOcNb-LKhfQ": [
+          "Marathi"
+        ],
+        "eLN_Gv4vw-7J7B8gIH0siw": [
+          "Telugu"
+        ],
+        "2AVWFsfXl8tBodetUR-c-w": [
+          "French"
+        ]
+      },
+      "titles": {}
+    },
+    "documentaries_tested": {
+      "title": "Documentaries · Playback tested",
+      "count": 11,
+      "path": "special/documentaries_tested.m3u",
+      "url": "https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/documentaries_tested.m3u",
+      "checked_at": "2026-12-21T14:02:25+00:00",
+      "routes": {
+        "fIVaJbyUcbKm7wb9Sx2huw": [
+          0
+        ],
+        "T-egBcuwtxqEdMobro59Mg": [
+          0
+        ],
+        "Pc0y6dJwegIMvU01INEWsQ": [
+          0
+        ],
+        "-VcpvXEuXytKofTQsVyTpg": [
+          0
+        ],
+        "BDRGnH6IJkTMRxj2n1t47w": [
+          0
+        ],
+        "7fW0hfY1oRRX8e50lMgI-A": [
+          0
+        ],
+        "9wbajjsmH57AsWKrJi7JAg": [
+          0
+        ],
+        "Din7MuesSq0Yxv0KoKO7Hw": [
+          0
+        ],
+        "MwzVtUd4t2cGJcf98BFUDw": [
+          0
+        ],
+        "JScncoocK-lEPEUcboZ_5A": [
+          0
+        ],
+        "cxJldpBMgBxlT4o_PLJpPw": [
+          0
+        ]
+      },
+      "languages": {
+        "fIVaJbyUcbKm7wb9Sx2huw": [
+          "English"
+        ],
+        "T-egBcuwtxqEdMobro59Mg": [],
+        "Pc0y6dJwegIMvU01INEWsQ": [],
+        "-VcpvXEuXytKofTQsVyTpg": [],
+        "BDRGnH6IJkTMRxj2n1t47w": [],
+        "7fW0hfY1oRRX8e50lMgI-A": [],
+        "9wbajjsmH57AsWKrJi7JAg": [],
+        "Din7MuesSq0Yxv0KoKO7Hw": [],
+        "MwzVtUd4t2cGJcf98BFUDw": [],
+        "JScncoocK-lEPEUcboZ_5A": [],
+        "cxJldpBMgBxlT4o_PLJpPw": []
+      },
+      "titles": {
+        "T-egBcuwtxqEdMobro59Mg": "Nat Geo Predators"
       }
     }
   },
@@ -12683,6 +13007,14 @@
       "imported": 20,
       "exclusive_verified": 0,
       "verified_percent": 90
+    },
+    "Multilingual live broadcasts": {
+      "source": "Multilingual live broadcasts",
+      "url": "https://raw.githubusercontent.com/Tarke4618/iptv/main/sources/multilingual.m3u",
+      "alive": 7,
+      "imported": 7,
+      "exclusive_verified": 7,
+      "verified_percent": 100
     }
   },
   "guide": {
@@ -12696,5 +13028,122 @@
     "programs": 145106,
     "sha256": "7e4a853eaab7adba8f89d31f86bcf9215b2ed960089b7f89cf9b091b4c31986f",
     "bytes": 1179139
+  },
+  "audio_codes": {
+    "Arabic": [
+      "ar",
+      "ara"
+    ],
+    "Bengali": [
+      "bn",
+      "ben",
+      "bangla"
+    ],
+    "English": [
+      "en",
+      "eng"
+    ],
+    "French": [
+      "fr",
+      "fra",
+      "fre"
+    ],
+    "German": [
+      "de",
+      "deu",
+      "ger"
+    ],
+    "Gujarati": [
+      "gu",
+      "guj"
+    ],
+    "Hausa": [
+      "ha",
+      "hau"
+    ],
+    "Hindi": [
+      "hi",
+      "hin"
+    ],
+    "Indonesian": [
+      "id",
+      "ind"
+    ],
+    "Japanese": [
+      "ja",
+      "jpn"
+    ],
+    "Kannada": [
+      "kn",
+      "kan"
+    ],
+    "Kazakh": [
+      "kk",
+      "kaz"
+    ],
+    "Kyrgyz": [
+      "ky",
+      "kir"
+    ],
+    "Malayalam": [
+      "ml",
+      "mal"
+    ],
+    "Marathi": [
+      "mr",
+      "mar"
+    ],
+    "Portuguese": [
+      "pt",
+      "por"
+    ],
+    "Russian": [
+      "ru",
+      "rus"
+    ],
+    "Spanish": [
+      "es",
+      "spa"
+    ],
+    "Swahili": [
+      "sw",
+      "swa"
+    ],
+    "Swedish": [
+      "sv",
+      "swe"
+    ],
+    "Tamil": [
+      "ta",
+      "tam"
+    ],
+    "Telugu": [
+      "te",
+      "tel"
+    ],
+    "Turkish": [
+      "tr",
+      "tur"
+    ],
+    "Twi": [
+      "tw",
+      "twi"
+    ],
+    "Ukrainian": [
+      "uk",
+      "ukr"
+    ],
+    "Urdu": [
+      "ur",
+      "urd"
+    ],
+    "Uzbek": [
+      "uz",
+      "uzb"
+    ],
+    "Yoruba": [
+      "yo",
+      "yor"
+    ]
   }
 }

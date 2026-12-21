@@ -26,16 +26,27 @@ const watch = (() => {
   let webRows, webShows, previewResults, guideReady=false;
   // The playback test records indices in one specific version of the bundle.
   // Don't apply them to an older offline database or a different library.
-  let tested;
+  let tested, collections={};
   const testedIds=()=>Object.keys(tested?.routes||{});
-  const testedRoutes=id=>tested?.routes?.[id]||[];
+  const testedRoutes=id=>[...new Set(Object.values(collections).flatMap(entry=>entry.routes[id]||[]))];
+  const collectionIds=key=>Object.keys(collections[key]?.routes||{});
+  const checkedLanguages=id=>collections.multilingual?.languages[id] || collections.editions?.languages[id] || [];
+  const checkedAt=(id,index)=>Object.values(collections).find(entry=>entry.routes[id]?.includes(index))?.checked_at;
   function displayNames(rows) {
     return rows.map(row=>{
-      const name=tested?.titles?.[row.id];
+      const name=tested?.titles?.[row.id] || collections.documentaries?.titles?.[row.id] ||
+        collections.editions?.titles?.[row.id] || collections.multilingual?.titles?.[row.id];
       return name ? {...row,name} : row;
     });
   }
-  const languageLabel=row=>row.telugu_audio && row.language!=="Telugu" ? `${row.language} · Telugu audio` : row.language;
+  function languageLabel(row) {
+    const labels=checkedLanguages(row.id);
+    if (labels.length) {
+      const suffix=labels.length>3 ? ` +${labels.length-3}` : "";
+      return labels.slice(0,3).join(" / ")+suffix;
+    }
+    return row.telugu_audio && row.language!=="Telugu" ? `${row.language} · Telugu audio` : row.language;
+  }
   const pages = new Map();
   const logos = new Map();
   const visibleLogos = new IntersectionObserver(records=>{
@@ -78,7 +89,7 @@ const watch = (() => {
     if (entries.some(([,key]) => String(key) === value)) field.value = value;
   }
   function refreshLists() {
-    choices($("list"), [["All channels",""],...(tested?[["Telugu · Playback tested","telugu"]]:[]),
+    choices($("list"), [["All channels",""],...Object.entries(collections).map(([key,entry])=>[entry.title,key]),
       ["Recently watched","recent"],...lists.map((item,i)=>[item.name,i])]);
   }
   function fillDays() {
@@ -129,9 +140,10 @@ const watch = (() => {
     if (native) {
       const fresh=await native.invoke("sync_catalog",{local,guide:isGuide,sha:meta.sha256,count:isGuide ? meta.programs : meta.count});
       if (!isGuide && catalogSha===meta.sha256) {
-        if (!fresh && tested) {
+        if (!fresh && Object.keys(collections).length) {
           if ($("list").value==="telugu") $("language").value="Telugu";
           tested=null;
+          collections={};
           refreshLists();
         }
         const ids=[...new Set([...lists.flatMap(l=>l.ids),...recent,...alerts.map(r=>r.id)])];
@@ -185,6 +197,11 @@ const watch = (() => {
   function catalog(data) {
     searchTools.configure(data);
     tested=data.special.telugu_tested;
+    collections={};
+    for (const key of ["telugu","multilingual","editions","documentaries"]) {
+      const entry=data.special[`${key}_tested`];
+      if (entry?.count && entry.routes) collections[key]=entry;
+    }
     refreshLists();
     const sha = data.stations?.sha256;
     const guideHash = (data.guide || read("index",null)?.data?.guide)?.sha256;
@@ -201,7 +218,10 @@ const watch = (() => {
     for (const [group,key] of [["languages","language"],["countries","country"],["categories","category"]]) {
       const values=new Set(Object.keys(data[group]).map(value=>key==="country" ? searchTools.country(value) : key==="category" ? searchTools.category("",value) : value));
       if (key==="category") for (const value of Object.keys(searchTools.genres)) values.add(value);
-      if (key==="language" && (tested || data.special.telugu_hub?.count)) values.add("Telugu");
+      if (key==="language") {
+        if (tested || data.special.telugu_hub?.count) values.add("Telugu");
+        for (const lang of Object.keys(data.audio_codes||{})) values.add(lang);
+      }
       const options = [...values].map(value => {
         const label = key==="country" && region && /^[A-Z]{2}$/.test(value) ? `${region.of(value)} (${value})` : value;
         return [label,value];
@@ -224,7 +244,7 @@ const watch = (() => {
     for (const row of webRows) {
       if (order && !order.has(row.id) || q.station && q.station!==row.id ||
           names && !names.has(row.name.toLowerCase()) || q.mirrors>row.mirrors ||
-          q.language && q.language!==row.language && !(q.language==="Telugu" && row.telugu_audio) ||
+          q.language && q.language!==row.language && !row.streams.some(s=>s.audio?.includes(q.language)) ||
           q.category && q.category!==row.category && !row.category.split(/[,;]\s*/).includes(q.category) ||
           q.audio && !row.streams.some(s=>s.audio?.some(t=>searchTools.language(t).toLowerCase()===q.audio.toLowerCase())) ||
           q.country && q.country!==row.country || q.height>row.height || q.score>row.score) continue;
@@ -277,7 +297,7 @@ const watch = (() => {
   }
   function activeIds() {
     const id=$("list").value;
-    if (id==="telugu") return testedIds();
+    if (collections[id]) return collectionIds(id);
     return id==="recent" ? recent : id!=="" ? lists[id].ids : undefined;
   }
   function criteria() {
@@ -302,6 +322,22 @@ const watch = (() => {
       if (stationFilter) q.station=stationFilter;
     }
     searchTools.parse(q);
+    if (q.multilingual) {
+      const ids=new Set(collectionIds("multilingual"));
+      q.ids=q.ids?q.ids.filter(id=>ids.has(id)):[...ids];
+    }
+    if (q.language && (q.multilingual || $("list").value==="multilingual") && !q.audio) {
+      q.audio=q.language;
+      q.language="";
+    }
+    if (q.audio && (q.multilingual || !guide() && $("list").value==="multilingual")) {
+      q.ids=q.ids.filter(id=>collections.multilingual?.languages[id]?.includes(q.audio));
+    }
+    if (q.language && !guide() && $("list").value==="editions" && !q.audio) {
+      q.ids=q.ids.filter(id=>checkedLanguages(id).includes(q.language));
+      q.edition=q.language;
+      q.language="";
+    }
     if (tested && !q.ids && !guide() && (q.language==="Telugu" || q.audio==="Telugu")) q.priority=testedIds();
     return q;
   }
@@ -322,7 +358,7 @@ const watch = (() => {
     const ids=activeIds();
     if (!ids?.length) return;
     try {
-      if ($("list").value==="telugu") await download(tested);
+      if (collections[$("list").value]) await download(collections[$("list").value]);
       else if (native) {
         const routes=Object.fromEntries(ids.filter(id=>testedRoutes(id).length).map(id=>[id,testedRoutes(id)[0]]));
         const telugu=preferredAudio()==="Telugu";
@@ -339,15 +375,21 @@ const watch = (() => {
   }
   function preferredAudio(row={}) {
     if (watching() && current?.audio) return current.audio;
+    if (watching() && current?.edition) return current.edition;
+    const options=checkedLanguages(row.id);
+    if (watching() && options.includes(current?.language)) return current.language;
+    if (options.includes($("preferred").value)) return $("preferred").value;
+    if (options.length && collections.editions?.routes[row.id]) return options.includes(row.language)?row.language:options[0];
+    if (options.length) return "";
     if (row.language==="Telugu" || $("preferred").value==="Telugu" ||
         watching() && (current?.language==="Telugu" || $("list").value==="telugu") ||
-        tab==="home" && testedRoutes(row.id).length) return "Telugu";
-    return "";
+        tab==="home" && tested?.routes[row.id]) return "Telugu";
+    return (watching() && current?.language) || $("preferred").value || "";
   }
-  function play(row, mirror=null) {
+  function play(row, mirror=null, audio=preferredAudio(row)) {
     $("station").close();
     $("error").hidden=true;
-    playback.start(row,mirror,remember,downloadList,preferredAudio(row)).catch(fail);
+    playback.start(row,mirror,remember,downloadList,audio).catch(fail);
   }
   function membership(item,id) {
     const idx=item.ids.indexOf(id);
@@ -392,6 +434,18 @@ const watch = (() => {
     selected=row;
     $("station-name").textContent=row.name;
     $("station-info").textContent=details(row);
+    const panel=$("station-tracks"), labels=checkedLanguages(row.id);
+    panel.hidden=labels.length<2;
+    panel.replaceChildren();
+    if (!panel.hidden) {
+      const edition=!collections.multilingual?.routes[row.id] && collections.editions?.routes[row.id];
+      panel.append(element("strong",edition?"Play a language edition":"Play with audio in"));
+      for (const [j,label] of labels.entries()) {
+        const choose=button("audio",label,()=>play(row,edition?.[j]??null,label),"secondary");
+        choose.type="button";
+        panel.append(choose);
+      }
+    }
     $("mirrors").replaceChildren();
     $("list-name").value="";
     $("playing-now").textContent="Looking up the TV guide…";
@@ -423,7 +477,7 @@ const watch = (() => {
     for (const {stream:s,index:i} of playback.ranked(row,streams)) {
       const line=element("div",null,"actions");
       const label=`${i ? `Backup ${i}` : "Primary"} · ${new URL(s.url).hostname} · ${s.height ? `${s.height}p · `:""}${s.successes}/${s.checks} checks · ${fmt(s.latency)} ms`+
-        (testedRoutes(row.id).includes(i) ? ` · Playback tested ${new Date(tested.checked_at).toLocaleString()}` : "")+
+        (checkedAt(row.id,i) ? ` · Playback tested ${new Date(checkedAt(row.id,i)).toLocaleString()}` : "")+
         (s.audio?.length ? ` · ${s.audio.join(", ")}` : "")+(s.prefer_low?" · Lower rendition":"");
       const start=button("play",label,()=>play(row,i),"secondary");
       const link=button("copy","Copy stream address",()=>copy(s.url));
@@ -477,30 +531,6 @@ const watch = (() => {
     if (count) return [languageLabel(row),row.category,`Playback tested · ${count} stream${count===1?"":"s"}`].filter(Boolean).join(" · ");
     return [languageLabel(row),row.country,row.category,row.height && `${row.height}p`,
       row.checks && (row.checks<4 ? `${Math.round(row.checks*row.score/100)}/${row.checks} checks`:`${row.score}%`),row.mirrors && `+${row.mirrors} backup${row.mirrors===1?"":"s"}`].filter(Boolean).join(" · ");
-  }
-  // Provider pages are not M3U streams. Show matching viewing options even
-  // when filtering for Telugu audio leaves no direct streams for a network.
-  function providerOptions(q) {
-    if (tab!=="channels") return;
-    const key=text=>text.toLowerCase().replace(/\s+/g,"").replace(/hd\+?$/,"").replace("nationalgeographic","natgeo")
-      .replace("sonybbcearth","bbcearth").replace("history18","historytv18");
-    const term=key(q.text);
-    const match=[...document.querySelectorAll("#providers tbody tr")].find(row=>term===key(row.cells[0].textContent));
-    $("telugu-providers").hidden=!(match || $("list").value==="telugu" || q.language==="Telugu" ||
-      q.audio==="Telugu" || $("preferred").value==="Telugu" || /bbc\s*earth|history\s*tv\s*18|discovery|nat(ional)?\s*geo|animal\s*planet|cartoon network|\b(pogo|nick|sonic)\b/i.test(q.text));
-    if (!match) return;
-    const [name,airtel,sun]=Array.from(match.cells,c=>c.textContent);
-    const option=match.dataset.link && $(match.dataset.link);
-    const info=element("div");
-    const channels=[airtel!=="—" && `Airtel ${airtel}`,sun!=="—" && `Sun Direct ${sun}`,"TV plan required"];
-    info.append(element("strong",`${name}${name.endsWith("HD+")?"":" HD"} · Telugu audio`),
-      element("small",channels.filter(Boolean).join(" · ")));
-    $("provider-match").replaceChildren(info);
-    if (option) {
-      const label=option.dataset.jio ? "Open Telugu edition on JioTV" : option.textContent;
-      $("provider-match").append(button("link",label,()=>option.click(),"secondary"));
-    }
-    $("provider-match").hidden=false;
   }
   function card(row,index) {
     const item=element("article",null,"row channel");
@@ -604,7 +634,8 @@ const watch = (() => {
       if (guide()) await ready(true);
       if (version!==generation) return;
       current=criteria();
-      providerOptions(current);
+      if (!guide() && !current.ids && current.text && !current.priority)
+        current.priority=[...new Set(["multilingual","editions","documentaries"].flatMap(collectionIds))];
       const includeShows=!guide() && current.text && guideSha && !$("lite").checked;
       if (includeShows && guideReady) current.live_at=now();
       const result=await query(current);
@@ -624,16 +655,16 @@ const watch = (() => {
       }
       view.scrollTop=resumeFocus!=null ? Math.max(0,resumeFocus-2)*rowHeight : 0;
       lastFirst=-1;
+      const collection=collections[$("list").value];
       $("matches").textContent=`${fmt(total)} ${guide()?"program":"channel"}${total===1?"":"s"}` +
-        (total && !guide() && $("list").value==="telugu" ? ` · Audio and video tested ${new Date(tested.checked_at).toLocaleString()}` : "")+
+        (total && !guide() && collection ? ` · Audio and video tested ${new Date(collection.checked_at).toLocaleString()}` : "")+
         (result.suggestion ? ` · Showing matches for “${result.suggestion}”` : "") +
         (stationFilter ? " · Single channel" : "");
-      $("export").lastChild.textContent=$("list").value==="telugu" ? "Save Telugu M3U" : "Export list";
+      $("export").lastChild.textContent=$("list").value==="telugu" ? "Save Telugu M3U" : collection ? "Save collection M3U" : "Export list";
       $("export").hidden=guide() || !activeIds()?.length || !total;
       if (!total) {
         let message="No results. Try another search or reset the filters.";
         if (tab==="favorites" && !lists[0].ids.length) message="Tap the heart on a channel to save it here.";
-        else if (!$("provider-match").hidden) message="No matching direct streams. Use the provider options above.";
         else if (current.audio==="Telugu") message="No matching streams with labelled Telugu audio. Search Telugu to include dedicated channels.";
         grid.append(element("p",message,"empty"));
       }
@@ -652,7 +683,6 @@ const watch = (() => {
     const version=++generation;
     clearTimeout(debounce);
     $("suggestions").replaceChildren();
-    $("provider-match").hidden=$("telugu-providers").hidden=true;
     $("filters").hidden=$("showing").hidden=view.hidden=!active;
     document.body.classList.toggle("watching",active);
     $("rows").hidden=active;
@@ -697,6 +727,6 @@ const watch = (() => {
       if (target) { e.preventDefault(); target.focus(); }
     }
   });
-  return {catalog,render,store,read,picks,play,info,resetFilters,recent,coverage,testedIds,testedRoutes,teluguPicks,preferredAudio,languageLabel,
+  return {catalog,render,store,read,picks,play,info,resetFilters,recent,coverage,testedIds,testedRoutes,teluguPicks,preferredAudio,languageLabel,collectionIds,checkedLanguages,
     favorites:()=>lists[0].ids,isFavorite:id=>lists[0].ids.includes(id),favorite:id=>membership(lists[0],id)};
 })();

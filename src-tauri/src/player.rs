@@ -84,61 +84,6 @@ pub async fn voice_search(app: AppHandle) -> Result<Value, String> {
 #[cfg(not(target_os = "android"))]
 mod desktop;
 
-/// Open provider pages outside the WebView, where a viewer can use their
-/// existing subscription. Limit this to the guide's two collections and
-/// JioTV channel pages with a slug and numeric identifier.
-fn provider_page(url: &str) -> bool {
-    let Some(channel) = url.strip_prefix("https://www.jiotv.com/live-channel/") else {
-        return matches!(
-            url,
-            "https://www.sonyliv.com/listing/sony-bbc-earth-shows-in-telugu-55926_9853"
-                | "https://www.youtube.com/playlist?list=PLX88nCtzCgiSsobwKUGL-4oK8dkvGc7V8"
-        );
-    };
-    let Some((slug, id)) = channel.split_once('/') else {
-        return false;
-    };
-    (1..=80).contains(&slug.len())
-        && slug
-            .bytes()
-            .all(|c| c.is_ascii_lowercase() || c.is_ascii_digit() || c == b'-')
-        && (1..=8).contains(&id.len())
-        && id.bytes().all(|c| c.is_ascii_digit())
-}
-
-#[tauri::command]
-pub async fn open_provider(app: AppHandle, url: String) -> Result<(), String> {
-    if !provider_page(&url) {
-        return Err("Unknown provider page".into());
-    }
-    #[cfg(target_os = "android")]
-    {
-        app.state::<Mobile>()
-            .0
-            .run_mobile_plugin_async::<Value>("openGuide", json!({"url":url}))
-            .await
-            .map_err(|e| e.to_string())?;
-        Ok(())
-    }
-    #[cfg(not(target_os = "android"))]
-    {
-        let _ = app;
-        let launcher = if cfg!(windows) {
-            "explorer.exe"
-        } else if cfg!(target_os = "macos") {
-            "open"
-        } else {
-            "xdg-open"
-        };
-        catalog::blocking(move || {
-            let status = std::process::Command::new(launcher).arg(url).status()?;
-            anyhow::ensure!(status.success() || cfg!(windows), "Unable to open provider");
-            Ok(())
-        })
-        .await
-    }
-}
-
 #[cfg(target_os = "android")]
 struct Mobile(tauri::plugin::PluginHandle<Wry>);
 
@@ -163,7 +108,8 @@ pub struct PlayOptions {
     order: Option<Vec<usize>>,
     manual: bool,
     low: bool,
-    telugu: bool,
+    audio: String,
+    codes: Vec<String>,
     require_dub: bool,
 }
 
@@ -179,7 +125,8 @@ pub async fn play(
         order,
         manual,
         low,
-        telugu,
+        audio,
+        mut codes,
         require_dub,
     } = options;
     let request = REQUEST.fetch_add(1, Ordering::SeqCst) + 1;
@@ -213,11 +160,23 @@ pub async fn play(
     } else {
         (0..streams.len()).collect()
     };
-    if require_dub && !manual {
-        order.retain(|&i| streams[i].audio.iter().any(|t| t == "Telugu"));
+    if require_dub {
+        order.retain(|&i| streams[i].audio.contains(&audio));
         if order.is_empty() {
-            return Err("Telugu audio is no longer available on this station.".into());
+            return Err(format!(
+                "{audio} audio is no longer available on this station."
+            ));
         }
+    }
+    codes.retain(|s| {
+        (2..=12).contains(&s.len()) && s.bytes().all(|c| c.is_ascii_alphabetic() || c == b'-')
+    });
+    codes.truncate(8);
+    if !audio.is_empty() && audio.chars().all(|c| c.is_alphabetic() || c == ' ') {
+        codes.push(audio.clone());
+    }
+    if audio == "Telugu" {
+        codes.push("తెలుగు".into());
     }
     if REQUEST.load(Ordering::SeqCst) != request {
         return Ok(());
@@ -226,12 +185,16 @@ pub async fn play(
     #[cfg(target_os = "android")]
     {
         let handle = app.state::<Mobile>();
+        // Keep the tested multi-audio stream ahead of single-language mirrors
+        // even if Android has a faster tune recorded for another mirror.
+        let preserve_order = manual || streams.first().is_some_and(|s| s.audio.len() > 1);
         let _: serde_json::Value = handle
             .0
             .run_mobile_plugin_async(
                 "play",
                 json!({
-                    "name":name,"streams":streams,"low":low,"manual":manual,"telugu":telugu
+                    "name":name,"streams":streams,"low":low,"preserveOrder":preserve_order,"codes":codes,
+                    "requireDub":require_dub
                 }),
             )
             .await
@@ -243,7 +206,7 @@ pub async fn play(
     {
         let player = app.state::<desktop::Player>().inner().clone();
         catalog::blocking(move || {
-            player.run(&name, &streams, low, telugu, |index, state, message| {
+            player.run(&name, &streams, low, &codes, |index, state, message| {
                 let original = order[index];
                 let _ = progress.send(json!({"message":message,"index":original,"state":state}));
             })
@@ -309,12 +272,18 @@ mod tests {
         let routes = [stream(&format!("{url}.missing")), stream(&url)];
         let player = desktop::Player::default();
         let mut events = Vec::new();
-        let result = player.run("Recovery test", &routes, false, true, |i, state, _| {
-            events.push((i, state.to_owned()));
-            if state == "playing" {
-                player.cancel();
-            }
-        });
+        let result = player.run(
+            "Recovery test",
+            &routes,
+            false,
+            &["tel".into()],
+            |i, state, _| {
+                events.push((i, state.to_owned()));
+                if state == "playing" {
+                    player.cancel();
+                }
+            },
+        );
         result.unwrap();
         assert!(events.contains(&(0, "failed".to_string())));
         assert!(events.contains(&(1, "playing".to_string())));
