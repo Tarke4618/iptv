@@ -26,15 +26,19 @@ if [[ "$1" == build ]]; then
   exit 0
 fi
 
-[[ "$1" == sign ]]
+[[ "$1" == sign || "$1" == preview ]]
+umask 077
 store="$RUNNER_TEMP/iptv.jks"
 trap 'rm -f "$store"' EXIT
 suffix=""
-if [[ -n "$KEYSTORE" ]]; then
-  printf '%s' "$KEYSTORE" | base64 --decode > "$store"
+if [[ "$1" == sign ]]; then
+  : "${KEYSTORE:?Missing release keystore in the android-release environment}"
   : "${KEY_ALIAS:?Missing Android key alias}" "${KEY_PASSWORD:?Missing Android key password}" "${STORE_PASSWORD:?Missing Android store password}"
+  : "${ANDROID_CERT_SHA256:?Missing Android release certificate fingerprint}"
+  printf '%s' "$KEYSTORE" | base64 --decode > "$store"
+  unset KEYSTORE
 else
-  echo "::notice::No release key configured. Using an ephemeral key for a preview APK."
+  echo "Test build: creating a preview APK with a temporary key."
   suffix="-preview"
   KEY_ALIAS=preview
   STORE_PASSWORD=$(openssl rand -hex 24)
@@ -46,7 +50,15 @@ fi
 out="artifacts/iptv-app-android-arm64${suffix}.apk"
 "$tools/apksigner" sign --ks "$store" --ks-key-alias "$KEY_ALIAS" --ks-pass env:STORE_PASSWORD \
   --key-pass env:KEY_PASSWORD --v4-signing-enabled false --out "$out" "$apk"
-"$tools/apksigner" verify --verbose "$out"
+unset STORE_PASSWORD KEY_PASSWORD
+"$tools/apksigner" verify --verbose --print-certs "$out" | tee "$RUNNER_TEMP/apk-signers.txt"
+if [[ "$1" == sign ]]; then
+  actual=$(awk '/^Signer #[0-9]+ certificate SHA-256 digest:/ {print $NF}' "$RUNNER_TEMP/apk-signers.txt")
+  if [[ ! "$actual" =~ ^[0-9a-fA-F]{64}$ || "${actual,,}" != "${ANDROID_CERT_SHA256,,}" ]]; then
+    echo "::error::Android signing certificate differs from the expected release certificate."
+    exit 1
+  fi
+fi
 "$tools/zipalign" -c -P 16 4 "$out"
 unzip -Z1 "$out" > "$RUNNER_TEMP/apk-files.txt"
 grep -Fx 'lib/arm64-v8a/libiptv_app_lib.so' "$RUNNER_TEMP/apk-files.txt"

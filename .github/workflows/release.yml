@@ -11,7 +11,7 @@ on:
         options: [all, linux, windows, android]
         default: all
       publish:
-        description: Publish a GitHub release after all platform checks pass
+        description: Publish a GitHub release (requires main and all platforms)
         type: boolean
         default: true
   push:
@@ -33,7 +33,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: iptv-build-${{ github.ref }}-${{ github.event_name }}-${{ inputs.target || 'all' }}
+  group: iptv-build-${{ github.ref }}-${{ inputs.target || 'all' }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 env:
@@ -47,6 +47,7 @@ jobs:
     timeout-minutes: 20
     outputs:
       targets: ${{ steps.plan.outputs.targets }}
+      tag: ${{ steps.plan.outputs.tag }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -62,26 +63,18 @@ jobs:
           cargo test --locked --all-targets
           for script in dist/*.js; do node --check "$script"; done
           python3 -m compileall -q .github/scripts src-tauri/android
-      - name: Select build targets
+          python3 tests/test_release_plan.py
+      - name: Select build targets and release tag
         id: plan
         env:
+          GH_TOKEN: ${{ github.token }}
           PLATFORM: ${{ inputs.target || 'all' }}
-        run: |
-          python3 - <<'PY'
-          import json, os
-          targets = {
-              "linux": ["x86_64-unknown-linux-gnu", "x86_64-unknown-linux-musl"],
-              "windows": ["x86_64-pc-windows-msvc", "x86_64-pc-windows-gnu"],
-              "android": ["aarch64-linux-android"],
-          }
-          platform = os.environ["PLATFORM"]
-          selected = sum(targets.values(), []) if platform == "all" else targets[platform]
-          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
-              print("targets=" + json.dumps(selected), file=f)
-          PY
+          PUBLISH: ${{ inputs.publish }}
+        run: python3 .github/scripts/release_plan.py
 
   build:
     needs: checks
+    if: github.event_name != 'schedule' || needs.checks.outputs.tag != ''
     name: Build ${{ matrix.target }}
     runs-on: ${{ contains(matrix.target, 'windows') && 'windows-latest' || 'ubuntu-24.04' }}
     timeout-minutes: 55
@@ -165,6 +158,7 @@ jobs:
       - name: Launch the Linux app in a virtual display
         if: matrix.target == 'x86_64-unknown-linux-gnu'
         run: |
+          # shellcheck disable=SC2016
           xvfb-run -a bash -euc '
             artifacts/iptv-app-linux-x86_64 &
             app=$!
@@ -188,14 +182,16 @@ jobs:
           CARGO_PROFILE_RELEASE_CODEGEN_UNITS: '16'
           CARGO_PROFILE_RELEASE_OPT_LEVEL: s
         run: bash .github/scripts/android.sh build
-      - name: Sign and verify Android package
+      - name: Prepare Android package
         if: matrix.target == 'aarch64-linux-android'
         env:
-          KEYSTORE: ${{ github.event_name != 'pull_request' && secrets.ANDROID_KEYSTORE_BASE64 || '' }}
-          STORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
-          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
-          KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
-        run: bash .github/scripts/android.sh sign
+          RELEASE_TAG: ${{ needs.checks.outputs.tag }}
+        run: |
+          if [[ -n "$RELEASE_TAG" ]]; then
+            mv "$RUNNER_TEMP/iptv-unsigned.apk" artifacts/android.unsigned
+          else
+            bash .github/scripts/android.sh preview
+          fi
       - uses: actions/upload-artifact@v7
         with:
           name: iptv-${{ matrix.target }}
@@ -204,32 +200,54 @@ jobs:
           retention-days: 14
 
   release:
-    needs: build
-    if: startsWith(github.ref, 'refs/tags/v') || (github.event_name == 'workflow_dispatch' && inputs.publish && inputs.target == 'all')
+    needs: [checks, build]
+    if: github.event_name != 'pull_request' && needs.checks.outputs.tag != ''
     runs-on: ubuntu-24.04
+    environment: android-release
+    timeout-minutes: 15
     permissions:
       contents: write
     steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          sparse-checkout: .github/scripts
       - uses: actions/download-artifact@v8
         with:
           path: artifacts
           merge-multiple: true
+      - name: Sign and verify Android release
+        env:
+          KEYSTORE: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          STORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+          ANDROID_CERT_SHA256: ${{ vars.ANDROID_CERT_SHA256 }}
+        run: |
+          mv artifacts/android.unsigned "$RUNNER_TEMP/iptv-unsigned.apk"
+          bash .github/scripts/android.sh sign
       - name: Verify release set and publish
         working-directory: artifacts
         env:
           GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ needs.checks.outputs.tag }}
         run: |
           test "$(find . -type f -size +0c | wc -l)" -eq 9
           unzip -tq iptv-app-windows-player-x86_64.zip
-          unzip -tq iptv-app-android-arm64*.apk
+          unzip -tq iptv-app-android-arm64.apk
           sha256sum iptv-* > SHA256SUMS
           sha256sum --check SHA256SUMS
-          tag="$GITHUB_REF_NAME"
-          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then tag="v$(date -u +%Y%m%d-%H%M%S)"; fi
-          notes='Windows: extract the player ZIP for built-in playback. Linux: install WebKitGTK 4.1 and libmpv2. Android: install the ARM64 APK. The iptv-aggregator files are CLI builds. See GUIDE.md for controls and setup.'
-          if [[ -f iptv-app-android-arm64-preview.apk ]]; then
-            notes+=" The Android preview uses a per-build test key; uninstall an older preview before installing."
-          fi
-          gh release create "$tag" iptv-* SHA256SUMS --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "IPTV Aggregator $tag" --notes "$notes"
-          gh release download "$tag" --repo "$GITHUB_REPOSITORY" --dir "$RUNNER_TEMP/verified"
+          cat > "$RUNNER_TEMP/notes.md" <<'NOTES'
+          ### Install IPTV Aggregator
+          - **Android ARM64:** install `iptv-app-android-arm64.apk`. If switching from a preview, export saved playlists and uninstall the preview once. Future signed releases can update in place.
+          - **Windows x64:** extract `iptv-app-windows-player-x86_64.zip` and open the EXE inside.
+          - **Linux x64:** install WebKitGTK 4.1 and libmpv2, then run `iptv-app-linux-x86_64`.
+
+          The `iptv-aggregator-*` downloads are command-line tools. `SHA256SUMS` covers all nine downloads.
+          NOTES
+          echo "[App guide and Telugu TV](https://github.com/$GITHUB_REPOSITORY/blob/$GITHUB_SHA/GUIDE.md#watch-in-telugu)" >> "$RUNNER_TEMP/notes.md"
+          gh release create "$RELEASE_TAG" iptv-* SHA256SUMS --repo "$GITHUB_REPOSITORY" \
+            --target "$GITHUB_SHA" --title "IPTV Aggregator $RELEASE_TAG" \
+            --generate-notes --notes-file "$RUNNER_TEMP/notes.md"
+          gh release download "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --dir "$RUNNER_TEMP/verified"
           (cd "$RUNNER_TEMP/verified" && sha256sum --check "$GITHUB_WORKSPACE/artifacts/SHA256SUMS")

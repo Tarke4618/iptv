@@ -8,7 +8,7 @@ Use the `iptv-app` files in [Releases](https://github.com/Tarke4618/iptv/release
 
 - **Windows x64:** extract `iptv-app-windows-player-x86_64.zip` and run `iptv-app-windows-x86_64.exe` with WebView2 installed. Keep `libmpv-2.dll` next to the app. The smaller standalone EXE is sufficient for browsing, building and exporting playlists.
 - **Linux x64:** install GTK 3, WebKitGTK 4.1 and libmpv (Ubuntu 24.04: `sudo apt install libgtk-3-0t64 libwebkit2gtk-4.1-0 libmpv2`), then `chmod +x iptv-app-linux-x86_64` and `./iptv-app-linux-x86_64`.
-- **Android ARM64:** install the `.apk`. A `-preview.apk` uses a one-time testing key. Uninstall an older preview first, exporting any local playlists you want to keep.
+- **Android ARM64:** install [iptv-app-android-arm64.apk](https://github.com/Tarke4618/iptv/releases/latest/download/iptv-app-android-arm64.apk). If you have an older `-preview.apk`, export your saved lists before uninstalling it once. Uninstalling clears local app data. Future signed releases can update in place.
 
 **Home** features channels available in the active library, recently watched channels, favorites and recommendations. Pick a home language in **Preferences**. The [cover photos](dist/art/CREDITS.md) are illustrative. Optional muted previews use live video on hover or keyboard focus in supported browsers and HLS-capable WebViews. Each preview stops after 15 seconds or when focus moves away.
 
@@ -121,6 +121,12 @@ The Windows player ZIP includes the replaceable LGPL build of [libmpv at 412645e
 
 - [Playlist refresh](https://github.com/Tarke4618/iptv/actions/workflows/update_playlists.yml): scheduled every 12 hours. Manual `dry_run` builds and validates in the runner without pushing. `python3 .github/scripts/validate_playlists.py` checks generated output locally. Only the CI checkout prunes obsolete M3U files.
 - A refresh needs at least 50 main streams, 80% of the previous main stream count and 70% of the previous News count. If it falls short, the workflow retries once with fewer workers and more verification time. If coverage is still low, the run finishes with a warning in the job summary and keeps the previous publication and history.
-- [Platform builds](https://github.com/Tarke4618/iptv/actions/workflows/release.yml): scheduled Monday and Thursday at 00:00 UTC. Manual runs can target one platform or all. Only a `v*` tag or an all-platform dispatch with **Publish** selected creates a release. Each release includes `SHA256SUMS`.
+- [Platform builds](https://github.com/Tarke4618/iptv/actions/workflows/release.yml): Monday and Thursday at 00:00 UTC. The schedule compares app source, dependencies, UI, bundled config and packaging with the latest stable release. If those files are unchanged, it skips the platform builds and publication. Playlist-only refreshes don't trigger releases.
+- To publish immediately, run **Build & Release IPTV Aggregator** on `main`, select **all** and enable **Publish**. Pushing a `v*` version tag uses that tag. Scheduled and manual publications generate a UTC timestamp and run number. Each release includes generated notes, a signed APK, desktop apps, CLI tools and `SHA256SUMS`. The workflow downloads and verifies all nine binaries and archives. Single-platform, pull request and test runs produce build artifacts only; preview APKs use temporary keys.
 - [Performance and feed health](playlists/REPORT.md) records up to 30 published refreshes. The workflow warns on a 25% slowdown against the recent median and fails if playlist or bundle validation finds inconsistent data. Dependabot checks Cargo and Actions weekly; dependency pull requests run the build checks.
-- For upgradeable Android releases set the repository secrets `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`, and `ANDROID_KEY_PASSWORD` using the same private signing key for every version.
+
+### Android release signing
+
+The `android-release` GitHub environment permits the `main` branch and `v*` tags. Only the release job uses it, on a separate runner after all builds pass. Configure the environment secrets `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`, and `ANDROID_KEY_PASSWORD`. Set the environment variable `ANDROID_CERT_SHA256` to the signing certificate's 64 hexadecimal SHA-256 digits without colons. Missing credentials or a certificate mismatch stop publication.
+
+Keep the original keystore and its credentials backed up securely outside Git. GitHub does not allow downloading stored secrets. Android updates require the same signing key and a higher version code. The workflow derives the version code from the run number.
