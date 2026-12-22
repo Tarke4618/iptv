@@ -1,4 +1,6 @@
 #EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz"
+#EXTINF:-1 tvg-id="111TV.it@SD" tvg-name="111 TV" tvg-logo="https://i.imgur.com/kVREx1Q.png" tvg-country="IT" tvg-language="Italian" group-title="General",111 TV [720p]
+https://5db313b643fd8.streamlock.net/111/111/playlist.m3u8
 #EXTINF:-1 tvg-id="12TVParma.it@SD" tvg-name="12 TV Parma" tvg-logo="https://i.imgur.com/mBYxWOg.png" tvg-country="IT" tvg-language="Italian" group-title="General",12 TV Parma [480p]
 https://5929b138b139d.streamlock.net/12TVParma/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="IT500008CB" tvg-name="3BMeteo" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT500008CB_20260113T032823SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="News",3BMeteo [1080p]
@@ -11,8 +13,6 @@ https://jmp2.uk/stvp-ITBA33000374G
 https://load-balancer.azotosolutions.com/cdnedge37/canale50/playlist.m3u8
 #EXTINF:-1 tvg-id="51RadioTV.it@SD" tvg-name="51 Radio TV" tvg-logo="https://www.51news.it/images/loghi/logo_tv_radio_51news.png" tvg-country="IT" tvg-language="Italian" group-title="Music",51 Radio TV [720p]
 http://wms.shared.streamshow.it/canale51/canale51/playlist.m3u8
-#EXTINF:-1 tvg-id="51RadioTV.it@SD" tvg-name="51 Radio TV [Mirror 2]" tvg-logo="https://www.51news.it/images/loghi/logo_tv_radio_51news.png" tvg-country="IT" tvg-language="Italian" group-title="Music",51 Radio TV [Mirror 2] [720p]
-https://59d7d6f47d7fc.streamlock.net/canale51/canale51/playlist.m3u8
 #EXTINF:-1 tvg-id="7Gold.it@SD" tvg-name="7 Gold" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/7gold.jpg/960px-7gold.jpg" tvg-country="IT" tvg-language="Italian" group-title="Entertainment",7 Gold [1080p]
 https://streamcdnr6-dddfac816632463dac50b21109dc1bb3.msvdn.net/live/S58803518/OOZape6Nxp4H/playlist.m3u8
 #EXTINF:-1 tvg-id="7RadioVisione.it@HD" tvg-name="7 RadioVisione" tvg-logo="https://radio7note.com/img/favicon/android-icon-192x192.png" tvg-country="IT" tvg-language="Italian" group-title="Music",7 RadioVisione [720p]
@@ -115,6 +115,8 @@ https://ch21napoli-cdn.encoders.immergo.tv/master.m3u8
 https://ch21extra-cdn.encoders.immergo.tv/master.m3u8
 #EXTINF:-1 tvg-id="Canale5.it@HD" tvg-name="Canale 5 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Canale_5_-_2018_logo.svg/960px-Canale_5_-_2018_logo.svg.png" tvg-country="IT" tvg-language="Italian" group-title="Entertainment",Canale 5 HD [1080p]
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/canale_5/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Canale5.it@SD" tvg-name="Canale 5 HD [Mirror 2]" tvg-logo="https://share.google/qhHwXjkSbZPrPrDtg" tvg-country="IT" tvg-language="Italian" group-title="Entertainment",Canale 5 HD [Mirror 2] [720p]
+http://edge02.cdn.omxx.net/live/it/it/unit/canale-5/index.m3u8
 #EXTINF:-1 tvg-id="Canale7.it@SD" tvg-name="Canale 7" tvg-logo="https://canale7.tv/assets/front/img/fb_logo.jpg" tvg-country="IT" tvg-language="Italian" group-title="General",Canale 7 [720p]
 http://wms.shared.streamshow.it/canale7/mp4:canale7/playlist.m3u8
 #EXTINF:-1 tvg-id="Canale7.it@SD" tvg-name="Canale 7 [Mirror 2]" tvg-logo="https://canale7.tv/assets/front/img/fb_logo.jpg" tvg-country="IT" tvg-language="Italian" group-title="General",Canale 7 [Mirror 2] [720p]
@@ -123,8 +125,6 @@ http://wms.shared.streamshow.it/canale7/canale7/playlist.m3u8
 http://wms.shared.streamshow.it/canale8/canale8/playlist.m3u8
 #EXTINF:-1 tvg-id="Canale8.it@SD" tvg-name="CANALE 8 [Mirror 2]" tvg-logo="https://i.imgur.com/xwYmFgj.png" tvg-country="IT" tvg-language="Italian" group-title="Unclassified",CANALE 8 [Mirror 2] [480p]
 http://wms.shared.streamshow.it/canale8/mp4:canale8/playlist.m3u8
-#EXTINF:-1 tvg-id="canale.8.campania" tvg-name="Canale 8 Campania" tvg-logo="https://i.imgur.com/ElAS2WC.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Canale 8 Campania [480p]
-https://59d7d6f47d7fc.streamlock.net/canale8/canale8/playlist.m3u8
 #EXTINF:-1 tvg-id="CanaleItalia.it" tvg-name="Canale Italia" tvg-logo="https://i.imgur.com/QlwLRyh.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Canale Italia [480p]
 https://ovp-live.akamaized.net/ac115_live/canale1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="IT2000002D1" tvg-name="CAR CITY ADVENTURES" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT2000002D1_20241210T052846SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="Bambini",CAR CITY ADVENTURES [720p]
@@ -135,6 +135,8 @@ https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/eyJhbGciOiJ
 https://ovp-live.akamaized.net/ac115_live/canale3.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="casa.sanremo.tv" tvg-name="Casa Sanremo Tv" tvg-logo="https://i.imgur.com/WL3SFTs.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Casa Sanremo Tv [720p]
 https://router.xdevel.com/video0s975911-633/stream/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="castrovillari.tv" tvg-name="Castrovillari Tv" tvg-logo="https://i.imgur.com/V0kjYNG.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Castrovillari Tv
+http://msh0062.stream.seeweb.it/live/flv:stream00.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="ITAJ3800001Z4" tvg-name="Catfish" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITAJ3800001Z4_20260113T032828SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="Intrattenimento",Catfish
 https://jmp2.uk/stvp-ITAJ3800001Z4
 #EXTINF:-1 tvg-id="ITBD140000119" tvg-name="CG Cine Mania" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBD140000119_20260818T051118SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="Movies",CG Cine Mania [720p]
@@ -169,7 +171,7 @@ https://jmp2.uk/stvp-IT39000028R
 https://jmp2.uk/stvp-IT2700002ZN
 #EXTINF:-1 tvg-id="class-cnbc" tvg-name="Class CNBC [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Class_CNBC_2026.svg/960px-Class_CNBC_2026.svg.png" tvg-country="IT" tvg-language="Italian" group-title="Notizie",Class CNBC [Mirror 2] [1080p]
 https://amg14891-amg14891c5-amgplt0148.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg14891-amg14891c5-amgplt0148/playlist.m3u8?ads_amagi_channel_id=1083&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB12&ads_content_genre=news%2Cbusiness&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=151.68.87.83&ads_market=it&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=12&ads_rtv_channel_name=class-cnbc_it&ads_rtv_content_id=7390&ads_rtv_content_language=it&ads_rtvid=271861&ads_streaming_id=12cc15f8-0d7a-4d2a-95e2-77e6e980b620&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
-#EXTINF:-1 tvg-id="Class.CNBC.it" tvg-name="Class CNBC Ⓖ" tvg-logo="https://i.imgur.com/oAiSU8O.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Class CNBC Ⓖ [1080p]
+#EXTINF:-1 tvg-id="Class.CNBC.it" tvg-name="Class CNBC [Mirror 3]" tvg-logo="https://i.imgur.com/oAiSU8O.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Class CNBC [Mirror 3] [1080p]
 https://amg14891-amg14891c5-amgplt0020.playout.now3.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="IT500010AQ" tvg-name="Class TV Moda" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT500010AQ_20260113T032834SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="Intrattenimento",Class TV Moda [720p]
 https://jmp2.uk/stvp-IT500010AQ
@@ -219,8 +221,6 @@ https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DMAX/CMAF/index.m3u8
 #EXTINF:-1 tvg-id="DMAX.it@HD" tvg-name="DMAX HD [Mirror 2]" tvg-logo="https://i.imgur.com/uGd9fnn.png" tvg-country="IT" tvg-language="Italian" group-title="Lifestyle",DMAX HD [Mirror 2] [1080p]
 http://102.129.186.182:81/dmax/index.m3u8
-#EXTINF:-1 tvg-id="IT2600005ZN" tvg-name="Dramma - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT2600005ZN_20260707T052536SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="Movies",Dramma - Rakuten TV [1080p]
-https://jmp2.uk/stvp-IT2600005ZN
 #EXTINF:-1 tvg-id="ITBC4700001E6" tvg-name="duckTV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBC4700001E6_20241022T051716SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="Bambini",duckTV [720p]
 https://jmp2.uk/stvp-ITBC4700001E6
 #EXTINF:-1 tvg-id="IT500002FD" tvg-name="Duri a morire" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT500002FD_20241106T142411SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="Movies",Duri a morire [1080p]
@@ -248,9 +248,9 @@ https://5f22d76e220e1.streamlock.net/eurotv/eurotv/playlist.m3u8
 #EXTINF:-1 tvg-id="IT2600009QD" tvg-name="Euronews IN DIRETTA" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT2600009QD_20260707T052541SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="News",Euronews IN DIRETTA [720p]
 https://jmp2.uk/stvp-IT2600009QD
 #EXTINF:-1 tvg-id="EuronewsItalian.fr@SD" tvg-name="euronews italiano" tvg-logo="https://i.imgur.com/8t9mdg9.png" tvg-country="FR" tvg-language="Italian" group-title="News",euronews italiano [720p]
-https://cdn-euronews.akamaized.net/live/eds/euronews-it/25085/index.m3u8
-#EXTINF:-1 tvg-id="EuronewsItalian.fr@SD" tvg-name="euronews italiano [Mirror 2]" tvg-logo="https://i.imgur.com/8t9mdg9.png" tvg-country="FR" tvg-language="Italian" group-title="News",euronews italiano [Mirror 2] [720p]
 https://acb6ca89.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0l0YWxpYW5vX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="EuronewsItalian.fr@SD" tvg-name="euronews italiano [Mirror 2]" tvg-logo="https://i.imgur.com/8t9mdg9.png" tvg-country="FR" tvg-language="Italian" group-title="News",euronews italiano [Mirror 2] [720p]
+https://cdn-euronews.akamaized.net/live/eds/euronews-it/25085/index.m3u8
 #EXTINF:-1 tvg-id="EuronewsItalian.fr" tvg-name="euronews italiano [Mirror 3]" tvg-logo="https://i.imgur.com/DUUxsO7.jpeg" tvg-country="FR" tvg-language="Italian" group-title="VOD Italy",euronews italiano [Mirror 3]
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/61b86ea479a4390007c6d5fc/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-id="extra.tv" tvg-name="Extra Tv" tvg-logo="https://i.imgur.com/KCBurST.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Extra Tv
@@ -260,8 +260,6 @@ https://jmp2.uk/stvp-ITBA1400001QN
 #EXTINF:-1 tvg-id="FailArmy.us@US" tvg-name="Failarmy International" tvg-logo="https://i.imgur.com/VIpQJxL.png" tvg-country="US" tvg-language="Italian" group-title="Comedy",Failarmy International [720p]
 https://failarmy-international-in.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="FailArmy.us@US" tvg-name="Failarmy International [Mirror 2]" tvg-logo="https://i.imgur.com/VIpQJxL.png" tvg-country="US" tvg-language="Italian" group-title="Comedy",Failarmy International [Mirror 2] [720p]
-https://failarmy-international-se.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="FailArmy.us@US" tvg-name="Failarmy International [Mirror 3]" tvg-logo="https://i.imgur.com/VIpQJxL.png" tvg-country="US" tvg-language="Italian" group-title="Comedy",Failarmy International [Mirror 3] [720p]
 https://failarmy-international-dk.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="fano.tv" tvg-name="Fano Tv" tvg-logo="https://i.imgur.com/orqEzJ6.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Fano Tv [1080p]
 https://diretta.arcapuglia.it:8080/live/fanotv/index.m3u8
@@ -291,6 +289,10 @@ https://jmp2.uk/plu-619263ee9541940007d20d60.m3u8
 https://jmp2.uk/plu-65c4960d11ced7000812c433.m3u8
 #EXTINF:-1 tvg-id="Giallo.it@SD" tvg-name="Giallo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Giallo_-_Logo_2014.svg/960px-Giallo_-_Logo_2014.svg.png" tvg-country="IT" tvg-language="Italian" group-title="Entertainment",Giallo [1080p]
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/GIALLO/CMAF/index.m3u8
+#EXTINF:-1 tvg-id="ITBB5000002N0" tvg-name="Giornale Radio TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBB5000002N0_20260407T040316SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="News",Giornale Radio TV [1080p]
+https://jmp2.uk/stvp-ITBB5000002N0
+#EXTINF:-1 tvg-id="GiornaleRadioTV.it@SD" tvg-name="Giornale Radio TV [Mirror 2]" tvg-logo="https://i.imgur.com/2Y5qiao.png" tvg-country="IT" tvg-language="Italian" group-title="News",Giornale Radio TV [Mirror 2] [720p]
+https://5f204aff97bee.streamlock.net/GR_tv/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="ITBD1100001B7" tvg-name="Gli Immortali" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBD1100001B7_20260721T040300SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="Movies",Gli Immortali [1080p]
 https://jmp2.uk/stvp-ITBD1100001B7
 #EXTINF:-1 tvg-id="globo.tv" tvg-name="Globo Tv" tvg-logo="https://i.imgur.com/lR08pb3.jpeg" tvg-country="IT" tvg-language="Italian" group-title="Italy",Globo Tv [720p]
@@ -351,6 +353,10 @@ https://d3k8wzt41aflvx.cloudfront.net/INTERTV/Live.m3u8
 https://jmp2.uk/stvp-IT1800006P9
 #EXTINF:-1 tvg-id="Italia1.it@HD" tvg-name="Italia 1 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Italia_1_logo.svg/500px-Italia_1_logo.svg.png" tvg-country="IT" tvg-language="Italian" group-title="General",Italia 1 HD [720p]
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/italia_1/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Italia1.it@SD" tvg-name="Italia 1 HD [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Italia_1_logo.svg/500px-Italia_1_logo.svg.png" tvg-country="IT" tvg-language="Italian" group-title="General",Italia 1 HD [Mirror 2] [1080p]
+http://edge02.cdn.omxx.net/live/it/it/unit/italia-1/index.m3u8
+#EXTINF:-1 tvg-id="Italia2.it@SD" tvg-name="Italia 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Logo_Italia2.svg/960px-Logo_Italia2.svg.png" tvg-country="IT" tvg-language="Italian" group-title="Entertainment",Italia 2 [720p]
+http://edge02.cdn.omxx.net/live/it/it/unit/italia-2/index.m3u8
 #EXTINF:-1 tvg-id="Italia2TV.it@SD" tvg-name="Italia 2" tvg-logo="https://i.imgur.com/TDSgG28.png" tvg-country="IT" tvg-language="Italian" group-title="Entertainment",Italia 2 [720p]
 http://wms.shared.streamshow.it/italia2/mp4:italia2/playlist.m3u8
 #EXTINF:-1 tvg-id="Italia2TV.it" tvg-name="Italia 2 [Mirror 2]" tvg-logo="https://i.imgur.com/ISbxfY0.png" tvg-country="IT" tvg-language="Italian" group-title="Entertainment",Italia 2 [Mirror 2] [720p]
@@ -372,6 +378,10 @@ https://5f22d76e220e1.streamlock.net/iuniortv/iuniortv/chunklist_w774879328.m3u8
 https://jmp2.uk/stvp-ITBD600002HT
 #EXTINF:-1 tvg-id="IT3900005MJ" tvg-name="Juventus Play" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT3900005MJ_20261208T061708SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="Calcio",Juventus Play [1080p]
 https://jmp2.uk/stvp-IT3900005MJ
+#EXTINF:-1 tvg-id="ITBD41000054B" tvg-name="K-Drama+" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBD41000054B_20261208T061638SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="Serie TV",K-Drama+ [1080p]
+https://jmp2.uk/stvp-ITBD41000054B
+#EXTINF:-1 tvg-id="K2.it@SD" tvg-name="K2" tvg-logo="https://i.imgur.com/T1E8rFF.png" tvg-country="IT" tvg-language="Italian" group-title="Kids",K2 [720p]
+http://edge02.cdn.omxx.net/live/it/it/unit/k2/index.m3u8
 #EXTINF:-1 tvg-id="KissKissNapoliTV.it@SD" tvg-name="Kiss Kiss Napoli TV" tvg-logo="https://i.imgur.com/RsGiBwE.png" tvg-country="IT" tvg-language="Italian" group-title="Music",Kiss Kiss Napoli TV [720p]
 https://58f12ffd2447a.streamlock.net/KKTVNapoli/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="KissKissTV.it@SD" tvg-name="Kiss Kiss TV" tvg-logo="https://hostux.pics/images/2026/09/11/11_radio_kiss_kiss_italia_tv14a58fd92334188a.png" tvg-country="IT" tvg-language="Italian" group-title="Music",Kiss Kiss TV [720p]
@@ -404,8 +414,6 @@ https://d3k8wzt41aflvx.cloudfront.net/LA7HD/Live.m3u8
 https://customer-yzibk50951uq418a.cloudflarestream.com/a58893dee4b9922a75e41b4ec4243f84/manifest/video.m3u8
 #EXTINF:-1 tvg-id="LaCNews24.it@SD" tvg-name="LaC News 24" tvg-logo="https://www.omnys.com/media/news/lac-news24-icona.png" tvg-country="IT" tvg-language="Italian" group-title="News",LaC News 24 [720p]
 https://f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S27391994/HVvPMzy/playlist.m3u8
-#EXTINF:-1 tvg-id="LazioStyleChannel.it@HD" tvg-name="Lazio Style Channel HD" tvg-logo="https://i.imgur.com/vDB8HFq.png" tvg-country="IT" tvg-language="Italian" group-title="Sports",Lazio Style Channel HD [1080p]
-https://distribution.sportitalialive.it/origin/laziostyle_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="IT4000089R" tvg-name="LBA Classics" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT4000089R_20260622T064242SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="Sports",LBA Classics [1080p]
 https://jmp2.uk/stvp-IT4000089R
 #EXTINF:-1 tvg-id="LeCronacheTV.it@SD" tvg-name="Le Cronache TV" tvg-logo="https://i.imgur.com/d8ziiEJ.png" tvg-country="IT" tvg-language="Italian" group-title="General",Le Cronache TV [720p]
@@ -471,10 +479,16 @@ https://jmp2.uk/stvp-IT2100001EZ
 https://a-cdn.klowdtv.com/live2/nautical_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="NickJr.it@SD" tvg-name="Nick Jr." tvg-logo="https://i.imgur.com/6p3eFgf.png" tvg-country="IT" tvg-language="Italian" group-title="Kids",Nick Jr. [720p]
 http://102.129.186.182:81/nick/index.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.it@SD" tvg-name="Nickelodeon" tvg-logo="https://i.imgur.com/E84jnP8.png" tvg-country="IT" tvg-language="Italian" group-title="Kids",Nickelodeon [720p]
+http://edge02.cdn.omxx.net/live/it/it/unit/nickelodeon/index.m3u8
 #EXTINF:-1 tvg-id="Nove.it@SD" tvg-name="Nove" tvg-logo="https://i.imgur.com/rTjIkGO.png" tvg-country="IT" tvg-language="Italian" group-title="General",Nove [1080p]
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/NOVE/CMAF/index.m3u8
 #EXTINF:-1 tvg-id="nti.canale.271" tvg-name="NTI Canale 271" tvg-logo="https://i.imgur.com/zlmcUe0.jpg" tvg-country="IT" tvg-language="Italian" group-title="Italy",NTI Canale 271 [720p]
 https://www.ntimedia.it/video/S0B/S0B_master.m3u8
+#EXTINF:-1 tvg-id="NuovaTV1.it" tvg-name="Nuova Tv 1" tvg-logo="https://i.imgur.com/1yqTZhR.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Nuova Tv 1
+https://nuovatv.net:8443/tv/stream.m3u8
+#EXTINF:-1 tvg-id="nuvola.tv" tvg-name="Nuvola Tv" tvg-logo="https://i.imgur.com/EDGez2x.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Nuvola Tv [720p]
+https://stream.nuvola.tv:8181/memfs/4aaa6328-1879-4ebf-b18a-498146d0c61c.m3u8
 #EXTINF:-1 tvg-id="IT18000076Y" tvg-name="Ocean Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT18000076Y_20260528T053611SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="Music",Ocean Vibes [2160p]
 https://jmp2.uk/stvp-IT18000076Y
 #EXTINF:-1 tvg-id="OndaNovaraTV.it@SD" tvg-name="Onda Novara Tv" tvg-logo="https://i.imgur.com/DTxhOhT.png" tvg-country="IT" tvg-language="Italian" group-title="General",Onda Novara Tv [720p]
@@ -505,22 +519,28 @@ https://jmp2.uk/stvp-ITAJ4500022GD
 https://jmp2.uk/stvp-IT2200009F9
 #EXTINF:-1 tvg-id="PescaeCaccia.it@SD" tvg-name="Pesca e Caccia" tvg-logo="https://i.imgur.com/nW5dJBl.png" tvg-country="IT" tvg-language="Italian" group-title="Outdoor",Pesca e Caccia [720p]
 http://102.129.186.182:81/pescacaccia/index.m3u8
+#EXTINF:-1 tvg-id="PlutoTVAlbertoSordi.de@IT" tvg-name="Pluto TV Alberto Sordi" tvg-logo="https://images.pluto.tv/channels/661f8f01801af800083d9d81/colorLogoPNG.png" tvg-country="DE" tvg-language="Italian" group-title="Movies",Pluto TV Alberto Sordi
+https://jmp2.uk/plu-661f8f01801af800083d9d81.m3u8
 #EXTINF:-1 tvg-id="PlutoTVChristmastuttolanno.de@IT" tvg-name="Pluto TV Christmas tutto l'anno" tvg-logo="https://images.pluto.tv/channels/612e05b885183d0007958101/colorLogoPNG_1770018716998.png" tvg-country="DE" tvg-language="Italian" group-title="Movies",Pluto TV Christmas tutto l'anno
 https://jmp2.uk/plu-612e05b885183d0007958101.m3u8
+#EXTINF:-1 tvg-id="PlutoTVCinemaItaliano.de@IT" tvg-name="Pluto TV Cinema Italiano" tvg-logo="https://images.pluto.tv/channels/608aa7d8359b270007861489/colorLogoPNG.png" tvg-country="DE" tvg-language="Italian" group-title="Movies",Pluto TV Cinema Italiano
+https://jmp2.uk/plu-608aa7d8359b270007861489.m3u8
 #EXTINF:-1 tvg-id="PlutoTVCinemaOrientale.de@IT" tvg-name="Pluto TV Cinema Orientale" tvg-logo="https://images.pluto.tv/channels/6786235bd648bf0008c2780a/colorLogoPNG.png" tvg-country="DE" tvg-language="Italian" group-title="Movies",Pluto TV Cinema Orientale
 https://jmp2.uk/plu-6786235bd648bf0008c2780a.m3u8
 #EXTINF:-1 tvg-id="PlutoTVCucina.de@IT" tvg-name="Pluto TV Cucina" tvg-logo="https://images.pluto.tv/channels/608aa718a8ec810007d87fee/colorLogoPNG_1774519163545.png" tvg-country="DE" tvg-language="Italian" group-title="Cooking;Lifestyle",Pluto TV Cucina
 https://jmp2.uk/plu-608aa718a8ec810007d87fee.m3u8
 #EXTINF:-1 tvg-id="PlutoTVDocumentari.de@IT" tvg-name="Pluto TV Documentari" tvg-logo="https://images.pluto.tv/channels/608aa8a5709d6b0007b132fe/colorLogoPNG.png" tvg-country="DE" tvg-language="Italian" group-title="Documentary",Pluto TV Documentari
 https://jmp2.uk/plu-608aa8a5709d6b0007b132fe.m3u8
+#EXTINF:-1 tvg-id="66335489307fa300082bd6e4" tvg-name="Pluto TV Eros" tvg-logo="https://images.pluto.tv/channels/66335489307fa300082bd6e4/colorLogoPNG.png" tvg-country="DE" tvg-language="Italian" group-title="Italy",Pluto TV Eros
+https://jmp2.uk/plu-66335489307fa300082bd6e4.m3u8
 #EXTINF:-1 tvg-id="ITAJ38000055E" tvg-name="Pluto TV Film" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITAJ38000055E_20241022T051450SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="Movies",Pluto TV Film
 https://jmp2.uk/stvp-ITAJ38000055E
 #EXTINF:-1 tvg-id="PlutoTVFilmAzione.de@IT" tvg-name="Pluto TV Film Azione" tvg-logo="https://images.pluto.tv/channels/608aa20a2e7f270007c4878d/colorLogoPNG.png" tvg-country="DE" tvg-language="Italian" group-title="Movies",Pluto TV Film Azione
 https://jmp2.uk/plu-608aa20a2e7f270007c4878d.m3u8
 #EXTINF:-1 tvg-id="ITBC3000003CT" tvg-name="Pluto TV Film Azione" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBC3000003CT_20241022T051703SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="Movies",Pluto TV Film Azione
 https://jmp2.uk/stvp-ITBC3000003CT
-#EXTINF:-1 tvg-id="ITBC3000002WL" tvg-name="Pluto TV Film Commedia" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBC3000002WL_20241022T051705SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="Movies",Pluto TV Film Commedia
-https://jmp2.uk/stvp-ITBC3000002WL
+#EXTINF:-1 tvg-id="PlutoTVFilmCommedia.de@IT" tvg-name="Pluto TV Film Commedia" tvg-logo="https://images.pluto.tv/channels/608aa512d67fd900072323db/colorLogoPNG.png" tvg-country="DE" tvg-language="Italian" group-title="Movies",Pluto TV Film Commedia
+https://jmp2.uk/plu-608aa512d67fd900072323db.m3u8
 #EXTINF:-1 tvg-id="PlutoTVFilmRomantici.de@IT" tvg-name="Pluto TV Film Romantici" tvg-logo="https://images.pluto.tv/channels/608aa4a4cc92820007b663af/colorLogoPNG.png" tvg-country="DE" tvg-language="Italian" group-title="Movies",Pluto TV Film Romantici
 https://jmp2.uk/plu-608aa4a4cc92820007b663af.m3u8
 #EXTINF:-1 tvg-id="ITAJ3800009J1" tvg-name="Pluto TV Film Romantici" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITAJ3800009J1_20241022T051707SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="Movies",Pluto TV Film Romantici
@@ -531,16 +551,12 @@ https://jmp2.uk/plu-68750875759366af05a151ce.m3u8
 https://jmp2.uk/plu-608aa5e995132a00075f7005.m3u8
 #EXTINF:-1 tvg-id="PlutoTVLegamiLetali.de@IT" tvg-name="Pluto TV Legami Letali" tvg-logo="https://images.pluto.tv/channels/64808a8c536e0c0008a276d1/colorLogoPNG_1747395859514.png" tvg-country="DE" tvg-language="Italian" group-title="Movies",Pluto TV Legami Letali
 https://jmp2.uk/plu-64808a8c536e0c0008a276d1.m3u8
-#EXTINF:-1 tvg-id="PlutoTVNatura.de@IT" tvg-name="Pluto TV Natura" tvg-logo="https://images.pluto.tv/channels/60802b37709d6b0007b0c549/colorLogoPNG_1773147389391.png" tvg-country="DE" tvg-language="Italian" group-title="Documentary",Pluto TV Natura
-https://jmp2.uk/plu-60802b37709d6b0007b0c549.m3u8
 #EXTINF:-1 tvg-id="PlutoTVNottidiPassione.de@IT" tvg-name="Pluto TV Notti di Passione" tvg-logo="https://images.pluto.tv/channels/6911c9704316999535eb21cf/colorLogoPNG_1766041294522.png" tvg-country="DE" tvg-language="Italian" group-title="Movies",Pluto TV Notti di Passione
 https://jmp2.uk/plu-6911c9704316999535eb21cf.m3u8
 #EXTINF:-1 tvg-id="PlutoTVRealLife.de@IT" tvg-name="Pluto TV Real Life" tvg-logo="https://images.pluto.tv/channels/60801976f92a750007a0699c/colorLogoPNG_1775123848385.png" tvg-country="DE" tvg-language="Italian" group-title="Lifestyle",Pluto TV Real Life
 https://jmp2.uk/plu-60801976f92a750007a0699c.m3u8
 #EXTINF:-1 tvg-id="PlutoTVScherzierisate.de@IT" tvg-name="Pluto TV Scherzi e risate" tvg-logo="https://images.pluto.tv/channels/609404b0a8ec810007d8de9d/colorLogoPNG.png" tvg-country="DE" tvg-language="Italian" group-title="Comedy",Pluto TV Scherzi e risate
 https://jmp2.uk/plu-609404b0a8ec810007d8de9d.m3u8
-#EXTINF:-1 tvg-id="ITAJ3800007P8" tvg-name="Pluto TV Serie" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITAJ3800007P8_20241022T051508SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="Serie TV",Pluto TV Serie
-https://jmp2.uk/stvp-ITAJ3800007P8
 #EXTINF:-1 tvg-id="PlutoTVSerieCrime.de@IT" tvg-name="Pluto TV Serie Crime" tvg-logo="https://images.pluto.tv/channels/608aa777b907770007e5d05d/colorLogoPNG_1750402183051.png" tvg-country="DE" tvg-language="Italian" group-title="Series",Pluto TV Serie Crime
 https://jmp2.uk/plu-608aa777b907770007e5d05d.m3u8
 #EXTINF:-1 tvg-id="PlutoTVSerieSciFi.de@IT" tvg-name="Pluto TV Serie Sci-Fi" tvg-logo="https://images.pluto.tv/channels/67ed14aaf7c5d70b9089c3bf/colorLogoPNG_1750259768860.png" tvg-country="DE" tvg-language="Italian" group-title="Movies",Pluto TV Serie Sci-Fi
@@ -553,8 +569,6 @@ https://jmp2.uk/plu-608030eff4b6f70007e1684c.m3u8
 https://jmp2.uk/plu-65253fdf3fd33c00080214a3.m3u8
 #EXTINF:-1 tvg-id="ITAJ3800010RX" tvg-name="Pluto TV Teen Club" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITAJ3800010RX_20260721T040311SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="Bambini",Pluto TV Teen Club
 https://jmp2.uk/stvp-ITAJ3800010RX
-#EXTINF:-1 tvg-id="PlutoTVToto.de@IT" tvg-name="Pluto TV Toto" tvg-logo="https://images.pluto.tv/channels/65253f9881f942000833ccd5/colorLogoPNG_1774617972809.png" tvg-country="DE" tvg-language="Italian" group-title="Movies",Pluto TV Toto
-https://jmp2.uk/plu-65253f9881f942000833ccd5.m3u8
 #EXTINF:-1 tvg-id="PlutoTVViaggi.de@IT" tvg-name="Pluto TV Viaggi" tvg-logo="https://images.pluto.tv/channels/63c923944207be0007fd0887/colorLogoPNG_1774882201565.png" tvg-country="DE" tvg-language="Italian" group-title="Lifestyle",Pluto TV Viaggi
 https://jmp2.uk/plu-63c923944207be0007fd0887.m3u8
 #EXTINF:-1 tvg-id="IT700004X4" tvg-name="Pocoyo" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT700004X4_20241022T051711SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="Bambini",Pocoyo [1080p]
@@ -573,8 +587,10 @@ https://live.mariatvcdn.com/dialogos/171e41deedf405f10c7dd6311387fb43.sdp/playli
 http://live.mariatvcdn.com/dialogos/171e41deedf405f10c7dd6311387fb43.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="QVC.it@SD" tvg-name="QVC Italia" tvg-logo="https://i.imgur.com/6TWUVrh.png" tvg-country="IT" tvg-language="Italian" group-title="Shop",QVC Italia [720p]
 https://qrg.akamaized.net/hls/live/2017383/lsqvc1it/master.m3u8
-#EXTINF:-1 tvg-id="R101TV.it" tvg-name="R101 TV Ⓖ" tvg-logo="https://i.imgur.com/mWeEa9T.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",R101 TV Ⓖ [1080p]
+#EXTINF:-1 tvg-id="R101TV.it" tvg-name="R101 TV" tvg-logo="https://i.imgur.com/mWeEa9T.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",R101 TV [1080p]
 https://live02-seg.msr.cdn.mediaset.net/live/ch-er/er-clr.isml/index.m3u8
+#EXTINF:-1 tvg-id="R101TV.it@SD" tvg-name="R101 TV [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/R101_-_Logo_2015.svg/500px-R101_-_Logo_2015.svg.png" tvg-country="IT" tvg-language="Italian" group-title="Unclassified",R101 TV [Mirror 2] [480p]
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-3/index.m3u8
 #EXTINF:-1 tvg-id="Radio105TV.it" tvg-name="Radio 105 TV Ⓖ" tvg-logo="https://i.imgur.com/3NiLKvj.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Radio 105 TV Ⓖ [1080p]
 https://live02-seg.msr.cdn.mediaset.net/live/ch-ec/ec-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="radio.3m.inblu" tvg-name="Radio 3M InBlu" tvg-logo="https://i.imgur.com/d7O7Uqa.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Radio 3M InBlu
@@ -593,10 +609,12 @@ https://tvd-bk.fluid.stream/RadioBirikinaTV/livestream/chunklist_w84398277.m3u8
 https://router.xdevel.com/video0s975758-473/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioBrunoTV.it@SD" tvg-name="Radio Bruno TV [Mirror 2]" tvg-logo="https://i.imgur.com/WBcwDb7.png" tvg-country="IT" tvg-language="Italian" group-title="Music",Radio Bruno TV [Mirror 2] [720p]
 http://stream7.xdevel.com/video0s975758-1051/stream/playlist.m3u8
-#EXTINF:-1 tvg-id="RadioCapitalTiVu.it@HD" tvg-name="Radio Capital TiVu" tvg-logo="https://upload.wikimedia.org/wikipedia/it/3/38/Radio_Capital_logo_%282020%29.svg" tvg-country="IT" tvg-language="Italian" group-title="Music;News",Radio Capital TiVu [720p]
+#EXTINF:-1 tvg-id="RadioCapitalTiVu.it@HD" tvg-name="Radio Capital TiVu" tvg-logo="https://upload.wikimedia.org/wikipedia/it/3/38/Radio_Capital_logo_%282020%29.svg" tvg-country="IT" tvg-language="Italian" group-title="Music",Radio Capital TiVu [720p]
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S35394734/Z6U2wGoDYANk/playlist.m3u8
 #EXTINF:-1 tvg-id="radio.delta.1.tv" tvg-name="Radio Delta 1 TV" tvg-logo="https://hostux.pics/images/2026/09/11/07_radio_delta_1_tvc17419f8a8df1da6.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Radio Delta 1 TV [720p]
 https://stream6.xdevel.com/video0s976486-1271/stream/playlist.m3u8
+#EXTINF:-1 tvg-id="radio.digiesse.tv" tvg-name="Radio Digiesse TV" tvg-logo="https://hostux.pics/images/2026/09/11/08_radio_digiesse_tv62f4f919c0d901ef.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Radio Digiesse TV [720p]
+https://w1.mediastreaming.it/digiesse/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="RADIODISCOuntTV.ch@SD" tvg-name="RADIO DISCOunt TV" tvg-logo="https://i.imgur.com/ScNYMmx.png" tvg-country="CH" tvg-language="Italian" group-title="Music",RADIO DISCOunt TV [1080p]
 https://585b674743bbb.streamlock.net/9030/9030/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioIbizaTV.it" tvg-name="Radio Ibiza" tvg-logo="https://i.imgur.com/uu0DHY5.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Radio Ibiza [720p]
@@ -641,10 +659,10 @@ https://58d921499d3d3.streamlock.net/RadioPiterpanTV/livestream/playlist.m3u8
 https://tvd-piter.fluid.stream/RadioPiterpanTV/livestream/chunklist_w1866496033.m3u8
 #EXTINF:-1 tvg-id="radio.punto.zero.tv" tvg-name="Radio Punto Zero TV" tvg-logo="https://hostux.pics/images/2026/09/11/16_radio_punto_zero_tvb293db9d29587093.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Radio Punto Zero TV [1080p]
 https://58d921499d3d3.streamlock.net/RPZ/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="RadioRadioTV.it" tvg-name="Radio Radio TV" tvg-logo="https://i.imgur.com/iKuRg2b.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Radio Radio TV [720p]
-https://200912.global.ssl.fastly.net/646b335e2291a2022444bb7c/live_22f84390fe1411ed919df3da85a483cc/rewind-14400.m3u8
-#EXTINF:-1 tvg-id="RadioRadioTV.it@SD" tvg-name="Radio Radio TV [Mirror 2]" tvg-logo="https://i.imgur.com/ZDHBfdI.png" tvg-country="IT" tvg-language="Italian" group-title="Unclassified",Radio Radio TV [Mirror 2] [720p]
+#EXTINF:-1 tvg-id="RadioRadioTV.it@SD" tvg-name="Radio Radio Tv" tvg-logo="https://i.imgur.com/ZDHBfdI.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Radio Radio Tv [720p]
 https://200912.global.ssl.fastly.net/646b335e2291a2022444bb7c/live_abeef7b0903711eeb7c62796fbf7de76/index.m3u8
+#EXTINF:-1 tvg-id="RadioRadioTV.it" tvg-name="Radio Radio Tv [Mirror 2]" tvg-logo="https://i.imgur.com/iKuRg2b.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Radio Radio Tv [Mirror 2] [720p]
+https://200912.global.ssl.fastly.net/646b335e2291a2022444bb7c/live_22f84390fe1411ed919df3da85a483cc/rewind-14400.m3u8
 #EXTINF:-1 tvg-id="radio.radiosa.tv" tvg-name="Radio Radiosa Tv" tvg-logo="https://i.imgur.com/8kqyxvz.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Radio Radiosa Tv [720p]
 https://stream7.zivoli.it/radiosatv/radiosatv/playlist.m3u8
 #EXTINF:-1 tvg-id="radio.ritmo.80.tv" tvg-name="Radio Ritmo 80 TV" tvg-logo="https://hostux.pics/images/2026/09/11/17_radio_ritmo_80_tv695eff878745049b.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Radio Ritmo 80 TV [1080p]
@@ -661,15 +679,15 @@ https://stream.ejatv.com/memfs/dff807e1-b3b2-49f5-92d6-5b178be4eb6d.m3u8
 https://radioticino.com/tv.m3u8
 #EXTINF:-1 tvg-id="radio.tivù.azzurra" tvg-name="Radio Tivù Azzurra" tvg-logo="https://hostux.pics/images/2026/09/11/21_radio_tivu_azzurra44ecaf55746f67ba.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Radio Tivù Azzurra [720p]
 https://video.azotosolutions.com:9553/radiotivuazzurralive/radiotivuazzurralive/playlist.m3u8
-#EXTINF:-1 tvg-id="RadioTVSerieA.it" tvg-name="Radio TV Serie A" tvg-logo="https://i.imgur.com/2AvxGJF.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Radio TV Serie A [1080p]
-https://legaseriea-live-prd.cdn.netrw.it/out/v1/s-prd/ch-01-prd-s-v2/hls-ch-01-prd-s-hd/index%2Em3u8
-#EXTINF:-1 tvg-id="RadioTVSerieA.it@SD" tvg-name="Radio TV Serie A [Mirror 2]" tvg-logo="https://www.legaseriea.it/assets/radiotv-logo.svg" tvg-country="IT" tvg-language="Italian" group-title="Sports",Radio TV Serie A [Mirror 2] [1080p]
+#EXTINF:-1 tvg-id="RadioTVSerieA.it@SD" tvg-name="Radio TV Serie A" tvg-logo="https://www.legaseriea.it/assets/radiotv-logo.svg" tvg-country="IT" tvg-language="Italian" group-title="Sports",Radio TV Serie A [1080p]
 https://tinyurl.com/RadioTVSerieA
+#EXTINF:-1 tvg-id="RadioTVSerieA.it" tvg-name="Radio TV Serie A [Mirror 2]" tvg-logo="https://i.imgur.com/2AvxGJF.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Radio TV Serie A [Mirror 2] [1080p]
+https://legaseriea-live-prd.cdn.netrw.it/out/v1/s-prd/ch-01-prd-s-v2/hls-ch-01-prd-s-hd/index%2Em3u8
 #EXTINF:-1 tvg-id="RadioZetaTV.it" tvg-name="Radio ZETA" tvg-logo="https://i.imgur.com/0MgCm1n.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Radio ZETA [1080p]
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S9346184/XEx1LqlYbNic/playlist.m3u8
-#EXTINF:-1 tvg-id="RadioZeta.it@SD" tvg-name="Radio Zeta" tvg-logo="https://i.imgur.com/K2xLMin.png" tvg-country="IT" tvg-language="Italian" group-title="Music",Radio Zeta [1080p]
+#EXTINF:-1 tvg-id="RadioZeta.it@SD" tvg-name="Radio Zeta TV" tvg-logo="https://i.imgur.com/K2xLMin.png" tvg-country="IT" tvg-language="Italian" group-title="Music",Radio Zeta TV [1080p]
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S9346184/XEx1LqlYbNic/playlist_video.m3u8
-#EXTINF:-1 tvg-id="RadioZeta.it@SD" tvg-name="Radio Zeta [Mirror 2]" tvg-logo="https://i.imgur.com/K2xLMin.png" tvg-country="IT" tvg-language="Italian" group-title="Music",Radio Zeta [Mirror 2] [1080p]
+#EXTINF:-1 tvg-id="RadioZeta.it@SD" tvg-name="Radio Zeta TV [Mirror 2]" tvg-logo="https://i.imgur.com/K2xLMin.png" tvg-country="IT" tvg-language="Italian" group-title="Music",Radio Zeta TV [Mirror 2] [1080p]
 https://streamcdnb1-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S9346184/XEx1LqlYbNic/playlist_video.m3u8
 #EXTINF:-1 tvg-id="Radio24TV.it" tvg-name="Radio24-IlSole24OreTV" tvg-logo="https://i.imgur.com/NTqrdWW.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Radio24-IlSole24OreTV [1080p]
 https://ilsole24ore-radiovisual.akamaized.net/hls/live/2035302/persidera/master.m3u8
@@ -692,8 +710,8 @@ http://team-tv.co:81/rai1/index.m3u8
 https://d3k8wzt41aflvx.cloudfront.net/RAI2/Live.m3u8
 #EXTINF:-1 tvg-id="Rai2.it@HD" tvg-name="Rai 2 HD [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Rai_2_-_Logo_2016.svg/960px-Rai_2_-_Logo_2016.svg.png" tvg-country="IT" tvg-language="Italian" group-title="Unclassified",Rai 2 HD [Mirror 2] [720p]
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/rai_due/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="Rai2.it@HD" tvg-name="Rai 2 HD [Mirror 3]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Rai_2_-_Logo_2016.svg/960px-Rai_2_-_Logo_2016.svg.png" tvg-country="IT" tvg-language="Italian" group-title="Unclassified",Rai 2 HD [Mirror 3] [720p]
-http://team-tv.co:81/rai2/index.m3u8
+#EXTINF:-1 tvg-id="Rai2.it@SD" tvg-name="Rai 2 HD [Mirror 3]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Rai_2_-_Logo_2016.svg/960px-Rai_2_-_Logo_2016.svg.png" tvg-country="IT" tvg-language="Italian" group-title="Unclassified",Rai 2 HD [Mirror 3] [1080p]
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-2/index.m3u8
 #EXTINF:-1 tvg-id="Rai3.it" tvg-name="Rai 3" tvg-logo="https://i.imgur.com/9kuQCIi.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Rai 3 [1080p]
 https://d3k8wzt41aflvx.cloudfront.net/RAI3/Live.m3u8
 #EXTINF:-1 tvg-id="Rai3.it@HD" tvg-name="Rai 3 [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/960px-Rai_3_-_Logo_2016.svg.png" tvg-country="IT" tvg-language="Italian" group-title="Unclassified",Rai 3 [Mirror 2] [720p]
@@ -712,6 +730,8 @@ https://tgrtrento-live.akamaized.net/hls/live/2025575/tgrtrento/tgrtrento/playli
 http://team-tv.co:81/rai4/index.m3u8
 #EXTINF:-1 tvg-id="Rai5.it@SD" tvg-name="Rai 5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_5_-_Logo_2017.svg/960px-Rai_5_-_Logo_2017.svg.png" tvg-country="IT" tvg-language="Italian" group-title="Unclassified",Rai 5 [480p]
 http://team-tv.co:81/rai5/index.m3u8
+#EXTINF:-1 tvg-id="Rai5.it@SD" tvg-name="Rai 5 [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_5_-_Logo_2017.svg/960px-Rai_5_-_Logo_2017.svg.png" tvg-country="IT" tvg-language="Italian" group-title="Unclassified",Rai 5 [Mirror 2] [480p]
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-5/index.m3u8
 #EXTINF:-1 tvg-id="RaiItaliaAmerica.it" tvg-name="Rai Italia Nord America" tvg-logo="https://i.imgur.com/riXPOTh.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Rai Italia Nord America [1080p]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F149.0.0.0%20Safari%2F537.36
@@ -719,6 +739,8 @@ http://team-tv.co:81/rai5/index.m3u8
 https://d3k8wzt41aflvx.cloudfront.net/RAIUSA/Live.m3u8
 #EXTINF:-1 tvg-id="RaiMovie.it@HD" tvg-name="Rai Movie HD" tvg-logo="https://i.imgur.com/0FjxXU9.png" tvg-country="IT" tvg-language="Italian" group-title="Movies",Rai Movie HD [720p]
 http://team-tv.co:81/raimovie/index.m3u8
+#EXTINF:-1 tvg-id="RaiMovie.it@SD" tvg-name="Rai Movie HD [Mirror 2]" tvg-logo="https://i.imgur.com/0FjxXU9.png" tvg-country="IT" tvg-language="Italian" group-title="Movies",Rai Movie HD [Mirror 2] [720p]
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-movie/index.m3u8
 #EXTINF:-1 tvg-id="IT3200004WU" tvg-name="Rai News 24" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT3200004WU_20260707T052631SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="News",Rai News 24 [720p]
 https://jmp2.uk/stvp-IT3200004WU
 #EXTINF:-1 tvg-id="RaiNews24.it@HD" tvg-name="Rai News 24 HD" tvg-logo="https://i.imgur.com/n2u57y3.png" tvg-country="IT" tvg-language="Italian" group-title="News",Rai News 24 HD [1080p]
@@ -727,6 +749,8 @@ https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=1&output=7&forceUserAgent=rainet/4.0.5
 #EXTINF:-1 tvg-id="RaiNews24.it@HD" tvg-name="Rai News 24 HD [Mirror 3]" tvg-logo="https://i.imgur.com/n2u57y3.png" tvg-country="IT" tvg-language="Italian" group-title="News",Rai News 24 HD [Mirror 3] [480p]
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/rai_news_24/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="RaiPremium.it@SD" tvg-name="Rai Premium" tvg-logo="https://i.imgur.com/40g5Urz.png" tvg-country="IT" tvg-language="Italian" group-title="Unclassified",Rai Premium [1080p]
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-premium/index.m3u8
 #EXTINF:-1 tvg-id="RaiStoria.it" tvg-name="Rai Storia" tvg-logo="https://i.imgur.com/K8y5q8x.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Rai Storia [1080p]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F149.0.0.0%20Safari%2F537.36
@@ -741,6 +765,8 @@ http://team-tv.co:81/raistoria/index.m3u8
 https://d3k8wzt41aflvx.cloudfront.net/RAIP/Live.m3u8
 #EXTINF:-1 tvg-id="RaiYoyo.it@SD" tvg-name="Rai Yoyo" tvg-logo="https://i.imgur.com/9gCxiDy.png" tvg-country="IT" tvg-language="Italian" group-title="Kids",Rai Yoyo [480p]
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_yoyo/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="RaiYoyo.it@SD" tvg-name="Rai Yoyo [Mirror 2]" tvg-logo="https://i.imgur.com/9gCxiDy.png" tvg-country="IT" tvg-language="Italian" group-title="Kids",Rai Yoyo [Mirror 2] [1080p]
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-yoyo/index.m3u8
 #EXTINF:-1 tvg-id="IT18000058K" tvg-name="Rainy Day Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT18000058K_20260528T053623SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="Music",Rainy Day Vibes [1080p]
 https://jmp2.uk/stvp-IT18000058K
 #EXTINF:-1 tvg-id="IT510000124" tvg-name="Rally.TV FAST+" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT510000124_20260120T044623SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="Sports",Rally.TV FAST+ [1080p]
@@ -749,14 +775,16 @@ https://jmp2.uk/stvp-IT510000124
 https://load-balancer.azotosolutions.com/cdnedge34/ranfriul/playlist.m3u8
 #EXTINF:-1 tvg-id="ITBD2300001MT" tvg-name="RBN" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBD2300001MT_20241022T043806SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="Calcio",RBN [1080p]
 https://jmp2.uk/stvp-ITBD2300001MT
-#EXTINF:-1 tvg-id="RDSSocialTV.it@SD" tvg-name="RDS Social TV" tvg-logo="https://i.imgur.com/bxGvE8C.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",RDS Social TV [1080p]
-https://stream.rdstv.radio/out/v1/ec85f72b87f04555aa41d616d5be41dc/index.m3u8
-#EXTINF:-1 tvg-id="RDSSocialTV.it" tvg-name="RDS Social TV [Mirror 2]" tvg-logo="https://i.imgur.com/TY6FhqI.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",RDS Social TV [Mirror 2] [1080p]
+#EXTINF:-1 tvg-id="RDSSocialTV.it" tvg-name="RDS Social TV" tvg-logo="https://i.imgur.com/TY6FhqI.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",RDS Social TV [1080p]
 https://stream.rdstv.radio/index.m3u8
+#EXTINF:-1 tvg-id="RDSSocialTV.it@SD" tvg-name="RDS Social TV [Mirror 2]" tvg-logo="https://i.imgur.com/bxGvE8C.png" tvg-country="IT" tvg-language="Italian" group-title="Unclassified",RDS Social TV [Mirror 2] [1080p]
+https://stream.rdstv.radio/out/v1/ec85f72b87f04555aa41d616d5be41dc/index.m3u8
 #EXTINF:-1 tvg-id="RealTime.it@SD" tvg-name="Real Time HD" tvg-logo="https://i.imgur.com/SPlk2Gx.png" tvg-country="IT" tvg-language="Italian" group-title="Unclassified",Real Time HD [1080p]
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8
 #EXTINF:-1 tvg-id="RealTime.it@HD" tvg-name="Real Time HD [Mirror 2]" tvg-logo="https://i.imgur.com/SPlk2Gx.png" tvg-country="IT" tvg-language="Italian" group-title="Unclassified",Real Time HD [Mirror 2] [720p]
 http://102.129.186.182:81/realtime/index.m3u8
+#EXTINF:-1 tvg-id="RealTime.it@SD" tvg-name="Real Time HD [Mirror 3]" tvg-logo="https://i.imgur.com/SPlk2Gx.png" tvg-country="IT" tvg-language="Italian" group-title="Unclassified",Real Time HD [Mirror 3] [1080p]
+http://edge02.cdn.omxx.net/live/it/it/unit/real-time/index.m3u8
 #EXTINF:-1 tvg-id="IT38000070T" tvg-name="Red Bull TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT38000070T_20251202T002728SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="Sports",Red Bull TV [1080p]
 https://jmp2.uk/stvp-IT38000070T
 #EXTINF:-1 tvg-id="ReggioTV.it@SD" tvg-name="ReggioTV" tvg-logo="https://i.imgur.com/cEwJkRV.png" tvg-country="IT" tvg-language="Italian" group-title="Unclassified",ReggioTV [1080p]
@@ -817,10 +845,10 @@ https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S27134503/0f9AhuwKlhnZ/p
 https://jmp2.uk/stvp-IT300001586
 #EXTINF:-1 tvg-id="IT3000016RH" tvg-name="RTL 102.5 Radio Zeta" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT3000016RH_20260915T041832SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="Intrattenimento",RTL 102.5 Radio Zeta [1080p]
 https://jmp2.uk/stvp-IT3000016RH
-#EXTINF:-1 tvg-id="RTL1025Traffic.it" tvg-name="RTL 102.5 Traffic" tvg-logo="https://i.imgur.com/GH7byqm.jpeg" tvg-country="IT" tvg-language="Italian" group-title="Italy",RTL 102.5 Traffic [1080p]
-https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S38122967/2lyQRIAAGgRR/playlist.m3u8
-#EXTINF:-1 tvg-id="RTL1025Traffic.it@SD" tvg-name="RTL 102.5 Traffic [Mirror 2]" tvg-logo="https://i.imgur.com/EBftMcB.png" tvg-country="IT" tvg-language="Italian" group-title="Music",RTL 102.5 Traffic [Mirror 2] [1080p]
+#EXTINF:-1 tvg-id="RTL1025Traffic.it@SD" tvg-name="RTL 102.5 Traffic" tvg-logo="https://i.imgur.com/EBftMcB.png" tvg-country="IT" tvg-language="Italian" group-title="Music",RTL 102.5 Traffic [1080p]
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S38122967/2lyQRIAAGgRR/playlist_video.m3u8
+#EXTINF:-1 tvg-id="RTL1025Traffic.it" tvg-name="RTL 102.5 Traffic [Mirror 2]" tvg-logo="https://i.imgur.com/GH7byqm.jpeg" tvg-country="IT" tvg-language="Italian" group-title="Italy",RTL 102.5 Traffic [Mirror 2] [1080p]
+https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S38122967/2lyQRIAAGgRR/playlist.m3u8
 #EXTINF:-1 tvg-id="RTL1025TV.it@SD" tvg-name="RTL 102.5 TV" tvg-logo="https://i.imgur.com/75qUdR7.png" tvg-country="IT" tvg-language="Italian" group-title="Music",RTL 102.5 TV [1080p]
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist_video.m3u8
 #EXTINF:-1 tvg-id="RTMTV.it@SD" tvg-name="RTM TV" tvg-logo="https://i.imgur.com/w9Twxsi.png" tvg-country="IT" tvg-language="Italian" group-title="General",RTM TV [1080p]
@@ -851,8 +879,46 @@ https://stream1.aswifi.it/settv/live/index.m3u8
 https://5f22d76e220e1.streamlock.net/sicilia24/sicilia24/playlist.m3u8
 #EXTINF:-1 tvg-id="sienatv" tvg-name="Sienatv" tvg-logo="https://i.imgur.com/gcysky4.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Sienatv [1080p]
 https://router.xdevel.com/video0s976727-1441/stream/playlist.m3u8
+#EXTINF:-1 tvg-id="SkyArte.it@HD" tvg-name="Sky Arte" tvg-logo="https://i.imgur.com/IK4Hlwt.png" tvg-country="IT" tvg-language="Italian" group-title="Unclassified",Sky Arte [1080p]
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-arte/index.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaComedy.it@SD" tvg-name="Sky Cinema Comedy" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Sky_Cinema_Comedy_-_Logo_2021.svg/960px-Sky_Cinema_Comedy_-_Logo_2021.svg.png" tvg-country="IT" tvg-language="Italian" group-title="Movies",Sky Cinema Comedy [720p]
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-comedy/index.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaDrama.it@SD" tvg-name="Sky Cinema Drama" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Sky_Cinema_Drama_-_Logo_2021.svg/960px-Sky_Cinema_Drama_-_Logo_2021.svg.png" tvg-country="IT" tvg-language="Italian" group-title="Movies",Sky Cinema Drama [1080p]
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-drama/index.m3u8
+#EXTINF:-1 tvg-id="SkyCrime.it@HD" tvg-name="Sky Crime" tvg-logo="https://i.imgur.com/GtzBChY.png" tvg-country="IT" tvg-language="Italian" group-title="Series",Sky Crime [720p]
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-crime/index.m3u8
+#EXTINF:-1 tvg-id="SkyDocumentaries.it@SD" tvg-name="Sky Documentaries" tvg-logo="https://i.imgur.com/bCJZZo6.png" tvg-country="IT" tvg-language="Italian" group-title="Documentary",Sky Documentaries [720p]
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-documentaries/index.m3u8
+#EXTINF:-1 tvg-id="SkyInvestigation.it@SD" tvg-name="Sky Investigation" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Sky_Investigation.svg/960px-Sky_Investigation.svg.png" tvg-country="IT" tvg-language="Italian" group-title="Unclassified",Sky Investigation [1080p]
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-investigation/index.m3u8
 #EXTINF:-1 tvg-id="IT3400003D6" tvg-name="Sky News International" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT3400003D6_20250819T032318SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="News",Sky News International [1080p]
 https://jmp2.uk/stvp-IT3400003D6
+#EXTINF:-1 tvg-id="SkyPrimafila1.it@SD" tvg-name="Sky Primafila 1" tvg-logo="https://i.imgur.com/tSH7Jo8.png" tvg-country="IT" tvg-language="Italian" group-title="Movies",Sky Primafila 1 [480p]
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-1/index.m3u8
+#EXTINF:-1 tvg-id="SkyPrimafila10.it@SD" tvg-name="Sky Primafila 10" tvg-logo="https://i.imgur.com/tSH7Jo8.png" tvg-country="IT" tvg-language="Italian" group-title="Movies",Sky Primafila 10 [480p]
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-10/index.m3u8
+#EXTINF:-1 tvg-id="SkyPrimafila16.it@SD" tvg-name="Sky Primafila 16" tvg-logo="https://i.imgur.com/tSH7Jo8.png" tvg-country="IT" tvg-language="Italian" group-title="Movies",Sky Primafila 16 [480p]
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-16/index.m3u8
+#EXTINF:-1 tvg-id="SkyPrimafila18.it@SD" tvg-name="Sky Primafila 18" tvg-logo="https://i.imgur.com/tSH7Jo8.png" tvg-country="IT" tvg-language="Italian" group-title="Movies",Sky Primafila 18 [480p]
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-18/index.m3u8
+#EXTINF:-1 tvg-id="SkyPrimafila2.it@SD" tvg-name="Sky Primafila 2" tvg-logo="https://i.imgur.com/tSH7Jo8.png" tvg-country="IT" tvg-language="Italian" group-title="Movies",Sky Primafila 2 [480p]
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-2/index.m3u8
+#EXTINF:-1 tvg-id="SkyPrimafila4.it@SD" tvg-name="Sky Primafila 4" tvg-logo="https://i.imgur.com/tSH7Jo8.png" tvg-country="IT" tvg-language="Italian" group-title="Movies",Sky Primafila 4 [480p]
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-4/index.m3u8
+#EXTINF:-1 tvg-id="SkyPrimafila5.it@SD" tvg-name="Sky Primafila 5" tvg-logo="https://i.imgur.com/tSH7Jo8.png" tvg-country="IT" tvg-language="Italian" group-title="Movies",Sky Primafila 5 [720p]
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-5/index.m3u8
+#EXTINF:-1 tvg-id="SkySerie.it@SD" tvg-name="Sky Serie" tvg-logo="https://i.imgur.com/ofaaIKf.png" tvg-country="IT" tvg-language="Italian" group-title="Series",Sky Serie [1080p]
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-serie/index.m3u8
+#EXTINF:-1 tvg-id="SkySportMax.it@SD" tvg-name="Sky Sport Max" tvg-logo="https://i.imgur.com/WS3JZ4F.png" tvg-country="IT" tvg-language="Italian" group-title="Sports",Sky Sport Max [720p]
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-max/index.m3u8
+#EXTINF:-1 tvg-id="SkySportMotoGP.it@SD" tvg-name="Sky Sport Moto GP" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Sky_Sport_MotoGP_-_Logo_2020.svg/960px-Sky_Sport_MotoGP_-_Logo_2020.svg.png" tvg-country="IT" tvg-language="Italian" group-title="Sports",Sky Sport Moto GP [720p]
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-moto-gp/index.m3u8
+#EXTINF:-1 tvg-id="SkySportTennis.it@SD" tvg-name="Sky Sport Tennis" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Sky_Sport_Tennis.svg/960px-Sky_Sport_Tennis.svg.png" tvg-country="IT" tvg-language="Italian" group-title="Sports",Sky Sport Tennis [1080p]
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-tennis/index.m3u8
+#EXTINF:-1 tvg-id="SkySportTennis.it@SD" tvg-name="Sky Sport Tennis [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Sky_Sport_Tennis.svg/960px-Sky_Sport_Tennis.svg.png" tvg-country="IT" tvg-language="Italian" group-title="Sports",Sky Sport Tennis [Mirror 2] [720p]
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8
+#EXTINF:-1 tvg-id="SkySportUno.it@SD" tvg-name="Sky Sport Uno" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Sky_Sport_Uno_-_Logo_2020.svg/960px-Sky_Sport_Uno_-_Logo_2020.svg.png" tvg-country="IT" tvg-language="Italian" group-title="Sports",Sky Sport Uno [1080p]
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-uno/index.m3u8
 #EXTINF:-1 tvg-id="ITBC1100002ZU" tvg-name="Smile" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBC1100002ZU_20241022T043826SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="Movies",Smile [720p]
 https://jmp2.uk/stvp-ITBC1100002ZU
 #EXTINF:-1 tvg-id="IT1000001YA" tvg-name="SMTOWN" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT1000001YA_20261201T053941SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="Music",SMTOWN [1080p]
@@ -879,8 +945,6 @@ https://amg01370-italiansportcom-sportitalia-rakuten-3hmdb.amagi.tv/hls/amagi_hl
 https://sportsitalia-samsungitaly.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="SportitaliaSolocalcio.it@SD" tvg-name="Sportitalia Solocalcio" tvg-logo="https://i.imgur.com/hu56Ya5.png" tvg-country="IT" tvg-language="Italian" group-title="Sports",Sportitalia Solocalcio [1080p]
 https://italiansport-solocalcio-samsung.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="SportitaliaSolocalcio.it@SD" tvg-name="Sportitalia Solocalcio [Mirror 2]" tvg-logo="https://i.imgur.com/hu56Ya5.png" tvg-country="IT" tvg-language="Italian" group-title="Sports",Sportitalia Solocalcio [Mirror 2] [1080p]
-https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="ITBA3300022EA" tvg-name="SportOutdoor.tv" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBA3300022EA_20260113T032817SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="Cucina & Viaggi",SportOutdoor.tv [720p]
 https://jmp2.uk/stvp-ITBA3300022EA
 #EXTINF:-1 tvg-id="IT3800005HI" tvg-name="Squadra Speciale" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT3800005HI_20251209T004731SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="Crime",Squadra Speciale [720p]
@@ -903,12 +967,8 @@ https://jmp2.uk/stvp-IT1900006GN
 https://cdn16.streamshow.it/cloud-studio100/studio100/playlist.m3u8
 #EXTINF:-1 tvg-id="IT700005C9" tvg-name="Studio Uno" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT700005C9_20261013T054248SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="Intrattenimento",Studio Uno [1080p]
 https://jmp2.uk/stvp-IT700005C9
-#EXTINF:-1 tvg-id="super.j.tv" tvg-name="Super J Tv" tvg-logo="https://i.imgur.com/5oy5Nuu.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Super J Tv [1080p]
-https://59d39900ebfb8.streamlock.net/SuperJtv/SuperJtv/playlist.m3u8
 #EXTINF:-1 tvg-id="SuperTV.it@SD" tvg-name="Super TV" tvg-logo="https://i.imgur.com/hxF3yhw.png" tvg-country="IT" tvg-language="Italian" group-title="Series",Super TV [720p]
 http://wms.shared.streamshow.it/supertv/mp4:supertv/playlist.m3u8
-#EXTINF:-1 tvg-id="SuperTV.it@SD" tvg-name="Super TV [Mirror 2]" tvg-logo="https://i.imgur.com/hxF3yhw.png" tvg-country="IT" tvg-language="Italian" group-title="General",Super TV [Mirror 2] [720p]
-https://59d7d6f47d7fc.streamlock.net/supertv/supertv/playlist.m3u8
 #EXTINF:-1 tvg-id="Super.it@SD" tvg-name="Super!" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Super%21_logo_2021.svg/960px-Super%21_logo_2021.svg.png" tvg-country="IT" tvg-language="Italian" group-title="Kids",Super! [720p]
 https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8
 #EXTINF:-1 tvg-id="SuperiCarly.us@Italy" tvg-name="Super! iCarly" tvg-logo="https://i.imgur.com/IWcQfF2.png" tvg-country="US" tvg-language="Italian" group-title="Kids",Super! iCarly
@@ -931,8 +991,10 @@ https://stream10.xdevel.com/video1s977294-1864/stream/playlist.m3u8
 https://jmp2.uk/stvp-ITBC3500002SJ
 #EXTINF:-1 tvg-id="TeenageMutantNinjaTurtles.de@IT" tvg-name="Teenage Mutant Ninja Turtles" tvg-logo="https://images.pluto.tv/channels/62619405c733e8000732d1fe/colorLogoPNG.png" tvg-country="DE" tvg-language="Italian" group-title="Animation;Kids",Teenage Mutant Ninja Turtles
 https://jmp2.uk/plu-62619405c733e8000732d1fe.m3u8
-#EXTINF:-1 tvg-id="TeleAbruzzo.it@SD" tvg-name="Tele Abruzzo" tvg-logo="https://i.imgur.com/XymK2PR.png" tvg-country="IT" tvg-language="Italian" group-title="Unclassified",Tele Abruzzo [480p]
+#EXTINF:-1 tvg-id="TeleAbruzzo.it@SD" tvg-name="Tele Abruzzo" tvg-logo="https://i.imgur.com/XymK2PR.png" tvg-country="IT" tvg-language="Italian" group-title="Unclassified",Tele Abruzzo
 http://uk4.streamingpulse.com:1935/TeleabruzzoTV/TeleabruzzoTV/playlist.m3u8
+#EXTINF:-1 tvg-id="Teleacras.it" tvg-name="Tele Acras" tvg-logo="https://i.imgur.com/90Lsv8q.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Tele Acras
+https://5db313b643fd8.streamlock.net/teleacras/teleacras/playlist.m3u8
 #EXTINF:-1 tvg-id="Telebari.it" tvg-name="Tele Bari" tvg-logo="https://i.imgur.com/HYSz4rx.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Tele Bari [1080p]
 https://w1.mediastreaming.it/telebari/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="Telebelluno.it" tvg-name="Tele Belluno" tvg-logo="https://i.imgur.com/YiM2Z7E.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Tele Belluno [720p]
@@ -1005,8 +1067,6 @@ https://59d7d6f47d7fc.streamlock.net/telemajg/telemajg/playlist.m3u8
 https://5ce9406b73c33.streamlock.net/TeleMantova/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleMia.it@SD" tvg-name="TeleMia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a6/Telemia.png" tvg-country="IT" tvg-language="Italian" group-title="Unclassified",TeleMia
 https://playerssl.telemia.tv/fileadmin/hls/TelemiaHD/telemia85_mediachunks.m3u8
-#EXTINF:-1 tvg-id="TeleMiaExtra.it@SD" tvg-name="TeleMia Extra" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a6/Telemia.png" tvg-country="IT" tvg-language="Italian" group-title="Unclassified",TeleMia Extra
-https://playerssl.telemia.tv/fileadmin/hls/TelemiaExtra/telemiaextra_mediachunks.m3u8
 #EXTINF:-1 tvg-id="TeleMistretta.it@SD" tvg-name="TeleMistretta" tvg-logo="https://i.imgur.com/BLhvyEi.png" tvg-country="IT" tvg-language="Italian" group-title="Unclassified",TeleMistretta [1080p]
 https://live.mariatvcdn.com/telemistretta/8fbcd205ada81b295ee6c211c3a80dde.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="Telemontecarlo.it@SD" tvg-name="Telemontecarlo" tvg-logo="https://i.imgur.com/B0NbjcT.png" tvg-country="IT" tvg-language="Italian" group-title="General",Telemontecarlo [720p]
@@ -1017,7 +1077,9 @@ https://live-telenorba.cdn.netrw.it/telenorba/hls/ccr/telenorba/master.m3u8
 https://64b16f23efbee.streamlock.net/telenova/telenova/playlist.m3u8
 #EXTINF:-1 tvg-id="Telepace1.it@SD" tvg-name="Telepace 1" tvg-logo="https://i.imgur.com/TpdsPWG.png" tvg-country="IT" tvg-language="Italian" group-title="Religious",Telepace 1 [1080p]
 https://jk3lz2bwlw79-hls-live.mariatvcdn.it/teleradiopace1/efcc8fc46cab26315ce3f5845d76008f.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="Telepace3.it@SD" tvg-name="Telepace 3" tvg-logo="https://i.imgur.com/hE4i2ft.png" tvg-country="IT" tvg-language="Italian" group-title="Religious",Telepace 3 [1080p]
+#EXTINF:-1 tvg-id="Telepace2.it@SD" tvg-name="Telepace 2" tvg-logo="https://i.imgur.com/qvcf6QC.png" tvg-country="IT" tvg-language="Italian" group-title="Culture;Religious",Telepace 2 [1080p]
+https://zkpywrbgdbeg-hls-live.mariatvcdn.it/teleradiopace2/254c9b5c52a73a94ef0f6169cbd05dc2.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="Telepace3.it@SD" tvg-name="Telepace 3" tvg-logo="https://i.imgur.com/hE4i2ft.png" tvg-country="IT" tvg-language="Italian" group-title="Education;Religious",Telepace 3 [1080p]
 https://932y4273djv8-hls-live.mariatvcdn.it/teleradiopace3/d2274c22e9ee09eb2eda01ed0496f8f5.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="Telepace4.it@SD" tvg-name="Telepace 4" tvg-logo="https://i.imgur.com/JKHEL1H.png" tvg-country="IT" tvg-language="Italian" group-title="Religious",Telepace 4 [1080p]
 https://j78dpr7nyq5r-hls-live.mariatvcdn.it/teleradiopace4/13d74f2cfe921bfbc262697203d47d8f.sdp/playlist.m3u8
@@ -1055,8 +1117,6 @@ https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/tgcom24/live.livx/playlist.
 https://stream9.xdevel.com/video1s975436-830/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="ITAJ4500016FM" tvg-name="The Pet Collective" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITAJ4500016FM_20241022T043634SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="Intrattenimento",The Pet Collective [720p]
 https://jmp2.uk/stvp-ITAJ4500016FM
-#EXTINF:-1 tvg-id="ThePetCollective.us@US" tvg-name="The Pet Collective International" tvg-logo="https://i.imgur.com/yH7n2dF.png" tvg-country="US" tvg-language="Italian" group-title="Family",The Pet Collective International [720p]
-https://the-pet-collective-international-dk.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TLTMolise.it@SD" tvg-name="TLT Molise" tvg-logo="https://i.imgur.com/4G8fqtn.png" tvg-country="IT" tvg-language="Italian" group-title="General",TLT Molise [480p]
 https://5f22d76e220e1.streamlock.net/tltmolise/tltmolise/playlist.m3u8
 #EXTINF:-1 tvg-id="IT2400001AE" tvg-name="Top Gear" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT2400001AE_20260818T051145SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="Sports",Top Gear [1080p]
@@ -1083,18 +1143,16 @@ https://jmp2.uk/stvp-ITBD1000006RD
 https://189790-castr.akamaized.net/633d685a281cd401ae82c2f7/live_bc04bf70449f11ed80952100db9e5fd9/tracks-v1a1/rewind-3600.m3u8
 #EXTINF:-1 tvg-id="tuscia.sabina.2000tv" tvg-name="Tuscia Sabina 2000Tv" tvg-logo="https://i.imgur.com/Tq5nEAy.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Tuscia Sabina 2000Tv
 http://ts2000tv.streaming.nextware.it:8081/ts2000tv/ts2000tv/chunks.m3u8
-#EXTINF:-1 tvg-id="TV2000.it@SD" tvg-name="TV 2000" tvg-logo="https://upload.wikimedia.org/wikipedia/it/thumb/0/0d/Logo_tv2000_2015.svg/960px-Logo_tv2000_2015.svg.png" tvg-country="IT" tvg-language="Italian" group-title="Religious",TV 2000 [1080p]
-https://hls-live-tv2000.akamaized.net/hls/live/2028510/tv2000/master.m3u8
 #EXTINF:-1 tvg-id="TVCampane1.it@SD" tvg-name="TV Campane 1" tvg-logo="https://i.imgur.com/GsdVpll.png" tvg-country="IT" tvg-language="Italian" group-title="General",TV Campane 1 [480p]
 https://eu1.servers10.com:8081/8032/index.m3u8
 #EXTINF:-1 tvg-id="tv.luna.napoli" tvg-name="Tv Luna Napoli" tvg-logo="https://i.imgur.com/jxhuoyE.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Tv Luna Napoli [1080p]
 https://diretta.arcapuglia.it:8080/live/teleluna/index.m3u8
-#EXTINF:-1 tvg-id="TVPrato.it@SD" tvg-name="Tv Prato" tvg-logo="https://i.imgur.com/72mAJtf.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Tv Prato [1080p]
-https://live.mariatvcdn.com/tvprato/2db0dd5674586686a867ec52c3aa8e06.sdp/index.m3u8
-#EXTINF:-1 tvg-id="TVPrato.it" tvg-name="Tv Prato [Mirror 2]" tvg-logo="https://i.imgur.com/zDeVpZd.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Tv Prato [Mirror 2] [1080p]
+#EXTINF:-1 tvg-id="TVPrato.it" tvg-name="TV Prato" tvg-logo="https://i.imgur.com/zDeVpZd.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",TV Prato [1080p]
 https://live.mariatvcdn.com/tvprato/2db0dd5674586686a867ec52c3aa8e06.sdp/mono.m3u8
-#EXTINF:-1 tvg-id="TVQuiModena.it@SD" tvg-name="TV Qui (Modena)" tvg-logo="https://i.imgur.com/YfMVNDE.png" tvg-country="IT" tvg-language="Italian" group-title="Unclassified",TV Qui (Modena) [720p]
-https://59d7d6f47d7fc.streamlock.net/tvqui/tvqui/playlist.m3u8
+#EXTINF:-1 tvg-id="TVPrato.it@SD" tvg-name="TV Prato [Mirror 2]" tvg-logo="https://i.imgur.com/72mAJtf.png" tvg-country="IT" tvg-language="Italian" group-title="Unclassified",TV Prato [Mirror 2] [1080p]
+https://live.mariatvcdn.com/tvprato/2db0dd5674586686a867ec52c3aa8e06.sdp/index.m3u8
+#EXTINF:-1 tvg-id="TV2000.it@SD" tvg-name="TV2000" tvg-logo="https://upload.wikimedia.org/wikipedia/it/thumb/0/0d/Logo_tv2000_2015.svg/960px-Logo_tv2000_2015.svg.png" tvg-country="IT" tvg-language="Italian" group-title="Religious",TV2000 [1080p]
+https://hls-live-tv2000.akamaized.net/hls/live/2028510/tv2000/master.m3u8
 #EXTINF:-1 tvg-id="IT18000033C" tvg-name="TV5 Monde Info" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT18000033C_20251013T054515SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="News",TV5 Monde Info [1080p]
 https://jmp2.uk/stvp-IT18000033C
 #EXTINF:-1 tvg-id="TV7Benevento.it@SD" tvg-name="TV7 Benevento" tvg-logo="https://i.imgur.com/VBhVaKB.png" tvg-country="IT" tvg-language="Italian" group-title="Unclassified",TV7 Benevento [480p]
@@ -1171,15 +1229,23 @@ https://jmp2.uk/stvp-IT1800008RR
 https://jmp2.uk/stvp-ITBD29000015E
 #EXTINF:-1 tvg-id="IT700007M3" tvg-name="Yu-Gi-Oh!" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT700007M3_20250408T021512SQUARE.png" tvg-country="IT" tvg-language="Italian" group-title="Anime",Yu-Gi-Oh! [1080p]
 https://jmp2.uk/stvp-IT700007M3
-#EXTINF:-1 tvg-id="ZonaDAZN.it@SD" tvg-name="Zona DAZN" tvg-logo="https://i.imgur.com/Jop3Vip.png" tvg-country="IT" tvg-language="Italian" group-title="Sports",Zona DAZN [720p]
+#EXTINF:-1 tvg-id="ZonaDAZN.it@SD" tvg-name="Zona DAZN" tvg-logo="https://i.imgur.com/Jop3Vip.png" tvg-country="IT" tvg-language="Italian" group-title="Sports",Zona DAZN [1080p]
 http://edge02.cdn.omxx.net/live/it/it/dazn/dazn-1/index.m3u8
 #EXTINF:-1 tvg-id="Rai3.it@HD" tvg-name="Rai 3 [Mirror 4]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/960px-Rai_3_-_Logo_2016.svg.png" tvg-country="IT" tvg-language="Italian" group-title="Unclassified",Rai 3 [Mirror 4]
 https://dash2.antik.sk/live/test_rai_tre_tizen/playlist.m3u8
+#EXTINF:-1 tvg-id="Rai3.it@HD" tvg-name="Rai 3 [Mirror 5]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/960px-Rai_3_-_Logo_2016.svg.png" tvg-country="IT" tvg-language="Italian" group-title="Unclassified",Rai 3 [Mirror 5] [1080p]
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-3/index.m3u8
 #EXTINF:-1 tvg-id="euronews_it" tvg-name="euronews italiano [Mirror 4]" tvg-logo="https://i.imgur.com/8t9mdg9.png" tvg-country="FR" tvg-language="Italian" group-title="Unclassified",euronews italiano [Mirror 4] [720p]
 https://acb6ca89.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0l0YWxpYW5vX0hMUw/playlist.m3u8?ads.wurl_channel=674&ads.wurl_name=EuronewsItaliano&ads.coppa=0&ads.device_id=d891f8a8-9272-4cc6-856c-d85a4d0f9a15&ads.dnt=0&ads.lmt=&ads.us_privacy=1YNN&ads.gdpr=0&ads.consent=&ads.app_name=Whale+TV%2B&ads.app_store=Browser&ads.url=&ads.device_make=&ads.device_model=&ads.tv_language=&ads.tv_vendor=&ads.brand_name=&ads.tv_model=&ads.language=&ads.gender=F%2CM&ads.age=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49%2C50-54%2C55-59&ads.duration=&ads.content_producer_name=WURL_Euronews_EuronewsIT&ads.content_custom_1_param=WURL&ads.rlaxx_session_id=&ads.height=&ads.width=&ads.rlaxx_iab_category=IAB1&ads.rlaxx_content_category=IAB12%2CIAB12-1%2CIAB12-2%2CIAB12-3&ads.rlaxx_genre=News&ads.rlaxx_rating=12%2B&ads.livestream=1&ads.max_ad_duration=30&ads.min_ad_duration=5&ads.tag_id=106474&ads.channel_number=0165&ads.placement=1&ads.autoplay=1&ads.mute=0&ads.skip=0
 #EXTINF:-1 tvg-id="KissKissTV.it@SD" tvg-name="Kiss Kiss TV [Mirror 4]" tvg-logo="https://i.imgur.com/ja6c2YZ.png" tvg-country="IT" tvg-language="Italian" group-title="Music",Kiss Kiss TV [Mirror 4] [1080p]
 https://58f12ffd2447a.streamlock.net/KKMulti/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="RaiNews24.it@SD" tvg-name="Rai News 24 HD [Mirror 4]" tvg-logo="https://i.imgur.com/n2u57y3.png" tvg-country="IT" tvg-language="Italian" group-title="News",Rai News 24 HD [Mirror 4] [1080p]
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-news-24/index.m3u8
 #EXTINF:-1 tvg-id="Rai1.it@SD" tvg-name="Rai 1 HD [Mirror 4]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Rai_1_-_Logo_2016.svg/960px-Rai_1_-_Logo_2016.svg.png" tvg-country="IT" tvg-language="Italian" group-title="Unclassified",Rai 1 HD [Mirror 4]
 https://dash2.antik.sk/live/test_rai_uno_tizen/playlist.m3u8
+#EXTINF:-1 tvg-id="Rai1.it@SD" tvg-name="Rai 1 HD [Mirror 5]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Rai_1_-_Logo_2016.svg/960px-Rai_1_-_Logo_2016.svg.png" tvg-country="IT" tvg-language="Italian" group-title="Unclassified",Rai 1 HD [Mirror 5] [1080p]
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-1/index.m3u8
 #EXTINF:-1 tvg-id="sport-italia" tvg-name="Sportitalia Plus [Mirror 4]" tvg-logo="https://i.imgur.com/0CJGGgd.png" tvg-country="IT" tvg-language="Italian" group-title="Sports",Sportitalia Plus [Mirror 4] [1080p]
 https://amg01370-italiansportcom-sportitalia-rakuten-3hmdb.amagi.tv/hls/amagi_hls_data_rakutenAA-sportitalia-rakuten/CDN/master.m3u8?ads_amagi_channel_id=781&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB17&ads_content_genre=sports&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=151.68.87.83&ads_market=it&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=6&ads_rtv_channel_name=sport-italia_it&ads_rtv_content_id=3741&ads_rtv_content_language=it&ads_rtvid=271861&ads_streaming_id=0659bdc1-ec2c-4a9e-a39a-e55b58c38851&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
+#EXTINF:-1 tvg-id="Rai2.it@HD" tvg-name="Rai 2 HD [Mirror 4]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Rai_2_-_Logo_2016.svg/960px-Rai_2_-_Logo_2016.svg.png" tvg-country="IT" tvg-language="Italian" group-title="Unclassified",Rai 2 HD [Mirror 4] [720p]
+http://team-tv.co:81/rai2/index.m3u8

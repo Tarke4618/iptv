@@ -1,3 +1,5 @@
 #EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz"
 #EXTINF:-1 tvg-id="ManasTV.kg@SD" tvg-name="Manas TV" tvg-logo="https://i.ibb.co/2Kvcj5Q/manas.jpg" tvg-country="KG" tvg-language="Kyrgyz" group-title="Culture;Education;Entertainment",Manas TV
 http://212.42.111.152:8080/hls/manas.m3u8
+#EXTINF:-1 tvg-id="ManasTV.kg@SD" tvg-name="Manas TV [Mirror 2]" tvg-logo="https://i.ibb.co/2Kvcj5Q/manas.jpg" tvg-country="KG" tvg-language="Kyrgyz" group-title="Education",Manas TV [Mirror 2]
+http://120.70.60.179:9901/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=0

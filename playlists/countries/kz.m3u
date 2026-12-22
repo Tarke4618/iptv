@@ -1,7 +1,7 @@
 #EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz"
 #EXTINF:-1 tvg-id="AbaiTV.kz@SD" tvg-name="Abai TV" tvg-logo="https://i.imgur.com/Nw2R7Dq.png" tvg-country="KZ" tvg-language="Kazakh" group-title="Culture",Abai TV [1080p]
 https://abaitv-stream.qazcdn.com/abaitv/abaitv/playlist.m3u8
-#EXTINF:-1 tvg-id="Balapan.kz@HD" tvg-name="Balapan TV" tvg-logo="https://vote.rtrk.kz/img/balapan-logo.png" tvg-country="KZ" tvg-language="Kazakh" group-title="Kids",Balapan TV [1080p]
+#EXTINF:-1 tvg-id="Balapan.kz@HD" tvg-name="Balapan HD" tvg-logo="https://vote.rtrk.kz/img/balapan-logo.png" tvg-country="KZ" tvg-language="Kazakh" group-title="Kids",Balapan HD [1080p]
 https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8
 #EXTINF:-1 tvg-id="JibekJoly.kz@HD" tvg-name="Jibek Joly HD" tvg-logo="https://i.imgur.com/SqyXtgK.png" tvg-country="KZ" tvg-language="Kazakh" group-title="General",Jibek Joly HD [1080p]
 https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8
@@ -10,13 +10,13 @@ https://stream8.cinerama.uz/1500/playlist.m3u8
 #EXTINF:-1 tvg-id="Novoetelevidenie.kz@SD" tvg-name="Novoe televidenie" tvg-logo="https://i.imgur.com/mmKWrWs.png" tvg-country="KZ" tvg-language="Kazakh" group-title="General",Novoe televidenie [720p]
 http://serv25.vintera.tv:8081/novoetv/nov_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Novoetelevidenie.kz@SD" tvg-name="Novoe televidenie [Mirror 2]" tvg-logo="https://i.imgur.com/mmKWrWs.png" tvg-country="KZ" tvg-language="Kazakh" group-title="General",Novoe televidenie [Mirror 2]
-https://live.zhanafm.kz:8181/memfs/fd715789-382f-4ec6-b4ba-d8e2fde59c7b.m3u8
-#EXTINF:-1 tvg-id="Novoetelevidenie.kz@SD" tvg-name="Novoe televidenie [Mirror 3]" tvg-logo="https://i.imgur.com/mmKWrWs.png" tvg-country="KZ" tvg-language="Kazakh" group-title="General",Novoe televidenie [Mirror 3]
 http://120.70.60.179:9901/tsfile/live/1010_1.m3u8?authid=0&key=txiptv&playlive=0
-#EXTINF:-1 tvg-id="Qazaqstan.kz@SD" tvg-name="Qazaqstan" tvg-logo="https://i.imgur.com/oI8g396.png" tvg-country="KZ" tvg-language="Kazakh" group-title="General",Qazaqstan
-https://fs.uplink.kz/qazaqstan/mono.m3u8?token=onlinetv
-#EXTINF:-1 tvg-id="Qazaqstan.kz@HD" tvg-name="Qazaqstan [Mirror 2]" tvg-logo="https://i.imgur.com/oI8g396.png" tvg-country="KZ" tvg-language="Kazakh" group-title="General",Qazaqstan [Mirror 2]
+#EXTINF:-1 tvg-id="Novoetelevidenie.kz@SD" tvg-name="Novoe televidenie [Mirror 3]" tvg-logo="https://i.imgur.com/mmKWrWs.png" tvg-country="KZ" tvg-language="Kazakh" group-title="General",Novoe televidenie [Mirror 3]
+https://live.zhanafm.kz:8181/memfs/fd715789-382f-4ec6-b4ba-d8e2fde59c7b.m3u8
+#EXTINF:-1 tvg-id="Qazaqstan.kz@HD" tvg-name="Qazaqstan" tvg-logo="https://i.imgur.com/oI8g396.png" tvg-country="KZ" tvg-language="Kazakh" group-title="General",Qazaqstan [1080p]
 https://qazaqstantv-stream.qazcdn.com/qazaqstantv/qazaqstantv/playlist.m3u8
+#EXTINF:-1 tvg-id="Qazaqstan.kz@SD" tvg-name="Qazaqstan [Mirror 2]" tvg-logo="https://i.imgur.com/oI8g396.png" tvg-country="KZ" tvg-language="Kazakh" group-title="General",Qazaqstan [Mirror 2]
+https://fs.uplink.kz/qazaqstan/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="Qazaqstan.kz@SD" tvg-name="Qazaqstan [Mirror 3]" tvg-logo="https://i.imgur.com/oI8g396.png" tvg-country="KZ" tvg-language="Kazakh" group-title="General",Qazaqstan [Mirror 3]
 http://120.70.60.179:9901/tsfile/live/1011_1.m3u8?authid=0&key=txiptv&playlive=0
 #EXTINF:-1 tvg-id="QazaqstanInternational.kz" tvg-name="Qazaqstan International" tvg-logo="https://cdn.qazaqstan.tv/qazaqstan.png?w=420&h=196&format=png&resize=aspectfill&g=centeralt=" tvg-country="KZ" tvg-language="Kazakh" group-title="General",Qazaqstan International [1080p]
@@ -33,8 +33,6 @@ https://hlspackager.akamaized.net/live/DB/SILKWAY/SILKWAY/SILKWAY.m3u8
 https://dash2.antik.sk/live/test_qazaq_tv_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="SilkWayCinema.kz@SD" tvg-name="Silk Way Cinema" tvg-logo="https://www.cableman.ru/sites/default/files/Silk-way-CINEMA.png" tvg-country="KZ" tvg-language="Kazakh" group-title="Movies",Silk Way Cinema [1080p]
 https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8
-#EXTINF:-1 tvg-id="TDK42.kz@SD" tvg-name="TDK 42" tvg-logo="https://i.imgur.com/iVhdcS7.png" tvg-country="KZ" tvg-language="Russian" group-title="Unclassified",TDK 42 [720p]
-https://live-tdk42kz.cdnvideo.ru/tdk42kz/tdk42kz_720.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Ulytau.kz@SD" tvg-name="Ulytau" tvg-logo="https://i.imgur.com/jTL6TvC.png" tvg-country="KZ" tvg-language="Kazakh" group-title="General",Ulytau [720p]
 https://ulytau.tv/hls/master.m3u8
 #EXTINF:-1 tvg-id="KTK.kz@HD" tvg-name="КТК" tvg-logo="https://i.imgur.com/BurrNTo.png" tvg-country="KZ" tvg-language="Russian" group-title="General",КТК [720p]
