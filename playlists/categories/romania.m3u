@@ -1,5 +1,7 @@
 #EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz"
-#EXTINF:-1 tvg-id="ProTV.ro" tvg-name="Pro TV" tvg-logo="https://i.imgur.com/aKAfKtW.png" tvg-country="RO" tvg-language="English" group-title="Romania",Pro TV [1080p]
+#EXTINF:-1 tvg-id="PROTV.ro@HD" tvg-name="PRO TV HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8a/Pro_TV_Aug_2025.svg/revision/latest/scale-to-width-down/1000?cb=20250810105837" tvg-country="RO" tvg-language="Romanian" group-title="Romania",PRO TV HD
+http://91.235.165.117:8001/play/a08s/index.m3u8
+#EXTINF:-1 tvg-id="ProTV.ro" tvg-name="PRO TV HD [Mirror 2]" tvg-logo="https://i.imgur.com/aKAfKtW.png" tvg-country="RO" tvg-language="Romanian" group-title="Romania",PRO TV HD [Mirror 2] [1080p]
 https://cmero-ott-live.ssl.cdn.cra.cz/channels/cme-ro-voyo-news/playlist.m3u8?offsetSeconds=0&url=0
 #EXTINF:-1 tvg-id="TVRIasi.ro" tvg-name="TVR Iasi [Mirror 2]" tvg-logo="https://i.imgur.com/Kxkihds.png" tvg-country="RO" tvg-language="Romanian" group-title="Romania",TVR Iasi [Mirror 2]
 http://82.208.141.70:8778/1.m3u8

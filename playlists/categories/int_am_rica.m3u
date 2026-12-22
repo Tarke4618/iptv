@@ -1,8 +1,8 @@
 #EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz"
 #EXTINF:-1 tvg-id="bloomberg.usa.en" tvg-name="Bloomberg USA EN" tvg-logo="https://pbs.twimg.com/profile_images/991792042094354432/DG1Ruupb_200x200.jpg" tvg-country="US" tvg-language="English" group-title="Int. América",Bloomberg USA EN [720p]
-https://www.bloomberg.com/media-manifest/streams/us.m3u8
-#EXTINF:-1 tvg-id="bloomberg.usa.en.mirror.2" tvg-name="Bloomberg USA EN [Mirror 2]" tvg-logo="https://pbs.twimg.com/profile_images/991792042094354432/DG1Ruupb_200x200.jpg" tvg-country="US" tvg-language="English" group-title="Int. América",Bloomberg USA EN [Mirror 2] [720p]
 https://www.bloomberg.com/media-manifest/streams/us-event.m3u8
+#EXTINF:-1 tvg-id="bloomberg.usa.en.mirror.2" tvg-name="Bloomberg USA EN [Mirror 2]" tvg-logo="https://pbs.twimg.com/profile_images/991792042094354432/DG1Ruupb_200x200.jpg" tvg-country="US" tvg-language="English" group-title="Int. América",Bloomberg USA EN [Mirror 2] [720p]
+https://www.bloomberg.com/media-manifest/streams/us.m3u8
 #EXTINF:-1 tvg-id="canal.telecaribe.colombia" tvg-name="Canal Telecaribe Colombia" tvg-logo="https://graph.facebook.com/telecaribeEnvivo/picture?width=200&height=200" tvg-country="US" tvg-language="English" group-title="Int. América",Canal Telecaribe Colombia [1080p]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
 #EXTVLCOPT:http-referrer=https://player.instantvideocloud.net/
@@ -39,6 +39,6 @@ https://streaming.rtvc.gov.co/TV_Senal_Colombia_live/smil:live.smil/playlist.m3u
 #EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F135.0.0.0%20Safari%2F537.36%20CrKey%2F1.44.191160&Referer=https%3A%2F%2Fplayer.instantvideocloud.net%2F
 https://liveingesta118.cdnmedia.tv/teleantioquialive/smil:dvrlive.smil/playlist_DVR.m3u8
 #EXTINF:-1 tvg-id="telepacífico.colombia" tvg-name="Telepacífico Colombia" tvg-logo="https://graph.facebook.com/TelepacificoTV/picture?width=200&height=200" tvg-country="US" tvg-language="English" group-title="Int. América",Telepacífico Colombia
-https://live-edge-par-1.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC022/live-origen/index.m3u8
-#EXTINF:-1 tvg-id="telepacífico.colombia.mirror.2" tvg-name="Telepacífico Colombia [Mirror 2]" tvg-logo="https://graph.facebook.com/TelepacificoTV/picture?width=200&height=200" tvg-country="US" tvg-language="English" group-title="Int. América",Telepacífico Colombia [Mirror 2]
 https://live-edge-par-1.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC021/live-telepacifico/index.m3u8
+#EXTINF:-1 tvg-id="telepacífico.colombia.mirror.2" tvg-name="Telepacífico Colombia [Mirror 2]" tvg-logo="https://graph.facebook.com/TelepacificoTV/picture?width=200&height=200" tvg-country="US" tvg-language="English" group-title="Int. América",Telepacífico Colombia [Mirror 2]
+https://live-edge-par-1.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC022/live-origen/index.m3u8
