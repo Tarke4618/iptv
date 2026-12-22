@@ -17,6 +17,7 @@ TARGETS = {
 BUILD_INPUTS = (
     "src", "src-tauri", "dist", ".cargo", "build.rs", "Cargo.toml", "Cargo.lock",
     "config.json", ".github/scripts/android.sh", ".github/scripts/release_plan.py",
+    ".github/scripts/sign_update.py", ".github/scripts/update.pub",
     ".github/workflows/release.yml",
 )
 

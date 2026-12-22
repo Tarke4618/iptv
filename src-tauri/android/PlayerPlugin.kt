@@ -28,6 +28,7 @@ import android.widget.LinearLayout
 import android.widget.TextView
 import android.widget.Toast
 import androidx.activity.result.ActivityResult
+import androidx.core.content.FileProvider
 import androidx.media3.common.C
 import androidx.media3.common.MediaItem
 import androidx.media3.common.MimeTypes
@@ -52,11 +53,44 @@ import app.tauri.plugin.Plugin
 import org.json.JSONArray
 import org.json.JSONObject
 import java.util.Locale
+import java.io.File
 import kotlin.math.min
 import kotlin.math.roundToInt
 
+class UpdateProvider : FileProvider()
+
 @TauriPlugin
 class PlayerPlugin(private val host: Activity) : Plugin(host) {
+    @Suppress("DEPRECATION")
+    @Command
+    fun installUpdate(invoke: Invoke) {
+        try {
+            val apk = File(host.cacheDir, "updates/update.apk")
+            val pm = host.packageManager
+            val installed = pm.getPackageInfo(host.packageName, PackageManager.GET_SIGNATURES)
+            val next = pm.getPackageArchiveInfo(apk.absolutePath, PackageManager.GET_SIGNATURES)
+            require(next != null && next.packageName == host.packageName &&
+                next.versionCode > installed.versionCode && !next.signatures.isNullOrEmpty() &&
+                next.signatures.contentEquals(installed.signatures)) {
+                "This package cannot upgrade the installed app."
+            }
+            val uri = FileProvider.getUriForFile(host, "${host.packageName}.updates", apk)
+            val installer = Intent(Intent.ACTION_VIEW)
+                .setDataAndType(uri, "application/vnd.android.package-archive")
+                .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+            host.runOnUiThread {
+                try {
+                    host.startActivity(installer)
+                    invoke.resolve()
+                } catch (e: Exception) {
+                    invoke.reject("No package installer available on this device", e)
+                }
+            }
+        } catch (e: Exception) {
+            invoke.reject("Could not verify the Android update", e)
+        }
+    }
+
     @Command
     fun listen(invoke: Invoke) {
         val intent = Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH)
@@ -273,7 +307,8 @@ class PlayerActivity : Activity(), Player.Listener {
         val codes = channel.getJSONArray("codes")
         languages = Array(codes.length()) { codes.getString(it) }
         requireDub = channel.optBoolean("requireDub")
-        fit = history.getInt("picture", 0).coerceIn(fitNames.indices)
+        fit = fitNames.indexOf(channel.optString("picture"))
+        if (fit < 0) fit = history.getInt("picture", 0).coerceIn(fitNames.indices)
         val cm = getSystemService(CONNECTIVITY_SERVICE) as ConnectivityManager
         val caps = cm.getNetworkCapabilities(cm.activeNetwork)
         network = when {

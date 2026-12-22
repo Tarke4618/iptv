@@ -12,47 +12,31 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from http.client import HTTPException
 from pathlib import Path
-from urllib.parse import parse_qsl, urljoin, urlsplit
+from urllib.parse import urljoin, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 import telugu
+from telugu import public
 
 
 COLLECTIONS = {
     "multilingual_tested": "Multi-audio · Playback tested",
     "editions_tested": "Language editions · Playback tested",
     "documentaries_tested": "Documentaries · Playback tested",
+    "documentaries_native": "Documentaries · Native players",
 }
 DOCUMENTARY = re.compile(
-    r"^(?:bbc earth|history tv18(?: hd)?|national geographic|nat geo predators|"
-    r"discovery (?:channel|science|turbo)|animal planet|history(?: 2)? latin america|"
+    r"^(?:(?:sony )?bbc earth|history tv18(?: hd)?|national geographic|nat geo predators|"
+    r"discovery(?: (?:channel|science|turbo|world))?|animal planet|history(?: 2)? latin america|"
     r"wild ?earth|real wild|pbs nature|cgtn documentary|mythbusters|science is amazing)"
     r"(?: latin america)?(?: hd)?$", re.I)
 ATTR = re.compile(r'(?:^|,)\s*([\w-]+)=("[^"]*"|[^,]*)')
-TEMPORARY = {"token", "auth", "sig", "key", "hdnts", "hdnea", "exp", "expires", "expiry",
-             "signature", "policy", "x-amz-credential", "x-amz-signature", "x-amz-expires"}
 
 
 def language(tag):
     if telugu.TELUGU.match(tag):
         return "Telugu"
     return telugu.AUDIO_LANGUAGES.get(re.split(r"[-_ (]", tag.strip().casefold())[0])
-
-
-def public(url):
-    if re.search(r"[\s\0]", url):
-        return False
-    try:
-        link = urlsplit(url)
-        host = (link.hostname or "").rstrip(".")
-        if (not telugu.usable(url) or link.scheme != "https" or host == "jmp2.uk" or link.fragment
-                or "." not in host or host.endswith((".local", ".localhost"))
-                or not host.split(".")[-1].isalpha()
-                or any(key.casefold() in TEMPORARY for key, _ in parse_qsl(link.query, keep_blank_values=True))):
-            return False
-    except ValueError:
-        return False
-    return True
 
 
 class PublicRedirect(HTTPRedirectHandler):
@@ -99,7 +83,7 @@ def variants(base, text, multi_only=True):
             videos.append((int(attrs.get("BANDWIDTH", 0)), urljoin(base, lines[i+1]), attrs.get("AUDIO")))
     for _, url, group in sorted(videos, key=lambda v: v[0]):
         tracks = groups.get(group, {})
-        if len(tracks) > 1 or not multi_only and not group:
+        if len(tracks) > 1 or not multi_only and (not group or tracks):
             yield url, tracks
 
 
@@ -145,6 +129,16 @@ def verify_audio(master, deadline):
             if sample(tracks[label], "a"):
                 checked.append(label)
         return checked if len(checked) >= 2 else []
+    return []
+
+
+def documentary_audio(master, deadline):
+    # Some HD channels have a single external audio rendition. Opening every
+    # video quality at once can take longer than the live window.
+    for video, tracks in variants(*master, multi_only=False):
+        if len(tracks) == 1 and time.monotonic() < deadline:
+            label, audio = next(iter(tracks.items()))
+            return [label] if sample(video, "v") and sample(audio, "a") else []
     return []
 
 
@@ -222,8 +216,63 @@ def edition_order(row, label):
 
 def doc_order(entry):
     row, _, labels = entry
-    return (len(labels) >= 2, row["language"] == "English", not re.match(r"^\d+ ", row["name"]),
+    return ("Telugu" in labels, len(labels) >= 2, row["language"] == "English", not re.match(r"^\d+ ", row["name"]),
             len(row["streams"]))
+
+
+# These existing catalog entries serve clear HTTP and do not permit browser
+# CORS. Keep them out of the HTTPS subscription. Only add them to the native
+# version after both a decoder check and an unambiguous in-band audio tag.
+NATIVE_FEEDS = {
+    "SONY BBC EARTH HD": ("C59", "Sony BBC Earth HD"),
+    "DISCOVERY SCIENCE": ("C90", "Discovery Science"),
+    "DISCOVERY TURBO": ("C89", "Discovery Turbo"),
+    "DISCOVERY WORLD HD": ("C91", "Discovery World HD"),
+}
+
+
+def native_feed(row, stream):
+    name = row["name"].upper()
+    if name not in NATIVE_FEEDS or stream.get("headers"):
+        return False
+    channel, _ = NATIVE_FEEDS[name]
+    return (stream.get("source") == "Max Digital TV Nepal"
+            and stream["url"] == f"http://maxotts.maxdigitaltv.com/x-media/{channel}/master.m3u8")
+
+
+def native_documentaries(rows, secure):
+    entries = []
+    included = {row["id"] for row, _, _ in secure}
+    for row in rows:
+        if row["id"] in included or row["name"].upper() not in NATIVE_FEEDS:
+            continue
+        for i, stream in enumerate(row["streams"]):
+            if not native_feed(row, stream):
+                continue
+            try:
+                probe = subprocess.run([
+                    "ffprobe", "-v", "error", "-protocol_whitelist", "http,tcp",
+                    "-rw_timeout", "5000000", "-f", "hls", "-i", stream["url"],
+                    "-show_entries", "stream=codec_type,height:stream_tags=language", "-of", "json"
+                ], timeout=16, capture_output=True, check=True)
+                tracks = json.loads(probe.stdout)["streams"]
+                audio = [t for t in tracks if t["codec_type"] == "audio"]
+                if len(audio) != 1 or not (label := language(audio[0].get("tags", {}).get("language", ""))):
+                    continue
+                if telugu.has_telugu(stream) and label != "Telugu":
+                    continue
+                if not telugu.check(dict(stream, audio=[label])):
+                    continue
+            except (ValueError, OSError, KeyError, subprocess.SubprocessError):
+                continue
+            stream["audio"] = [label]
+            stream["height"] = max((t.get("height", 0) for t in tracks), default=0) or stream["height"]
+            if len(row["streams"]) == 1:
+                row["language"] = label
+            entries.append((row, i, [label]))
+            print(row["name"], stream["height"], label, flush=True)
+            break
+    return entries + secure
 
 
 def select(rows, hints, budget=360):
@@ -231,6 +280,7 @@ def select(rows, hints, budget=360):
     candidates = []
     for row in rows:
         title = re.sub(r"^\d+ ", "", row["name"])
+        requested = telugu.requested(row)
         for i, stream in enumerate(row["streams"]):
             url = stream["url"]
             if not public(url) or set(stream.get("headers", {})) - {"User-Agent"}:
@@ -240,11 +290,11 @@ def select(rows, hints, budget=360):
             doc = DOCUMENTARY.fullmatch(title) and (not urlsplit(url).query or title == "Nat Geo Predators")
             labels = {language(t) for t in stream.get("audio", [])} - {None}
             direct = stream.get("source") == "Multilingual live broadcasts"
-            hinted = direct or len(labels) >= 2 or url in hints or telugu.regional(row) or stream.get("probe_telugu")
+            hinted = direct or requested or len(labels) >= 2 or url in hints or telugu.regional(row) or stream.get("probe_telugu")
             if family or history or doc or hinted:
                 priority = (0 if history or "Telugu" in labels or "sansad" in title.lower()
                             else 1 if direct or title in {"Rally TV", "Silk Way", "NHK World Premium"}
-                            else 2 if doc or family or len(labels) >= 2 else 3)
+                            else 2 if requested or doc or family or len(labels) >= 2 else 3)
                 # A network's only matching edition may be a fourth or later
                 # mirror. Check those curated masters before the broad scan.
                 if doc and i >= 3 and not (family or history):
@@ -266,6 +316,9 @@ def select(rows, hints, budget=360):
                 if media and time.monotonic() < deadline and (label := history_language(media)):
                     return [label], ("History TV18", label)
                 return None
+            if doc and (single := documentary_audio(master, deadline)):
+                if not telugu.has_telugu(row["streams"][i]) or "Telugu" in single:
+                    return single, None
             if (family or doc) and time.monotonic() < deadline and verify_program(master):
                 return [], family
         except (ValueError, OSError, HTTPException, subprocess.TimeoutExpired):
@@ -318,6 +371,8 @@ def write(root, data, rows, collections, readme):
             routes.setdefault(row["id"], []).append(i)
             names.setdefault(row["id"], []).extend(labels)
             name = re.sub(r"^\d+ ", "", row["name"]).replace('"', "'").replace("\n", " ").replace("\r", " ")
+            if key == "documentaries_native" and native_feed(row, row["streams"][i]):
+                name = NATIVE_FEEDS[row["name"].upper()][1]
             if name != row["name"]:
                 titles[row["id"]] = name
             langs = f' tvg-language="{";".join(labels)}"' if labels else ""
@@ -331,14 +386,15 @@ def write(root, data, rows, collections, readme):
             listings += f"| {COLLECTIONS[key]} | {len(entries)} | [M3U]({base}{path}) | — |\n"
         print(COLLECTIONS[key], len(entries))
     data["audio_codes"] = {lang: telugu.LANGUAGE_CODES[lang].split() for lang in sorted({
-        tag for values in collections.values() for _, _, tags in values for tag in tags})}
+        tag for key in COLLECTIONS for tags in data["special"].get(key, {}).get("languages", {}).values()
+        for tag in tags})}
     bundle = gzip.compress(json.dumps(rows, ensure_ascii=False, separators=(",", ":")).encode(), mtime=0)
     (root / "channels.json.gz").write_bytes(bundle)
     data["stations"].update(bytes=len(bundle), sha256=hashlib.sha256(bundle).hexdigest())
     (root / "index.json").write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     if readme:
         text = readme.read_text(encoding="utf-8")
-        for title in COLLECTIONS.values():
+        for title in (COLLECTIONS[key] for key in collections):
             text = re.sub(r"^\| " + re.escape(title) + r" \|.*\n", "", text, flags=re.M)
         readme.write_text(text.replace("\n\n## Source Statistics", f"\n{listings}\n## Source Statistics"), encoding="utf-8")
 
@@ -356,6 +412,7 @@ if __name__ == "__main__":
     rows = json.loads(gzip.decompress(bundle))
     hints = set((args.root / "special/multi_audio.m3u").read_text(encoding="utf-8").splitlines())
     result = select(rows, hints)
+    result["documentaries_native"] = native_documentaries(rows, result["documentaries_tested"])
     if json.loads(index.read_bytes()) != data:
         raise ValueError("Library changed during testing; please retry")
     write(args.root, data, rows, result, args.readme)

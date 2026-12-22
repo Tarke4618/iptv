@@ -26,6 +26,12 @@ REGIONAL = re.compile(
 )
 TELUGU = re.compile(r"^(?:telugu|తెలుగు|tel|te)(?:$|[-_ (])", re.I)
 FACTUAL = re.compile(r"docu|wild|science|earth|travel|explor|epic|factual|nature|outdoor|animal|adventure|history|infotainment|^TLC\b", re.I)
+REQUESTED = re.compile(
+    r"\b(?:(?:sony[\W_]*)?bbc[\W_]*earth|history[\W_]*(?:tv[\W_]*)?18|"
+    r"discovery(?:[\W_]*(?:channel|science|turbo|world))?|nat(?:ional)?[\W_]*geo(?:graphic)?|ngc)"
+    r"(?:hd|sd|telugu)?\b", re.I)
+TEMPORARY = {"token", "auth", "sig", "key", "hdnts", "hdnea", "exp", "expires", "expiry",
+             "signature", "policy", "cookie", "password", "x-amz-credential", "x-amz-signature", "x-amz-expires"}
 # Never count a rendition label such as "Stereo" or "Audio 2" as a language.
 LANGUAGE_CODES = {
         "Yoruba": "yo yor", "Hausa": "ha hau", "Swahili": "sw swa", "Twi": "tw twi",
@@ -58,6 +64,12 @@ def regional(row):
             and REGIONAL.search(row["name"]) is not None)
 
 
+def requested(row):
+    # Country in a directory can be that of the parent network or distributor.
+    # Include aliases and guide IDs, but require track evidence for every dub.
+    return any(REQUESTED.search(name) for name in (row["name"], row.get("tvg", ""), *row.get("aliases", [])))
+
+
 def usable(url):
     link = urlsplit(url)
     if link.scheme not in ("http", "https") or not link.hostname or link.username is not None:
@@ -72,6 +84,21 @@ def usable(url):
         if re.fullmatch(r"\d{10}", value) and int(value) <= time.time() + 12 * 3600:
             return False
     return True
+
+
+def public(url):
+    """Only stable HTTPS broadcasts for the international directory search."""
+    if re.search(r"[\s\0]", url):
+        return False
+    try:
+        link = urlsplit(url)
+        host = (link.hostname or "").rstrip(".")
+        return (usable(url) and link.scheme == "https" and host != "jmp2.uk" and not link.fragment
+                and "." in host and not host.endswith((".local", ".localhost"))
+                and host.split(".")[-1].isalpha()
+                and not any(key.casefold() in TEMPORARY for key, _ in parse_qsl(link.query, keep_blank_values=True)))
+    except ValueError:
+        return False
 
 
 def playback_headers(stream):
@@ -214,17 +241,19 @@ def select(rows, budget=720):
     for row in rows:
         if not title(row):
             continue
+        target = requested(row)
         priority = row["language"] == "Telugu" or regional(row)
         factual = row["country"] in {"IN", "India", "NP", "BD", "LK"} and FACTUAL.search(
             f'{row["name"]} {row["category"]}')
         for i, stream in enumerate(row["streams"]):
-            if priority or has_telugu(stream) or stream.get("probe_telugu"):
+            if (priority or has_telugu(stream) or stream.get("probe_telugu")
+                    or target and not stream.get("headers") and public(stream["url"])):
                 candidates.append((row, i, stream))
             elif factual:
                 documentaries.append((row, i, stream))
     # Check stations before extra mirrors and give declared Telugu audio an
     # early turn even when a large library exhausts the verification window.
-    candidates.sort(key=lambda item: (not has_telugu(item[2]), item[1]))
+    candidates.sort(key=lambda item: (not has_telugu(item[2]), not requested(item[0]), item[1]))
     passed = {}
     observed = {}
     timeouts = Counter()
@@ -236,10 +265,11 @@ def select(rows, budget=720):
         with lock:
             if timeouts[host] >= 3 or time.monotonic() >= deadline:
                 return None
-        dedicated = row["language"] == "Telugu" and not stream.get("probe_telugu") and (
+        dedicated = row["language"] == "Telugu" and not requested(row) and not stream.get("probe_telugu") and (
             not regional(row) or re.search(r"\bTelugu\b|తెలుగు", row["name"], re.I))
         try:
-            result = check(stream, require_track=not dedicated)
+            result = check(stream, require_track=not dedicated,
+                           https_only=requested(row) and public(stream["url"]))
         except ConnectionError:
             with lock:
                 timeouts[host] += 1
@@ -273,6 +303,8 @@ def select(rows, budget=720):
     # Use remaining time for in-band audio on other factual channels. Don't
     # let this wider search displace retries for confirmed Telugu stations.
     batch(documentaries, 3)
+    matches = sorted({title(row) for row in rows if requested(row) and row["id"] in passed})
+    print("Requested documentary channels with decoded Telugu:", matches or "none", flush=True)
     if time.monotonic() >= deadline:
         print("Telugu time budget reached. Only completed decodes will be included.")
     chosen = {}

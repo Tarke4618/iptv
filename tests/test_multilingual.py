@@ -49,6 +49,16 @@ class Languages(unittest.TestCase):
         with patch.object(m, "sample", side_effect=lambda u, k: k == "v" or u.endswith("/english.m3u8")):
             self.assertFalse(m.verify_audio((URL, master), time.monotonic()+2))
 
+    def test_single_audio_group_is_a_documentary_not_a_language_switch(self):
+        master = (URL, MASTER.replace('AUDIO="main"', 'AUDIO="other"'))
+        with patch.object(m, "sample", return_value=True) as decode:
+            self.assertEqual(m.verify_audio(master, time.monotonic()+2), [])
+            self.assertEqual(m.documentary_audio(master, time.monotonic()+2), ["Telugu"])
+        self.assertEqual([call.args for call in decode.call_args_list],
+                         [("https://cdn.example/live/v.m3u8", "v"), ("https://cdn.example/live/te.m3u8", "a")])
+        with patch.object(m, "sample", side_effect=[True, False]):
+            self.assertEqual(m.documentary_audio(master, time.monotonic()+2), [])
+
     def test_public_masters(self):
         self.assertTrue(m.public(URL))
         for url in ["https://localhost/live", "https://127.0.0.1/live", "https://user@cdn.example/file",
@@ -169,6 +179,39 @@ class Languages(unittest.TestCase):
             data["special"]["multilingual_tested"]["routes"]["a"] = [1]
             with self.assertRaisesRegex(ValueError, "switchable"):
                 validate_collections(root, data, [station])
+
+    def test_native_feeds_require_exact_route_decoded_picture_and_label(self):
+        stream = dict(url="http://maxotts.maxdigitaltv.com/x-media/C59/master.m3u8",
+                      source="Max Digital TV Nepal", height=0)
+        row = dict(id="sony", name="SONY BBC EARTH HD", streams=[stream])
+        for url in (stream["url"] + "?token=abc", stream["url"].replace("/C59/", "/C99/")):
+            self.assertFalse(m.native_feed(row, dict(stream, url=url)))
+        probe = {"streams": [{"codec_type": "video", "height": 1080}, {"codec_type": "audio", "tags": {}}]}
+        with patch.object(m.subprocess, "run") as run, patch.object(m.telugu, "check") as decode:
+            run.return_value.stdout = json.dumps(probe)
+            self.assertEqual(m.native_documentaries([row], []), [])
+            decode.assert_not_called()
+            probe["streams"][1]["tags"]["language"] = "eng"
+            run.return_value.stdout = json.dumps(probe)
+            decode.return_value = None
+            self.assertEqual(m.native_documentaries([row], []), [])
+            decode.return_value = (1, set())
+            result = m.native_documentaries([row], [])
+        self.assertEqual(result, [(row, 0, ["English"])])
+        self.assertEqual(stream["height"], 1080)
+        self.assertEqual(stream["audio"], ["English"])
+        self.assertEqual(row["language"], "English")
+        data = {"stations": {}, "special": {"all": {"url": "https://example.org/all.m3u"}}}
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "special").mkdir()
+            (root / "all.m3u").write_text("#EXTM3U\n")
+            m.write(root, data, [row], {key:result if key=="documentaries_native" else []
+                                       for key in m.COLLECTIONS}, None)
+            validate_collections(root, data, [row])
+            stream["url"] = "http://example.org/master.m3u8"
+            with self.assertRaisesRegex(ValueError, "invalid direct stream"):
+                validate_collections(root, data, [row])
 
 
 if __name__ == "__main__":

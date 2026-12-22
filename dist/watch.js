@@ -15,7 +15,8 @@ const watch = (() => {
   const recent = read("recent", []);
   let alerts = read("alerts", []);
   const view = $("viewport"), grid = $("stations");
-  const rowHeight = 86, pageSize = 80;
+  let rowHeight = 86;
+  const pageSize = 80;
   const time = seconds => new Date(seconds*1000).toLocaleTimeString([], {hour:"2-digit", minute:"2-digit"});
   const now = () => Math.floor(Date.now()/1000);
   const guide = () => tab === "guide";
@@ -30,7 +31,8 @@ const watch = (() => {
   const testedIds=()=>Object.keys(tested?.routes||{});
   const testedRoutes=id=>[...new Set(Object.values(collections).flatMap(entry=>entry.routes[id]||[]))];
   const collectionIds=key=>Object.keys(collections[key]?.routes||{});
-  const checkedLanguages=id=>collections.multilingual?.languages[id] || collections.editions?.languages[id] || [];
+  const checkedLanguages=id=>collections.multilingual?.languages[id] || collections.editions?.languages[id] ||
+    collections.documentaries?.languages[id] || [];
   const checkedAt=(id,index)=>Object.values(collections).find(entry=>entry.routes[id]?.includes(index))?.checked_at;
   function displayNames(rows) {
     return rows.map(row=>{
@@ -63,22 +65,34 @@ const watch = (() => {
     }
   }, {root:view,rootMargin:"80px"});
 
-  $("preferences").onclick = () => $("prefs").showModal();
   $("preview-setting").hidden=!playback.canPreview;
+  const systemTheme=matchMedia("(prefers-color-scheme:light)");
   function appearance() {
-    document.documentElement.dataset.theme=$("theme").value;
+    const theme=$("theme").value==="system" ? (systemTheme.matches?"light":"dark") : $("theme").value;
+    document.documentElement.dataset.theme=theme;
+    document.querySelector('meta[name="theme-color"]').content=theme==="light"?"#f6f7f8":theme==="amoled"?"#000000":"#0e1014";
     document.body.classList.toggle("compact",$("compact").checked);
     document.body.classList.toggle("tv-mode",$("tv-mode").checked);
     document.body.classList.toggle("lite",$("lite").checked);
+    document.body.classList.toggle("still",$("reduce-motion").checked);
+    $("previews").disabled=$("low").checked || $("lite").checked;
+    rowHeight=$("tv-mode").checked?98:$("compact").checked?68:86;
+    grid.style.setProperty("--row-height",`${rowHeight}px`);
   }
-  for (const key of ["theme","lite","low","compact","tv-mode","previews","preferred"]) {
+  systemTheme.addEventListener("change",appearance);
+  const defaults={theme:"dark",preferred:"",picture:"","start-page":"home","catalog-refresh":"30",
+    "keep-history":true,"auto-update":true,"tv-mode":/Android TV|SmartTV|AFT\w+/.test(navigator.userAgent)};
+  for (const key of ["theme","lite","low","compact","tv-mode","previews","preferred","picture","reduce-motion",
+                     "start-page","keep-history","catalog-refresh","auto-update"]) {
     const field = $(key);
     const property = field.tagName==="SELECT" ? "value" : "checked";
-    field[property] = read(key, key === "theme" ? "dark" : key==="tv-mode" && /Android TV|SmartTV|AFT\w+/.test(navigator.userAgent));
+    const storageKey=key==="picture"?"starting-picture":key;
+    field[property] = read(storageKey,defaults[key]??false);
+    if (property==="value" && field.selectedIndex===-1) field.selectedIndex=0;
     field.onchange = () => {
-      store(key, field[property]);
+      store(storageKey, field[property]);
       appearance();
-      if (watching()) render(); else if (tab==="home") homePage.render();
+      if (["lite","compact","tv-mode","preferred"].includes(key) && library) render();
     };
   }
   appearance();
@@ -199,7 +213,8 @@ const watch = (() => {
     tested=data.special.telugu_tested;
     collections={};
     for (const key of ["telugu","multilingual","editions","documentaries"]) {
-      const entry=data.special[`${key}_tested`];
+      const entry=native && key==="documentaries" && data.special.documentaries_native?.count
+        ? data.special.documentaries_native : data.special[`${key}_tested`];
       if (entry?.count && entry.routes) collections[key]=entry;
     }
     refreshLists();
@@ -367,6 +382,7 @@ const watch = (() => {
     } catch (e) { fail(e); }
   };
   function remember(row) {
+    if (!$("keep-history").checked) return;
     const i=recent.indexOf(row.id);
     if (i>=0) recent.splice(i,1);
     recent.unshift(row.id);
@@ -478,7 +494,8 @@ const watch = (() => {
       const line=element("div",null,"actions");
       const label=`${i ? `Backup ${i}` : "Primary"} · ${new URL(s.url).hostname} · ${s.height ? `${s.height}p · `:""}${s.successes}/${s.checks} checks · ${fmt(s.latency)} ms`+
         (checkedAt(row.id,i) ? ` · Playback tested ${new Date(checkedAt(row.id,i)).toLocaleString()}` : "")+
-        (s.audio?.length ? ` · ${s.audio.join(", ")}` : "")+(s.prefer_low?" · Lower rendition":"");
+        (s.audio?.length ? ` · ${s.audio.join(", ")}` : " · Audio language unlabelled")+(s.prefer_low?" · Lower rendition":"")+
+        (s.url.startsWith("http:") ? " · HTTP (unencrypted)" : "");
       const start=button("play",label,()=>play(row,i),"secondary");
       const link=button("copy","Copy stream address",()=>copy(s.url));
       start.type=link.type="button";
@@ -665,6 +682,10 @@ const watch = (() => {
       if (!total) {
         let message="No results. Try another search or reset the filters.";
         if (tab==="favorites" && !lists[0].ids.length) message="Tap the heart on a channel to save it here.";
+        else if (!guide() && [current.audio,current.language].includes("Telugu") &&
+                 ($("list").value==="documentaries" || current.category==="Documentary" ||
+                  /\b(bbc earth|history tv18|discovery|national geographic)\b/i.test(current.text)))
+          message="No matching documentary has verified Telugu audio in this library. The published library is checked every 12 hours.";
         else if (current.audio==="Telugu") message="No matching streams with labelled Telugu audio. Search Telugu to include dedicated channels.";
         grid.append(element("p",message,"empty"));
       }
@@ -677,7 +698,7 @@ const watch = (() => {
       if (version===generation) { $("matches").textContent=String(e); grid.replaceChildren(); }
     }
   }
-  function render() {
+  function renderWatch() {
     const active=watching();
     resumeFocus=null;
     const version=++generation;
@@ -703,9 +724,19 @@ const watch = (() => {
     stationFilter="";
     $("query").value="";
     for (const key of [...filters,"list","day"]) $(key).selectedIndex=0;
+    showActiveFilters();
   }
   $("reset").onclick=()=>{ resetFilters(); if(tab==="favorites") $("list").value="0"; render(); };
-  $("filters").onchange=render;
+  $("filter-toggle").onclick=()=>{
+    $("advanced").hidden=!$("advanced").hidden;
+    $("filter-toggle").setAttribute("aria-expanded",!$("advanced").hidden);
+    draw(true);
+  };
+  function showActiveFilters() {
+    const n=[...$("advanced").children].filter(control=>control.selectedIndex>0).length;
+    $("filter-toggle").querySelector("span").textContent=n?`Filters (${n})`:"Filters";
+  }
+  $("filters").onchange=()=>{showActiveFilters();render();};
   setInterval(()=>{ if (guide() && !document.hidden && !view.scrollTop && !document.querySelector("dialog[open]")) { fillDays(); render(); } },60000);
   document.addEventListener("keydown",e=>{
     if (document.querySelector("dialog[open]") || e.target.matches("input,select")) return;
@@ -727,6 +758,6 @@ const watch = (() => {
       if (target) { e.preventDefault(); target.focus(); }
     }
   });
-  return {catalog,render,store,read,picks,play,info,resetFilters,recent,coverage,testedIds,testedRoutes,teluguPicks,preferredAudio,languageLabel,collectionIds,checkedLanguages,
+  return {catalog,render:renderWatch,store,read,picks,play,info,resetFilters,recent,coverage,testedIds,testedRoutes,teluguPicks,preferredAudio,languageLabel,collectionIds,checkedLanguages,
     favorites:()=>lists[0].ids,isFavorite:id=>lists[0].ids.includes(id),favorite:id=>membership(lists[0],id)};
 })();

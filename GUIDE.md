@@ -10,11 +10,31 @@ Use the `iptv-app` files in [Releases](https://github.com/Tarke4618/iptv/release
 - **Linux x64:** install GTK 3, WebKitGTK 4.1 and libmpv (Ubuntu 24.04: `sudo apt install libgtk-3-0t64 libwebkit2gtk-4.1-0 libmpv2`), then `chmod +x iptv-app-linux-x86_64` and `./iptv-app-linux-x86_64`.
 - **Android ARM64:** install [iptv-app-android-arm64.apk](https://github.com/Tarke4618/iptv/releases/latest/download/iptv-app-android-arm64.apk). If you have an older `-preview.apk`, export your saved lists before uninstalling it once. Uninstalling clears local app data. Future signed releases can update in place.
 
-**Home** features channels available in the active library, recently watched channels, favorites and recommendations. Pick a home language in **Preferences**. The [cover photos](dist/art/CREDITS.md) are illustrative. Optional muted previews use live video on hover or keyboard focus in supported browsers and HLS-capable WebViews. Each preview stops after 15 seconds or when focus moves away.
+**Home** features live channels, recently watched channels, favorites and recommendations. Use the sidebar on wide screens or the bottom bar on smaller screens. Select **View all** on a shelf to browse a collection. The [cover photos](dist/art/CREDITS.md) are illustrative. Optional muted previews use live video on hover or keyboard focus in supported browsers and HLS-capable WebViews. Each preview stops after 15 seconds or when focus moves away.
 
 **Playlists → Published** shows the online library. Use the star to save a playlist or feed, copy an address to your player, or download a file. **Languages → Include backups** adds extra verified mirrors. **Sources** shows the last refresh's checks, station backup coverage, recovery and failures. A feed’s yield is verified URLs divided by imported URLs, including a history of up to seven builds. **Discover sources** checks the configured feed directories.
 
 **Build playlist** checks streams from your network using the bundled configuration. Keep the app open through discovery and verification. Output goes into the application's own data directory. Choose **On device** to access the last local build and use Download to export it with the system file picker.
+
+### Settings
+
+Open the gear next to search. Changes are saved on this device as you make them.
+
+- **General:** pick a startup page, home language and System, Dark, Light or AMOLED appearance. Enable compact rows, reduce motion or turn on TV mode for larger controls. Use arrow keys or a directional remote to move between controls and Enter to select.
+- **Playback:** choose the starting picture size. **Player default** lets Android and the browser remember the last size; desktop starts in Smart. Low bandwidth favors smaller streams. Low memory skips artwork, logos and automatic guide searches. Both turn off previews and preloading.
+- **Library:** refresh now or choose how often the published library is checked while open. **On startup** turns off periodic refreshes. Disable watch history to stop saving new channels. **Clear history** removes the recent list after confirmation and keeps favorites and custom lists.
+- **Updates:** see the installed version and build, check for a new application release, or turn off automatic checks. Playlist refreshes run separately.
+
+### Update the app
+
+If your installed app has no **Settings → Updates** page, install the latest [release](https://github.com/Tarke4618/iptv/releases/latest) once using the instructions above. Keep the desktop app in its own writable folder. Close the player and finish any local playlist build before updating.
+
+The installed app checks GitHub once a day while open by default. A dot on the gear indicates an available update. Select **Check for updates** to check at any time. The build number distinguishes releases that show the same version number.
+
+- **Windows and Linux:** choose **Update & restart**. Windows also updates `libmpv-2.dll`. The app restarts after installation.
+- **Android:** choose **Download & install** and confirm in the system installer. If Android requests permission to install apps from this source, review the prompt and allow IPTV Aggregator to proceed. You can revoke that permission afterward.
+
+Every install checks a signed release manifest, the platform, a higher build number, file size and SHA-256 digest. Android also checks the package name, version code and signing certificate. Updates preserve app data. The checkout preview and development builds cannot install releases.
 
 ### Watch and search
 
@@ -28,7 +48,7 @@ Use the `iptv-app` files in [Releases](https://github.com/Tarke4618/iptv/release
 - **Mobile browser:** playback requests landscape fullscreen. When the browser restricts rotation, the player rotates inside the page. Tap the picture to show controls. Use the live bar to seek within the available window, or **Live** to catch up.
 - **♥** saves a channel to **Favorites**. In **Live TV**, use the list selector to browse custom lists or recent channels. **Export list** saves the available channels in that list as an M3U file. In **…**, uncheck a channel to remove it from a list. Empty custom lists can be deleted.
 - **TV guide** shows local times. Pick **On now**, a day or **Next 7 days**; search for a title or channel. The guide includes only listings matched to channels from current XMLTV data. Select a bell for an upcoming program. Reminders are saved locally and shown while the app is open.
-- **Preferences** offers dark, light and AMOLED themes, a compact layout, TV mode with larger controls, low memory mode and low bandwidth playback. Use arrow keys or a directional remote to move between controls and Enter to select. Low memory skips artwork, logos, preloading and automatic guide searches. Low bandwidth disables previews and preloading. The native app saves the published catalog and previously opened guide locally and checks for updates in the background. The logo cache holds at most 800 images or 12 MiB of image data. Live video and fresh downloads require connectivity.
+- In **Live TV**, open **Filters** for country, quality, pass rate and backup count. **Reset** clears the search and filters. The installed app saves the published catalog and previously opened guide locally. The logo cache holds at most 800 images or 12 MiB of image data. Live video and fresh downloads require connectivity.
 
 To preview the web library from a checkout, run `python3 -m http.server 8000 --bind 127.0.0.1` at the repository root and visit `http://127.0.0.1:8000/dist/`. It reads the checkout’s `playlists/index.json` and loads compressed bundles on demand. Playback uses browser HLS or an integrity-pinned hls.js build. When multiple audio tracks are available, use the track menu; `audio:es` or `audio:Spanish` also selects a matching track when possible. Browser codec, cross-origin and HTTP restrictions may prevent playback; **Save M3U** opens that channel in your preferred player. Local building, SQLite and directory discovery are native features.
 
@@ -36,7 +56,7 @@ To preview the web library from a checkout, run `python3 -m http.server 8000 --b
 
 Open **Live TV → Channel list → Telugu · Playback tested** or visit `http://127.0.0.1:8000/dist/#telugu` in the checkout preview. **Save Telugu M3U** exports [one tested stream per channel](playlists/special/telugu_tested.m3u). The app keeps the other passing streams as backups. Open **…** to see the last test time, host and available audio for each stream.
 
-Set **Preferences → Home language → Telugu** to prefer Telugu audio automatically. Search `Telugu` to include both Telugu stations and channels with a Telugu audio option. `audio:Telugu` or `audio:te` requires a labelled track and can miss dedicated channels with unlabelled audio. If needed, use the browser's **Audio track** menu, press **A** on desktop, or tap **Audio** on Android. Some browsers can't switch tracks embedded in the same video stream; use **Save M3U** with a player that supports them.
+Set **Settings → General → Home language → Telugu** to prefer Telugu audio automatically. Search `Telugu` to include both Telugu stations and channels with a Telugu audio option. `audio:Telugu` or `audio:te` requires a labelled track and can miss dedicated channels with unlabelled audio. If needed, use the browser's **Audio track** menu, press **A** on desktop, or tap **Audio** on Android. Some browsers can't switch tracks embedded in the same video stream; use **Save M3U** with a player that supports them.
 
 ### Documentaries and other multilingual channels
 
@@ -44,13 +64,17 @@ Use the **Published** library. Tap a channel on Home or choose a collection in *
 
 - **Switch audio language** / [Multi-audio](playlists/special/multilingual_tested.m3u): search `multi audio` or `multi audio Hindi`. Each listed stream has at least two distinct, labelled languages in the same audio group. Open **…** to start with a specific language or use the audio control during playback. A channel may carry the same programme audio on several tracks at certain times.
 - [Language editions](playlists/special/editions_tested.m3u): separate broadcasts such as TV9 and SVBC in Telugu and other languages. Programmes can differ. When a station has several editions under one name, such as History TV18 HD, select the edition under **…** before playing.
-- [Live documentaries](playlists/special/documentaries_tested.m3u): direct streams that passed a picture and sound check. The language menu depends on each broadcast. A regional channel name alone does not confirm Telugu audio.
+- **Live documentaries:** the [installed app collection](playlists/special/documentaries_native.m3u) includes the [HTTPS collection](playlists/special/documentaries_tested.m3u) plus selected unencrypted HTTP feeds that require a native player. The browser uses the HTTPS collection. Open **…** for each stream's audio labels and test time. A channel's directory language may differ from the live feed.
+
+On 22 December 2026, playback checks found English audio on Sony BBC Earth HD, Discovery Science and Discovery Turbo, English and Hindi editions of History TV18 HD, and Italian on Discovery Channel HD. National Geographic played without a language tag, then timed out on a repeat check. Nat Geo Predators is a separate broadcast. No free live feed for these networks passed the Telugu audio check.
+
+The scheduled refresh checks these networks across countries every 12 hours, including aliases and guide IDs. To qualify for the Telugu collection, a stream from these networks must have a labelled Telugu track that decodes with video from the same program.
 
 The `#multilingual`, `#editions` and `#documentaries` links in the checkout preview open these collections. Availability depends on the latest successful tests and your network. The broader **Alternate tracks** playlist can include commentary, audio description and multiple encodings of the same language.
 
 ### Check playback from your own network
 
-With Python 3.10+ and FFmpeg (including `ffprobe`) installed, run the first command from the repository root to create a personal snapshot. To refresh all four tested collections, the app index and the README in a checkout, run the second and third commands in order.
+With Python 3.10+ and FFmpeg (including `ffprobe`) installed, run the first command from the repository root to create a personal snapshot. To refresh the tested collections, the app index and the README in a checkout, run the second and third commands in order.
 
 ```sh
 python3 .github/scripts/telugu.py --output my-telugu.m3u
@@ -115,10 +139,12 @@ The Windows player ZIP includes the replaceable LGPL build of [libmpv at 412645e
 - [Playlist refresh](https://github.com/Tarke4618/iptv/actions/workflows/update_playlists.yml): scheduled every 12 hours. Manual `dry_run` builds and validates in the runner without pushing. `python3 .github/scripts/validate_playlists.py` checks generated output locally. Only the CI checkout prunes obsolete M3U files.
 - A refresh needs at least 50 main streams, 80% of the previous main stream count and 70% of the previous News count. If it falls short, the workflow retries once with fewer workers and more verification time. If coverage is still low, the run finishes with a warning in the job summary and keeps the previous publication and history.
 - [Platform builds](https://github.com/Tarke4618/iptv/actions/workflows/release.yml): Monday and Thursday at 00:00 UTC. The schedule compares app source, dependencies, UI, bundled config and packaging with the latest stable release. If those files are unchanged, it skips the platform builds and publication. Playlist-only refreshes don't trigger releases.
-- To publish immediately, run **Build & Release IPTV Aggregator** on `main`, select **all** and enable **Publish**. Pushing a `v*` version tag uses that tag. Scheduled and manual publications generate a UTC timestamp and run number. Each release includes generated notes, a signed APK, desktop apps, CLI tools and `SHA256SUMS`. The workflow downloads and verifies all nine binaries and archives. Single-platform, pull request and test runs produce build artifacts only; preview APKs use temporary keys.
+- To publish immediately, run **Build & Release IPTV Aggregator** on `main`, select **all** and enable **Publish**. Pushing a `v*` version tag uses that tag. Scheduled and manual publications generate a UTC timestamp and run number. Each release includes generated notes, a signed APK, desktop apps, CLI tools, signed `update.json` and `SHA256SUMS`. The workflow downloads and verifies all ten files covered by the checksums. Single-platform, pull request and test runs produce build artifacts only; preview APKs use temporary keys.
 - [Performance and feed health](playlists/REPORT.md) records up to 30 published refreshes. The workflow warns on a 25% slowdown against the recent median and fails if playlist or bundle validation finds inconsistent data. Dependabot checks Cargo and Actions weekly; dependency pull requests run the build checks.
 
-### Android release signing
+### Release signing
+
+Published builds embed the workflow run number through `TAURI_IPTV_BUILD`. Development and preview builds use zero. The release job signs `update.json` with a separate Ed25519 key from the `IPTV_UPDATE_KEY` environment secret (base64-encoded PEM). The release job and installed apps verify signatures against [update.pub](.github/scripts/update.pub). Keep the private key backed up outside Git. Existing installations trust the public key embedded at build time.
 
 The `android-release` GitHub environment permits the `main` branch and `v*` tags. Only the release job uses it, on a separate runner after all builds pass. Configure the environment secrets `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`, and `ANDROID_KEY_PASSWORD`. Set the environment variable `ANDROID_CERT_SHA256` to the signing certificate's 64 hexadecimal SHA-256 digits without colons. Missing credentials or a certificate mismatch stop publication.
 

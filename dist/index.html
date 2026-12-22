@@ -3,10 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#0b0d0f">
+  <meta name="theme-color" content="#0e1014">
   <title>IPTV Aggregator</title>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="settings.css">
   <link rel="stylesheet" href="player.css">
   <link rel="icon" href="mark.svg">
   <link rel="preload" href="art/manrope.woff2" as="font" type="font/woff2" crossorigin>
@@ -16,9 +17,14 @@
   <script defer src="playback.js"></script>
   <script defer src="watch.js"></script>
   <script defer src="home.js"></script>
+  <script defer src="settings.js"></script>
 </head>
 <body>
   <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="house" viewBox="0 0 24 24"><path d="M3 10 12 3l9 7v9a2 2 0 0 1-2 2h-5v-7h-4v7H5a2 2 0 0 1-2-2Z"/></symbol>
+    <symbol id="history" viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 1 7M12 7v5l3 2"/></symbol>
+    <symbol id="gear" viewBox="0 0 24 24"><path d="m9 5 1-3h4l1 3 2 1 3-.5 2 3.5-2 2v2l2 2-2 3.5-3-.5-2 1-1 3h-4l-1-3-2-1-3 .5L2 15l2-2v-2L2 9l2-3.5L7 6Z"/><circle cx="12" cy="12" r="3.5"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></symbol>
     <symbol id="tv" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="14" rx="3"/><path d="M8 21h8"/><path fill="currentColor" stroke="none" d="M10 7.5v7l6-3.5z"/></symbol>
     <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M16 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2"/></symbol>
     <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
@@ -58,24 +64,36 @@
     <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
   </svg>
   <header>
-    <div class="wrap bar">
+    <div id="sidebar">
       <button class="brand" data-tab="home" aria-label="IPTV Aggregator home"><img src="mark.svg" alt="">IPTV</button>
       <nav id="primary" aria-label="Main navigation">
-        <button data-tab="home" aria-pressed="true">Home</button>
-        <button data-tab="channels" aria-pressed="false">Live TV</button>
-        <button data-tab="guide" aria-pressed="false">TV Guide</button>
-        <button data-tab="featured" aria-pressed="false">Playlists</button>
-        <button data-tab="favorites" aria-pressed="false">Favorites</button>
+        <button data-tab="home" aria-pressed="true"><svg><use href="#house"/></svg>Home</button>
+        <button data-tab="channels" aria-pressed="false"><svg><use href="#tv"/></svg>Live TV</button>
+        <button data-tab="guide" aria-pressed="false"><svg><use href="#guide"/></svg>TV Guide</button>
+        <button data-tab="favorites" aria-pressed="false"><svg><use href="#heart"/></svg>Favorites</button>
+        <button data-tab="featured" aria-pressed="false"><svg><use href="#layers"/></svg>Playlists</button>
       </nav>
+      <div class="shortcuts">
+        <h2>Collections</h2>
+        <button data-list="telugu"><svg><use href="#lang-icon"/></svg>Telugu TV</button>
+        <button data-list="documentaries"><svg><use href="#globe"/></svg>Documentaries</button>
+        <button data-list="multilingual"><svg><use href="#audio"/></svg>Multi-audio</button>
+        <button data-list="recent"><svg><use href="#history"/></svg>Recently watched</button>
+      </div>
+      <button id="app-updates" hidden><svg><use href="#download"/></svg>App updates</button>
+    </div>
+    <div class="wrap bar">
       <div class="actions tools">
         <div class="search" role="search">
           <svg aria-hidden="true"><use href="#search"/></svg>
           <input id="query" list="suggestions" type="search" autocomplete="off" aria-label="Search channels and shows" placeholder="Search channels and shows">
           <datalist id="suggestions"></datalist>
+          <kbd>/</kbd>
           <button class="square" id="voice" hidden aria-label="Voice search" title="Voice search"><svg><use href="#mic"/></svg></button>
         </div>
+        <time id="clock"></time>
         <button class="square" id="refresh" aria-label="Refresh library" title="Refresh library"><svg><use href="#sync"/></svg></button>
-        <button class="square" id="preferences" aria-label="Preferences" title="Preferences"><svg><use href="#settings"/></svg></button>
+        <button class="square" id="preferences" aria-label="Settings" title="Settings"><svg><use href="#gear"/></svg></button>
       </div>
     </div>
   </header>
@@ -126,18 +144,21 @@
         <select id="list" aria-label="Channel list"></select>
         <select id="day" aria-label="Guide day" hidden></select>
         <select id="language" aria-label="Channel language"></select>
-        <select id="country" aria-label="Channel country"></select>
         <select id="category" aria-label="Channel category"></select>
-        <select id="height" aria-label="Quality">
-          <option value="0">Any quality</option><option value="720">HD+</option>
-          <option value="1080">Full HD+</option><option value="2160">4K</option>
-        </select>
-        <select id="score" aria-label="Reliability">
-          <option value="0">Any pass rate</option><option value="90">90%+ passed</option>
-          <option value="99">99%+ passed</option>
-        </select>
-        <select id="mirrormin" aria-label="Backup streams"><option value="0">Any backups</option><option value="1">1+ backup</option><option value="2">2+ backups</option><option value="3">3+ backups</option></select>
+        <button id="filter-toggle" aria-expanded="false" aria-controls="advanced"><svg><use href="#settings"/></svg><span>Filters</span></button>
         <button id="reset">Reset</button>
+        <div id="advanced" hidden>
+          <select id="country" aria-label="Channel country"></select>
+          <select id="height" aria-label="Quality">
+            <option value="0">Any quality</option><option value="720">HD+</option>
+            <option value="1080">Full HD+</option><option value="2160">4K</option>
+          </select>
+          <select id="score" aria-label="Reliability">
+            <option value="0">Any pass rate</option><option value="90">90%+ passed</option>
+            <option value="99">99%+ passed</option>
+          </select>
+          <select id="mirrormin" aria-label="Backup streams"><option value="0">Any backups</option><option value="1">1+ backup</option><option value="2">2+ backups</option><option value="3">3+ backups</option></select>
+        </div>
       </div>
       <div id="showing" hidden>
         <span id="matches" role="status"></span>
@@ -169,19 +190,52 @@
     <label>Copy this URL into your player<input readonly aria-label="Playlist URL"></label>
     <button class="primary">Done</button>
   </form></dialog>
-  <dialog id="prefs"><form method="dialog">
-    <h2>Preferences</h2>
-    <label>Theme<select id="theme"><option value="dark">Dark</option><option value="light">Light</option><option value="amoled">AMOLED</option></select></label>
-    <label><input type="checkbox" id="lite"> Low memory · skip logos and preloading</label>
-    <label><input type="checkbox" id="low"> Prefer low bandwidth playback</label>
-    <label>Home language<select id="preferred"><option value="">All languages</option></select></label>
-    <p>The player prefers this audio language when available.</p>
-    <label><input type="checkbox" id="compact"> Compact layout</label>
-    <label><input type="checkbox" id="tv-mode"> TV mode · larger controls</label>
-    <label id="preview-setting"><input type="checkbox" id="previews"> Muted previews on hover or focus</label>
-    <p>Desktop player: F fullscreen, P mini-player, A audio, S subtitles, Z change fit, Esc close.</p>
-    <button class="primary">Done</button>
-  </form></dialog>
+  <dialog id="prefs" aria-labelledby="prefs-title">
+    <div class="heading"><h2 id="prefs-title">Settings</h2>
+      <button class="square" id="close-settings" aria-label="Close settings"><svg><use href="#close"/></svg></button>
+    </div>
+    <div id="settings-menu" role="group" aria-label="Settings sections">
+      <button aria-controls="general" aria-pressed="true">General</button>
+      <button aria-controls="play-settings" aria-pressed="false">Playback</button>
+      <button aria-controls="library-settings" aria-pressed="false">Library</button>
+      <button aria-controls="updates" aria-pressed="false">Updates</button>
+    </div>
+    <div id="settings-pages">
+      <section id="general" aria-label="General">
+        <label>Appearance<select id="theme"><option value="dark">Dark</option><option value="light">Light</option><option value="amoled">AMOLED</option><option value="system">System</option></select></label>
+        <label>Open on startup<select id="start-page"><option value="home">Home</option><option value="channels">Live TV</option><option value="guide">TV Guide</option><option value="favorites">Favorites</option><option value="featured">Playlists</option></select></label>
+        <label><span>Home language<small>Also preferred for audio when available.</small></span><select id="preferred"><option value="">All languages</option></select></label>
+        <label><span>Compact layout<small>Show more channels at once.</small></span><input type="checkbox" id="compact"></label>
+        <label><span>TV mode<small>Larger controls for remote navigation.</small></span><input type="checkbox" id="tv-mode"></label>
+        <label>Reduce motion<input type="checkbox" id="reduce-motion"></label>
+      </section>
+      <section id="play-settings" aria-label="Playback" hidden>
+        <label><span>Starting picture size<small>Smart crops up to 4% per edge. Fit shows the entire picture. Fill covers the screen.</small></span>
+          <select id="picture"><option value="">Player default</option><option>Smart</option><option>Fit</option><option>Fill</option></select></label>
+        <label><span>Low bandwidth<small>Prefer smaller streams and skip previews.</small></span><input type="checkbox" id="low"></label>
+        <label><span>Low memory<small>Skip artwork, logos and preloading.</small></span><input type="checkbox" id="lite"></label>
+        <label id="preview-setting"><span>Muted previews<small>Preview live channels on hover or focus.</small></span><input type="checkbox" id="previews"></label>
+        <p id="shortcuts-help"></p>
+      </section>
+      <section id="library-settings" aria-label="Library" hidden>
+        <label><span>Refresh library<small>Check for new playlists while the app is open.</small></span><select id="catalog-refresh"><option value="30">Every 30 min</option><option value="60">Hourly</option><option value="360">Every 6 hours</option><option value="0">On startup</option></select></label>
+        <div><span>Channel library<small id="last-sync"></small></span><button id="refresh-now">Refresh now</button></div>
+        <label><span>Watch history<small>Remember recently watched channels on this device.</small></span><input type="checkbox" id="keep-history"></label>
+        <div><span>Recently watched<small id="recent-count"></small></span><button id="clear-recent">Clear history</button></div>
+        <div id="confirm-clear" hidden><span>Remove all watch history?</span><button id="cancel-clear">Cancel</button><button id="do-clear">Clear</button></div>
+      </section>
+      <section id="updates" aria-label="App updates" hidden>
+        <div><span>IPTV Aggregator<small id="installed-build">Browser preview</small></span><img src="mark.svg" alt=""></div>
+        <label id="auto-setting" hidden><span>Automatic checks<small>Check once a day while the app is open. You choose when to install.</small></span><input type="checkbox" id="auto-update"></label>
+        <p id="update-status" role="status">App updates are available in the installed Android, Windows and Linux apps.</p>
+        <progress id="update-progress" max="100" value="0" hidden aria-label="Downloading update"></progress>
+        <button class="primary" id="check-update" hidden>Check for updates</button>
+        <button class="primary" id="install-update" hidden></button>
+        <a href="https://github.com/Tarke4618/iptv/releases/latest" target="_blank" rel="noopener noreferrer" id="release-site">View latest release</a>
+      </section>
+    </div>
+    <form method="dialog"><button class="primary">Done</button></form>
+  </dialog>
   <dialog id="station"><form method="dialog">
     <h2 id="station-name"></h2><p id="station-info"></p>
     <div id="station-tracks" hidden></div>

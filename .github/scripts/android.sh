@@ -31,6 +31,9 @@ if [[ "$1" == build ]]; then
   "$tools/zipalign" -P 16 -f 4 "$unsigned" "$apk"
   "$tools/aapt" dump badging "$apk" > "$RUNNER_TEMP/apk-badging.txt"
   grep -F "package: name='io.github.tarke4618.iptv' versionCode='$code' versionName='$version'" "$RUNNER_TEMP/apk-badging.txt"
+  "$tools/aapt" dump xmltree "$apk" AndroidManifest.xml > "$RUNNER_TEMP/manifest.txt"
+  grep -F 'android.permission.REQUEST_INSTALL_PACKAGES' "$RUNNER_TEMP/manifest.txt"
+  grep -F 'io.github.tarke4618.iptv.updates' "$RUNNER_TEMP/manifest.txt"
   exit 0
 fi
 

@@ -108,7 +108,7 @@ const playback = (() => {
       };
       const order=ordered.some(r=>r.cost!==10000) ? ordered.map(r=>r.index) : null;
       const codes=library.audio_codes?.[audio] || (telugu?["te","tel","te-IN"]:[]);
-      const options={order,manual:manual!==null,low,audio,codes,requireDub};
+      const options={order,manual:manual!==null,low,audio,codes,requireDub,picture:$("picture").value};
       native.invoke("play",{local,id:row.id,options,progress}).catch(e=>{ if (session===generation) fail(e); });
       return;
     }

@@ -9,7 +9,7 @@ function openScreen(video, onClose) {
   const mobile=matchMedia("(pointer:coarse)").matches || /Android|iPhone|iPod|iPad/.test(navigator.userAgent);
   const stage=$("player-stage"), fullscreen=()=>document.fullscreenElement===stage;
   let hideTimer, waiting=true, locked=false, userVolume=video.volume;
-  let mode=watch.read("picture","Smart");
+  let mode=$("picture").value || watch.read("picture","Smart");
   const modes=["Smart","Fit","Fill"];
   if (!modes.includes(mode)) mode="Smart";
   function fit() {
@@ -129,10 +129,15 @@ function openScreen(video, onClose) {
   listen(video,"resize",fit);
   listen(video,"emptied",()=>{time();fit();captions();playState();});
   for (const event of ["addtrack","removetrack"]) listen(video.textTracks,event,captions);
+  // A tap blurs the last control before click fires. Its focusout handler
+  // reveals the controls, so remember whether this tap was meant to wake them.
+  let wakeControls=false;
+  listen(video,"pointerdown",()=>{wakeControls=screenBox.classList.contains("idle");});
   listen(video,"click",()=>{
     if (!mobile) toggle();
-    else if (screenBox.classList.contains("idle") || video.paused) show();
+    else if (wakeControls || screenBox.classList.contains("idle") || video.paused) show();
     else screenBox.classList.add("idle");
+    wakeControls=false;
   });
   listen(screenBox,"pointermove",e=>{if (e.pointerType==="mouse") show();});
   for (const event of ["focusin","focusout","input","change"]) listen(screenBox,event,show);

@@ -322,7 +322,8 @@
 | Telugu · Playback tested | 100 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/telugu_tested.m3u) | — |
 | Multi-audio · Playback tested | 24 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/multilingual_tested.m3u) | — |
 | Language editions · Playback tested | 19 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/editions_tested.m3u) | — |
-| Documentaries · Playback tested | 13 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/documentaries_tested.m3u) | — |
+| Documentaries · Playback tested | 12 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/documentaries_tested.m3u) | — |
+| Documentaries · Native players | 15 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/documentaries_native.m3u) | — |
 
 ## Source Statistics
 

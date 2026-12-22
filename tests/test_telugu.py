@@ -9,6 +9,7 @@ import tempfile
 import threading
 import time
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / ".github/scripts"))
@@ -16,6 +17,20 @@ import telugu
 
 
 class TeluguTest(unittest.TestCase):
+    def test_worldwide_documentary_search_requires_real_audio_tags(self):
+        rows = [dict(id=str(i), name=name, tvg="", country="US", category="Other", language="English",
+                     streams=[dict(url=f"https://broadcast.example/{i}", height=720, source="guide")])
+                for i, name in enumerate(["Sony BBC Earth HD", "History TV 18", "Discovery Channel",
+                                          "Nat Geo Wild", "Regional channel", "Other TV"])]
+        rows[0]["language"] = "Telugu"
+        rows[0]["name"] += " Telugu"
+        rows[4]["aliases"] = ["National Geographic"]
+        with patch.object(telugu, "check", return_value=None) as check:
+            self.assertEqual(telugu.select(rows), [])
+        self.assertEqual({call.args[0]["url"] for call in check.call_args_list},
+                         {row["streams"][0]["url"] for row in rows[:-1]})
+        self.assertTrue(all(call.kwargs["require_track"] for call in check.call_args_list))
+
     def test_legacy_news_matches_and_station_spellings(self):
         def title(name, source="EKTV India", tvg="925"):
             return telugu.title(dict(name=name, category="", tvg=tvg, streams=[dict(source=source)]))

@@ -4,7 +4,7 @@
 // tile to a hard-coded playback URL or invent a program when listings expire.
 const homePage=(()=>{
   const features=[
-    ["WildEarth","wild","Wildlife","Go on safari in the African wilderness. Follow the animals and the guides who bring their stories to life."],
+    ["WildEarth","wild","Wildlife","Join the guides on a live safari through the African wilderness."],
     ["World Surf League 24/7","surf","Sports","Follow the world’s best surfers into the waves, from championship heats to unforgettable rides."],
     ["Travelxp","travel","Travel","Discover mountain villages, coastal escapes and the people behind the world’s most remarkable places."],
     ["Space Live","space","Science","See Earth from a new perspective, high above the atmosphere."],
@@ -30,7 +30,15 @@ const homePage=(()=>{
     ["ETV Music","concert"],["ETV Andhra Pradesh","news"],["ETV Telangana","city"],
     ["V6 News"],["Sakshi TV"],["ABN Andhra Jyoti"],["TV5 News"],["DD Saptagiri"],["DD Yadagiri"]
   ];
-  const artwork=new Map([...picks,...sport,...explore,...features].map(([name,key])=>[name,key]));
+  const docs=[
+    ["Sony BBC Earth HD","animals"],["History TV18 HD","summit"],["Discovery Channel HD","coast"],
+    ["National Geographic","travel"],["BBC Earth","earth"],["Nat Geo Predators","wild"],
+    ["Discovery Science","space"],["Discovery Turbo","race"],["Discovery World HD","surf"],
+    ["Animal Planet Latin America HD","animals"],["CGTN Documentary","city"],["Mythbusters","speed"],
+    ["PBS Nature","summit"],["Science is Amazing","space"]
+  ];
+  const docRank=new Map(docs.map(([name],i)=>[name,i]));
+  const artwork=new Map([...picks,...sport,...explore,...features,...docs].map(([name,key])=>[name,key]));
   const forGenre={News:"news",Sports:"stadium",Movies:"media",Music:"concert",Travel:"travel",Documentary:"earth",
     Cooking:"kitchen",Business:"business",Entertainment:"shows",Kids:"gaming",Weather:"space"};
   let generation=0,slides=[],slide=0;
@@ -60,6 +68,7 @@ const homePage=(()=>{
       background.append(img);
     } else {
       background.classList.add("monogram");
+      background.dataset.tone=row.id.charCodeAt(0)%5;
       background.append(element("span",Array.from(row.name).slice(0,2).join("").toUpperCase()));
       if (/^https:\/\//i.test(row.logo) && !$("lite").checked) {
         const logo=element("img");
@@ -78,12 +87,11 @@ const homePage=(()=>{
     if (img) { img.loading="eager"; img.fetchPriority="high"; }
     const content=element("div",null,"feature-info");
     const type=element("div",null,"feature-type");
-    type.append(live(),element("span","Featured channel"));
+    type.append(live(),element("span","Spotlight"));
     const meta=element("div",null,"meta");
     for (const value of [genre||row.category,watch.languageLabel(row),searchTools.regionName(row.country)].filter(Boolean))
       meta.append(element("span",value));
-    if (watch.testedRoutes(row.id).length) meta.append(element("span","Playback tested","quality"));
-    else if (row.height) meta.append(element("span",`${row.height}p`,"quality"));
+    if (row.height) meta.append(element("span",`${row.height}p`,"quality"));
     const actions=element("div",null,"actions");
     const start=button("play","Watch live",()=>watch.play(row),"primary");
     playback.preload(start,row);
@@ -111,8 +119,12 @@ const homePage=(()=>{
     const details=element("button",null,"caption");
     details.onclick=()=>watch.info(row).catch(fail);
     details.title=`Details for ${row.name}`;
-    const quality=watch.testedRoutes(row.id).length ? "Playback tested" : row.height?`${row.height}p`:"";
-    details.append(element("strong",row.name),element("small",[genre||row.category,watch.languageLabel(row),quality].filter(Boolean).join("  ·  ")));
+    const name=element("strong",row.name);
+    if (watch.testedRoutes(row.id).length) {
+      name.title="Playback tested";
+      name.append(icon("check"));
+    }
+    details.append(name,element("small",[genre||row.category,watch.languageLabel(row)].filter(Boolean).join("  ·  ")));
     card.append(open,details,heart(row));
     playback.preview(open,row);
     return card;
@@ -133,7 +145,7 @@ const homePage=(()=>{
         const end=rail.scrollWidth-rail.clientWidth;
         const offset=rail.scrollLeft+step*Math.max(1,Math.floor(rail.clientWidth/step))*direction;
         rail.scrollTo({left:direction<0 && rail.scrollLeft<1 ? end : direction>0 && rail.scrollLeft>=end-1 ? 0 : offset,
-          behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"instant":"smooth"});
+          behavior:$("reduce-motion").checked || matchMedia("(prefers-reduced-motion: reduce)").matches?"instant":"smooth"});
       });
       if (items.length>1) controls.append(scroll);
     }
@@ -177,7 +189,7 @@ const homePage=(()=>{
       const regional=showTelugu ? await watch.teluguPicks() : [];
       if (version!==generation || tab!=="home") return;
       const checked=watch.testedIds();
-      const liveCollections=["multilingual","editions","documentaries"];
+      const liveCollections=["documentaries","multilingual","editions"];
       const [recent,favorites,top,...sets]=await Promise.all([
         watch.recent.length?watch.picks({ids:watch.recent.slice(0,16)}):[],
         watch.favorites().length?watch.picks({ids:watch.favorites().slice(-16).reverse()}):[],
@@ -185,7 +197,7 @@ const homePage=(()=>{
         ...liveCollections.map(key=>{
           const ids=watch.collectionIds(key).sort((a,b)=>
             Number(watch.checkedLanguages(b).includes(language))-Number(watch.checkedLanguages(a).includes(language)));
-          return ids.length?watch.picks({ids:ids.slice(0,14)}):[];
+          return ids.length?watch.picks({ids:ids.slice(0,key==="documentaries"?24:14)}):[];
         })
       ]);
       if (version!==generation || tab!=="home") return;
@@ -205,7 +217,7 @@ const homePage=(()=>{
       if (language==="Telugu" && highlights.length) slides=highlights.slice(0,5);
       if (!slides.length) slides=top.slice(0,5).map(row=>({row}));
       if (!slides.length) slides=resolve(picks).slice(0,5);
-      if (!slides.length) throw new Error("No channels match your home language. Choose another language in Preferences.");
+      if (!slides.length) throw new Error("No channels match your home language. Choose another language in Settings.");
       slide=Math.min(slide,slides.length-1);
       $("positions").replaceChildren(...slides.map(({row},index)=>{
         const dot=element("button");
@@ -217,10 +229,16 @@ const homePage=(()=>{
       target.replaceChildren();
       shelf("Recently watched",recent.map(row=>({row})),{list:"recent"});
       shelf("Your favorites",favorites.map(row=>({row})),{list:"0"});
-      shelf(checked.length?"Telugu · Playback tested":"Live in Telugu",highlights.slice(0,15),
+      shelf("Live in Telugu",highlights.slice(0,15),
         checked.length?{list:"telugu"}:{language:"Telugu"});
-      const headings=["Switch audio language","Language editions","Live documentaries"];
+      const headings=["Live documentaries","Switch audio language","Language editions"];
       sets.forEach((rows,i)=>{
+        if (liveCollections[i]==="documentaries") {
+          const rank=row=>docRank.get(row.name)??docs.length;
+          const preferred=row=>watch.checkedLanguages(row.id).includes(language) ||
+            language==="Telugu" && checked.includes(row.id);
+          rows.sort((a,b)=>Number(preferred(b))-Number(preferred(a)) || rank(a)-rank(b));
+        }
         shelf(headings[i],rows.map(row=>({row})),{list:liveCollections[i]});
       });
       const selected=resolve(picks);

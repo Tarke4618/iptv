@@ -87,6 +87,17 @@ mod desktop;
 #[cfg(target_os = "android")]
 struct Mobile(tauri::plugin::PluginHandle<Wry>);
 
+#[cfg(target_os = "android")]
+pub async fn install_apk(app: &AppHandle) -> anyhow::Result<()> {
+    let _: Value = app
+        .state::<Mobile>()
+        .0
+        .run_mobile_plugin_async("installUpdate", json!({}))
+        .await
+        .map_err(|e| anyhow::anyhow!("{e}"))?;
+    Ok(())
+}
+
 pub fn plugin() -> TauriPlugin<Wry> {
     tauri::plugin::Builder::new("player")
         .setup(|app, _api| {
@@ -111,6 +122,8 @@ pub struct PlayOptions {
     audio: String,
     codes: Vec<String>,
     require_dub: bool,
+    #[serde(default)]
+    picture: String,
 }
 
 #[tauri::command]
@@ -128,6 +141,7 @@ pub async fn play(
         audio,
         mut codes,
         require_dub,
+        picture,
     } = options;
     let request = REQUEST.fetch_add(1, Ordering::SeqCst) + 1;
     let path = catalog::path(&app, local)?;
@@ -194,7 +208,7 @@ pub async fn play(
                 "play",
                 json!({
                     "name":name,"streams":streams,"low":low,"preserveOrder":preserve_order,"codes":codes,
-                    "requireDub":require_dub
+                    "requireDub":require_dub,"picture":picture
                 }),
             )
             .await
@@ -206,10 +220,18 @@ pub async fn play(
     {
         let player = app.state::<desktop::Player>().inner().clone();
         catalog::blocking(move || {
-            player.run(&name, &streams, low, &codes, |index, state, message| {
-                let original = order[index];
-                let _ = progress.send(json!({"message":message,"index":original,"state":state}));
-            })
+            player.run(
+                &name,
+                &streams,
+                low,
+                &codes,
+                &picture,
+                |index, state, message| {
+                    let original = order[index];
+                    let _ =
+                        progress.send(json!({"message":message,"index":original,"state":state}));
+                },
+            )
         })
         .await
     }
@@ -277,6 +299,7 @@ mod tests {
             &routes,
             false,
             &["tel".into()],
+            "Smart",
             |i, state, _| {
                 events.push((i, state.to_owned()));
                 if state == "playing" {

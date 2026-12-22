@@ -23,6 +23,22 @@ if "androidx.media3:" not in text:
     gradle.write_text(text)
 manifest = src / "AndroidManifest.xml"
 text = manifest.read_text()
+if "android.permission.REQUEST_INSTALL_PACKAGES" not in text:
+    text = text.replace("<application", """<uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+    <application""", 1)
+if ".UpdateProvider" not in text:
+    text = text.replace("</application>", """    <provider
+            android:name=".UpdateProvider"
+            android:authorities="${applicationId}.updates"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS"
+                       android:resource="@xml/update_paths" />
+        </provider>
+    </application>""")
+paths = src / "res/xml/update_paths.xml"
+paths.parent.mkdir(parents=True, exist_ok=True)
+paths.write_text('<paths><cache-path name="updates" path="updates/"/></paths>\n')
 for feature in ("android.hardware.touchscreen", "android.software.leanback"):
     if feature not in text:
         text = text.replace("<application", f'<uses-feature android:name="{feature}" android:required="false"/>\n    <application', 1)

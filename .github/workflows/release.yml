@@ -64,6 +64,7 @@ jobs:
           for script in dist/*.js; do node --check "$script"; done
           python3 -m compileall -q .github/scripts src-tauri/android
           python3 tests/test_release_plan.py
+          python3 tests/test_sign_update.py
       - name: Select build targets and release tag
         id: plan
         env:
@@ -87,6 +88,7 @@ jobs:
         shell: bash
     env:
       TARGET: ${{ matrix.target }}
+      TAURI_IPTV_BUILD: ${{ needs.checks.outputs.tag != '' && github.run_number || '0' }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -226,16 +228,22 @@ jobs:
         run: |
           mv artifacts/android.unsigned "$RUNNER_TEMP/iptv-unsigned.apk"
           bash .github/scripts/android.sh sign
+      - name: Sign application update manifest
+        working-directory: artifacts
+        env:
+          RELEASE_TAG: ${{ needs.checks.outputs.tag }}
+          IPTV_UPDATE_KEY: ${{ secrets.IPTV_UPDATE_KEY }}
+        run: python3 ../.github/scripts/sign_update.py
       - name: Verify release set and publish
         working-directory: artifacts
         env:
           GH_TOKEN: ${{ github.token }}
           RELEASE_TAG: ${{ needs.checks.outputs.tag }}
         run: |
-          test "$(find . -type f -size +0c | wc -l)" -eq 9
+          test "$(find . -type f -size +0c | wc -l)" -eq 10
           unzip -tq iptv-app-windows-player-x86_64.zip
           unzip -tq iptv-app-android-arm64.apk
-          sha256sum iptv-* > SHA256SUMS
+          sha256sum iptv-* update.json > SHA256SUMS
           sha256sum --check SHA256SUMS
           cat > "$RUNNER_TEMP/notes.md" <<'NOTES'
           ### Install IPTV Aggregator
@@ -243,10 +251,11 @@ jobs:
           - **Windows x64:** extract `iptv-app-windows-player-x86_64.zip` and open the EXE inside.
           - **Linux x64:** install WebKitGTK 4.1 and libmpv2, then run `iptv-app-linux-x86_64`.
 
-          The `iptv-aggregator-*` downloads are command-line tools. `SHA256SUMS` covers all nine downloads.
+          For future releases, open **Settings → Updates** in the app. `update.json` is its signed manifest.
+          The `iptv-aggregator-*` downloads are command-line tools. `SHA256SUMS` covers all downloads.
           NOTES
           echo "[App guide and Telugu TV](https://github.com/$GITHUB_REPOSITORY/blob/$GITHUB_SHA/GUIDE.md#watch-in-telugu)" >> "$RUNNER_TEMP/notes.md"
-          gh release create "$RELEASE_TAG" iptv-* SHA256SUMS --repo "$GITHUB_REPOSITORY" \
+          gh release create "$RELEASE_TAG" iptv-* update.json SHA256SUMS --repo "$GITHUB_REPOSITORY" \
             --target "$GITHUB_SHA" --title "IPTV Aggregator $RELEASE_TAG" \
             --generate-notes --notes-file "$RUNNER_TEMP/notes.md"
           gh release download "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --dir "$RUNNER_TEMP/verified"

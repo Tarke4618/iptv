@@ -48,6 +48,14 @@ def validate_collections(root, data, rows):
     names = {"multilingual_tested", "editions_tested", "documentaries_tested"}
     if not names.intersection(data["special"]):
         return  # Older catalogs predate all three collections.
+    if "documentaries_native" in data["special"]:
+        from multilingual import native_feed
+        names.add("documentaries_native")
+        by_id = {r["id"]: r for r in rows}
+        native = data["special"]["documentaries_native"]
+        for key, routes in data["special"]["documentaries_tested"]["routes"].items():
+            if native["routes"].get(key) != routes:
+                raise ValueError("Missing HTTPS documentary in native collection")
     for name in sorted(names):
         entry = data["special"].get(name)
         if (not entry or set(entry["routes"]) != set(entry["languages"]) or not entry.get("checked_at")
@@ -70,12 +78,14 @@ def validate_collections(root, data, rows):
                                                   streams[i].get("audio") != [label]
                                                   for i, label in zip(indices, languages))):
                 raise ValueError(f"{name}: edition language mismatch")
-            if name == "documentaries_tested" and (len(indices) != 1 or
+            if name.startswith("documentaries_") and (len(indices) != 1 or
                     languages and streams[indices[0]].get("audio") != languages):
                 raise ValueError(f"{name}: documentary audio mismatch")
             for j, i in enumerate(indices):
                 url = streams[i]["url"]
-                if not url.startswith("https://") or url in expected:
+                extra = (name == "documentaries_native" and len(languages) == 1
+                         and native_feed(by_id[key], streams[i]))
+                if not (extra or url.startswith("https://")) or url in expected:
                     raise ValueError(f"{name}: invalid direct stream")
                 expected[url] = [languages[j]] if name == "editions_tested" else languages
         if set(expected) != read_playlist(root / entry["path"], entry["count"], languages=expected):

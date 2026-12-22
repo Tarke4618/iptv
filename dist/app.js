@@ -40,7 +40,7 @@ function notice(message) {
 
 function setBusy(message = "") {
   busy = Boolean(message);
-  for (const name of ["origin", "refresh", "build", "discover"]) $(name).disabled = busy;
+  for (const name of ["origin", "refresh", "refresh-now", "build", "discover"]) $(name).disabled = busy;
   $("progress").textContent = message;
   $("progress").hidden = !message;
   if (busy) $("error").hidden = true;
@@ -167,8 +167,15 @@ function render() {
   $("collection").hidden = $("tabs").hidden = section !== "featured";
   $("diagnostics").hidden = tab !== "sources";
   $("search-help").hidden = section === "featured";
-  $("library").textContent = ({channels:"Live TV",guide:"TV Guide",favorites:"Favorites"})[tab] || "Playlists";
+  const shortcut=tab==="channels" && $("list").value;
+  const active=[...document.querySelectorAll("[data-list]")].find(btn=>btn.dataset.list===shortcut);
+  $("library").textContent = active?.textContent || ({channels:"Live TV",guide:"TV Guide",favorites:"Favorites"})[tab] || "Playlists";
   for (const btn of $("primary").children) btn.setAttribute("aria-pressed",btn.dataset.tab===section);
+  for (const btn of document.querySelectorAll("[data-list]")) {
+    btn.setAttribute("aria-pressed",btn===active);
+    btn.hidden=btn.dataset.list!=="recent" && !watch.collectionIds(btn.dataset.list).length;
+  }
+  $("sidebar").classList.toggle("in-collection",!!active);
   for (const btn of $("tabs").children) btn.setAttribute("aria-pressed",btn.dataset.tab===tab);
   if (watch.render()) return;
   if (home) { if (library) homePage.render(); return; }
@@ -178,7 +185,7 @@ function render() {
   if (q && tab === "featured") {
     results = entries;
   } else if (tab === "featured") {
-    results = ["special/telugu_tested", "special/multilingual_tested", "special/editions_tested", "special/documentaries_tested", "special/telugu_multi_audio", "special/telugu_hub_backups", "special/sports_live", "categories/News", "special/fast_movies_tv", "categories/Music",
+    results = ["special/telugu_tested", "special/multilingual_tested", "special/editions_tested", native && library?.special.documentaries_native?.count ? "special/documentaries_native" : "special/documentaries_tested", "special/telugu_multi_audio", "special/telugu_hub_backups", "special/sports_live", "categories/News", "special/fast_movies_tv", "categories/Music",
       "special/hd_1080p", "special/multi_audio", "categories/Movies", "special/with_backups"]
       .map(key => entries.find(item => item.id.toLowerCase() === key.toLowerCase())).filter(item=>item?.count);
   } else if (tab === "saved") {
@@ -263,7 +270,8 @@ function display(data, onDevice) {
     $("hero-actions").querySelector('[title="Copy URL"]')?.classList.replace("primary","secondary");
   }
   $("updated").textContent = data.generated_at ? `Updated ${new Date(data.generated_at).toLocaleString()}` : "Scheduled every 12 hours";
-  $("version").textContent = `IPTV Aggregator ${data.version}`;
+  $("last-sync").textContent = $("updated").textContent;
+  $("version").textContent = `Playlist library ${data.version}`;
   if (openCollection) showCollection();
   else render();
 }
@@ -273,7 +281,7 @@ let openCollection=linkedCollection();
 function showCollection() {
   const list=openCollection;
   openCollection="";
-  if (library.special[`${list}_tested`]?.count) navigate("channels",{filters:{list}});
+  if (watch.collectionIds(list).length) navigate("channels",{filters:{list}});
   else if (list==="telugu") navigate("channels",{filters:{language:"Telugu"}});
   else {navigate("channels");notice("This collection is unavailable in the current library.");}
 }
@@ -303,8 +311,8 @@ async function load(onDevice = false, background = false) {
     if (!data?.special?.all || !data.total_channels) throw new Error("Empty catalog");
     if (!onDevice) watch.store("index", { data, webRoot });
     if (background && library?.generated_at === data.generated_at && library.stations?.sha256===data.stations?.sha256 &&
-        library.special.multilingual_tested?.checked_at===data.special.multilingual_tested?.checked_at &&
-        library.special.telugu_tested?.checked_at===data.special.telugu_tested?.checked_at) {
+        ["multilingual_tested","editions_tested","telugu_tested","documentaries_tested","documentaries_native"]
+          .every(key=>library.special[key]?.checked_at===data.special[key]?.checked_at)) {
       $("status").textContent = "Published · Verified M3U";
     } else display(data, onDevice);
   } catch (e) {
@@ -347,6 +355,8 @@ searchLabel();
 document.querySelector("header").addEventListener("click",onNavigate);
 $("tabs").addEventListener("click",onNavigate);
 function onNavigate(e) {
+  const shortcut=e.target.closest("[data-list]");
+  if (shortcut) return navigate("channels",{filters:{list:shortcut.dataset.list}});
   const next=e.target.closest("[data-tab]");
   if (next) navigate(next.dataset.tab);
 }
@@ -374,6 +384,11 @@ if (native) {
   };
 }
 window.addEventListener("DOMContentLoaded", () => {
+  if (!openCollection) {
+    tab=$("start-page").value || "home";
+    if (tab==="favorites") $("list").value="0";
+    searchLabel();
+  }
   const cache = watch.read("index", null);
   if (cache?.data?.special?.all && (!openCollection || cache.data.special[`${openCollection}_tested`])) {
     webRoot = cache.webRoot;
@@ -381,5 +396,14 @@ window.addEventListener("DOMContentLoaded", () => {
     $("status").textContent = "Cached · Published library";
   }
   load(false, Boolean(library));
-  setInterval(() => { if (!local && !document.hidden) load(false,true); }, 30*60*1000);
+  let refreshTimer;
+  const schedule=()=>{
+    clearInterval(refreshTimer);
+    const minutes=Number($("catalog-refresh").value);
+    if (minutes) refreshTimer=setInterval(() => {
+      if (!local && !document.hidden) load(false,true);
+    },minutes*60000);
+  };
+  $("catalog-refresh").addEventListener("change",schedule);
+  schedule();
 });

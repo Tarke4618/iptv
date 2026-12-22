@@ -3,6 +3,7 @@
 mod catalog;
 mod logos;
 mod player;
+mod updates;
 
 use iptv_aggregator::{BuildOptions, Config, M3UParser, playlist_writer::PUBLIC_ROOT, run_build};
 use serde_json::Value;
@@ -170,6 +171,9 @@ pub fn run() {
         .plugin(player::plugin())
         .invoke_handler(tauri::generate_handler![
             get_app_version,
+            updates::app_build,
+            updates::check_update,
+            updates::install_update,
             build_playlist_cmd,
             refresh_sources,
             load_index,

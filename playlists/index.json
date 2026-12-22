@@ -5,8 +5,8 @@
   "total_channels": 25534,
   "stations": {
     "count": 19203,
-    "bytes": 3488969,
-    "sha256": "5be503bbe658818e80559be12f162ca352f951708f44ec88dd21ffcc5b0cd2dd",
+    "bytes": 3488988,
+    "sha256": "5f708df54a996a7f7fc5e281c11569d6043f00bc2f250e6ae186c7ba7ef688b5",
     "with_backups": 4174,
     "multiple_hosts": 3405
   },
@@ -6994,10 +6994,10 @@
     },
     "documentaries_tested": {
       "title": "Documentaries · Playback tested",
-      "count": 13,
+      "count": 12,
       "path": "special/documentaries_tested.m3u",
       "url": "https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/documentaries_tested.m3u",
-      "checked_at": "2026-12-22T06:30:10+00:00",
+      "checked_at": "2026-12-22T09:55:32+00:00",
       "routes": {
         "vWmOVdLi71ugc_9aoW-iog": [
           2
@@ -7012,12 +7012,9 @@
           0
         ],
         "vRF1m0XRFWVRDkz903uwQg": [
-          0
+          1
         ],
         "5yxSKgROcDMWYyRKlgtAcQ": [
-          0
-        ],
-        "7fW0hfY1oRRX8e50lMgI-A": [
           0
         ],
         "yrGj8K83SVNIY5qSDeu93g": [
@@ -7048,15 +7045,107 @@
         "iCkVRYfukrUWImDyXiwbww": [],
         "vRF1m0XRFWVRDkz903uwQg": [],
         "5yxSKgROcDMWYyRKlgtAcQ": [],
-        "7fW0hfY1oRRX8e50lMgI-A": [],
         "yrGj8K83SVNIY5qSDeu93g": [],
         "21Juuw17Y5MH7iaABf3_zw": [],
         "5Ynr0sMP7Px513nvh2--Rw": [],
         "bYmOckVPob05hcn-7r4MbA": [],
-        "SjM70Ms97a8egoZ92gEVuA": [],
-        "7TIg9gEebU1uWTAnPHNweQ": []
+        "SjM70Ms97a8egoZ92gEVuA": [
+          "Italian"
+        ],
+        "7TIg9gEebU1uWTAnPHNweQ": [
+          "Italian"
+        ]
       },
       "titles": {
+        "iCkVRYfukrUWImDyXiwbww": "Nat Geo Predators"
+      }
+    },
+    "documentaries_native": {
+      "title": "Documentaries · Native players",
+      "count": 15,
+      "path": "special/documentaries_native.m3u",
+      "url": "https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/documentaries_native.m3u",
+      "checked_at": "2026-12-22T09:55:32+00:00",
+      "routes": {
+        "D_TzNAA5rd7Q6XiPyMOF6Q": [
+          0
+        ],
+        "QDggM82AF1Q6bArLiznBjQ": [
+          0
+        ],
+        "5SKl1LYR5Ovei2jHXMLgow": [
+          0
+        ],
+        "vWmOVdLi71ugc_9aoW-iog": [
+          2
+        ],
+        "DAbOB9jMoDXHXJxREhIr5Q": [
+          3
+        ],
+        "Nw3RbB937LYy_PWVbXvpDQ": [
+          0
+        ],
+        "iCkVRYfukrUWImDyXiwbww": [
+          0
+        ],
+        "vRF1m0XRFWVRDkz903uwQg": [
+          1
+        ],
+        "5yxSKgROcDMWYyRKlgtAcQ": [
+          0
+        ],
+        "yrGj8K83SVNIY5qSDeu93g": [
+          0
+        ],
+        "21Juuw17Y5MH7iaABf3_zw": [
+          1
+        ],
+        "5Ynr0sMP7Px513nvh2--Rw": [
+          2
+        ],
+        "bYmOckVPob05hcn-7r4MbA": [
+          0
+        ],
+        "SjM70Ms97a8egoZ92gEVuA": [
+          0
+        ],
+        "7TIg9gEebU1uWTAnPHNweQ": [
+          0
+        ]
+      },
+      "languages": {
+        "D_TzNAA5rd7Q6XiPyMOF6Q": [
+          "English"
+        ],
+        "QDggM82AF1Q6bArLiznBjQ": [
+          "English"
+        ],
+        "5SKl1LYR5Ovei2jHXMLgow": [
+          "English"
+        ],
+        "vWmOVdLi71ugc_9aoW-iog": [
+          "English"
+        ],
+        "DAbOB9jMoDXHXJxREhIr5Q": [],
+        "Nw3RbB937LYy_PWVbXvpDQ": [],
+        "iCkVRYfukrUWImDyXiwbww": [],
+        "vRF1m0XRFWVRDkz903uwQg": [],
+        "5yxSKgROcDMWYyRKlgtAcQ": [],
+        "yrGj8K83SVNIY5qSDeu93g": [],
+        "21Juuw17Y5MH7iaABf3_zw": [],
+        "5Ynr0sMP7Px513nvh2--Rw": [],
+        "bYmOckVPob05hcn-7r4MbA": [],
+        "SjM70Ms97a8egoZ92gEVuA": [
+          "Italian"
+        ],
+        "7TIg9gEebU1uWTAnPHNweQ": [
+          "Italian"
+        ]
+      },
+      "titles": {
+        "D_TzNAA5rd7Q6XiPyMOF6Q": "Discovery Science",
+        "QDggM82AF1Q6bArLiznBjQ": "Discovery Turbo",
+        "5SKl1LYR5Ovei2jHXMLgow": "Sony BBC Earth HD",
         "iCkVRYfukrUWImDyXiwbww": "Nat Geo Predators"
       }
     }
@@ -20856,6 +20945,10 @@
     "Indonesian": [
       "id",
       "ind"
+    ],
+    "Italian": [
+      "it",
+      "ita"
     ],
     "Japanese": [
       "ja",

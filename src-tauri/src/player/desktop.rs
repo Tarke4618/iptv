@@ -254,11 +254,16 @@ impl Player {
         streams: &[Stream],
         low: bool,
         codes: &[String],
+        picture: &str,
         mut notify: impl FnMut(usize, &str, &str),
     ) -> Result<()> {
         let session = self.0.fetch_add(1, Ordering::SeqCst) + 1;
         let mpv = Mpv::new()?;
-        let mut fit = Fit::Smart;
+        let mut fit = match picture {
+            "Fit" => Fit::Contain,
+            "Fill" => Fit::Fill,
+            _ => Fit::Smart,
+        };
         let mut switched = None;
         if !codes.is_empty() {
             mpv.option("alang", &codes.join(","))?;

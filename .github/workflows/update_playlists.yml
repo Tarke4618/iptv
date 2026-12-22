@@ -91,7 +91,7 @@ jobs:
           python3 .github/scripts/telugu.py --publish --readme README.md
 
       - name: Decode switchable audio, language editions and documentary streams
-        timeout-minutes: 9
+        timeout-minutes: 11
         run: |
           python3 tests/test_multilingual.py
           python3 .github/scripts/multilingual.py --readme README.md
