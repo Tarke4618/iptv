@@ -15,14 +15,18 @@ http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8
 http://88.212.7.14/live/discovery_hungary/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.fr@SD" tvg-name="Discovery Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" tvg-country="FR" tvg-language="French" group-title="Entertainment",Discovery Channel [720p]
 http://edge02.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8
-#EXTINF:-1 tvg-id="DiscoveryChannel.no@SD" tvg-name="Discovery Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" tvg-country="NO" tvg-language="Norwegian" group-title="Entertainment",Discovery Channel [1080p]
+#EXTINF:-1 tvg-id="DiscoveryChannel.no@SD" tvg-name="Discovery Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" tvg-country="NO" tvg-language="Norwegian" group-title="Entertainment",Discovery Channel [720p]
 http://edge02.cdn.omxx.net/live/no/no/discovery/discovery_channel_hd/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.us@East" tvg-name="Discovery Channel [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" tvg-country="US" tvg-language="English" group-title="Entertainment",Discovery Channel [Mirror 2] [720p]
 http://212.5.144.156:8080/discovery/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannel.in@HD" tvg-name="Discovery Channel HD" tvg-logo="https://dtil.tmsimg.com/assets/s159106_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="English" group-title="Entertainment",Discovery Channel HD [1080p]
+http://45.251.32.131:8096/DISCOVERY_HD/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.it@SD" tvg-name="Discovery Channel HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" tvg-country="IT" tvg-language="Italian" group-title="Entertainment",Discovery Channel HD [1080p]
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.it@HD" tvg-name="Discovery Channel HD [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" tvg-country="IT" tvg-language="Italian" group-title="Entertainment",Discovery Channel HD [Mirror 2] [1080p]
 http://102.129.186.182:81/discovery/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannel.in@SD" tvg-name="Discovery Channel HD [Mirror 2]" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002E9L1W.png?lock=720x540" tvg-country="IN" tvg-language="English" group-title="Entertainment",Discovery Channel HD [Mirror 2] [480p]
+http://45.251.32.131:8096/DISCOVERY_CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannelLatinAmerica.us@Panregional" tvg-name="Discovery Channel Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" tvg-country="US" tvg-language="Portuguese" group-title="Entertainment",Discovery Channel Latin America
 http://45.171.64.30:6060/play/a032/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannelLatinAmerica.us@South" tvg-name="Discovery Channel Latin America South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" tvg-country="US" tvg-language="Spanish" group-title="Entertainment",Discovery Channel Latin America South
@@ -43,8 +47,6 @@ https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8
 http://38.224.231.176:8000/play/a01j/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us@Colombia" tvg-name="Discovery Kids Latin America Colombia" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png" tvg-country="US" tvg-language="Portuguese" group-title="Kids",Discovery Kids Latin America Colombia
 http://38.134.250.110:8000/play/a003/index.m3u8
-#EXTINF:-1 tvg-id="discovery.kids.latin.america.mexico" tvg-name="Discovery Kids Latin America Mexico" tvg-logo="" tvg-country="US" tvg-language="Portuguese" group-title="Kids",Discovery Kids Latin America Mexico
-http://38.65.175.84:8000/play/a0an/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryScience.us@SD" tvg-name="Discovery Science" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png" tvg-country="US" tvg-language="English" group-title="Science",Discovery Science [720p]
 http://edge02.cdn.omxx.net/live/en/us/unit/science/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryScience.in@SD" tvg-name="Discovery Science" tvg-logo="https://dtil.tmsimg.com/assets/s159107_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="English" group-title="Science",Discovery Science [480p]
@@ -59,8 +61,14 @@ http://45.171.64.30:6060/play/a007/index.m3u8
 http://181.224.200.5:2277/play/a0bj/index.m3u8
 #EXTINF:-1 tvg-id="69" tvg-name="DISCOVERY TURBO" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_201_1729084410_thumb.png" tvg-country="NP" tvg-language="Nepali" group-title="Documentary",DISCOVERY TURBO
 http://maxotts.maxdigitaltv.com/x-media/C89/master.m3u8
+#EXTINF:-1 tvg-id="DiscoveryTurbo.us@SD" tvg-name="Discovery Turbo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Discovery_Turbo_2025.svg/1920px-Discovery_Turbo_2025.svg.png" tvg-country="US" tvg-language="English" group-title="Auto",Discovery Turbo [1080p]
+https://amg00136-wbd-amg00136c57-vizio-us-8927.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="DiscoveryTurbo.it@SD" tvg-name="Discovery Turbo" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Discovery_Turbo_Italy.svg/1920px-Discovery_Turbo_Italy.svg.png" tvg-country="IT" tvg-language="Italian" group-title="Auto",Discovery Turbo [1080p]
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8
+#EXTINF:-1 tvg-id="USBC3600005U9" tvg-name="Discovery Turbo [Mirror 2]" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC3600005U9_20260505T062506SQUARE.png" tvg-country="US" tvg-language="English" group-title="Sports",Discovery Turbo [Mirror 2] [1080p]
+https://jmp2.uk/stvp-USBC3600005U9
+#EXTINF:-1 tvg-id="DiscoveryTurbo.us@SD" tvg-name="Discovery Turbo [Mirror 3]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Discovery_Turbo_2025.svg/1920px-Discovery_Turbo_2025.svg.png" tvg-country="US" tvg-language="English" group-title="Auto",Discovery Turbo [Mirror 3] [720p]
+http://41.205.93.154/ESPNNEWS/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryTurboLatinAmerica.us@Panregional" tvg-name="Discovery Turbo Latin America" tvg-logo="https://i.imgur.com/1pQPxu3.png" tvg-country="US" tvg-language="Spanish" group-title="Auto",Discovery Turbo Latin America
 http://38.134.250.110:8000/play/a01y/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryWorld.us@LatinAmerica" tvg-name="Discovery World" tvg-logo="https://i.imgur.com/yNFmUkE.png" tvg-country="US" tvg-language="Spanish" group-title="Entertainment",Discovery World

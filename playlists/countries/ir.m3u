@@ -15,6 +15,8 @@ https://araxhls.wns.live/hls/stream.m3u8
 https://arkhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="AsilTV.ir@SD" tvg-name="Asil TV" tvg-logo="https://i.imgur.com/gROQqFD.png" tvg-country="IR" tvg-language="Arabic" group-title="Unclassified",Asil TV [480p]
 https://live.asil.tv/asiltv/index.m3u8
+#EXTINF:-1 tvg-id="AssiratTV.ir@SD" tvg-name="Assirat TV" tvg-logo="https://i.imgur.com/ps4Gtj0.png" tvg-country="IR" tvg-language="Arabic" group-title="Religious",Assirat TV [1080p]
+https://softverse.b-cdn.net/Assirat/assiratobs/playlist.m3u8
 #EXTINF:-1 tvg-id="AVAFamily.ir@SD" tvg-name="AVA Family" tvg-logo="" tvg-country="IR" tvg-language="Persian" group-title="Family",AVA Family [1080p]
 https://familyhls.avatv.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="AVASeries.ir@SD" tvg-name="AVA Series" tvg-logo="https://i.imgur.com/8AfAfZE.png" tvg-country="IR" tvg-language="Persian" group-title="Series",AVA Series
@@ -23,8 +25,6 @@ https://avaserieshls.wns.live/hls/stream.m3u8
 https://cafefhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ClassicTV.ir@SD" tvg-name="Classic TV" tvg-logo="" tvg-country="IR" tvg-language="Persian" group-title="Classic",Classic TV
 https://clshls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="DatisTV.ir" tvg-name="Datis TV" tvg-logo="" tvg-country="IR" tvg-language="Persian" group-title="Unclassified",Datis TV
-https://dathls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="DejTV.ir@SD" tvg-name="Dej TV" tvg-logo="" tvg-country="IR" tvg-language="Persian" group-title="Unclassified",Dej TV
 https://rdejhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="FX2.ir@SD" tvg-name="FX TV 2" tvg-logo="" tvg-country="IR" tvg-language="Persian" group-title="Entertainment",FX TV 2
@@ -43,8 +43,6 @@ https://live.presstv.co.uk/hls/ifilmfa.m3u8
 https://live.imamhossaintv.com/live/ih1.m3u8
 #EXTINF:-1 tvg-id="ImamHusseinTV1.iq@SD" tvg-name="Imam Hussein TV 1 [Mirror 2]" tvg-logo="https://i.imgur.com/pDdUvz7.png" tvg-country="IR" tvg-language="Persian" group-title="Religious",Imam Hussein TV 1 [Mirror 2] [1080p]
 http://fa.imamhossaintv.com/live/ih1.m3u8
-#EXTINF:-1 tvg-id="IranJewishTV.ir@SD" tvg-name="Iran Jewish TV" tvg-logo="https://i.ibb.co/JWXs7csN/en.png" tvg-country="IR" tvg-language="Persian" group-title="Religious",Iran Jewish TV [720p]
-http://iran620.com:1935/live/IranJewishTv/playlist.m3u8
 #EXTINF:-1 tvg-id="IRIB1.ir@SD" tvg-name="IRIB 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/IRIBTV1.svg/960px-IRIBTV1.svg.png" tvg-country="IR" tvg-language="Persian" group-title="General",IRIB 1 [480p]
 http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_1/index.m3u8
 #EXTINF:-1 tvg-id="IRIB2.ir@SD" tvg-name="IRIB 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/IRIB_TV2_logo.svg/960px-IRIB_TV2_logo.svg.png" tvg-country="IR" tvg-language="Persian" group-title="General",IRIB 2 [1080p]
@@ -76,8 +74,10 @@ https://uni6rtmp.tulix.tv/ucur1/Payvand/playlist.m3u8
 https://cloud.odysee.live/content/26bcbcc342a5b143578f27dbfaf000201f06e417/master.m3u8
 #EXTINF:-1 tvg-id="PressTV.ir@SD" tvg-name="Press TV [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Press_TV_logo.svg/960px-Press_TV_logo.svg.png" tvg-country="IR" tvg-language="English" group-title="News",Press TV [Mirror 2]
 https://live.presstv.co.uk/hls/presstv.m3u8
-#EXTINF:-1 tvg-id="PressTVFrench.ir@SD" tvg-name="Press TV French" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Press_TV_logo.svg/960px-Press_TV_logo.svg.png" tvg-country="IR" tvg-language="French" group-title="News",Press TV French
-https://live4.presstv.ir/live/smil:presstvfr.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="PressTVFrench.ir@SD" tvg-name="Press TV French" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Press_TV_logo.svg/960px-Press_TV_logo.svg.png" tvg-country="IR" tvg-language="French" group-title="News",Press TV French [480p]
+http://edge02.cdn.omxx.net/live/ir/ir/unit/press_tv/index.m3u8
+#EXTINF:-1 tvg-id="RasoulallahTv.ir@HD" tvg-name="RasoulallahTv" tvg-logo="https://i.imgur.com/Jh5ADee.png" tvg-country="IR" tvg-language="Persian" group-title="Religious",RasoulallahTv [1080p]
+https://avr.host247.net/live/rasoulallahtv/playlist.m3u8
 #EXTINF:-1 tvg-id="SL1.ir@SD" tvg-name="SL 1" tvg-logo="https://i.imgur.com/n9cuM2W.jpg" tvg-country="IR" tvg-language="Persian" group-title="Movies",SL 1
 https://slonehls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="SL2.ir@SD" tvg-name="SL 2" tvg-logo="https://i.imgur.com/BVuUx5R.jpg" tvg-country="IR" tvg-language="Persian" group-title="Movies",SL 2

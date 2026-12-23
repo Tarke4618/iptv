@@ -33,7 +33,7 @@ http://edge02.cdn.omxx.net/live/en/us/unit/freeform/index.m3u8
 http://23.237.104.27:8080/USA_HALLMARK/index.m3u8
 #EXTINF:-1 tvg-id="hallmark.channel" tvg-name="Hallmark Channel" tvg-logo="" tvg-country="US" tvg-language="English" group-title="Family",Hallmark Channel [720p]
 http://4.30.180.36:8420/hallmark/index.m3u8?token=test
-#EXTINF:-1 tvg-id="HallmarkMystery.us@East" tvg-name="Hallmark Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/32/Hallmark_Mystery_2024.svg" tvg-country="US" tvg-language="English" group-title="Family",Hallmark Channel [720p]
+#EXTINF:-1 tvg-id="HallmarkMystery.us@East" tvg-name="Hallmark Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/32/Hallmark_Mystery_2024.svg" tvg-country="US" tvg-language="English" group-title="Family",Hallmark Channel
 http://41.205.93.154/HALLMARK/index.m3u8
 #EXTINF:-1 tvg-id="HBOFamilyLatinAmerica.us@SD" tvg-name="HBO Family Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png" tvg-country="US" tvg-language="Spanish" group-title="Family",HBO Family Latin America
 http://45.171.64.30:6060/play/a00k/index.m3u8
@@ -47,6 +47,8 @@ https://dethich.pw/htvcgiadinh/index.m3u8
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
 #EXTINF:-1 tvg-id="Mixkurdy.iq@HD" tvg-name="Mixkurdy" tvg-logo="https://i.imgur.com/WHeH5i7.png" tvg-country="IQ" tvg-language="Kurdish" group-title="Family",Mixkurdy [1080p]
 https://avr.host247.net/live/Mix-kurdy/playlist.m3u8
+#EXTINF:-1 tvg-id="ONVFamily.vn@SD" tvg-name="ON VFamily" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab20%20-%20ON%20VFamily.png" tvg-country="VN" tvg-language="Vietnamese" group-title="Entertainment;Family",ON VFamily [1080p]
+https://vmttv.dpdns.org/tv360?id=187
 #EXTINF:-1 tvg-id="OSNFamily.ae@SD" tvg-name="OSN Family" tvg-logo="https://i.imgur.com/UHKrdBL.png" tvg-country="AE" tvg-language="English" group-title="Family",OSN Family [720p]
 http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8
 #EXTINF:-1 tvg-id="PositivTV.us@SD" tvg-name="Positiv TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0VIzSua00Fkp3YfEiAsIKjZ6qSysSCEp8Ng&s" tvg-country="US" tvg-language="English" group-title="Family",Positiv TV [1080p]
@@ -57,7 +59,7 @@ http://trn03.bozztv.com/gin-positiv/index.m3u8
 https://rictv.iptv-playoutcenter.de/rictv/rictv-web/chunks.m3u8
 #EXTINF:-1 tvg-id="SevimliTV.uz" tvg-name="Sevimli TV" tvg-logo="https://i.imgur.com/iMwzRlr.png" tvg-country="UZ" tvg-language="Uzbek" group-title="Family",Sevimli TV [1080p]
 https://stream8.cinerama.uz/1017/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 tvg-id="ShowtimeFamilyZone.us@East" tvg-name="Showtime Family Zone" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Showtime_Family_Zone.svg/960px-Showtime_Family_Zone.svg.png" tvg-country="US" tvg-language="English" group-title="Family",Showtime Family Zone [1080p]
+#EXTINF:-1 tvg-id="ShowtimeFamilyZone.us@East" tvg-name="Showtime Family Zone" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Showtime_Family_Zone.svg/960px-Showtime_Family_Zone.svg.png" tvg-country="US" tvg-language="English" group-title="Family",Showtime Family Zone [720p]
 http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8
 #EXTINF:-1 tvg-id="SowetoTV.za@SD" tvg-name="Soweto TV" tvg-logo="https://admango.cdn.mangomolo.com/analytics/uploads/188/654228e5b5.jpg" tvg-country="ZA" tvg-language="English" group-title="Family",Soweto TV [480p]
 https://cdn.freevisiontv.co.za/sttv/smil:soweto.stream.smil/playlist.m3u8
@@ -74,6 +76,8 @@ http://tshift-1.telecoma.tv/sts/index.m3u8
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.44.1%20%28AndroidTV%2F9%29%20HlsWinkPlayer
 #EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.44.1%20%28AndroidTV%2F9%29%20HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8
+#EXTINF:-1 tvg-id="Telenovisa43.do@SD" tvg-name="Telenovisa43" tvg-logo="https://i.imgur.com/iHvf3bR.png" tvg-country="DO" tvg-language="Spanish" group-title="Family;General",Telenovisa43
+https://fox.hostlagarto.com:8081/telenonisa43/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="ThePetCollective.us@US" tvg-name="The Pet Collective" tvg-logo="https://i.imgur.com/yH7n2dF.png" tvg-country="US" tvg-language="English" group-title="Family",The Pet Collective [1080p]
 https://pb-jc9emctsujawo.akamaized.net/playlist.m3u8
 #EXTINF:-1 tvg-id="ThePetCollective.us@Spain" tvg-name="The Pet Collective" tvg-logo="https://i.imgur.com/yH7n2dF.png" tvg-country="US" tvg-language="French" group-title="Family",The Pet Collective [720p]
@@ -110,7 +114,7 @@ https://cdn.freevisiontv.co.za/sttv/smil:tshwane.stream.smil/playlist.m3u8
 https://59d39900ebfb8.streamlock.net/tvfamilia_270p/tvfamilia_270p/playlist.m3u8
 #EXTINF:-1 tvg-id="TVFamille.mq@SD" tvg-name="TV Famille" tvg-logo="https://i.imgur.com/Kbfihk5.png" tvg-country="MQ" tvg-language="French" group-title="Family",TV Famille [720p]
 https://streamer1.streamhost.org/salive/GMItvfh/playlist.m3u8
-#EXTINF:-1 tvg-id="TVSFamilyChannel.us@SD" tvg-name="TVS Family Channel" tvg-logo="https://i.imgur.com/Y3EV3DL.png" tvg-country="US" tvg-language="English" group-title="Family",TVS Family Channel [480p]
+#EXTINF:-1 tvg-id="TVSFamilyChannel.us@SD" tvg-name="TVS Family Channel" tvg-logo="https://i.imgur.com/Y3EV3DL.png" tvg-country="US" tvg-language="English" group-title="Family",TVS Family Channel
 https://rpn.bozztv.com/gusa/gusa-TVSFamilyChannel/index.m3u8
 #EXTINF:-1 tvg-id="STSLove.ru@SD" tvg-name="СТС Love" tvg-logo="https://i.imgur.com/YBVZoDd.png" tvg-country="RU" tvg-language="Russian" group-title="Family",СТС Love
 #EXTVLCOPT:http-user-agent=WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer

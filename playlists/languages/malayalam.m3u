@@ -10,13 +10,13 @@ https://live.newsmpd.com/newsmpd/newsmpd/index.m3u8
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F147.0.0.0%20Safari%2F537.36
 #EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F147.0.0.0%20Safari%2F537.36
 https://fta.ektv.in/live/698/master.m3u8
+#EXTINF:-1 tvg-id="AmritaTV.in" tvg-name="Amrita TV [Mirror 2]" tvg-logo="https://dtil.tmsimg.com/assets/s142632_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",Amrita TV [Mirror 2] [480p]
+https://cdn.pishow.tv/ott/live/225/master.m3u8
 #EXTINF:-1 tvg-id="AnandTV.uk@SD" tvg-name="Anand TV" tvg-logo="https://i.imgur.com/5VOPFzs.png" tvg-country="GB" tvg-language="Malayalam" group-title="General",Anand TV [720p]
 https://live-anandtv.anandmedia.net/anandtvapp/anandtv/index.m3u8
-#EXTINF:-1 tvg-id="Asianet.in" tvg-name="Asianet HD" tvg-logo="https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7408/1782289617408-h.jpg" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",Asianet HD [720p]
-https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/AsianetHD.m3u8
-#EXTINF:-1 tvg-id="Asianet.in@HD" tvg-name="Asianet HD [Mirror 2]" tvg-logo="https://i.imgur.com/Wv7MOzg.png" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",Asianet HD [Mirror 2]
+#EXTINF:-1 tvg-id="Asianet.in@HD" tvg-name="Asianet HD" tvg-logo="https://i.imgur.com/Wv7MOzg.png" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",Asianet HD
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starasianet.smil/chunklist_b1928000.m3u8
-#EXTINF:-1 tvg-id="Asianet.in@HD" tvg-name="Asianet HD [Mirror 3]" tvg-logo="https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7408/1782289617408-h.jpg" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",Asianet HD [Mirror 3] [720p]
+#EXTINF:-1 tvg-id="Asianet.in@HD" tvg-name="Asianet HD [Mirror 2]" tvg-logo="https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7408/1782289617408-h.jpg" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",Asianet HD [Mirror 2] [720p]
 https://listas-m3u8.github.io/iptv/128.19.173.10:8888/ASIANETHD.m3u8
 #EXTINF:-1 tvg-id="AsianetMiddleEast.in" tvg-name="Asianet Middle East" tvg-logo="https://i.imgur.com/du9iZ0s.png" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",Asianet Middle East [720p]
 https://samitaorigin.tangotv.in/ASIANETMIDDLEEAST/SAMITAORIGIN/index.m3u8
@@ -27,16 +27,16 @@ https://samitaorigin.tangotv.in/ASIANETMIDDLEEAST/SAMITAORIGIN/index.m3u8
 https://fta.ektv.in/live/697/master.m3u8
 #EXTINF:-1 tvg-id="AsianetMovies.in@SD" tvg-name="Asianet Movies" tvg-logo="https://i.imgur.com/cps67hs.png" tvg-country="IN" tvg-language="Malayalam" group-title="Movies",Asianet Movies
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8
-#EXTINF:-1 tvg-id="IN800012RO" tvg-name="Asianet-News" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN800012RO_20260623T013616SQUARE.png" tvg-country="IN" tvg-language="Malayalam" group-title="News",Asianet-News [1080p]
-https://jmp2.uk/stvp-IN800012RO
-#EXTINF:-1 tvg-id="AsianetNews.in@SD" tvg-name="Asianet-News [Mirror 2]" tvg-logo="https://dtil.tmsimg.com/assets/s142679_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Malayalam" group-title="News",Asianet-News [Mirror 2] [1080p]
+#EXTINF:-1 tvg-id="AsianetNews.in@SD" tvg-name="Asianet-News" tvg-logo="https://dtil.tmsimg.com/assets/s142679_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Malayalam" group-title="News",Asianet-News [1080p]
 https://asianet-prasarbharati.vgcdn.net/out/v1/4bb23b61ea954a7a9ab0aedc5f71d998/playlist.m3u8
-#EXTINF:-1 tvg-id="AsianetNews.in" tvg-name="Asianet-News [Mirror 3]" tvg-logo="https://dtil.tmsimg.com/assets/s142679_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Malayalam" group-title="News",Asianet-News [Mirror 3] [1080p]
-https://asianet-samsung.vgcdn.net/ptnr-monitoring/vglive-sk-906908/playlist.m3u8
-#EXTINF:-1 tvg-id="BigTV24x7.in@SD" tvg-name="Big TV 24x7" tvg-logo="https://i.postimg.cc/rpHrRxR5/big_tv_malayalam.png" tvg-country="IN" tvg-language="Malayalam" group-title="News",Big TV 24x7 [1080p]
-https://stream.ottlive.co.in/bigtvmalayalam/index.m3u8
-#EXTINF:-1 tvg-id="BigTV24x7.in@SD" tvg-name="Big TV 24x7 [Mirror 2]" tvg-logo="https://yt3.googleusercontent.com/blnfLkIGphkSPHfWy4SVOVyHlrWSAEn2pArAS5wdH7tYmXAFD4dVMGLtSmZr5R5CNl1d2cUuDw=s512-c-k-c0x00ffffff-no-rj" tvg-country="IN" tvg-language="Malayalam" group-title="News",Big TV 24x7 [Mirror 2] [1080p]
+#EXTINF:-1 tvg-id="AsianetNews.in@SD" tvg-name="Asianet-News [Mirror 2]" tvg-logo="https://dtil.tmsimg.com/assets/s142679_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Malayalam" group-title="News",Asianet-News [Mirror 2] [1080p]
+https://asianetnews.vgcdn.net/vglive-sk-917600/playlist.m3u8
+#EXTINF:-1 tvg-id="IN800012RO" tvg-name="Asianet-News [Mirror 3]" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN800012RO_20260623T013616SQUARE.png" tvg-country="IN" tvg-language="Malayalam" group-title="News",Asianet-News [Mirror 3] [1080p]
+https://jmp2.uk/stvp-IN800012RO
+#EXTINF:-1 tvg-id="BigTV24x7.in@SD" tvg-name="Big TV 24x7" tvg-logo="https://yt3.googleusercontent.com/blnfLkIGphkSPHfWy4SVOVyHlrWSAEn2pArAS5wdH7tYmXAFD4dVMGLtSmZr5R5CNl1d2cUuDw=s512-c-k-c0x00ffffff-no-rj" tvg-country="IN" tvg-language="Malayalam" group-title="News",Big TV 24x7 [1080p]
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?&AVS_SSAIID=6a018358bef4d2cefe00ad63
+#EXTINF:-1 tvg-id="BigTV24x7.in@SD" tvg-name="Big TV 24x7 [Mirror 2]" tvg-logo="https://i.postimg.cc/rpHrRxR5/big_tv_malayalam.png" tvg-country="IN" tvg-language="Malayalam" group-title="News",Big TV 24x7 [Mirror 2] [1080p]
+https://stream.ottlive.co.in/bigtvmalayalam/index.m3u8
 #EXTINF:-1 tvg-id="BigTV24x7.in@SD" tvg-name="Big TV 24x7 [Mirror 3]" tvg-logo="https://yt3.googleusercontent.com/blnfLkIGphkSPHfWy4SVOVyHlrWSAEn2pArAS5wdH7tYmXAFD4dVMGLtSmZr5R5CNl1d2cUuDw=s512-c-k-c0x00ffffff-no-rj" tvg-country="IN" tvg-language="Malayalam" group-title="News",Big TV 24x7 [Mirror 3]
 https://d2gvyg6lvauoko.cloudfront.net/230226/bigtvmalyalam/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="CMalayalamTV.ca@SD" tvg-name="C Malayalam TV" tvg-logo="https://i.imgur.com/rpg0bQA.png" tvg-country="CA" tvg-language="Malayalam" group-title="Culture",C Malayalam TV [720p]
@@ -55,15 +55,13 @@ https://mumt04.tangotv.in/m18aqlK4DARSHANATV/index.m3u8
 https://cdn.pishow.tv/ott/live/1453/master.m3u8
 #EXTINF:-1 tvg-id="DarshanaTV.in@SD" tvg-name="Darshana TV [Mirror 3]" tvg-logo="https://dtil.tmsimg.com/assets/s142774_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",Darshana TV [Mirror 3]
 https://yuppparoriglin.akamaized.net/181224/smil:darshanatv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-id="DDMalayalam.in" tvg-name="DD Malayalam" tvg-logo="https://dtil.tmsimg.com/assets/s142791_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",DD Malayalam [480p]
-https://cdn.pishow.tv/ott/live/27/master.m3u8
-#EXTINF:-1 tvg-id="DDMalayalam.in@SD" tvg-name="DD Malayalam [Mirror 2]" tvg-logo="https://i.postimg.cc/BZjmjJJs/DD-Malayalam.png" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",DD Malayalam [Mirror 2] [480p]
+#EXTINF:-1 tvg-id="DDMalayalam.in@SD" tvg-name="DD Malayalam" tvg-logo="https://i.postimg.cc/BZjmjJJs/DD-Malayalam.png" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",DD Malayalam [480p]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F147.0.0.0%20Safari%2F537.36
 #EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F147.0.0.0%20Safari%2F537.36
 https://fta.ektv.in/live/680/master.m3u8
-#EXTINF:-1 tvg-id="DDMalayalam.in" tvg-name="DD Malayalam [Mirror 3]" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD%20Malayalam.png" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",DD Malayalam [Mirror 3] [480p]
-https://d2lk5u59tns74c.cloudfront.net/out/v1/c313674ffced4c9a90f1bba436df2b9b/index.m3u8
+#EXTINF:-1 tvg-id="DDMalayalam.in" tvg-name="DD Malayalam [Mirror 2]" tvg-logo="https://dtil.tmsimg.com/assets/s142791_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",DD Malayalam [Mirror 2] [480p]
+https://cdn.pishow.tv/ott/live/27/master.m3u8
 #EXTINF:-1 tvg-id="DrishyaTV.in@SD" tvg-name="Drishya TV" tvg-logo="https://play-lh.googleusercontent.com/P1gCOSlZjwEzxi6wy4zcvqYwBf6SdTXiGhnuIAIW8lNu9Ka-v28vXz2vUFqwFXQH6mCeFkQdphJVjYK0Qj30hQ=w240-h480-rw" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",Drishya TV [480p]
 https://live.skystream.in/live/drishya5060/index.m3u8
 #EXTINF:-1 tvg-id="DrisyaTV.in@SD" tvg-name="Drisya TV" tvg-logo="https://play-lh.googleusercontent.com/8O2ugQ2n4Y3Mt8j4sfTd52RizgIJwbu7U1mtF3Fk1hDbXc3yIGgvFqriLoO2InOX0ajgwaITdnGJV_w6HRac0Q" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",Drisya TV [1080p]
@@ -75,7 +73,7 @@ https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccda
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F147.0.0.0%20Safari%2F537.36
 #EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F147.0.0.0%20Safari%2F537.36
 https://fta.ektv.in/live/704/master.m3u8
-#EXTINF:-1 tvg-id="HarvestTV.in@SD" tvg-name="Harvest TV" tvg-logo="https://i.imgur.com/Aoq6mpT.png" tvg-country="IN" tvg-language="Malayalam" group-title="Religious",Harvest TV [720p]
+#EXTINF:-1 tvg-id="HarvestTV.in" tvg-name="Harvest TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Harvest-TV-High-Res-Logo-transparent.png" tvg-country="IN" tvg-language="Malayalam" group-title="Religious",Harvest TV [720p]
 https://samitaorigin.tangotv.in/HARVESTTV24X7/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="HarvestTV.in@SD" tvg-name="Harvest TV [Mirror 2]" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_HARVEST_TV_24X7/images/LOGO_HD/image.png" tvg-country="IN" tvg-language="Malayalam" group-title="Religious",Harvest TV [Mirror 2] [720p]
 https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvesttvlive1/bbb19eae240ec100af921d511efc86a0.sdp/index.m3u8
@@ -108,13 +106,13 @@ https://samitaorigin.tangotv.in/KAIRALIARABIA/SAMITAORIGIN/index.m3u8
 https://mumt01.tangotv.in/O5aw8Zn3KAIRALINEWS/index.m3u8
 #EXTINF:-1 tvg-id="KairaliNews.in@SD" tvg-name="Kairali News [Mirror 2]" tvg-logo="https://dtil.tmsimg.com/assets/s143246_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Malayalam" group-title="News",Kairali News [Mirror 2] [480p]
 https://cdn.pishow.tv/ott/live/1469/master.m3u8
-#EXTINF:-1 tvg-id="KairaliTV.in@SD" tvg-name="Kairali TV" tvg-logo="https://dtil.tmsimg.com/assets/s143247_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Malayalam" group-title="General",Kairali TV [720p]
+#EXTINF:-1 tvg-id="KairaliTV.in" tvg-name="Kairali TV" tvg-logo="https://dtil.tmsimg.com/assets/s143247_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Malayalam" group-title="General",Kairali TV [720p]
 https://streams.tangotv.in/KAIRALI/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="KairaliTV.in@SD" tvg-name="Kairali TV [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/6/6e/Kairali_TV.svg/500px-Kairali_TV.svg.png" tvg-country="IN" tvg-language="Malayalam" group-title="General",Kairali TV [Mirror 2] [720p]
 https://mumt01.tangotv.in/O5aw8Zn3KAIRALI/index.m3u8
 #EXTINF:-1 tvg-id="KairaliWe.in@SD" tvg-name="Kairali We" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_KAIRALI_WE/images/LOGO_HD/image.png" tvg-country="IN" tvg-language="Malayalam" group-title="Movies",Kairali We [720p]
 https://mumt01.tangotv.in/O5aw8Zn3WETV/index.m3u8
-#EXTINF:-1 tvg-id="KairaliWe.in@SD" tvg-name="Kairali We [Mirror 2]" tvg-logo="https://dtil.tmsimg.com/assets/s143248_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Malayalam" group-title="Movies",Kairali We [Mirror 2] [720p]
+#EXTINF:-1 tvg-id="KairaliWe.in" tvg-name="Kairali We [Mirror 2]" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/We%20TV.png" tvg-country="IN" tvg-language="Malayalam" group-title="Movies",Kairali We [Mirror 2] [720p]
 https://streams.tangotv.in/WETV/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="KairaliWe.in@SD" tvg-name="Kairali We [Mirror 3]" tvg-logo="https://dtil.tmsimg.com/assets/s143248_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Malayalam" group-title="Movies",Kairali We [Mirror 3] [480p]
 https://cdn.pishow.tv/ott/live/1530/master.m3u8
@@ -131,6 +129,8 @@ https://d1msejlow1t3l4.cloudfront.net/fta/kappatv/playlist.m3u8
 https://cdn.pishow.tv/ott/live/1123/master.m3u8
 #EXTINF:-1 tvg-id="KasargodVision.in@SD" tvg-name="Kasargod Vision" tvg-logo="https://coakerala.com/wp-content/uploads/2014/11/KSD-VISION-district-channel.jpg" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",Kasargod Vision [480p]
 https://live.skystream.in/live/kasaragodvsn/index.m3u8
+#EXTINF:-1 tvg-id="450" tvg-name="KCL TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1787983909.webp" tvg-country="IN" tvg-language="Malayalam" group-title="News",KCL TV
+https://kcltv.livebox.co.in/kclhls/live.m3u8
 #EXTINF:-1 tvg-id="KCNKasargod.in@SD" tvg-name="KCN Kasargod" tvg-logo="https://play-lh.googleusercontent.com/sfxGAj8et5iKbygQ7Plp6gSvsvLodM4b7HU0K_1dx_etJMo3FUEIkf0z7KdWTEb-Gwhx5Vz9bQjpB8g_oz6jry0=w240-h480" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",KCN Kasargod [480p]
 https://live.skystream.in/live/kcnksrgod/index.m3u8
 #EXTINF:-1 tvg-id="222" tvg-name="KCN TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1797669051_WhatsApp%20Image%202026-12-19%20at%201.51.10%20PM.jpeg" tvg-country="IN" tvg-language="Malayalam" group-title="Tamil Nadu Channels",KCN TV [480p]
@@ -139,9 +139,9 @@ https://y53ryqyq.tamilstreams.com/dkrZtw2M/kcn-tv/index.m3u8
 https://live.skystream.in/live/krlatoday/index.m3u8
 #EXTINF:-1 tvg-id="KeralaVision.in@SD" tvg-name="Kerala Vision" tvg-logo="https://i.imgur.com/SWNjyyp.png" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",Kerala Vision [480p]
 https://cdn.pishow.tv/ott/live/243/master.m3u8
-#EXTINF:-1 tvg-id="KeralaVision.in@SD" tvg-name="Kerala Vision [Mirror 2]" tvg-logo="https://i.imgur.com/SWNjyyp.png" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",Kerala Vision [Mirror 2] [720p]
+#EXTINF:-1 tvg-id="KeralaVision.in" tvg-name="Kerala Vision [Mirror 2]" tvg-logo="https://i.imgur.com/SWNjyyp.png" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",Kerala Vision [Mirror 2] [720p]
 https://samitaorigin.tangotv.in/KERALAVISION/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="KiteVicters.in@SD" tvg-name="KITE Victers (Kerala)" tvg-logo="https://i.imgur.com/kj4OEsb.png" tvg-country="IN" tvg-language="Malayalam" group-title="Education",KITE Victers (Kerala) [1080p]
+#EXTINF:-1 tvg-id="KiteVicters.in@SD" tvg-name="Kite Victers" tvg-logo="https://i.imgur.com/kj4OEsb.png" tvg-country="IN" tvg-language="Malayalam" group-title="Education",Kite Victers [1080p]
 https://932y4x26ljv8-hls-live.5centscdn.com/victers/tv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="MalabarChannelLive.in@SD" tvg-name="Malabar Channel Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSPFzHWrn0TmwqUhDbAOQkqLanx7qh-VSfeqLWub6NTQ&s=10" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",Malabar Channel Live [720p]
 http://cloud.logichost.in:1935/live/malabarnews/index.m3u8
@@ -149,26 +149,24 @@ http://cloud.logichost.in:1935/live/malabarnews/index.m3u8
 http://cloud.logichost.in:1935/live/mplus/index.m3u8
 #EXTINF:-1 tvg-id="MalappuramCableVision.in@SD" tvg-name="Malappuram Cable Vision" tvg-logo="https://cdn.aptoide.com/imgs/f/c/d/fcdcdfe7f3ced7623f252e9ea0080374_icon.png" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",Malappuram Cable Vision [1080p]
 http://cloud.logichost.in:1935/live/mcvlive/playlist.m3u8
-#EXTINF:-1 tvg-id="464" tvg-name="Manorama News" tvg-logo="https://dtil.tmsimg.com/assets/s159016_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Malayalam" group-title="News",Manorama News [720p]
-https://streams.tangotv.in/MANORAMANEWSNORTH/ORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="ManoramaNews.in" tvg-name="Manorama News [Mirror 2]" tvg-logo="https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/ManoramaNews_Transparent_51fe619b-b5fb-43ab-b231-63f2a6b39950.png" tvg-country="IN" tvg-language="Malayalam" group-title="News",Manorama News [Mirror 2] [720p]
+#EXTINF:-1 tvg-id="ManoramaNews.in@SD" tvg-name="Manorama News" tvg-logo="https://dtil.tmsimg.com/assets/s159016_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Malayalam" group-title="News",Manorama News [720p]
 https://mmtvnews1.akamaized.net/v1/master/673630b269b766886555eebfddd4f27f3de3ab50/mmtvNewsCampaign1/index.m3u8
+#EXTINF:-1 tvg-id="ManoramaNews.in" tvg-name="Manorama News [Mirror 2]" tvg-logo="https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/ManoramaNews_Transparent_51fe619b-b5fb-43ab-b231-63f2a6b39950.png" tvg-country="IN" tvg-language="Malayalam" group-title="News",Manorama News [Mirror 2] [720p]
+https://streams.tangotv.in/MANORAMANEWSNORTH/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="ManoramaNews.in@SD" tvg-name="Manorama News [Mirror 3]" tvg-logo="https://dtil.tmsimg.com/assets/s159016_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Malayalam" group-title="News",Manorama News [Mirror 3]
 https://segment.yuppcdn.net/240122/manoramanews/playlist.m3u8
 #EXTINF:-1 tvg-id="MathrubhumiNews.in@SD" tvg-name="Mathrubhumi News" tvg-logo="https://i.imgur.com/diQftzP.png" tvg-country="IN" tvg-language="Malayalam" group-title="News",Mathrubhumi News [1080p]
 https://dn5yap910rvbg.cloudfront.net/live/mbnews/master.m3u8
-#EXTINF:-1 tvg-id="466" tvg-name="Mathrubhumi News [Mirror 2]" tvg-logo="https://dtil.tmsimg.com/assets/s143309_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Malayalam" group-title="News",Mathrubhumi News [Mirror 2] [720p]
-https://streams.tangotv.in/MATHRUBHUMINEWS/ORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="MathrubhumiNews.in@SD" tvg-name="Mathrubhumi News [Mirror 3]" tvg-logo="https://dtil.tmsimg.com/assets/s143309_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Malayalam" group-title="News",Mathrubhumi News [Mirror 3]
+#EXTINF:-1 tvg-id="MathrubhumiNews.in@SD" tvg-name="Mathrubhumi News [Mirror 2]" tvg-logo="https://dtil.tmsimg.com/assets/s143309_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Malayalam" group-title="News",Mathrubhumi News [Mirror 2]
 https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/mathrubhuminews_nim_https/110322/mathrubhuminews/playlist.m3u8
-#EXTINF:-1 tvg-id="MazhavilManorama.in@HD" tvg-name="Mazhavil Manorama HD" tvg-logo="https://i.imgur.com/fjgzW20.png" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",Mazhavil Manorama HD [1080p]
+#EXTINF:-1 tvg-id="MazhavilManorama.in" tvg-name="Mazhavil Manorama HD" tvg-logo="https://dtil.tmsimg.com/assets/s147769_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",Mazhavil Manorama HD [1080p]
+https://cdn.pishow.tv/ott/live/1129/master.m3u8
+#EXTINF:-1 tvg-id="MazhavilManorama.in@HD" tvg-name="Mazhavil Manorama HD [Mirror 2]" tvg-logo="https://i.imgur.com/fjgzW20.png" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",Mazhavil Manorama HD [Mirror 2] [1080p]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F147.0.0.0%20Safari%2F537.36
 #EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F147.0.0.0%20Safari%2F537.36
 https://fta.ektv.in/live/245/master.m3u8
-#EXTINF:-1 tvg-id="MazhavilManorama.in" tvg-name="Mazhavil Manorama HD [Mirror 2]" tvg-logo="https://dtil.tmsimg.com/assets/s147769_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",Mazhavil Manorama HD [Mirror 2] [1080p]
-https://cdn.pishow.tv/ott/live/1129/master.m3u8
-#EXTINF:-1 tvg-id="MazhavilManorama.in" tvg-name="Mazhavil Manorama HD [Mirror 3]" tvg-logo="https://dtil.tmsimg.com/assets/s147769_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",Mazhavil Manorama HD [Mirror 3] [1080p]
+#EXTINF:-1 tvg-id="MazhavilManorama.in@HD" tvg-name="Mazhavil Manorama HD [Mirror 3]" tvg-logo="https://dtil.tmsimg.com/assets/s147769_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",Mazhavil Manorama HD [Mirror 3] [1080p]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F147.0.0.0%20Safari%2F537.36
 #EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F147.0.0.0%20Safari%2F537.36
@@ -187,7 +185,7 @@ https://live.skystream.in/live/nattuvartha5945/tracks-v1a1/mono.m3u8
 https://live.skystream.in/live/newvision2924/index.m3u8
 #EXTINF:-1 tvg-id="news.malayalam" tvg-name="News Malayalam" tvg-logo="https://d2aqhkzukipl76.cloudfront.net/news-malayalam/logo/News_Malayalam_400x200.png" tvg-country="IN" tvg-language="Malayalam" group-title="News",News Malayalam [1080p]
 https://vglivessai.akamaized.net/ptnr-lg/title-News_Malayalam_LGIndia/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/23b1b63f-0419-4eb7-8816-d502a77d3f50/index.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNT]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.live=[CONTENT_LIVE]&ads.resolution=[RESOLUTION]&ads.webosversion=[WEBOS_VERSION]&ads.firmwareversion=[FIRMWARE_VERSION]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.parentalControls=[PCS]&ads.givn=[NONCE]&ads.xdid=[XDID]&ads.xdmodel=[XDMODEL]
-#EXTINF:-1 tvg-id="NewsMalayalam24x7.in" tvg-name="News Malayalam 24x7" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/NM-Logo_2000_X_1125_Transpharent.png" tvg-country="IN" tvg-language="Malayalam" group-title="News",News Malayalam 24x7 [1080p]
+#EXTINF:-1 tvg-id="NewsMalayalam24x7.in@SD" tvg-name="News Malayalam 24x7" tvg-logo="https://dtil.tmsimg.com/assets/s166320_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Malayalam" group-title="News",News Malayalam 24x7 [1080p]
 https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cdb96065-b754-4c59-93c0-fe73f482439e/index.m3u8
 #EXTINF:-1 tvg-id="NewsMalayalam24x7.in@SD" tvg-name="News Malayalam 24x7 [Mirror 2]" tvg-logo="https://dtil.tmsimg.com/assets/s166320_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Malayalam" group-title="News",News Malayalam 24x7 [Mirror 2] [480p]
 https://cdn.pishow.tv/ott/live/1629/master.m3u8
@@ -205,14 +203,16 @@ https://live.skystream.in/live/newmedia2924/index.m3u8
 https://stream.logichost.in/NTV/live/chunklist_w833817414.m3u8
 #EXTINF:-1 tvg-id="PottaDivineTVUSA.us@SD" tvg-name="Potta-Divine TV USA" tvg-logo="https://i.imgur.com/Yx0AnLW.png" tvg-country="US" tvg-language="Malayalam" group-title="Religious",Potta-Divine TV USA [480p]
 https://playout7multirtmp.tulix.tv/live21/Stream1/playlist.m3u8
-#EXTINF:-1 tvg-id="PowervisionTV.in" tvg-name="Powervision TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/POWER-VISION-Logo_2000_X_1125_Transpharent.png" tvg-country="IN" tvg-language="Malayalam" group-title="Religious",Powervision TV [1080p]
+#EXTINF:-1 tvg-id="PowervisionTV.in@SD" tvg-name="Powervision TV" tvg-logo="https://dtil.tmsimg.com/assets/s143670_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Malayalam" group-title="Religious",Powervision TV [1080p]
+https://mumbai-edge.smartplaytv.in/PowerVision/index.m3u8
+#EXTINF:-1 tvg-id="PowervisionTV.in" tvg-name="Powervision TV [Mirror 2]" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/POWER-VISION-Logo_2000_X_1125_Transpharent.png" tvg-country="IN" tvg-language="Malayalam" group-title="Religious",Powervision TV [Mirror 2] [1080p]
 https://dksfwd26nz1.cloudfront.net/master.m3u8
-#EXTINF:-1 tvg-id="PowranMedia.in@SD" tvg-name="Powran Media" tvg-logo="https://i.ibb.co/XrBb1DNZ/1000153157.png" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",Powran Media [720p]
-https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8
 #EXTINF:-1 tvg-id="PravasiChannel.in@SD" tvg-name="Pravasi Channel" tvg-logo="https://i.imgur.com/1dHarb7.png" tvg-country="IN" tvg-language="Malayalam" group-title="Unclassified",Pravasi Channel [1080p]
 https://m6gdavepdn93-hls-live.5centscdn.com/pravasi/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="489" tvg-name="Pulari TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1789368229.webp" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",Pulari TV
 https://royalstarindia.co.in/pularitv_hls/pularitv.m3u8
+#EXTINF:-1 tvg-id="PulariTV.in@SD" tvg-name="Pulari TV [Mirror 2]" tvg-logo="https://i.imgur.com/v5urG30.png" tvg-country="IN" tvg-language="Malayalam" group-title="Entertainment",Pulari TV [Mirror 2] [1080p]
+https://mumbai-edge.smartplaytv.in/PulariTV/index.m3u8
 #EXTINF:-1 tvg-id="RajMusixMalayalam.in" tvg-name="Raj Musix Malayalam" tvg-logo="https://dtil.tmsimg.com/assets/s143706_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Malayalam" group-title="Music",Raj Musix Malayalam [720p]
 https://mumt04.tangotv.in/m18aqlK4RAJMUSIXMALAYALAM/index.m3u8
 #EXTINF:-1 tvg-id="RajMusixMalayalam.in@SD" tvg-name="Raj Musix Malayalam [Mirror 2]" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RAJ_MUSIX_MALAYALAM/images/LOGO_HD/image.png" tvg-country="IN" tvg-language="Malayalam" group-title="Music",Raj Musix Malayalam [Mirror 2] [480p]

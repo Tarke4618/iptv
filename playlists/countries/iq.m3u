@@ -30,8 +30,6 @@ https://app-live.org/live/3268334b/index.m3u8
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Fodysee.com%2F
 #EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Fodysee.com%2F
 https://cloud.odysee.live/content/f92670235a1ce2bce4cf77671cc4dcc2188baa1d/master.m3u8
-#EXTINF:-1 tvg-id="AVAMedia.iq@HD" tvg-name="AVA Media" tvg-logo="https://github.com/user-attachments/assets/a9259f18-b9f2-4aa0-86f0-8fba1f343e69" tvg-country="IQ" tvg-language="Kurdish" group-title="Unclassified",AVA Media
-http://hlspackager.akamaized.net/live/DB/AVA_TV/HLS/AVA_TV-avc1_2500000=10002,mp4a_128000=20000.m3u8
 #EXTINF:-1 tvg-id="AvarTV.iq@HD" tvg-name="Avar TV" tvg-logo="https://i.imgur.com/JazFBkW.jpeg" tvg-country="IQ" tvg-language="Kurdish" group-title="Unclassified",Avar TV [1080p]
 https://avr.host247.net/live/AvarTv/playlist.m3u8
 #EXTINF:-1 tvg-id="BeitolAbbasTVChannel.iq@SD" tvg-name="BeitolAbbas TV Channel" tvg-logo="https://i.imgur.com/s8PfUQy.png" tvg-country="IQ" tvg-language="Arabic" group-title="Religious",BeitolAbbas TV Channel [1080p]
@@ -62,9 +60,9 @@ http://live.al-zahratv.com/live/playlist.m3u8
 http://live.imamhossaintv.com/live/ih6.m3u8
 #EXTINF:-1 tvg-id="IraqFuture.iq@SD" tvg-name="Iraq Future" tvg-logo="https://i.imgur.com/Z7woTe5.png" tvg-country="IQ" tvg-language="Arabic" group-title="General",Iraq Future [480p]
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_040/Stream/playlist.m3u8
-#EXTINF:-1 tvg-id="IshtarTV.iq@SD" tvg-name="Ishtar TV" tvg-logo="https://i.imgur.com/qzApokm.png" tvg-country="IQ" tvg-language="Assyrian Neo-aramaic" group-title="Culture",Ishtar TV [1080p]
+#EXTINF:-1 tvg-id="IshtarTV.iq@SD" tvg-name="Ishtar TV SD" tvg-logo="https://i.imgur.com/qzApokm.png" tvg-country="IQ" tvg-language="Assyrian Neo-aramaic" group-title="Culture;Music;Religious",Ishtar TV SD [1080p]
 https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8
-#EXTINF:-1 tvg-id="KarbalaDocumentary.iq@HD" tvg-name="Karbala Documentary" tvg-logo="https://www.karbala-tv.iq/documentary/static/img/logo.png" tvg-country="IQ" tvg-language="Arabic" group-title="Documentary",Karbala Documentary
+#EXTINF:-1 tvg-id="KarbalaDocumentary.iq@HD" tvg-name="Karbala Documentary" tvg-logo="https://www.karbala-tv.iq/documentary/static/img/logo.png" tvg-country="IQ" tvg-language="Arabic" group-title="Documentary;Religious",Karbala Documentary
 https://ktvlive.online/stream/hls/ch3.m3u8
 #EXTINF:-1 tvg-id="KurdChannel.iq@SD" tvg-name="Kurd Channel" tvg-logo="https://i.imgur.com/xPwzad9.png" tvg-country="IQ" tvg-language="Kurdish" group-title="Unclassified",Kurd Channel
 https://kurdchhls.wns.live/hls/stream.m3u8
@@ -102,8 +100,6 @@ https://hlspackager.akamaized.net/live/DB/RUDAW/HLS/RUDAW.m3u8
 https://live.samarra.tv/samarra/ngrp:live_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="ShamsTV.iq@SD" tvg-name="Shams TV" tvg-logo="https://www.semakurd.net/sites/default/files/imagecache/400xY/shemis-tv.jpg" tvg-country="IQ" tvg-language="Arabic" group-title="News",Shams TV [1080p]
 https://stream.shams.tv/hls/stream.m3u8
-#EXTINF:-1 tvg-id="UTV.iq@SD" tvg-name="UTV" tvg-logo="https://i.imgur.com/9qFHjnu.png" tvg-country="IQ" tvg-language="Arabic" group-title="Unclassified",UTV [1080p]
-https://utviraqi-live.lg.mncdn.com/utviraqi-live/64c80359/index.m3u8
 #EXTINF:-1 tvg-id="WaarTV.iq@SD" tvg-name="Waar TV" tvg-logo="https://i.imgur.com/rK0y02d.png" tvg-country="IQ" tvg-language="Kurdish" group-title="Unclassified",Waar TV [1080p]
 https://hlspackager.akamaized.net/live/DB/WAAR_HD/HLS/WAAR_HD.m3u8
 #EXTINF:-1 tvg-id="WaarTV.iq@SD" tvg-name="Waar TV [Mirror 2]" tvg-logo="https://i.imgur.com/rK0y02d.png" tvg-country="IQ" tvg-language="Kurdish" group-title="Unclassified",Waar TV [Mirror 2]

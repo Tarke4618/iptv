@@ -1,8 +1,12 @@
 #EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz"
 #EXTINF:-1 tvg-id="AntikInfoTV.sk@HD" tvg-name="Antik Info TV" tvg-logo="https://i.imgur.com/Q0qL60o.png" tvg-country="SK" tvg-language="Slovak" group-title="News",Antik Info TV
 https://dash4.antik.sk/live/test_infokanal_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="ducktv.sk@HD" tvg-name="ducktv HD" tvg-logo="https://i.imgur.com/gRFQ35W.png" tvg-country="SK" tvg-language="English" group-title="Kids",ducktv HD
-https://dash3.antik.sk/live/duck_tv/index.m3u8
+#EXTINF:-1 tvg-id="ducktv.sk@SD" tvg-name="ducktv HD" tvg-logo="https://i.imgur.com/gRFQ35W.png" tvg-country="SK" tvg-language="English" group-title="Kids",ducktv HD [720p]
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=13168
+#EXTINF:-1 tvg-id="ducktv.sk@SD" tvg-name="ducktv HD [Mirror 2]" tvg-logo="https://i.imgur.com/gRFQ35W.png" tvg-country="SK" tvg-language="English" group-title="Kids",ducktv HD [Mirror 2] [720p]
+https://mmm-dk.otteravision.com/DexaYJdJXkLqFxTK_DuckTVHDSAMS/DuckTVHDSAMS.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="ducktv.sk@SD" tvg-name="ducktv HD [Mirror 3]" tvg-logo="https://i.imgur.com/BKoAJZV.jpeg" tvg-country="SK" tvg-language="English" group-title="Kids",ducktv HD [Mirror 3] [720p]
+https://d6lk10bkdgfae.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="ducktvPLUS.sk@SD" tvg-name="ducktv PLUS" tvg-logo="https://i.imgur.com/RFhxfOx.png" tvg-country="SK" tvg-language="Slovak" group-title="Kids",ducktv PLUS
 https://dash3.antik.sk/live/test_duck_plus/playlist.m3u8
 #EXTINF:-1 tvg-id="Dvojka.sk@SD" tvg-name="Dvojka" tvg-logo="https://i.imgur.com/ft10wQn.png" tvg-country="SK" tvg-language="Slovak" group-title="Documentary",Dvojka

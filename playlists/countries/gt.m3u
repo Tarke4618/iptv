@@ -13,7 +13,7 @@ http://168.196.127.137:6001/play/a064/index.m3u8
 https://tv91.hostingnuclear.com:19360/intercable/intercable.m3u8
 #EXTINF:-1 tvg-id="Canal3.gt@SD" tvg-name="Canal 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Canal3Guatemala%282022Logo%29.webp/1280px-Canal3Guatemala%282022Logo%29.webp.png" tvg-country="GT" tvg-language="Spanish" group-title="General",Canal 3
 http://181.119.177.253:8000/play/a03o/index.m3u8
-#EXTINF:-1 tvg-id="Canal30TVBethel.gt@SD" tvg-name="Canal 30 TV Bethel" tvg-logo="https://i.imgur.com/PP4U1JL.png" tvg-country="GT" tvg-language="Spanish" group-title="Religious",Canal 30 TV Bethel
+#EXTINF:-1 tvg-id="Canal30TVBethel.gt@SD" tvg-name="Canal 30 TV Bethel" tvg-logo="https://i.imgur.com/PP4U1JL.png" tvg-country="GT" tvg-language="Spanish" group-title="Religious",Canal 30 TV Bethel [720p]
 https://s.emisoras.tv:8081/canal30tvbethel/index.m3u8
 #EXTINF:-1 tvg-id="Canal7.gt@SD" tvg-name="Canal 7" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/05/Canal_7_Guatemala_2022.png" tvg-country="GT" tvg-language="Spanish" group-title="General",Canal 7
 http://181.119.177.253:8000/play/a03n/index.m3u8
@@ -39,7 +39,9 @@ http://173.249.60.54/hls/jubilotv.m3u8
 https://cdn.streamhispanatv.net:3011/live/mastvgtlive.m3u8
 #EXTINF:-1 tvg-id="MaxivisionTV.gt@SD" tvg-name="Maxivisión TV" tvg-logo="https://i.imgur.com/UC8WrEN.jpg" tvg-country="GT" tvg-language="Spanish" group-title="Entertainment",Maxivisión TV [1080p]
 https://video03.logicahost.com.br/maxivisiontv/maxivisiontv/playlist.m3u8
-#EXTINF:-1 tvg-id="PenielKY.gt@SD" tvg-name="Peniel Kids & Young" tvg-logo="https://i.imgur.com/YtPRKmS.png" tvg-country="GT" tvg-language="Spanish" group-title="Religious",Peniel Kids & Young [480p]
+#EXTINF:-1 tvg-id="NimTV.gt@SD" tvg-name="Nim TV" tvg-logo="https://i.imgur.com/mBNOSzl.png" tvg-country="GT" tvg-language="Spanish" group-title="General",Nim TV
+https://cdn.streamhispanatv.net:3210/live/nimtvgtlive.m3u8
+#EXTINF:-1 tvg-id="PenielKY.gt@SD" tvg-name="Peniel K&Y" tvg-logo="https://i.imgur.com/YtPRKmS.png" tvg-country="GT" tvg-language="Spanish" group-title="Religious",Peniel K&Y [480p]
 https://s.emisoras.tv:8081/penielkids/index.m3u8
 #EXTINF:-1 tvg-id="PenielMusical.gt@SD" tvg-name="Peniel Musical" tvg-logo="https://i.imgur.com/IFQbGEf.png" tvg-country="GT" tvg-language="Spanish" group-title="Religious",Peniel Musical [480p]
 https://s.emisoras.tv:8081/penielmusical/index.m3u8
@@ -53,6 +55,8 @@ https://5e85d90130e77.streamlock.net/6006/6006/playlist.m3u8
 http://45.166.93.156:9999/play/a0ff/index.m3u8
 #EXTINF:-1 tvg-id="RhemaTV.gt@SD" tvg-name="Rhema TV [Mirror 3]" tvg-logo="https://i.imgur.com/5o821rT.png" tvg-country="GT" tvg-language="Spanish" group-title="Religious",Rhema TV [Mirror 3]
 http://45.171.64.30:6060/play/a04k/index.m3u8
+#EXTINF:-1 tvg-id="SASTV.gt@SD" tvg-name="SAS TV" tvg-logo="https://i.imgur.com/VShjB3o.png" tvg-country="GT" tvg-language="Spanish" group-title="Entertainment",SAS TV
+https://cdn.streamhispanatv.net:3390/live/sastvgtlive.m3u8
 #EXTINF:-1 tvg-id="SILTV.gt@SD" tvg-name="SIL TV" tvg-logo="https://i.imgur.com/tWZXRVu.png" tvg-country="GT" tvg-language="Spanish" group-title="General",SIL TV [720p]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome
 #EXTVLCOPT:http-referrer=https://www.facebook.com/Siltv32
@@ -71,7 +75,7 @@ https://5ca9af4645e15.streamlock.net/mayas/videomayas/playlist.m3u8
 https://cdn.streamhispanatv.net:3531/live/tvsretrogtlive.m3u8
 #EXTINF:-1 tvg-id="VeaCanal.gt@SD" tvg-name="Vea Canal" tvg-logo="https://i.imgur.com/oPJlbNf.png" tvg-country="GT" tvg-language="Spanish" group-title="Unclassified",Vea Canal
 http://181.78.106.127:5000/play/ca090/index.m3u8
-#EXTINF:-1 tvg-id="VisionTV.gt@SD" tvg-name="Visión TV" tvg-logo="https://i.imgur.com/S0JrfIl.png" tvg-country="GT" tvg-language="Spanish" group-title="Unclassified",Visión TV
+#EXTINF:-1 tvg-id="VisionTV.gt@SD" tvg-name="Vision TV" tvg-logo="https://i.imgur.com/S0JrfIl.png" tvg-country="GT" tvg-language="Spanish" group-title="Unclassified",Vision TV
 https://cdn.streamhispanatv.net:3076/live/visiontvlive.m3u8
 #EXTINF:-1 tvg-id="WorldTVGuatemala.gt@HD" tvg-name="World TV Guatemala" tvg-logo="https://i.ibb.co/G4cTmRgz/World-Tv-Guatemala.png" tvg-country="GT" tvg-language="Spanish" group-title="General",World TV Guatemala [720p]
 https://183.giatvcdn.com/giatv/giatv-worldtvgt/worldtvgt/playlist.m3u8
