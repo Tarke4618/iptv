@@ -30,12 +30,20 @@ https://app-live.org/live/3268334b/index.m3u8
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Fodysee.com%2F
 #EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Fodysee.com%2F
 https://cloud.odysee.live/content/f92670235a1ce2bce4cf77671cc4dcc2188baa1d/master.m3u8
+#EXTINF:-1 tvg-id="AVAMedia.iq@HD" tvg-name="AVA Media" tvg-logo="https://github.com/user-attachments/assets/a9259f18-b9f2-4aa0-86f0-8fba1f343e69" tvg-country="IQ" tvg-language="Kurdish" group-title="Unclassified",AVA Media
+http://hlspackager.akamaized.net/live/DB/AVA_TV/HLS/AVA_TV-avc1_2500000=10002,mp4a_128000=20000.m3u8
+#EXTINF:-1 tvg-id="AvarTV.iq@HD" tvg-name="Avar TV" tvg-logo="https://i.imgur.com/JazFBkW.jpeg" tvg-country="IQ" tvg-language="Kurdish" group-title="Unclassified",Avar TV [1080p]
+https://avr.host247.net/live/AvarTv/playlist.m3u8
 #EXTINF:-1 tvg-id="BeitolAbbasTVChannel.iq@SD" tvg-name="BeitolAbbas TV Channel" tvg-logo="https://i.imgur.com/s8PfUQy.png" tvg-country="IQ" tvg-language="Arabic" group-title="Religious",BeitolAbbas TV Channel [1080p]
 https://live.beitolabbas.tv/live/beitolabbastv.m3u8
+#EXTINF:-1 tvg-id="Channel8.iq@SD" tvg-name="Channel 8 Kurdish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Channel8corp.png/960px-Channel8corp.png" tvg-country="IQ" tvg-language="Kurdish" group-title="News",Channel 8 Kurdish [1080p]
+https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="DijlahTV.iq@SD" tvg-name="Dijlah TV" tvg-logo="https://i.imgur.com/kyzH3G5.png" tvg-country="IQ" tvg-language="Arabic" group-title="News",Dijlah TV [1080p]
 https://ghaasiflu.online/Dijlah/index.m3u8
 #EXTINF:-1 tvg-id="Dijlah TV" tvg-name="Dijlah TV [Mirror 2]" tvg-logo="https://i.imgur.com/x5sxSVE.png" tvg-country="IQ" tvg-language="Arabic" group-title="IRAQ",Dijlah TV [Mirror 2]
 https://ghaasiflu.online/Dijlah/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="FarmodaTV.iq@HD" tvg-name="FarmodaTV" tvg-logo="https://i.imgur.com/x4KCQlH.png" tvg-country="IQ" tvg-language="Kurdish" group-title="Religious",FarmodaTV [1080p]
+https://avr.host247.net/live/FarmodaTV/playlist.m3u8
 #EXTINF:-1 tvg-id="ImamHusseinTV2.iq@SD" tvg-name="Imam Hussein TV 2" tvg-logo="https://i.imgur.com/IXVSPdJ.png" tvg-country="IQ" tvg-language="Arabic" group-title="Religious",Imam Hussein TV 2 [1080p]
 https://live.imamhossaintv.com/live/ih2.m3u8
 #EXTINF:-1 tvg-id="ImamHusseinTV2.iq@SD" tvg-name="Imam Hussein TV 2 [Mirror 2]" tvg-logo="https://i.imgur.com/IXVSPdJ.png" tvg-country="IQ" tvg-language="Arabic" group-title="Religious",Imam Hussein TV 2 [Mirror 2] [1080p]
@@ -52,8 +60,6 @@ http://ur.imamhossaintv.com/live/ih4.m3u8
 http://live.al-zahratv.com/live/playlist.m3u8
 #EXTINF:-1 tvg-id="ImamHusseinTV6.iq@SD" tvg-name="Imam Hussein TV 6" tvg-logo="https://i.imgur.com/lqhU0PY.png" tvg-country="IQ" tvg-language="Persian" group-title="Religious",Imam Hussein TV 6 [1080p]
 http://live.imamhossaintv.com/live/ih6.m3u8
-#EXTINF:-1 tvg-id="Channel8.iq@SD" tvg-name="Index.fmp4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Channel8corp.png/960px-Channel8corp.png" tvg-country="IQ" tvg-language="Kurdish" group-title="News",Index.fmp4 [1080p]
-https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="IraqFuture.iq@SD" tvg-name="Iraq Future" tvg-logo="https://i.imgur.com/Z7woTe5.png" tvg-country="IQ" tvg-language="Arabic" group-title="General",Iraq Future [480p]
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_040/Stream/playlist.m3u8
 #EXTINF:-1 tvg-id="IshtarTV.iq@SD" tvg-name="Ishtar TV" tvg-logo="https://i.imgur.com/qzApokm.png" tvg-country="IQ" tvg-language="Assyrian Neo-aramaic" group-title="Culture",Ishtar TV [1080p]

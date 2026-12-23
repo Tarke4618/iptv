@@ -3,16 +3,8 @@
 https://livestream.telvue.com/accvision2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="ACTV.us@SD" tvg-name="ACTV" tvg-logo="https://i.imgur.com/Z6lB0Ww.png" tvg-country="US" tvg-language="English" group-title="Legislative",ACTV [720p]
 https://castus-vod-dev.s3.amazonaws.com/vod_clients/athens/live/ch2/video.m3u8
-#EXTINF:-1 tvg-id="ARTV.pt@SD" tvg-name="ARTV" tvg-logo="https://i.imgur.com/y00t9hr.png" tvg-country="PT" tvg-language="Portuguese" group-title="Legislative",ARTV [720p]
+#EXTINF:-1 tvg-id="ARTV.pt@SD" tvg-name="ARTV Canal Parlamento" tvg-logo="https://i.imgur.com/y00t9hr.png" tvg-country="PT" tvg-language="Portuguese" group-title="Legislative",ARTV Canal Parlamento [720p]
 https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/playlist.m3u8
-#EXTINF:-1 tvg-id="ATXN1.us" tvg-name="ATXN1" tvg-logo="https://i.imgur.com/tSMtDlz.png" tvg-country="US" tvg-language="English" group-title="Legislative",ATXN1 [1080p]
-https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel%28616d6f49-eaec-6f7e-7186-2bbaf66c69c0%29/index.m3u8
-#EXTINF:-1 tvg-id="ATXN1.us@SD" tvg-name="ATXN1 [Mirror 2]" tvg-logo="https://i.imgur.com/tSMtDlz.png" tvg-country="US" tvg-language="English" group-title="Legislative",ATXN1 [Mirror 2] [1080p]
-https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(616d6f49-eaec-6f7e-7186-2bbaf66c69c0)/index.m3u8
-#EXTINF:-1 tvg-id="ATXN2.us@SD" tvg-name="ATXN2" tvg-logo="https://i.imgur.com/tSMtDlz.png" tvg-country="US" tvg-language="English" group-title="General;Legislative",ATXN2 [1080p]
-https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(f97b5ddc-b7e4-dff8-9f10-8c16d0833639)/index.m3u8
-#EXTINF:-1 tvg-id="ATXN2.us" tvg-name="ATXN2 [Mirror 2]" tvg-logo="https://i.imgur.com/tSMtDlz.png" tvg-country="US" tvg-language="English" group-title="Legislative",ATXN2 [Mirror 2] [1080p]
-https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel%28f97b5ddc-b7e4-dff8-9f10-8c16d0833639%29/index.m3u8
 #EXTINF:-1 tvg-id="BATVGovernmentChannel.us@SD" tvg-name="BATV Government Channel" tvg-logo="https://i.imgur.com/4MdSstx.png" tvg-country="US" tvg-language="English" group-title="Legislative",BATV Government Channel [1080p]
 https://livestream.telvue.com/billerica3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="CameradeiDeputati.it@SD" tvg-name="Camera dei Deputati (via RR)" tvg-logo="https://i.imgur.com/hv4zi9N.png" tvg-country="IT" tvg-language="Italian" group-title="Legislative",Camera dei Deputati (via RR)
@@ -65,16 +57,11 @@ https://livestream.telvue.com/derrynh1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/play
 https://video.oct.dc.gov/out/u/DCN.m3u8
 #EXTINF:-1 tvg-id="DumaTV.ru@SD" tvg-name="Duma TV" tvg-logo="https://i.imgur.com/JvlO3PU.png" tvg-country="RU" tvg-language="Russian" group-title="Legislative",Duma TV [720p]
 http://185.23.80.23:8080/DumaTV/index.m3u8
-#EXTINF:-1 tvg-id="DumaTV.ru@SD" tvg-name="Duma TV [Mirror 2]" tvg-logo="https://i.imgur.com/JvlO3PU.png" tvg-country="RU" tvg-language="Russian" group-title="Legislative",Duma TV [Mirror 2] [1080p]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
-#EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F144.0.0.0%20Safari%2F537.36
-#EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F144.0.0.0%20Safari%2F537.36
-https://dumatv.iptv2022.com/playlist.m3u8
 #EXTINF:-1 tvg-id="EbS.be@SD" tvg-name="EBS" tvg-logo="https://i.imgur.com/DIIRPNN.png" tvg-country="BE" tvg-language="Romanian" group-title="Legislative",EBS [1080p]
 https://streams.prd.commavservices.eu/live/ebs/index.m3u8
 #EXTINF:-1 tvg-id="EbSPlus.be@SD" tvg-name="EBS Plus" tvg-logo="https://i.imgur.com/7V012zQ.png" tvg-country="BE" tvg-language="Albanian" group-title="Legislative",EBS Plus [1080p]
 https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8
-#EXTINF:-1 tvg-id="FernandinaBeachChannel.us@SD" tvg-name="Fernandina Beach City Meeting (Fernandina Beach FL)" tvg-logo="https://i.imgur.com/9UfyekJ.png" tvg-country="US" tvg-language="English" group-title="Legislative",Fernandina Beach City Meeting (Fernandina Beach FL) [720p]
+#EXTINF:-1 tvg-id="FernandinaBeachChannel.us@SD" tvg-name="Fernandina Beach Channel" tvg-logo="https://i.imgur.com/9UfyekJ.png" tvg-country="US" tvg-language="English" group-title="Legislative",Fernandina Beach Channel [720p]
 https://edge-f.swagit.com/live/fernandinabeachfl/live-1-a/playlist.m3u8
 #EXTINF:-1 tvg-id="TVfromtheDanishParliament.dk@SD" tvg-name="Folketinget" tvg-logo="https://i.imgur.com/RqQDUzX.png" tvg-country="DK" tvg-language="Danish" group-title="Legislative",Folketinget [1080p]
 https://cdnapi.kaltura.com/p/2158211/sp/327418300/playManifest/entryId/1_24gfa7qq/protocol/https/format/applehttp/a.m3u8
@@ -100,7 +87,7 @@ https://stream.swagit.com/live-edge/houstontx/smil:hd-16x9-2-a/playlist.m3u8
 https://stream.swagit.com/live-edge/houstontx/smil:hd-16x9-2-b/playlist.m3u8
 #EXTINF:-1 tvg-id="HunanPoliticsLawChannel.cn@SD" tvg-name="Hunan Politics & Law Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/cszfpd.jpg" tvg-country="CN" tvg-language="Chinese" group-title="Legislative",Hunan Politics & Law Channel
 https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8?auth_key=1827562234-0-0-3a3362dd1bca568e5559d54214246b2d&extra_key=L5knV2eac1t9qWpBm7xrAnivXAkS6PPtFET3cVPD1uJ9CNJVagjyqkbvFCi261BeJL1hcFhLqBQSMyYb6-cXhEUTjcnI21o0QsWJpQeCib2FBvBy8ArTooN5Pn5uwsYRXNN8MmQtxmjGfTQI24x69QMi3zE3YhoxAOaz5nWy8GA
-#EXTINF:-1 tvg-id="IcrtvColima.mx@SD" tvg-name="ICRTV Colima" tvg-logo="https://i.imgur.com/iUks0ot.png" tvg-country="MX" tvg-language="Spanish" group-title="Legislative",ICRTV Colima [1080p]
+#EXTINF:-1 tvg-id="IcrtvColima.mx@SD" tvg-name="Icrtv Colima" tvg-logo="https://i.imgur.com/iUks0ot.png" tvg-country="MX" tvg-language="Spanish" group-title="Legislative",Icrtv Colima [1080p]
 https://5fc584f3f19c9.streamlock.net/icrtvcolima/smil:icrtvcolima.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="JusticiaTV.mx@SD" tvg-name="Justicia TV" tvg-logo="https://i.imgur.com/zyAS1hk.png" tvg-country="MX" tvg-language="Spanish" group-title="Legislative",Justicia TV [720p]
 https://live-scjn.ovp-vivaro.digital/ovp-origin/638a22b47746d/playlist.m3u8
@@ -108,6 +95,8 @@ https://live-scjn.ovp-vivaro.digital/ovp-origin/638a22b47746d/playlist.m3u8
 https://cdn3.wowza.com/5/dk84U1p2UUdoMGxT/kern/G0169_003/playlist.m3u8
 #EXTINF:-1 tvg-id="KnessetChannel.il@SD" tvg-name="Knesset Channel" tvg-logo="https://i.imgur.com/QXB1jv8.png" tvg-country="IL" tvg-language="Hebrew" group-title="Legislative",Knesset Channel [1080p]
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/kneset/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="KTV.kr@SD" tvg-name="Korea TV" tvg-logo="https://i.ibb.co/WkrLDJW/Screenshot-20230714-135036-removebg-preview.png" tvg-country="KR" tvg-language="Korean" group-title="Legislative",Korea TV [1080p]
+https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="LakeHavasuCity4.us@SD" tvg-name="Lake Havasu City 4" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lQ_vy6By43AoSdSQbFUzQePU0NWWIM-uzsAqnbbQXAql4=s512" tvg-country="US" tvg-language="English" group-title="Legislative",Lake Havasu City 4
 https://cdn3.wowza.com/5/cHYzekYzM2kvTVFH/lakehavasucity/G0643_003/playlist.m3u8
 #EXTINF:-1 tvg-id="LCP.fr@SD" tvg-name="LCP" tvg-logo="https://i.imgur.com/k7UImOJ.png" tvg-country="FR" tvg-language="French" group-title="Legislative",LCP [720p]
@@ -179,15 +168,15 @@ https://playhls.media.nic.in/hls/live/lstv/lstv.m3u8
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Fwebcast.gov.in%2F
 #EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Fwebcast.gov.in%2F
 https://playhls.media.nic.in/hls/live/rstv/rstv.m3u8
-#EXTINF:-1 tvg-id="298" tvg-name="Sansad TV 2 HD" tvg-logo="https://dtil.tmsimg.com/assets/s143761_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Hindi" group-title="Legislative",Sansad TV 2 HD [1080p]
+#EXTINF:-1 tvg-id="SansadTV2.in@HD" tvg-name="Sansad TV 2 HD" tvg-logo="https://dtil.tmsimg.com/assets/s143761_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Hindi" group-title="Legislative",Sansad TV 2 HD [1080p]
+https://d2lk5u59tns74c.cloudfront.net/out/v1/e4182054dce340da9e0ff38b6b3658a4/index.m3u8
+#EXTINF:-1 tvg-id="SansadTV2.in" tvg-name="Sansad TV 2 HD [Mirror 2]" tvg-logo="https://dtil.tmsimg.com/assets/s143761_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Hindi" group-title="Legislative",Sansad TV 2 HD [Mirror 2] [1080p]
+https://cdn.pishow.tv/ott/live/40/master.m3u8
+#EXTINF:-1 tvg-id="298" tvg-name="Sansad TV 2 HD [Mirror 3]" tvg-logo="https://dtil.tmsimg.com/assets/s143761_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Hindi" group-title="Legislative",Sansad TV 2 HD [Mirror 3] [1080p]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F147.0.0.0%20Safari%2F537.36
 #EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F147.0.0.0%20Safari%2F537.36
 https://fta.ektv.in/live/298/master.m3u8
-#EXTINF:-1 tvg-id="SansadTV2.in@HD" tvg-name="Sansad TV 2 HD [Mirror 2]" tvg-logo="https://dtil.tmsimg.com/assets/s143761_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Hindi" group-title="Legislative",Sansad TV 2 HD [Mirror 2] [1080p]
-https://d2lk5u59tns74c.cloudfront.net/out/v1/e4182054dce340da9e0ff38b6b3658a4/index.m3u8
-#EXTINF:-1 tvg-id="SansadTV2.in" tvg-name="Sansad TV 2 HD [Mirror 3]" tvg-logo="https://dtil.tmsimg.com/assets/s143761_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Hindi" group-title="Legislative",Sansad TV 2 HD [Mirror 3] [1080p]
-https://cdn.pishow.tv/ott/live/40/master.m3u8
 #EXTINF:-1 tvg-id="SMCTVChannel23.us@SD" tvg-name="Santa Maria Community Television Government Channel" tvg-logo="https://i.imgur.com/J2SKPoY.png" tvg-country="US" tvg-language="English" group-title="Legislative",Santa Maria Community Television Government Channel [1080p]
 https://livestream.telvue.com/santamariactv1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="SenadoTV.py@SD" tvg-name="Senado TV" tvg-logo="https://i.imgur.com/LzgODUS.png" tvg-country="PY" tvg-language="Spanish" group-title="Legislative",Senado TV
@@ -224,9 +213,9 @@ https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/bullheadcity/G0860_002/playlist.m3u8
 https://edge-f.swagit.com/live/sanantoniotx/live-1-a/playlist.m3u8
 #EXTINF:-1 tvg-id="WPTV.us" tvg-name="WPTV" tvg-logo="https://i.imgur.com/O40HKfG.png" tvg-country="US" tvg-language="English" group-title="Legislative",WPTV [1080p]
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ewscripps-wptv-tablo/playlist.m3u8
-#EXTINF:-1 tvg-id="YouDotGov.us@SD" tvg-name="YouDotGov" tvg-logo="https://i.imgur.com/4Mc7baR.png" tvg-country="US" tvg-language="Spanish" group-title="Legislative",YouDotGov [1080p]
+#EXTINF:-1 tvg-id="YouDotGov.us@SD" tvg-name="YouDotGov" tvg-logo="https://i.imgur.com/4Mc7baR.png" tvg-country="US" tvg-language="English" group-title="Legislative",YouDotGov [1080p]
 https://reflect-communitytv.cablecast.tv/live-3/live/stream-1/live.m3u8
-#EXTINF:-1 tvg-id="YumaChannel72.us@SD" tvg-name="Yuma AZ CH 72" tvg-logo="https://i.imgur.com/QsFBCWv.png" tvg-country="US" tvg-language="English" group-title="Legislative",Yuma AZ CH 72 [1080p]
+#EXTINF:-1 tvg-id="YumaChannel72.us@SD" tvg-name="Yuma Channel 72" tvg-logo="https://i.imgur.com/QsFBCWv.png" tvg-country="US" tvg-language="English" group-title="Legislative",Yuma Channel 72 [1080p]
 https://livestream.telvue.com/yumaaz1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="YumaChannel73.us@SD" tvg-name="Yuma AZ CH 73" tvg-logo="https://i.imgur.com/QsFBCWv.png" tvg-country="US" tvg-language="English" group-title="Legislative",Yuma AZ CH 73 [1080p]
+#EXTINF:-1 tvg-id="YumaChannel73.us@SD" tvg-name="Yuma Channel 73" tvg-logo="https://i.imgur.com/QsFBCWv.png" tvg-country="US" tvg-language="English" group-title="Legislative",Yuma Channel 73 [1080p]
 https://livestream.telvue.com/yumaaz2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
