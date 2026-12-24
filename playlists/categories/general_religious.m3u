@@ -1,9 +1,11 @@
 #EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz"
-#EXTINF:-1 tvg-id="ApprovalTV.ng@HD" tvg-name="Approval TV [Mirror 2]" tvg-logo="https://storage.approvaltv.com/2026/03/approvallogo.png" tvg-country="NG" tvg-language="English" group-title="General;Religious",Approval TV [Mirror 2] [720p]
+#EXTINF:-1 tvg-id="ApprovalTV.ng@HD" tvg-name="Approval TV" tvg-logo="https://storage.approvaltv.com/2026/03/approvallogo.png" tvg-country="NG" tvg-language="English" group-title="General;Religious",Approval TV [720p]
 #EXTVLCOPT:http-referrer=https://live.approvaltv.com/
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Flive.approvaltv.com%2F
 #EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Flive.approvaltv.com%2F
 https://live.approvaltv.com/approvaltv/index.m3u8
+#EXTINF:-1 tvg-id="BXInspire.us@SD" tvg-name="BX Inspire" tvg-logo="https://i.imgur.com/PF71rdZ.png" tvg-country="US" tvg-language="English" group-title="General;Religious",BX Inspire [720p]
+https://reflect-stream-bronxnet.cablecast.tv/live-18/live/stream-7/live.m3u8
 #EXTINF:-1 tvg-id="CityEdenTV.ru@HD" tvg-name="City Eden TV" tvg-logo="https://i.imgur.com/X9kACKi.png" tvg-country="RU" tvg-language="Russian" group-title="General;Religious",City Eden TV
 https://cityeden.catcast.tv/content/34246/index.m3u8
 #EXTINF:-1 tvg-id="KBSV231.us@SD" tvg-name="KBSV 23.1" tvg-logo="https://i.imgur.com/6lklsyN.png" tvg-country="US" tvg-language="Assyrian Neo-aramaic" group-title="General;Religious",KBSV 23.1

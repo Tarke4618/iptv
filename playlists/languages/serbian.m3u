@@ -1,6 +1,4 @@
 #EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz"
-#EXTINF:-1 tvg-id="AXNSpin.hu@SD" tvg-name="AXN Spin" tvg-logo="https://i.imgur.com/uVFenKm.png" tvg-country="HU" tvg-language="Serbian" group-title="Entertainment",AXN Spin
-https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8
 #EXTINF:-1 tvg-id="BelleAmie.rs@SD" tvg-name="Belle Amie" tvg-logo="https://i.imgur.com/tOlN5Rz.png" tvg-country="RS" tvg-language="Serbian" group-title="General",Belle Amie [1080p]
 http://93.86.254.37:52935/live/web/playlist.m3u8
 #EXTINF:-1 tvg-id="BlicTV.rs" tvg-name="Blic TV" tvg-logo="https://i.imgur.com/XM5Qz1i.png" tvg-country="RS" tvg-language="Serbian" group-title="Serbia",Blic TV [1080p]
@@ -24,8 +22,6 @@ https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=662d34b0e360a9c8b5072
 https://best-str.umn.cdn.united.cloud/stream?channel=novashd&p=n0v43!23t001&player=m3u8&sp=novas&stream=hp7000&u=novas
 #EXTINF:-1 tvg-id="NovosadskaTV.rs@SD" tvg-name="Novosadska TV" tvg-logo="https://i.imgur.com/s0SCAeV.png" tvg-country="RS" tvg-language="Serbian" group-title="General",Novosadska TV
 https://live.novosadska.tv/hls/mystream.m3u8
-#EXTINF:-1 tvg-id="PannonTV.rs@SD" tvg-name="Pannon RTV" tvg-logo="https://i.imgur.com/xQa2idL.png" tvg-country="RS" tvg-language="Serbian" group-title="General",Pannon RTV
-https://stream.nmih.hu:4102/live.m3u8
 #EXTINF:-1 tvg-id="RadioHitFMTV.rs@SD" tvg-name="Radio Hit FM TV" tvg-logo="https://i.imgur.com/gP2OT4S.png" tvg-country="RS" tvg-language="Serbian" group-title="Music",Radio Hit FM TV
 https://peer2.tdiradio.com/static/streaming-playlists/hls/bab99862-ec1c-474f-9a02-4f8c8677d565/0.m3u8
 #EXTINF:-1 tvg-id="RadioKarolinaTV.rs@SD" tvg-name="Radio Karolina TV" tvg-logo="https://i.imgur.com/g2HpLX1.png" tvg-country="RS" tvg-language="Serbian" group-title="Music",Radio Karolina TV
@@ -48,8 +44,6 @@ https://stream2.rtvbn.tv:8080/live_1935/bnstream/index.m3u8
 https://rtvmir.info/MIR/index.m3u8
 #EXTINF:-1 tvg-id="RTVNoviPazar.rs@SD" tvg-name="RTV Novi Pazar" tvg-logo="https://i.imgur.com/NpyRVyC.png" tvg-country="RS" tvg-language="Serbian" group-title="General",RTV Novi Pazar
 https://tv.rtvnp.rs/stream.m3u8
-#EXTINF:-1 tvg-id="SOSKanalPlus.rs@SD" tvg-name="SOS Kanal Plus" tvg-logo="https://i.imgur.com/9SD40uH.png" tvg-country="RS" tvg-language="Serbian" group-title="Sports",SOS Kanal Plus [720p]
-https://edge-rs-04.maksnet.tv/soskanalplus/soskanalplus.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="TDIRadioTV.rs@SD" tvg-name="TDI Radio TV" tvg-logo="https://i.imgur.com/POdTmaD.png" tvg-country="RS" tvg-language="Serbian" group-title="Music",TDI Radio TV [720p]
 https://peer2.tdiradio.com/static/streaming-playlists/hls/8f5d84ce-e8ac-4109-9975-9665f5605557/master.m3u8
 #EXTINF:-1 tvg-id="TVAS.rs@SD" tvg-name="TV AS" tvg-logo="https://i.imgur.com/LIUtEgD.png" tvg-country="RS" tvg-language="Serbian" group-title="General",TV AS

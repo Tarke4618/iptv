@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz"
-#EXTINF:-1 tvg-id="4E.gr" tvg-name="4E [Mirror 2]" tvg-logo="https://i.imgur.com/Ed085oJ.png" tvg-country="GR" tvg-language="Greek" group-title="Greece",4E [Mirror 2] [1080p]
+#EXTINF:-1 tvg-id="4E.gr" tvg-name="4E" tvg-logo="https://i.imgur.com/Ed085oJ.png" tvg-country="GR" tvg-language="Greek" group-title="Greece",4E [1080p]
 http://eu2.tv4e.gr:1935/live/myStream.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="Action24TV.gr" tvg-name="Action24" tvg-logo="https://i.imgur.com/Zi1YohT.png" tvg-country="GR" tvg-language="Greek" group-title="Greece",Action24 [1080p]
 https://actionlive.siliconweb.com/actionabr/actiontv/playlist.m3u8
@@ -19,7 +19,9 @@ https://live.streams.ovh/hightv/hightv/playlist.m3u8
 https://stream.ioniantv.gr/ionian/live_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="Kriti1Tv.gr" tvg-name="Kriti 1" tvg-logo="https://i.imgur.com/C1ucQeC.png" tvg-country="GR" tvg-language="Greek" group-title="Greece",Kriti 1 [480p]
 https://livetv.streams.ovh:8081/kriti/index.m3u8
-#EXTINF:-1 tvg-id="NeaTV.gr" tvg-name="NEA [Mirror 2]" tvg-logo="https://i.imgur.com/nvNW8G7.png" tvg-country="GR" tvg-language="Greek" group-title="Greece",NEA [Mirror 2]
+#EXTINF:-1 tvg-id="lychnostv.gr" tvg-name="Lychnos" tvg-logo="hhttps://i.imgur.com/JYSlBfY.png" tvg-country="GR" tvg-language="Greek" group-title="Greece",Lychnos
+https://thor.mental-media.gr:19360/imp/imp.m3u8
+#EXTINF:-1 tvg-id="NeaTV.gr" tvg-name="Nea TV [Mirror 2]" tvg-logo="https://i.imgur.com/nvNW8G7.png" tvg-country="GR" tvg-language="Greek" group-title="Greece",Nea TV [Mirror 2]
 https://live.neatv.gr:8888/hls/neatv_high/index.m3u8
 #EXTINF:-1 tvg-id="OneChannel.gr" tvg-name="One Channel [Mirror 2]" tvg-logo="https://i.imgur.com/GwKaHbM.png" tvg-country="GR" tvg-language="Greek" group-title="Greece",One Channel [Mirror 2]
 https://onechannel.siliconweb.com/one/stream/chunks_dvr.m3u8
@@ -29,8 +31,6 @@ https://video.streams.ovh:1936/pellatv/pellatv/playlist.m3u8
 http://l3.cloudskep.com/cybcsat/abr/playlist.m3u8
 #EXTINF:-1 tvg-id="Skai TV" tvg-name="Skai TV" tvg-logo="https://i.imgur.com/44RsYnf.jpg" tvg-country="US" tvg-language="English" group-title="GREECE",Skai TV [720p]
 https://skai-live-back.siliconweb.com/media/cambria4/index.m3u8
-#EXTINF:-1 tvg-id="SkaiTV.gr" tvg-name="Skai TV [Mirror 2]" tvg-logo="https://i.imgur.com/TSg7B8X.png" tvg-country="GR" tvg-language="Greek" group-title="Greece",Skai TV [Mirror 2] [720p]
-http://skai-live.siliconweb.com/media/cambria4/index.m3u8
 #EXTINF:-1 tvg-id="StarChannel.gr" tvg-name="STAR HD" tvg-logo="https://i.imgur.com/Hp0stVQ.png" tvg-country="GR" tvg-language="Greek" group-title="Greece",STAR HD [1080p]
 https://livestar.siliconweb.com/starvod/star4/star4.m3u8
 #EXTINF:-1 tvg-id="trttv.gr" tvg-name="TRT" tvg-logo="https://i.imgur.com/g0jPOcC.png" tvg-country="GR" tvg-language="English" group-title="Greece",TRT [720p]
