@@ -1,4 +1,9 @@
 #EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz"
+#EXTINF:-1 tvg-id="Channel8.ua@SD" tvg-name="228.0.0.138" tvg-logo="https://i.imgur.com/6Sr5vJD.png" tvg-country="Global" tvg-language="Ukrainian" group-title="Unclassified",228.0.0.138
+#EXTVLCOPT:http-user-agent=curl/8.16.0
+#EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=curl%2F8.16.0
+#EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=curl%2F8.16.0
+https://ext.cdn.nashnet.tv/228.0.0.138/index.m3u8
 #EXTINF:-1 tvg-id="Channel13.mv@SD" tvg-name="Ch13 28754fda0a7f338e8fccfe7206ab9be8 1080p" tvg-logo="https://i.imgur.com/lR5jUSU.jpeg" tvg-country="Global" tvg-language="Dhivehi" group-title="General",Ch13 28754fda0a7f338e8fccfe7206ab9be8 1080p
 https://sunplay-cdn.bitratelabs.com/live/local-channel-fhd/ch13-28754fda0a7f338e8fccfe7206ab9be8_1080p/index.m3u8
 #EXTINF:-1 tvg-id="24.sk@SD" tvg-name="Test Trojka 25p" tvg-logo="https://i.imgur.com/tTCuczU.png" tvg-country="Global" tvg-language="Slovak" group-title="News",Test Trojka 25p
