@@ -5,10 +5,58 @@ https://fast-tailor.3catdirectes.cat/v1/channel/doraemon/hls.m3u8
 https://fast-tailor.3catdirectes.cat/v1/channel/joc-de-cartes/hls.m3u8
 #EXTINF:-1 tvg-id="3cat.vinagreta" tvg-name="3Cat Vinagreta" tvg-logo="https://graph.facebook.com/som3Cat/picture?width=200&height=200" tvg-country="US" tvg-language="English" group-title="Cataluña",3Cat Vinagreta [1080p]
 https://fast-tailor.3catdirectes.cat/v1/channel/vinagreta/hls.m3u8
+#EXTINF:-1 tvg-id="Xarxa_Televisio_BDN.TV" tvg-name="BDN Badalona TV" tvg-logo="https://pbs.twimg.com/profile_images/1993636082642976768/7YX0mFB8_200x200.jpg" tvg-country="ES" tvg-language="Catalan" group-title="Cataluña",BDN Badalona TV [720p]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+#EXTVLCOPT:http-referrer=https://player.instantvideocloud.net/
+#EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F135.0.0.0%20Safari%2F537.36%20CrKey%2F1.44.191160&Referer=https%3A%2F%2Fplayer.instantvideocloud.net%2F
+#EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F135.0.0.0%20Safari%2F537.36%20CrKey%2F1.44.191160&Referer=https%3A%2F%2Fplayer.instantvideocloud.net%2F
+https://liveingesta318.cdnmedia.tv/badalonatvlive/smil:live.smil/playlist.m3u8?DVR
 #EXTINF:-1 tvg-id="Xarxa_Canal_Reus_TV.TV" tvg-name="Canal Reus" tvg-logo="https://graph.facebook.com/canalreus.cat/picture?width=200&height=200" tvg-country="ES" tvg-language="Catalan" group-title="Cataluña",Canal Reus [1080p]
 https://ingest2-video.streaming-pro.com/creus/stream/playlist.m3u8
+#EXTINF:-1 tvg-id="Xarxa_ETV.TV" tvg-name="etv" tvg-logo="https://graph.facebook.com/etv.llobregat/picture?width=200&height=200" tvg-country="IN" tvg-language="Telugu" group-title="Cataluña",etv [720p]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+#EXTVLCOPT:http-referrer=https://player.instantvideocloud.net/
+#EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F135.0.0.0%20Safari%2F537.36%20CrKey%2F1.44.191160&Referer=https%3A%2F%2Fplayer.instantvideocloud.net%2F
+#EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F135.0.0.0%20Safari%2F537.36%20CrKey%2F1.44.191160&Referer=https%3A%2F%2Fplayer.instantvideocloud.net%2F
+https://liveingesta318.cdnmedia.tv/tvetvlive/smil:rtmp01.smil/playlist.m3u8?DVR
+#EXTINF:-1 tvg-id="Xarxa_Televisio_Hospitalet.TV" tvg-name="L'Hospitalet TV" tvg-logo="https://graph.facebook.com/lhdigital/picture?width=200&height=200" tvg-country="ES" tvg-language="Catalan" group-title="Cataluña",L'Hospitalet TV [1080p]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+#EXTVLCOPT:http-referrer=https://player.instantvideocloud.net/
+#EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F135.0.0.0%20Safari%2F537.36%20CrKey%2F1.44.191160&Referer=https%3A%2F%2Fplayer.instantvideocloud.net%2F
+#EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F135.0.0.0%20Safari%2F537.36%20CrKey%2F1.44.191160&Referer=https%3A%2F%2Fplayer.instantvideocloud.net%2F
+https://liveingesta318.cdnmedia.tv/tvhospitaletlive/smil:tvhospitalet.smil/playlist.m3u8?DVR
+#EXTINF:-1 tvg-id="Xarxa_LleidaTV.TV" tvg-name="Lleida TV" tvg-logo="https://graph.facebook.com/LleidaTV/picture?width=200&height=200" tvg-country="US" tvg-language="English" group-title="Cataluña",Lleida TV [1080p]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+#EXTVLCOPT:http-referrer=https://player.instantvideocloud.net/
+#EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F135.0.0.0%20Safari%2F537.36%20CrKey%2F1.44.191160&Referer=https%3A%2F%2Fplayer.instantvideocloud.net%2F
+#EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F135.0.0.0%20Safari%2F537.36%20CrKey%2F1.44.191160&Referer=https%3A%2F%2Fplayer.instantvideocloud.net%2F
+https://liveingesta118.cdnmedia.tv/lleidatvlive/smil:lleidatvocasional.smil/playlist.m3u8?DVR
+#EXTINF:-1 tvg-id="Xarxa_LleidaTV.TV" tvg-name="Lleida TV [Mirror 2]" tvg-logo="https://graph.facebook.com/LleidaTV/picture?width=200&height=200" tvg-country="US" tvg-language="English" group-title="Cataluña",Lleida TV [Mirror 2] [720p]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+#EXTVLCOPT:http-referrer=https://player.instantvideocloud.net/
+#EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F135.0.0.0%20Safari%2F537.36%20CrKey%2F1.44.191160&Referer=https%3A%2F%2Fplayer.instantvideocloud.net%2F
+#EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F135.0.0.0%20Safari%2F537.36%20CrKey%2F1.44.191160&Referer=https%3A%2F%2Fplayer.instantvideocloud.net%2F
+https://liveingesta318.cdnmedia.tv/lleidatvlive/smil:live.smil/playlist.m3u8?DVR
+#EXTINF:-1 tvg-id="Xarxa_Penedes_TV.TV" tvg-name="Penedès TV" tvg-logo="https://graph.facebook.com/rtvvilafranca/picture?width=200&height=200" tvg-country="ES" tvg-language="Catalan" group-title="Cataluña",Penedès TV [720p]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+#EXTVLCOPT:http-referrer=https://player.instantvideocloud.net/
+#EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F135.0.0.0%20Safari%2F537.36%20CrKey%2F1.44.191160&Referer=https%3A%2F%2Fplayer.instantvideocloud.net%2F
+#EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F135.0.0.0%20Safari%2F537.36%20CrKey%2F1.44.191160&Referer=https%3A%2F%2Fplayer.instantvideocloud.net%2F
+https://liveingesta318.cdnmedia.tv/rtvvilafrancalive/smil:live.smil/playlist.m3u8?DVR
 #EXTINF:-1 tvg-id="PieraTV.es" tvg-name="Piera TV" tvg-logo="https://yt3.ggpht.com/Yo_LIch5OT5hTA24FMlshk7MtHpuUbVoOd8U2HJGw6el7-cCkAhH8_ISKmww17wHn37FCOF_rg=s200" tvg-country="ES" tvg-language="Catalan" group-title="Cataluña",Piera TV
 https://5d776b1861da1.streamlock.net/piera/smil:piera.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="rtv.cardedeu" tvg-name="RTV Cardedeu" tvg-logo="https://graph.facebook.com/TelevisioCardedeu/picture?width=200&height=200" tvg-country="US" tvg-language="English" group-title="Cataluña",RTV Cardedeu [720p]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+#EXTVLCOPT:http-referrer=https://player.instantvideocloud.net/
+#EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F135.0.0.0%20Safari%2F537.36%20CrKey%2F1.44.191160&Referer=https%3A%2F%2Fplayer.instantvideocloud.net%2F
+#EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F135.0.0.0%20Safari%2F537.36%20CrKey%2F1.44.191160&Referer=https%3A%2F%2Fplayer.instantvideocloud.net%2F
+https://liveingesta318.cdnmedia.tv/tvcardedeulive/smil:rtmp01.smil/playlist.m3u8?DVR
+#EXTINF:-1 tvg-id="RTVElVendrell.es" tvg-name="RTV El Vendrell" tvg-logo="https://graph.facebook.com/rtvelvendrell/picture?width=200&height=200" tvg-country="ES" tvg-language="Catalan" group-title="Cataluña",RTV El Vendrell [1080p]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
+#EXTVLCOPT:http-referrer=https://player.instantvideocloud.net/
+#EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F135.0.0.0%20Safari%2F537.36%20CrKey%2F1.44.191160&Referer=https%3A%2F%2Fplayer.instantvideocloud.net%2F
+#EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F135.0.0.0%20Safari%2F537.36%20CrKey%2F1.44.191160&Referer=https%3A%2F%2Fplayer.instantvideocloud.net%2F
+https://liveingesta318.cdnmedia.tv/tvvendrelllive/smil:directe.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="RNE_Radio4.TV" tvg-name="Ràdio 4 RNE" tvg-logo="https://pbs.twimg.com/profile_images/1849411372498530304/xy9er_VU_200x200.jpg" tvg-country="US" tvg-language="English" group-title="Cataluña",Ràdio 4 RNE [720p]
 https://rtvelivestream.rtve.es/rtvesec/rne/rne_r4_cam_main_dvr.m3u8
 #EXTINF:-1 tvg-id="RNE_Radio4.TV" tvg-name="Ràdio 4 RNE [Mirror 2]" tvg-logo="https://pbs.twimg.com/profile_images/1849411372498530304/xy9er_VU_200x200.jpg" tvg-country="US" tvg-language="English" group-title="Cataluña",Ràdio 4 RNE [Mirror 2] [720p]

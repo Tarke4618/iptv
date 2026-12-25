@@ -6,9 +6,9 @@ https://operativmm.az/tvs/arb24/stream/index.m3u8
 #EXTINF:-1 tvg-id="AyazTV.az@SD" tvg-name="Ayaz TV" tvg-logo="https://www.ayaztv.com/storage/assets/site_logo.png" tvg-country="AZ" tvg-language="Azerbaijani" group-title="General",Ayaz TV [1080p]
 https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8
 #EXTINF:-1 tvg-id="AyazTV.az@SD" tvg-name="Ayaz TV [Mirror 2]" tvg-logo="https://www.ayaztv.com/storage/assets/site_logo.png" tvg-country="AZ" tvg-language="Azerbaijani" group-title="General",Ayaz TV [Mirror 2]
-https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/720p/720p.m3u8
-#EXTINF:-1 tvg-id="AyazTV.az@SD" tvg-name="Ayaz TV [Mirror 3]" tvg-logo="https://www.ayaztv.com/storage/assets/site_logo.png" tvg-country="AZ" tvg-language="Azerbaijani" group-title="General",Ayaz TV [Mirror 3]
 https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/1080p/1080p.m3u8
+#EXTINF:-1 tvg-id="AyazTV.az@SD" tvg-name="Ayaz TV [Mirror 3]" tvg-logo="https://www.ayaztv.com/storage/assets/site_logo.png" tvg-country="AZ" tvg-language="Azerbaijani" group-title="General",Ayaz TV [Mirror 3]
+https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/720p/720p.m3u8
 #EXTINF:-1 tvg-id="AzStarTV.ca@SD" tvg-name="Az Star TV" tvg-logo="https://i.imgur.com/di3XX5L.png" tvg-country="CA" tvg-language="Azerbaijani" group-title="General",Az Star TV [1080p]
 https://live.livestreamtv.ca/azstar/ngrp:azstar/playlist.m3u8
 #EXTINF:-1 tvg-id="AzStarTV.ca@SD" tvg-name="Az Star TV [Mirror 2]" tvg-logo="https://i.imgur.com/di3XX5L.png" tvg-country="CA" tvg-language="Azerbaijani" group-title="General",Az Star TV [Mirror 2] [1080p]
@@ -24,8 +24,10 @@ https://rtmp.baku.tv/hls/bakutv.m3u8
 #EXTINF:-1 tvg-id="BakuTV.az" tvg-name="Baku TV [Mirror 2]" tvg-logo="https://i.imgur.com/r4FzxSg.png" tvg-country="AZ" tvg-language="Azerbaijani" group-title="News",Baku TV [Mirror 2]
 https://rtmp.baku.tv/hls/bakutv_1080p.m3u8
 #EXTINF:-1 tvg-id="ELTV.az" tvg-name="EL TV" tvg-logo="https://i.imgur.com/tTlokZ2.png" tvg-country="AZ" tvg-language="Azerbaijani" group-title="General",EL TV
+http://85.132.53.162:1935/live/eltv/playlist.m3u8
+#EXTINF:-1 tvg-id="ELTV.az" tvg-name="EL TV [Mirror 2]" tvg-logo="https://i.imgur.com/tTlokZ2.png" tvg-country="AZ" tvg-language="Azerbaijani" group-title="General",EL TV [Mirror 2]
 https://live.eltv.az/live/eltv/playlist.m3u8
-#EXTINF:-1 tvg-id="GunAZTV.az@SD" tvg-name="GunAZ TV" tvg-logo="https://i.imgur.com/2ZnQazl.png" tvg-country="US" tvg-language="Azerbaijani" group-title="General",GunAZ TV
+#EXTINF:-1 tvg-id="GunAZTV.az@SD" tvg-name="GunAz TV" tvg-logo="https://i.imgur.com/2ZnQazl.png" tvg-country="US" tvg-language="Azerbaijani" group-title="General",GunAz TV
 https://tv.gunaz.tv/hls/live.m3u8
 #EXTINF:-1 tvg-id="KanalS.az@SD" tvg-name="Kanal S" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Kanal%20S.png" tvg-country="AZ" tvg-language="Azerbaijani" group-title="General",Kanal S
 https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8

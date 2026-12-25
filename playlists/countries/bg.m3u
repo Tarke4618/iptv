@@ -23,6 +23,8 @@ https://tv.city.bg/play/tshls/citytv/index.m3u8
 https://cdn2.invivo.bg/Codefashion_5500/index.m3u8
 #EXTINF:-1 tvg-id="CodeHealthTV.bg@SD" tvg-name="Code Health TV" tvg-logo="https://i.imgur.com/NXBMzGV.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Lifestyle",Code Health TV [1080p]
 https://cdn2.invivo.bg/codehealth_test/index.m3u8
+#EXTINF:-1 tvg-id="DiemaSport.bg@SD" tvg-name="Diema Sport" tvg-logo="https://i.imgur.com/NFsWTVp.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Sports",Diema Sport [1080p]
+https://cdn.bulgariatv.workers.dev/diemasport.m3u8
 #EXTINF:-1 tvg-id="DisneyJunior.bg@SD" tvg-name="Disney Junior" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" tvg-country="BG" tvg-language="Bulgarian" group-title="Kids",Disney Junior [480p]
 http://edge02.cdn.omxx.net/live/bg/bg/disney/disney_junior/index.m3u8
 #EXTINF:-1 tvg-id="DSTV.bg@SD" tvg-name="DSTV" tvg-logo="https://i.imgur.com/YMgzzkf.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Music",DSTV
@@ -31,6 +33,8 @@ http://46.249.95.140:8081/hls/data.m3u8
 https://hc1.hopetv.bg/live/hopetv_all.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="LightChannel.bg@SD" tvg-name="Light Channel" tvg-logo="https://i.imgur.com/S3Fbf8T.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Religious",Light Channel [480p]
 https://streamer1.streamhost.org/salive/GMIlcbgM/playlist.m3u8
+#EXTINF:-1 tvg-id="Live7TV.bg@SD" tvg-name="Live 7 TV" tvg-logo="https://i.imgur.com/1VIWMNy.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Culture",Live 7 TV [720p]
+https://cdn-eu-west-prod-ingest-infra-dacast-com.akamaized.net/df7ffb5d-c132-47c2-9bf4-3adaa96fdf5a/index.m3u8
 #EXTINF:-1 tvg-id="MagicTV.bg@SD" tvg-name="Magic TV" tvg-logo="https://i.imgur.com/n7bcrrp.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Music",Magic TV [720p]
 https://bss1.neterra.tv/magictv/magictv.m3u8
 #EXTINF:-1 tvg-id="MovieStar.bg@SD" tvg-name="Movie Star" tvg-logo="https://i.imgur.com/DdZH49P.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Movies",Movie Star [1080p]
@@ -42,7 +46,9 @@ https://shift03.isp.bg/MovieStar/index.m3u8
 http://edge02.cdn.omxx.net/live/bg/bg/nickelodeon/nick_jr/index.m3u8
 #EXTINF:-1 tvg-id="PlovdivOrthodoxTV.bg@SD" tvg-name="Plovdivska Pravoslavna TV" tvg-logo="" tvg-country="BG" tvg-language="Bulgarian" group-title="Religious",Plovdivska Pravoslavna TV [1080p]
 http://78.130.149.196:1935/live/pptv.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="TheVoice.bg@SD" tvg-name="The Voice TV" tvg-logo="https://i.imgur.com/OoJSmoj.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Music",The Voice TV [720p]
+#EXTINF:-1 tvg-id="RMTV.bg@SD" tvg-name="RMTV" tvg-logo="https://rmtv.bg/img/logo.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Unclassified",RMTV
+https://transcoder1.bitcare.eu/streaming/rimextv/rmtv.m3u8
+#EXTINF:-1 tvg-id="TheVoice.bg@SD" tvg-name="The Voice" tvg-logo="https://i.imgur.com/OoJSmoj.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Music",The Voice [720p]
 https://bss1.neterra.tv/thevoice/thevoice.m3u8
 #EXTINF:-1 tvg-id="ThisisBulgariaHD.bg@SD" tvg-name="This is Bulgaria HD" tvg-logo="https://i.imgur.com/062jkXw.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Entertainment",This is Bulgaria HD [1080p]
 https://streamer103.neterra.tv/thisisbulgaria/live.m3u8
