@@ -1,11 +1,9 @@
 #EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz"
 #EXTINF:-1 tvg-language="Hindi;English" group-title="Multi-audio · Playback tested",Sansad TV 2 HD · Hindi, English
 https://fta.ektv.in/live/298/master.m3u8
-#EXTINF:-1 tvg-language="English;Urdu;French;German;Arabic;Bengali" group-title="Multi-audio · Playback tested",MTA1 World · English, Urdu, French, German, Arabic, Bengali
-https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta1_world_main/prod_mta1_world_main-origin-v1/index-hls.m3u8
 #EXTINF:-1 tvg-language="English;Urdu;French;German;Arabic;Russian;Swedish;Spanish" group-title="Multi-audio · Playback tested",MTA2 Europe · English, Urdu, French, German, Arabic, Russian, Swedish, Spanish
 https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta2_europe/prod_mta2_europe-origin-v1/index-hls.m3u8
-#EXTINF:-1 tvg-language="English;Yoruba;Twi;Hausa" group-title="Multi-audio · Playback tested",MTA5 Africa · English, Yoruba, Twi, Hausa
+#EXTINF:-1 tvg-language="English;Yoruba" group-title="Multi-audio · Playback tested",MTA5 Africa · English, Yoruba
 https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta5_africa/prod_mta5_africa-origin-v1/index-hls.m3u8
 #EXTINF:-1 tvg-language="English;Urdu;Bengali;Indonesian;Tamil;Malayalam" group-title="Multi-audio · Playback tested",MTA6 Asia · English, Urdu, Bengali, Indonesian, Tamil, Malayalam
 https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta6_asia/prod_mta6_asia-origin-v1/index-hls.m3u8
@@ -27,8 +25,6 @@ https://streaming.onnethn.com/AXN_HD/playlist.m3u8
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 #EXTINF:-1 tvg-language="English;Spanish" group-title="Multi-audio · Playback tested",bitMe Latin America · English, Spanish
 https://streaming.onnethn.com/BITME/playlist.m3u8
-#EXTINF:-1 tvg-language="English;Portuguese" group-title="Multi-audio · Playback tested",Cartoon Network Latin America Brazil · English, Portuguese
-https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8
 #EXTINF:-1 tvg-language="English;Spanish" group-title="Multi-audio · Playback tested",Cinemax Latin America · English, Spanish
 https://streaming.onnethn.com/CINEMAX/playlist.m3u8
 #EXTINF:-1 tvg-language="English;Spanish" group-title="Multi-audio · Playback tested",HGTV Latin America · English, Spanish
@@ -41,8 +37,6 @@ https://chlivemta1.akamaized.net/hls/live/2010556/mta3alarabia/playlist.m3u8
 https://iptv.prosto.tv/ch066/index.m3u8
 #EXTINF:-1 tvg-language="English;Russian" group-title="Multi-audio · Playback tested",Sea TV · English, Russian
 https://iptv.prosto.tv/ch238/index.m3u8
-#EXTINF:-1 tvg-language="Kazakh;Russian" group-title="Multi-audio · Playback tested",Silk Way Cinema · Kazakh, Russian
-https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8
 #EXTINF:-1 tvg-language="English;Spanish" group-title="Multi-audio · Playback tested",TLC Latin America Mexico · English, Spanish
 https://streaming.onnethn.com/TLC/playlist.m3u8
 #EXTINF:-1 tvg-language="English;Spanish" group-title="Multi-audio · Playback tested",Universal TV Latin America Mexico · English, Spanish

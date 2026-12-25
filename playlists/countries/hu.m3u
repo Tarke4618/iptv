@@ -21,15 +21,11 @@ http://88.212.7.14/live/test_atv_hungary_1200_atk/playlist.m3u8
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
 #EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
 http://88.212.7.14/live/test_atv_spirit/playlist.m3u8
-#EXTINF:-1 tvg-id="AXNSpin.hu@SD" tvg-name="AXN Spin" tvg-logo="https://i.imgur.com/uVFenKm.png" tvg-country="HU" tvg-language="Serbian" group-title="Entertainment",AXN Spin
-https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8
 #EXTINF:-1 tvg-id="BajaiTV.hu@SD" tvg-name="Bajai TV" tvg-logo="https://i.imgur.com/cyReGWh.png" tvg-country="HU" tvg-language="Hungarian" group-title="General",Bajai TV [1080p]
 https://cloudfront41.lexanetwork.com:1344/relay01/livestream002.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="BalatonTV.hu@SD" tvg-name="Balaton TV" tvg-logo="https://balatontelevizio.hu/wp-content/uploads/2020/05/balaton_tv_logo.png" tvg-country="HU" tvg-language="Hungarian" group-title="Unclassified",Balaton TV
-https://stream.iptvservice.eu/hls/balatontv.m3u8
 #EXTINF:-1 tvg-id="BartokRadio.hu" tvg-name="Bartók Rádió" tvg-logo="https://upload.wikimedia.org/wikipedia/hu/c/ce/MR3-BARTOK.png?utm_source=hu.wikipedia.org&utm_campaign=index&utm_content=original" tvg-country="HU" tvg-language="Hungarian" group-title="Hungary",Bartók Rádió
 https://budapest-cache-1.antik.sk/live/bartok_radio/index.m3u8
-#EXTINF:-1 tvg-id="BudapestEuropaTelevizio.hu@SD" tvg-name="Budapest Europa Televizio" tvg-logo="https://i.imgur.com/CqqWtzo.png" tvg-country="HU" tvg-language="Hungarian" group-title="General",Budapest Europa Televizio [480p]
+#EXTINF:-1 tvg-id="BudapestEuropaTelevizio.hu@SD" tvg-name="Budapest Európa Televízió" tvg-logo="https://i.imgur.com/CqqWtzo.png" tvg-country="HU" tvg-language="Hungarian" group-title="General",Budapest Európa Televízió [480p]
 https://cloudfront44.lexanetwork.com:1344/freerelay/bpetv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="CityTV.hu@SD" tvg-name="City TV" tvg-logo="https://i.imgur.com/u0AKhzj.png" tvg-country="HU" tvg-language="Hungarian" group-title="General",City TV
 https://citytv.hu/playlist.m3u8
@@ -52,15 +48,13 @@ https://cloudfront44.lexanetwork.com:1344/relay44_1/livestream002.sdp/playlist.m
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
 #EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
 http://88.212.7.14/live/duna_hun/index.m3u8
-#EXTINF:-1 tvg-id="DunaWorld.hu@HD" tvg-name="Duna World HD" tvg-logo="https://i.imgur.com/uOBQJZS.png" tvg-country="HU" tvg-language="Hungarian" group-title="General",Duna World HD [1080p]
+#EXTINF:-1 tvg-id="DunaWorld.hu@HD" tvg-name="Duna World HD" tvg-logo="https://i.imgur.com/uOBQJZS.png" tvg-country="HU" tvg-language="Hungarian" group-title="General",Duna World HD [480p]
 http://edge02.cdn.omxx.net/live/hu/hu/unit/duna_world/index.m3u8
 #EXTINF:-1 tvg-id="DunaWorld.hu@SD" tvg-name="Duna World HD [Mirror 2]" tvg-logo="https://i.imgur.com/uOBQJZS.png" tvg-country="HU" tvg-language="Hungarian" group-title="General",Duna World HD [Mirror 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
 #EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
 http://88.212.7.14/live/duna_world_hun/index.m3u8
-#EXTINF:-1 tvg-id="BonumTV.hu" tvg-name="EWTN TV" tvg-logo="https://katolikus.tv/wp-content/themes/bonum/img/ewtn-badge.jpg" tvg-country="HU" tvg-language="English" group-title="Hungary",EWTN TV
-https://hls.iptvservice.eu/hls/ewtn-hd.m3u8
 #EXTINF:-1 tvg-id="EWTNBonumTV.hu@SD" tvg-name="EWTN/Bonum TV" tvg-logo="https://i.imgur.com/LdsRz2E.png" tvg-country="HU" tvg-language="Hungarian" group-title="Religious",EWTN/Bonum TV
 https://dash2.antik.sk/live/ewtn_bonum/index.m3u8
 #EXTINF:-1 tvg-id="fehérvártv" tvg-name="FehérvárTV" tvg-logo="https://www.fehervartv.hu/css/img/icon-1-2.png" tvg-country="HU" tvg-language="English" group-title="Hungary",FehérvárTV [1080p]
@@ -75,10 +69,6 @@ http://88.212.7.14/live/test_fem3_atktv/playlist.m3u8
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F120.0.0.0%20Safari%2F537.36
 #EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F120.0.0.0%20Safari%2F537.36
 http://88.212.7.14/live/film_cafe/index.m3u8
-#EXTINF:-1 tvg-id="FilmCafe.hu@Romania" tvg-name="Film Cafe Romania" tvg-logo="https://i.imgur.com/jaKRnzU.png" tvg-country="HU" tvg-language="Hungarian" group-title="Movies",Film Cafe Romania
-https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/cofyfilm/usergendxn8lzrnd.m3u8
-#EXTINF:-1 tvg-id="FilmMania.hu@Romania" tvg-name="Film Mania Romania" tvg-logo="https://i.imgur.com/crhsomk.png" tvg-country="HU" tvg-language="Hungarian" group-title="Movies",Film Mania Romania
-https://live.colatvromania.com/filmmania/manifest
 #EXTINF:-1 tvg-id="FilmPlus.hu@SD" tvg-name="Film+" tvg-logo="https://i.imgur.com/OWqzJyy.png" tvg-country="HU" tvg-language="Hungarian" group-title="Movies",Film+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
@@ -144,7 +134,7 @@ http://rtmp1.40e.hu:8000/live/ktv.m3u8
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F120.0.0.0%20Safari%2F537.36
 #EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F120.0.0.0%20Safari%2F537.36
 http://88.212.7.14/live/kolyokklub_atk/index.m3u8
-#EXTINF:-1 tvg-id="KomaromiTelevizio.hu@SD" tvg-name="Komaromi Televizio" tvg-logo="https://i.imgur.com/DifVZkz.png" tvg-country="HU" tvg-language="Hungarian" group-title="General",Komaromi Televizio
+#EXTINF:-1 tvg-id="KomaromiTelevizio.hu@SD" tvg-name="Komáromi Televízió" tvg-logo="https://i.imgur.com/DifVZkz.png" tvg-country="HU" tvg-language="Hungarian" group-title="General",Komáromi Televízió
 https://cloudfront44.lexanetwork.com:1344/relay01/HDE017.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="KossuthRadio.hu" tvg-name="Kossuth Rádió" tvg-logo="https://upload.wikimedia.org/wikipedia/hu/6/69/Mr1.png?utm_source=hu.wikipedia.org&utm_campaign=index&utm_content=original" tvg-country="HU" tvg-language="Hungarian" group-title="Hungary",Kossuth Rádió
 https://budapest-cache-1.antik.sk/live/kossuth_radio/index.m3u8

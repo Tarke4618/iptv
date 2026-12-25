@@ -1,4 +1,6 @@
 #EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz"
+#EXTINF:-1 tvg-id="106.jtbc.싱어게인" tvg-name="106 JTBC 싱어게인" tvg-logo="http://accio.its-newid.net/channel/newid_185/lg_channels/img/channel_logo/default/channel_logo.png" tvg-country="KR" tvg-language="Korean" group-title="Unclassified",106 JTBC 싱어게인 [1080p]
+https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=jtbc%EC%8B%B1%EC%96%B4%EA%B2%8C%EC%9D%B8-sll&channel_id=newid_185&mpf=77ce6976-39af1962-42e7f4fb&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=c6e1dd56-fe5dfb02-8e39c216-5d1f0681&ads.live=[CONTENT_LIVE]&ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdpr_consent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.us_privacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.deviceModelNumber=[WEBOS_VERSION]
 #EXTINF:-1 tvg-id="125.ytn" tvg-name="125 YTN" tvg-logo="https://d3s2p39m306u7r.cloudfront.net/YTN/Logo-400x200.png" tvg-country="KR" tvg-language="Korean" group-title="Unclassified",125 YTN [1080p]
 https://amg01614-amg01614c1-amgplt0025.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg01614-amg01614c1-amgplt0025/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.dmake=[DEVICE_MAKE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.hoteltype=[HOTEL_TYPE]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]&coppa=0
 #EXTINF:-1 tvg-id="130.ytn" tvg-name="130 YTN" tvg-logo="https://d3s2p39m306u7r.cloudfront.net/YTN/Logo-400x200.png" tvg-country="KR" tvg-language="Korean" group-title="Unclassified",130 YTN [1080p]
@@ -45,6 +47,8 @@ https://amg01614-amg01614c1-amgplt0031.playout.now3.amagi.tv/ts-eu-w1-n2/playlis
 https://amg01614-amg01614c1-amgplt0030.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01614-amg01614c1-amgplt0030/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.dmake=[DEVICE_MAKE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.hoteltype=[HOTEL_TYPE]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]&channel_name=REPLACE_ME&coppa=0&network_name=REPLACE_ME
 #EXTINF:-1 tvg-id="ABN.kr@SD" tvg-name="ABN TV" tvg-logo="https://www.abn.co.kr/resources/images/logo.png" tvg-country="KR" tvg-language="Korean" group-title="General",ABN TV
 https://vod2.abn.co.kr/IPHONE/abn.m3u8
+#EXTINF:-1 tvg-id="ArirangRadio.kr@SD" tvg-name="Arirang Radio" tvg-logo="https://i.imgur.com/5lPfpmV.png" tvg-country="KR" tvg-language="Korean" group-title="General",Arirang Radio [1080p]
+https://amdlive-ch02-ctnd-com.akamaized.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="BabyFirst.us@Spanish" tvg-name="BabyFirst" tvg-logo="https://i.imgur.com/WxLHBwu.png" tvg-country="US" tvg-language="Korean" group-title="Kids",BabyFirst
 http://181.78.106.127:5000/play/a0sa/index.m3u8
 #EXTINF:-1 tvg-id="BBSTV.kr@SD" tvg-name="BBS Buddhist Broadcasting" tvg-logo="https://i.imgur.com/01UmXRe.png" tvg-country="KR" tvg-language="Korean" group-title="Religious",BBS Buddhist Broadcasting [1080p]
@@ -73,7 +77,7 @@ https://fgtvlive.fgtv.com/smil:fgtv.smil/playlist.m3u8
 http://liveko24-manminglobal3.ktcdn.co.kr/liveko24/gcnko_high/chunklist.m3u8
 #EXTINF:-1 tvg-id="GCN.kr@SD" tvg-name="GCN24 Korean" tvg-logo="https://i.imgur.com/yzwtMOC.png" tvg-country="KR" tvg-language="Korean" group-title="Religious",GCN24 Korean
 http://liveko24-manminglobal3.ktcdn.co.kr/liveko24/gcnko_1300k.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="GongyoungHomeShopping.kr@SD" tvg-name="Gongyoung Home Shopping" tvg-logo="https://i.imgur.com/YL3rpd7.png" tvg-country="KR" tvg-language="Korean" group-title="Shop",Gongyoung Home Shopping
+#EXTINF:-1 tvg-id="GongyoungHomeShopping.kr@SD" tvg-name="Gongyoung Shopping" tvg-logo="https://i.imgur.com/YL3rpd7.png" tvg-country="KR" tvg-language="Korean" group-title="Shop",Gongyoung Shopping
 https://etv.publichs.com/live5.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="GSMyShop.kr@SD" tvg-name="GS My Shop" tvg-logo="https://i.imgur.com/ETPQwui.png" tvg-country="KR" tvg-language="Korean" group-title="Shop",GS My Shop [720p]
 https://gstv-myshop.gsshop.com/myshop_hd/myshop_hd.stream/playlist.m3u8
@@ -81,28 +85,16 @@ https://gstv-myshop.gsshop.com/myshop_hd/myshop_hd.stream/playlist.m3u8
 https://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="GugbangTV.kr@SD" tvg-name="Gugbang TV" tvg-logo="https://i.imgur.com/f1tz5fg.png" tvg-country="KR" tvg-language="Korean" group-title="News",Gugbang TV [1080p]
 http://mediaworks.dema.mil.kr:1935/live_edge/cudo.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="HLAJDTV.kr@SD" tvg-name="HLAJ-DTV" tvg-logo="https://i.imgur.com/JM4rxGU.png" tvg-country="KR" tvg-language="Korean" group-title="General",HLAJ-DTV
-https://wowza.jejumbc.com/live/tv_jejumbc/playlist.m3u8
-#EXTINF:-1 tvg-id="HLAMDTV.kr@SD" tvg-name="HLAM-DTV" tvg-logo="https://i.imgur.com/5oraHc0.png" tvg-country="KR" tvg-language="Korean" group-title="General",HLAM-DTV [720p]
-http://vod.mpmbc.co.kr:1935/live/encoder-tv/playlist.m3u8
-#EXTINF:-1 tvg-id="HLANDTV.kr@SD" tvg-name="HLAN-DTV" tvg-logo="https://i.imgur.com/lthyx2P.png" tvg-country="KR" tvg-language="Korean" group-title="General",HLAN-DTV [1080p]
-https://stream.chmbc.co.kr/TV/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="HLAODTV.kr@SD" tvg-name="HLAO-DTV" tvg-logo="https://i.imgur.com/uR0gScb.png" tvg-country="KR" tvg-language="Korean" group-title="General",HLAO-DTV [720p]
 https://mbccbp.coreit.co.kr/cj_live/myStream.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="HLAODTV.kr@SD" tvg-name="HLAO-DTV [Mirror 2]" tvg-logo="https://i.imgur.com/uR0gScb.png" tvg-country="KR" tvg-language="Korean" group-title="General",HLAO-DTV [Mirror 2] [720p]
 http://211.33.246.4:32954/cj_live/myStream.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="HLATDTV.kr@SD" tvg-name="HLAT-DTV" tvg-logo="https://i.imgur.com/3VSuYsn.png" tvg-country="KR" tvg-language="Korean" group-title="General",HLAT-DTV [1080p]
-https://5c3639aa99149.streamlock.net/live_TV/tv/playlist.m3u8
-#EXTINF:-1 tvg-id="HLCGDTV.kr@SD" tvg-name="HLCG-DTV" tvg-logo="https://i.imgur.com/ABdmZMc.png" tvg-country="KR" tvg-language="Korean" group-title="General",HLCG-DTV [720p]
+#EXTINF:-1 tvg-id="HLCGDTV.kr@SD" tvg-name="HLCG-DTV" tvg-logo="https://i.imgur.com/ABdmZMc.png" tvg-country="KR" tvg-language="Korean" group-title="General",HLCG-DTV
 https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="HLCTDTV.kr@SD" tvg-name="HLCT-DTV" tvg-logo="https://i.imgur.com/LlYQR8m.png" tvg-country="KR" tvg-language="Korean" group-title="General",HLCT-DTV [480p]
 https://5ee1ec6f32118.streamlock.net/live/livetv/playlist.m3u8
-#EXTINF:-1 tvg-id="HLDPDTV.kr@SD" tvg-name="HLDP-DTV" tvg-logo="https://i.imgur.com/BBCoqIf.png" tvg-country="KR" tvg-language="Korean" group-title="General",HLDP-DTV [720p]
-https://stream.ubc.co.kr/hls/ubctvstream/index.m3u8
 #EXTINF:-1 tvg-id="HLDQDTV.kr@SD" tvg-name="HLDQ-DTV" tvg-logo="https://i.imgur.com/byss0Ld.png" tvg-country="KR" tvg-language="Korean" group-title="General",HLDQ-DTV
 http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="HLKJDTV.kr@SD" tvg-name="HLKJ-DTV" tvg-logo="https://i.imgur.com/iAz0Psw.png" tvg-country="KR" tvg-language="Korean" group-title="General",HLKJ-DTV
-https://media.jibs.co.kr/stream/1/play.m3u8
 #EXTINF:-1 tvg-id="HomeShopping.kr@SD" tvg-name="Home & Shopping" tvg-logo="https://i.imgur.com/IcexRXG.png" tvg-country="KR" tvg-language="Korean" group-title="Shop",Home & Shopping
 https://s28.qtcdn.co.kr/media/liveM3U8/idx/518045142/enc/1860408350/playlist.m3u8
 #EXTINF:-1 tvg-id="HyundaiHomeShopping.kr@SD" tvg-name="Hyundai Home Shopping" tvg-logo="https://i.imgur.com/NJpECmq.png" tvg-country="KR" tvg-language="Korean" group-title="Shop",Hyundai Home Shopping [720p]
@@ -155,13 +147,15 @@ http://kbs-dokdo.gscdn.com/dokdo_300/_definst_/dokdo_300.stream/playlist.m3u8
 https://jmp2.uk/stvp-KR700003L9
 #EXTINF:-1 tvg-id="KRBC4400001TZ" tvg-name="KBS 신사와 아가씨" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBC4400001TZ_20261208T045923SQUARE.png" tvg-country="KR" tvg-language="Korean" group-title="South Korea",KBS 신사와 아가씨 [1080p]
 https://jmp2.uk/stvp-KRBC4400001TZ
+#EXTINF:-1 tvg-id="KR7000023Z" tvg-name="KBS 오월의 청춘" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR7000023Z_20261215T092012SQUARE.png" tvg-country="KR" tvg-language="Korean" group-title="South Korea",KBS 오월의 청춘 [1080p]
+https://jmp2.uk/stvp-KR7000023Z
 #EXTINF:-1 tvg-id="KRBC4400002AO" tvg-name="KBS 최고다 이순신" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBC4400002AO_20260506T053640SQUARE.png" tvg-country="KR" tvg-language="Korean" group-title="South Korea",KBS 최고다 이순신 [1080p]
 https://jmp2.uk/stvp-KRBC4400002AO
 #EXTINF:-1 tvg-id="KR4600012CR" tvg-name="KBS 태조 왕건" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR4600012CR_20260422T012526SQUARE.png" tvg-country="KR" tvg-language="Korean" group-title="South Korea",KBS 태조 왕건 [1080p]
 https://jmp2.uk/stvp-KR4600012CR
 #EXTINF:-1 tvg-id="KCTV.kr@SD" tvg-name="KCTV 광주 CH05" tvg-logo="https://i.imgur.com/IHkZpaI.png" tvg-country="KR" tvg-language="Korean" group-title="General",KCTV 광주 CH05 [720p]
 http://119.77.96.184:1935/chn05/chn05/playlist.m3u8
-#EXTINF:-1 tvg-id="KTV.kr@SD" tvg-name="Korea TV" tvg-logo="https://i.ibb.co/WkrLDJW/Screenshot-20230714-135036-removebg-preview.png" tvg-country="KR" tvg-language="Korean" group-title="News",Korea TV [1080p]
+#EXTINF:-1 tvg-id="KTV.kr@SD" tvg-name="Korea TV" tvg-logo="https://i.ibb.co/WkrLDJW/Screenshot-20230714-135036-removebg-preview.png" tvg-country="KR" tvg-language="Korean" group-title="Legislative",Korea TV [1080p]
 https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="KoreanCentralTelevision.kp@HD" tvg-name="Korean Central Television" tvg-logo="https://i.imgur.com/p02AEOF.png" tvg-country="KP" tvg-language="Korean" group-title="General",Korean Central Television [1080p]
 https://live.koryocdn.org/kctv/index.m3u8
@@ -187,6 +181,12 @@ https://onetvhlslive.lotteimall.com/lotteonetvlive/lotteonetvlive.mp4.m3u8
 https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/624ff8f9-db18-da92-4d42-896fa2ff3eb3/source/index.m3u8
 #EXTINF:-1 tvg-id="HLCQDTV.kr@SD" tvg-name="MBC Daejeon (대전 MBC)" tvg-logo="https://i.imgur.com/HCbvAiM.png" tvg-country="KR" tvg-language="Korean" group-title="General",MBC Daejeon (대전 MBC) [720p]
 https://ns1.tjmbc.co.kr/live/myStream.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="HLAJDTV.kr@SD" tvg-name="MBC Jeju (제주 MBC)" tvg-logo="https://i.imgur.com/JM4rxGU.png" tvg-country="KR" tvg-language="Korean" group-title="General",MBC Jeju (제주 MBC)
+https://wowza.jejumbc.com/live/tv_jejumbc/playlist.m3u8
+#EXTINF:-1 tvg-id="HLAMDTV.kr@SD" tvg-name="MBC Mokpo (목포 MBC)" tvg-logo="https://i.imgur.com/5oraHc0.png" tvg-country="KR" tvg-language="Korean" group-title="General",MBC Mokpo (목포 MBC) [720p]
+http://vod.mpmbc.co.kr:1935/live/encoder-tv/playlist.m3u8
+#EXTINF:-1 tvg-id="HLATDTV.kr@SD" tvg-name="MBC Yeosu (여수 MBC)" tvg-logo="https://i.imgur.com/3VSuYsn.png" tvg-country="KR" tvg-language="Korean" group-title="General",MBC Yeosu (여수 MBC) [1080p]
+https://5c3639aa99149.streamlock.net/live_TV/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="NBS.kr@SD" tvg-name="NBS Korea Agricultural Broadcasting" tvg-logo="https://i.imgur.com/pOSroOE.png" tvg-country="KR" tvg-language="Korean" group-title="Education",NBS Korea Agricultural Broadcasting [720p]
 https://media.joycorp.co.kr:4443/live/ngrp:live_all/playlist.m3u8
 #EXTINF:-1 tvg-id="NHTV.kr@SD" tvg-name="NHTV" tvg-logo="https://i.imgur.com/DfECkgB.png" tvg-country="KR" tvg-language="Korean" group-title="Entertainment",NHTV [720p]
@@ -205,12 +205,12 @@ http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8
 https://jmp2.uk/stvp-KR4500003V9
 #EXTINF:-1 tvg-id="KR4500004XC" tvg-name="SBS HOT CLIP 예능" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR4500004XC_20260422T012514SQUARE.png" tvg-country="KR" tvg-language="Korean" group-title="South Korea",SBS HOT CLIP 예능 [1080p]
 https://jmp2.uk/stvp-KR4500004XC
-#EXTINF:-1 tvg-id="JIBSTV.kr" tvg-name="SBS JIBS" tvg-logo="https://i.imgur.com/RVWpBoz.png" tvg-country="KR" tvg-language="Korean" group-title="General",SBS JIBS
-http://123.140.197.22/stream/1/play.m3u8
 #EXTINF:-1 tvg-id="KR4500008DI" tvg-name="SBS No.1 뉴스라이브" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR4500008DI_20260901T053931SQUARE.png" tvg-country="KR" tvg-language="Korean" group-title="South Korea",SBS No.1 뉴스라이브 [1080p]
 https://jmp2.uk/stvp-KR4500008DI
 #EXTINF:-1 tvg-id="KRBB420000769" tvg-name="SBS TV 동물농장" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBB420000769_20261130T011428SQUARE.png" tvg-country="KR" tvg-language="Korean" group-title="South Korea",SBS TV 동물농장 [1080p]
 https://jmp2.uk/stvp-KRBB420000769
+#EXTINF:-1 tvg-id="HLDPDTV.kr@SD" tvg-name="SBS UBC" tvg-logo="https://i.imgur.com/BBCoqIf.png" tvg-country="KR" tvg-language="Korean" group-title="General",SBS UBC [720p]
+https://stream.ubc.co.kr/hls/ubctvstream/index.m3u8
 #EXTINF:-1 tvg-id="KRBB4200002MM" tvg-name="SBS 런닝맨" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBB4200002MM_20261130T011414SQUARE.png" tvg-country="KR" tvg-language="Korean" group-title="South Korea",SBS 런닝맨 [1080p]
 https://jmp2.uk/stvp-KRBB4200002MM
 #EXTINF:-1 tvg-id="ShinsegaeTVShopping.kr@SD" tvg-name="Shinsegae Shopping TV" tvg-logo="https://i.imgur.com/Hq3yjqA.png" tvg-country="KR" tvg-language="Korean" group-title="Shop",Shinsegae Shopping TV [1080p]
