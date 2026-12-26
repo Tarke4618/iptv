@@ -57,7 +57,7 @@ https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=5616
 #EXTINF:-1 tvg-id="AlArabyTV.qa@SD" tvg-name="Al Araby TV [Mirror 2]" tvg-logo="https://i.imgur.com/YMqWEe4.png" tvg-country="QA" tvg-language="Arabic" group-title="News",Al Araby TV [Mirror 2] [1080p]
 https://live.kwikmotion.com/alaraby1live/alaraby_abr/playlist.m3u8
-#EXTINF:-1 tvg-id="AlEkhbariya.sa@SD" tvg-name="Al Ekhbariya" tvg-logo="https://i.imgur.com/WcRlHQm.png" tvg-country="SA" tvg-language="Arabic" group-title="News",Al Ekhbariya [1080p]
+#EXTINF:-1 tvg-id="AlEkhbariya.sa" tvg-name="Al Ekhbariya" tvg-logo="https://i.imgur.com/WcRlHQm.png" tvg-country="SA" tvg-language="Arabic" group-title="Saudi Arabia",Al Ekhbariya [1080p]
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8
 #EXTINF:-1 tvg-id="AlEkhbariya.sa@SD" tvg-name="Al Ekhbariya [Mirror 2]" tvg-logo="https://i.imgur.com/WcRlHQm.png" tvg-country="SA" tvg-language="Arabic" group-title="News",Al Ekhbariya [Mirror 2]
 https://cdn-globecast.akamaized.net/live/eds/al_ekhbariya/hls_roku/index.m3u8
@@ -71,6 +71,8 @@ https://live.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8
 https://av.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlHayatTV.us@SD" tvg-name="Al Hayat TV" tvg-logo="https://i.imgur.com/M8ZuzeB.png" tvg-country="US" tvg-language="Arabic" group-title="Religious",Al Hayat TV [720p]
 https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8
+#EXTINF:-1 tvg-id="AlHiwarTV.uk@SD" tvg-name="Al Hiwar TV" tvg-logo="https://i.imgur.com/UjOxwdd.png" tvg-country="GB" tvg-language="Arabic" group-title="Education",Al Hiwar TV [1080p]
+https://mn-nl.mncdn.com/alhiwar_live/smil:alhiwar.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlHorreyaTV.us@SD" tvg-name="Al Horreya TV" tvg-logo="https://i.imgur.com/EK75DMJ.png" tvg-country="US" tvg-language="Arabic" group-title="Religious",Al Horreya TV [1080p]
 http://media.smc-host.com:1935/alhorreya.tv/mp4:alhorreya3/playlist.m3u8
 #EXTINF:-1 tvg-id="AlHorreyaTV.us@SD" tvg-name="Al Horreya TV [Mirror 2]" tvg-logo="https://i.imgur.com/EK75DMJ.png" tvg-country="US" tvg-language="Arabic" group-title="Religious",Al Horreya TV [Mirror 2] [1080p]
@@ -99,40 +101,34 @@ https://i.mjh.nz/.r/al-jazeera.m3u8
 https://live-hls-apps-aja-fa.getaj.net/AJA/index.m3u8
 #EXTINF:-1 tvg-id="AlJazeera2.qa@HD" tvg-name="Al Jazeera 2" tvg-logo="https://i.imgur.com/miq8O1Q.png" tvg-country="QA" tvg-language="Arabic" group-title="News",Al Jazeera 2 [1080p]
 https://live-hls-web-aja2-gcp.thehlive.com/AJA2/index.m3u8
-#EXTINF:-1 tvg-id="AlJazeera.qa@Arabic" tvg-name="Al Jazeera [Mirror 2]" tvg-logo="https://dtil.tmsimg.com/assets/s159135_ld_h15_aa.png?lock=720x540" tvg-country="QA" tvg-language="Arabic" group-title="News",Al Jazeera [Mirror 2] [1080p]
-https://live-hls-apps-aja-v3-fa.getaj.net/AJA/index.m3u8
-#EXTINF:-1 tvg-id="AlJazeera.qa@English" tvg-name="Al Jazeera [Mirror 2]" tvg-logo="https://dtil.tmsimg.com/assets/s159135_ld_h15_aa.png?lock=720x540" tvg-country="QA" tvg-language="Arabic" group-title="News",Al Jazeera [Mirror 2] [1080p]
-https://live-hls-web-aje-fa.thehlive.com/AJE/index.m3u8
-#EXTINF:-1 tvg-id="AlJazeera.qa@English" tvg-name="Al Jazeera [Mirror 3]" tvg-logo="https://i.imgur.com/7bRVpnu.png" tvg-country="QA" tvg-language="Arabic" group-title="News",Al Jazeera [Mirror 3] [1080p]
+#EXTINF:-1 tvg-id="AlJazeera.qa@English" tvg-name="Al Jazeera [Mirror 2]" tvg-logo="https://i.imgur.com/7bRVpnu.png" tvg-country="QA" tvg-language="Arabic" group-title="News",Al Jazeera [Mirror 2] [1080p]
 https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
-#EXTINF:-1 tvg-id="AlJazeera.qa@Arabic" tvg-name="Al Jazeera [Mirror 3]" tvg-logo="https://dtil.tmsimg.com/assets/s159135_ld_h15_aa.png?lock=720x540" tvg-country="QA" tvg-language="Arabic" group-title="News",Al Jazeera [Mirror 3] [480p]
+#EXTINF:-1 tvg-id="AlJazeera.qa@Arabic" tvg-name="Al Jazeera [Mirror 2]" tvg-logo="https://dtil.tmsimg.com/assets/s159135_ld_h15_aa.png?lock=720x540" tvg-country="QA" tvg-language="Arabic" group-title="News",Al Jazeera [Mirror 2] [480p]
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/al_jazeera_arabic/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="AlJazeera.qa@Arabic" tvg-name="Al Jazeera [Mirror 3]" tvg-logo="https://dtil.tmsimg.com/assets/s159135_ld_h15_aa.png?lock=720x540" tvg-country="QA" tvg-language="Arabic" group-title="News",Al Jazeera [Mirror 3]
+https://dash4.antik.sk/live/test_aljazeera/playlist.m3u8
+#EXTINF:-1 tvg-id="AlJazeera.qa@English" tvg-name="Al Jazeera [Mirror 3]" tvg-logo="https://dtil.tmsimg.com/assets/s159135_ld_h15_aa.png?lock=720x540" tvg-country="QA" tvg-language="Arabic" group-title="News",Al Jazeera [Mirror 3] [1080p]
+https://live-hls-apps-aje-v3-fa.getaj.net/AJE/index.m3u8
 #EXTINF:-1 tvg-id="AlJazeeraArabe.nws" tvg-name="Al Jazeera Arabic" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/aljazeera.png" tvg-country="SA" tvg-language="Arabic" group-title="International;Nachrichten",Al Jazeera Arabic [1080p]
 https://live-hls-web-aja.getaj.net/AJA/index.m3u8
-#EXTINF:-1 tvg-id="AlJazeeraMubasher.qa@SD" tvg-name="Al Jazeera Mubasher" tvg-logo="https://i.imgur.com/DfJI4t5.png" tvg-country="QA" tvg-language="Arabic" group-title="News",Al Jazeera Mubasher [1080p]
-https://live-hls-web-ajm-fa.thehlive.com/AJM/index.m3u8
+#EXTINF:-1 tvg-id="AlJazeeraMubasher.qa" tvg-name="Al Jazeera Mubasher" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/90/Al_Jazeera_Mubasher_logo.png" tvg-country="QA" tvg-language="Arabic" group-title="Qatar",Al Jazeera Mubasher [1080p]
+https://live-hls-web-ajm.getaj.net/AJM/index.m3u8
 #EXTINF:-1 tvg-id="AlJazeeraMubasher24.qa@SD" tvg-name="Al Jazeera Mubasher 24" tvg-logo="https://i.imgur.com/DfJI4t5.png" tvg-country="QA" tvg-language="Arabic" group-title="News",Al Jazeera Mubasher 24 [1080p]
 https://live-hls-web-ajm24-fa.getaj.net/AJM24/index.m3u8
-#EXTINF:-1 tvg-id="AlJazeeraMubasher24.qa@SD" tvg-name="Al Jazeera Mubasher 24 [Mirror 2]" tvg-logo="https://i.imgur.com/DfJI4t5.png" tvg-country="QA" tvg-language="Arabic" group-title="News",Al Jazeera Mubasher 24 [Mirror 2] [1080p]
-https://live-hls-web-ajm24-fa.thehlive.com/AJM24/index.m3u8
-#EXTINF:-1 tvg-id="AlJazeeraMubasher24.qa@SD" tvg-name="Al Jazeera Mubasher 24 [Mirror 3]" tvg-logo="https://i.imgur.com/LMCcIZ2.png" tvg-country="QA" tvg-language="Arabic" group-title="News",Al Jazeera Mubasher 24 [Mirror 3] [1080p]
+#EXTINF:-1 tvg-id="AlJazeeraMubasher24.qa@SD" tvg-name="Al Jazeera Mubasher 24 [Mirror 2]" tvg-logo="https://i.imgur.com/LMCcIZ2.png" tvg-country="QA" tvg-language="Arabic" group-title="News",Al Jazeera Mubasher 24 [Mirror 2] [1080p]
 https://live-hls-apps-ajm24-fa.getaj.net/AJM24/index.m3u8
-#EXTINF:-1 tvg-id="AlJazeeraMubasher.qa" tvg-name="Al Jazeera Mubasher [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/90/Al_Jazeera_Mubasher_logo.png" tvg-country="QA" tvg-language="Arabic" group-title="Qatar",Al Jazeera Mubasher [Mirror 2] [1080p]
-https://live-hls-web-ajm.getaj.net/AJM/index.m3u8
-#EXTINF:-1 tvg-id="AlJazeeraMubasher.qa@SD" tvg-name="Al Jazeera Mubasher [Mirror 3]" tvg-logo="https://i.imgur.com/X80DQvF.png" tvg-country="QA" tvg-language="Arabic" group-title="News",Al Jazeera Mubasher [Mirror 3] [1080p]
-https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8
-#EXTINF:-1 tvg-id="AlJazeeraMubasherBroadcast2.qa@SD" tvg-name="Al Jazeera Mubasher Broadcast 2" tvg-logo="https://i.imgur.com/DfJI4t5.png" tvg-country="QA" tvg-language="Arabic" group-title="News",Al Jazeera Mubasher Broadcast 2 [1080p]
-https://live-hls-web-ajm2-fa.getaj.net/AJM2/index.m3u8
-#EXTINF:-1 tvg-id="AlJazeeraMubasherBroadcast2.qa@SD" tvg-name="Al Jazeera Mubasher Broadcast 2 [Mirror 2]" tvg-logo="https://i.imgur.com/nJmi6G6.png" tvg-country="QA" tvg-language="Arabic" group-title="News",Al Jazeera Mubasher Broadcast 2 [Mirror 2] [1080p]
+#EXTINF:-1 tvg-id="AlJazeeraMubasher.qa@SD" tvg-name="Al Jazeera Mubasher [Mirror 2]" tvg-logo="https://i.imgur.com/DfJI4t5.png" tvg-country="QA" tvg-language="Arabic" group-title="News",Al Jazeera Mubasher [Mirror 2] [1080p]
+https://live-hls-apps-ajm-v3-fa.getaj.net/AJM/index.m3u8
+#EXTINF:-1 tvg-id="AlJazeeraMubasher.qa@SD" tvg-name="Al Jazeera Mubasher [Mirror 3]" tvg-logo="https://i.imgur.com/DfJI4t5.png" tvg-country="QA" tvg-language="Arabic" group-title="News",Al Jazeera Mubasher [Mirror 3] [1080p]
+https://live-hls-web-ajm-fa.thehlive.com/AJM/index.m3u8
+#EXTINF:-1 tvg-id="AlJazeeraMubasherBroadcast2.qa@SD" tvg-name="Al Jazeera Mubasher Broadcast 2" tvg-logo="https://i.imgur.com/nJmi6G6.png" tvg-country="QA" tvg-language="Arabic" group-title="News",Al Jazeera Mubasher Broadcast 2 [1080p]
 https://live-hls-apps-ajm2-fa.getaj.net/AJM2/index.m3u8
-#EXTINF:-1 tvg-id="AlJazeeraMubasherBroadcast2.qa@SD" tvg-name="Al Jazeera Mubasher Broadcast 2 [Mirror 3]" tvg-logo="https://i.imgur.com/DfJI4t5.png" tvg-country="QA" tvg-language="Arabic" group-title="News",Al Jazeera Mubasher Broadcast 2 [Mirror 3] [1080p]
-https://live-hls-web-ajm2-fa.thehlive.com/AJM2/index.m3u8
+#EXTINF:-1 tvg-id="AlJazeeraMubasherBroadcast2.qa@SD" tvg-name="Al Jazeera Mubasher Broadcast 2 [Mirror 2]" tvg-logo="https://i.imgur.com/DfJI4t5.png" tvg-country="QA" tvg-language="Arabic" group-title="News",Al Jazeera Mubasher Broadcast 2 [Mirror 2] [1080p]
+https://live-hls-web-ajm2-fa.getaj.net/AJM2/index.m3u8
 #EXTINF:-1 tvg-id="AlKaheraWalNas.eg@SD" tvg-name="Al Kahera Wal Nas" tvg-logo="https://i.ibb.co/SD0YYqYW/alkahera-welnas.png" tvg-country="EG" tvg-language="Arabic" group-title="General",Al Kahera Wal Nas [480p]
 http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas/index.m3u8
 #EXTINF:-1 tvg-id="AlKaheraWalNas2.eg@SD" tvg-name="Al Kahera Wal Nas 2" tvg-logo="https://i.imgur.com/5GVcS8t.png" tvg-country="EG" tvg-language="Arabic" group-title="General",Al Kahera Wal Nas 2 [480p]
 http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas_2/index.m3u8
-#EXTINF:-1 tvg-id="AlMaarefTV.qa@SD" tvg-name="Al Maaref TV" tvg-logo="https://i.imgur.com/QFnztgo.png" tvg-country="QA" tvg-language="Arabic" group-title="Religious",Al Maaref TV [1080p]
-https://bucharest.zeuscdn724.com/lb0/CH-AL-MA/index.m3u8
 #EXTINF:-1 tvg-id="AlMadina.ps@SD" tvg-name="Al Madina" tvg-logo="https://i.imgur.com/NVOeM3P.png" tvg-country="PS" tvg-language="Arabic" group-title="Unclassified",Al Madina [720p]
 https://streaming.zaytonatube.com:8081/AlMadinatv/almadina21/index.m3u8
 #EXTINF:-1 tvg-id="AlMamlakaTV.jo@SD" tvg-name="Al Mamlaka TV" tvg-logo="https://i.imgur.com/UeTseMV.png" tvg-country="JO" tvg-language="Arabic" group-title="News",Al Mamlaka TV [720p]
@@ -141,8 +137,10 @@ http://edge02.cdn.omxx.net/live/ar/jo/xx/almamlaka/index.m3u8
 https://starmenajo.com/hls/almasar/index.m3u8
 #EXTINF:-1 tvg-id="AlMashhad.ae@SD" tvg-name="Al Mashhad" tvg-logo="https://i.imgur.com/6G6fxs5.png" tvg-country="AE" tvg-language="Arabic" group-title="News",Al Mashhad [1080p]
 https://amg30483-amg30483c23-amgplt0794.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30483-amg30483c23-amgplt0794/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.coppa=0&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.ic=[IC]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.network_name=[networkname]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]
-#EXTINF:-1 tvg-id="AlMasirah.ye@SD" tvg-name="Al Masirah" tvg-logo="https://i.imgur.com/V055t5e.png" tvg-country="YE" tvg-language="Arabic" group-title="News",Al Masirah
+#EXTINF:-1 tvg-id="AlMasirah.ye@SD" tvg-name="Al Masirah" tvg-logo="https://i.imgur.com/V055t5e.png" tvg-country="YE" tvg-language="Arabic" group-title="News",Al Masirah [1080p]
 https://live.cdnbridge.tv/Almasirah/Almasirah_all/playlist.m3u8
+#EXTINF:-1 tvg-id="AlMasirahMubacher.ye@SD" tvg-name="Al Masirah Mubacher" tvg-logo="https://i.imgur.com/0xHb3XM.jpg" tvg-country="YE" tvg-language="Arabic" group-title="News",Al Masirah Mubacher [720p]
+https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8
 #EXTINF:-1 tvg-id="AlMayadeenTV.lb@SD" tvg-name="Al Mayadeen" tvg-logo="https://i.imgur.com/GtQOKeW.png" tvg-country="LB" tvg-language="Arabic" group-title="News",Al Mayadeen [480p]
 https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlNajahNews.ps@SD" tvg-name="Al Najah News" tvg-logo="https://i.imgur.com/c2bwn4G.png" tvg-country="PS" tvg-language="Arabic" group-title="News",Al Najah News [1080p]
@@ -155,8 +153,6 @@ https://streamer3.premio.link/alqamar/playlist.m3u8
 http://m.live.net.sa:1935/live/quran/gmswf.m3u8
 #EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa@SD" tvg-name="Al Quran Al Kareem TV [Mirror 2]" tvg-logo="https://aloula.faulio.com/storage/mediagallery/da/6c/fullhd_7eaf7e165c4cad5b3a45eff65d2011e18be5d670.png" tvg-country="SA" tvg-language="Arabic" group-title="Religious",Al Quran Al Kareem TV [Mirror 2]
 https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8
-#EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa@SD" tvg-name="Al Quran Al Kareem TV [Mirror 3]" tvg-logo="https://aloula.faulio.com/storage/mediagallery/da/6c/fullhd_7eaf7e165c4cad5b3a45eff65d2011e18be5d670.png" tvg-country="SA" tvg-language="Arabic" group-title="Religious",Al Quran Al Kareem TV [Mirror 3] [720p]
-http://m.live.net.sa:1935/live/quran/playlist.m3u8
 #EXTINF:-1 tvg-id="AlRasheedTV.iq@SD" tvg-name="Al Rasheed TV" tvg-logo="https://i.imgur.com/ltyRjPK.png" tvg-country="IQ" tvg-language="Arabic" group-title="General",Al Rasheed TV
 https://media1.livaat.com/static/AL-RASHEED-HD/playlist.m3u8
 #EXTINF:-1 tvg-id="AlRayyanTV.qa@SD" tvg-name="Al Rayyan" tvg-logo="https://i.imgur.com/Ts3RjTV.png" tvg-country="QA" tvg-language="Arabic" group-title="General",Al Rayyan [1080p]
@@ -167,7 +163,7 @@ https://alrayyancdn.vidgyor.com/pub-nooldraybinbdh/liveabr/playlist_dvr.m3u8
 https://live.kwikmotion.com/sbrksariyadhradiolive/srpksariyadhradio/playlist.m3u8
 #EXTINF:-1 tvg-id="AlSafwa.ae@SD" tvg-name="Al Safwa" tvg-logo="https://i.imgur.com/bMk4O5E.png" tvg-country="AE" tvg-language="Arabic" group-title="Culture;News",Al Safwa [480p]
 http://edge02.cdn.omxx.net/live/ar/ae/osn/safwah/index.m3u8
-#EXTINF:-1 tvg-id="AlSaudiya.sa@SD" tvg-name="Al Saudiya" tvg-logo="https://i.imgur.com/GRQTndk.png" tvg-country="SA" tvg-language="Arabic" group-title="General",Al Saudiya [1080p]
+#EXTINF:-1 tvg-id="AlSaudiya.sa" tvg-name="Al Saudiya" tvg-logo="https://i.imgur.com/GRQTndk.png" tvg-country="SA" tvg-language="Arabic" group-title="Saudi Arabia",Al Saudiya [1080p]
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8
 #EXTINF:-1 tvg-id="AlSaudiya.sa@SD" tvg-name="Al Saudiya [Mirror 2]" tvg-logo="https://i.imgur.com/GRQTndk.png" tvg-country="SA" tvg-language="Arabic" group-title="General",Al Saudiya [Mirror 2]
 https://cdn-globecast.akamaized.net/live/eds/saudi_tv/hls_roku/index.m3u8
@@ -185,8 +181,6 @@ https://indexforce.com/newshighres/mystream/playlist.m3u8
 http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8
 #EXTINF:-1 tvg-id="AlSunnahAlNabawiyahTV.sa@SD" tvg-name="Al Sunnah Al Nabawiyah TV [Mirror 2]" tvg-logo="https://aloula.faulio.com/storage/mediagallery/33/92/fullhd_879e557011826f507a045b4e0b4c3b57ba93edae.png" tvg-country="SA" tvg-language="Arabic" group-title="Religious",Al Sunnah Al Nabawiyah TV [Mirror 2]
 https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8
-#EXTINF:-1 tvg-id="AlSunnahAlNabawiyahTV.sa@SD" tvg-name="Al Sunnah Al Nabawiyah TV [Mirror 3]" tvg-logo="https://aloula.faulio.com/storage/mediagallery/33/92/fullhd_879e557011826f507a045b4e0b4c3b57ba93edae.png" tvg-country="SA" tvg-language="Arabic" group-title="Religious",Al Sunnah Al Nabawiyah TV [Mirror 3] [720p]
-http://m.live.net.sa:1935/live/sunnah/playlist.m3u8
 #EXTINF:-1 tvg-id="AlWilayah.ir@SD" tvg-name="Al Wilayah" tvg-logo="https://i.imgur.com/OI1HQv5.png" tvg-country="IR" tvg-language="Arabic" group-title="Religious",Al Wilayah
 https://nl.livekadeh.com/hls2/alwilayah_tv.m3u8
 #EXTINF:-1 tvg-id="AlWoustaTV.ae@SD" tvg-name="Al Wousta TV" tvg-logo="https://i.imgur.com/zgMqQPQ.png" tvg-country="AE" tvg-language="Arabic" group-title="General",Al Wousta TV [1080p]
@@ -213,30 +207,22 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62
 http://edge02.cdn.omxx.net/live/ar/sy/xx/syria/index.m3u8
 #EXTINF:-1 tvg-id="AL24News.dz@SD" tvg-name="AL24 News" tvg-logo="https://i.imgur.com/vyVEXYL.png" tvg-country="DZ" tvg-language="Arabic" group-title="News",AL24 News
 https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8
-#EXTINF:-1 tvg-id="AlabbassiaTV.iq@HD" tvg-name="Alabbassia TV" tvg-logo="https://raw.githubusercontent.com/Alabbassia2026/Alabbassia-TV-Official/main/Logo%20PNG.png" tvg-country="IQ" tvg-language="Arabic" group-title="Religious",Alabbassia TV [1080p]
-https://stream.alabbassia.com/live/alabbassia/index.m3u8
-#EXTINF:-1 tvg-id="AlalamNewsChannelSyria.sy@SD" tvg-name="Alalam News Channel Syria" tvg-logo="https://i.imgur.com/WQKYPKD.png" tvg-country="SY" tvg-language="Arabic" group-title="News",Alalam News Channel Syria [480p]
-http://live2.alalam.ir/alalam.m3u8
 #EXTINF:-1 tvg-id="Alarabiya.ae@SD" tvg-name="Alarabiya" tvg-logo="https://i.imgur.com/NXFkYFj.png" tvg-country="AE" tvg-language="Arabic" group-title="News",Alarabiya [1080p]
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-alarabiya/7f90de73d777d04f3dada92f90d35c44/index.m3u8
-#EXTINF:-1 tvg-id="Alarabiya.ae@SD" tvg-name="Alarabiya [Mirror 2]" tvg-logo="https://shahid.mbc.net/mediaObject/a4c125db-ede8-4970-9eed-963948c78651?height=auto&width=512&croppingPoint=&version=1&type=png" tvg-country="AE" tvg-language="Arabic" group-title="News",Alarabiya [Mirror 2] [1080p]
-https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Alarabiya.ae" tvg-name="Alarabiya [Mirror 3]" tvg-logo="https://i.imgur.com/NXFkYFj.png" tvg-country="AE" tvg-language="Arabic" group-title="News",Alarabiya [Mirror 3] [1080p]
+#EXTINF:-1 tvg-id="Alarabiya.ae" tvg-name="Alarabiya [Mirror 2]" tvg-logo="https://i.imgur.com/NXFkYFj.png" tvg-country="AE" tvg-language="Arabic" group-title="News",Alarabiya [Mirror 2] [1080p]
 https://orkatv.iptvcdn.tv/mcnc_cdn/AL_ARABIYA_HD_ENCODED_ABR/playlist.m3u8
+#EXTINF:-1 tvg-id="Alarabiya.ae@SD" tvg-name="Alarabiya [Mirror 3]" tvg-logo="https://i.imgur.com/NXFkYFj.png" tvg-country="AE" tvg-language="Arabic" group-title="News",Alarabiya [Mirror 3] [480p]
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/al_arabiya/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="AlArabyTV2.qa@SD" tvg-name="Alaraby 2 TV" tvg-logo="https://i.imgur.com/Gp5mNea.png" tvg-country="QA" tvg-language="Arabic" group-title="News",Alaraby 2 TV [1080p]
-https://live.kwikmotion.com/alaraby2live/alaraby2.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="AlArabyTV2.qa@SD" tvg-name="Alaraby 2 TV [Mirror 2]" tvg-logo="https://i.imgur.com/Gp5mNea.png" tvg-country="QA" tvg-language="Arabic" group-title="News",Alaraby 2 TV [Mirror 2] [1080p]
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=5617
+#EXTINF:-1 tvg-id="AlArabyTV2.qa@SD" tvg-name="Alaraby 2 TV [Mirror 2]" tvg-logo="https://i.imgur.com/Gp5mNea.png" tvg-country="QA" tvg-language="Arabic" group-title="News",Alaraby 2 TV [Mirror 2] [1080p]
+https://live.kwikmotion.com/alaraby2live/alaraby2.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlArabyTV2.qa@SD" tvg-name="Alaraby 2 TV [Mirror 3]" tvg-logo="https://i.imgur.com/Gp5mNea.png" tvg-country="QA" tvg-language="Arabic" group-title="News",Alaraby 2 TV [Mirror 3] [720p]
 https://origin-cae-t482536.cdn.nextologies.com/63d8c759c5db83b4/25c4f89d27a79014ALA2306/playlist.m3u8
 #EXTINF:-1 tvg-id="AlfathSonnahTV.eg@SD" tvg-name="Alfath Sonnah TV" tvg-logo="https://i.imgur.com/7VYJStp.png" tvg-country="EG" tvg-language="Arabic" group-title="Religious",Alfath Sonnah TV
 https://alfat7-q.com:5443/alsona/streams/096709129419176949609301.m3u8
 #EXTINF:-1 tvg-id="AlghadeerTV.iq@SD" tvg-name="Alghadeer TV" tvg-logo="https://i.imgur.com/YPj6kXq.png" tvg-country="IQ" tvg-language="Arabic" group-title="News",Alghadeer TV [1080p]
 https://sd343444.vodu.store:3356/live/Alghadeer/index.m3u8
-#EXTINF:-1 tvg-id="AlhaqeqaAldawlia.jo@SD" tvg-name="Alhaqeqa Aldawlia" tvg-logo="" tvg-country="JO" tvg-language="Arabic" group-title="News",Alhaqeqa Aldawlia [1080p]
-https://ghaasiflu.online/alhqeqa/index.m3u8
-#EXTINF:-1 tvg-id="AlHiwarTV.uk@SD" tvg-name="Alhiwar TV" tvg-logo="https://i.imgur.com/UjOxwdd.png" tvg-country="GB" tvg-language="Arabic" group-title="Education",Alhiwar TV [1080p]
-https://mn-nl.mncdn.com/alhiwar_live/smil:alhiwar.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlikhbariaSyria.sy@SD" tvg-name="Alikhbaria Syria" tvg-logo="https://alikhbariah.com/wp-content/themes/alekhbariah-custom-theme/img/logo.webp" tvg-country="SY" tvg-language="Arabic" group-title="News",Alikhbaria Syria [1080p]
 http://185.9.2.18/chid_423/index.m3u8
 #EXTINF:-1 tvg-id="AlistiqamaTV.om@SD" tvg-name="Alistiqama TV" tvg-logo="https://i.imgur.com/2FPtYZr.png" tvg-country="OM" tvg-language="Arabic" group-title="Religious",Alistiqama TV [480p]
@@ -257,8 +243,6 @@ https://5aafcc5de91f1.streamlock.net/alkarmatv.com/alkarmana1.smil/playlist.m3u8
 https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmapa.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlkarmaTVTalmazaDiscipleship.us@SD" tvg-name="Alkarma TV Talmaza (Discipleship)" tvg-logo="https://i.imgur.com/t2ZkRbr.png" tvg-country="US" tvg-language="Arabic" group-title="Religious",Alkarma TV Talmaza (Discipleship) [1080p]
 https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmame2.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="AlkarmaTVYouthEnglish.us@SD" tvg-name="Alkarma TV Youth & English" tvg-logo="https://i.imgur.com/kpuO8m7.png" tvg-country="US" tvg-language="Arabic" group-title="Religious",Alkarma TV Youth & English [1080p]
-https://5aafcc5de91f1.streamlock.net/alkarmatv.com/alkarmaus.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlkassEight.qa@SD" tvg-name="Alkass Eight" tvg-logo="https://i.imgur.com/ADQkn9l.png" tvg-country="QA" tvg-language="Arabic" group-title="Sports",Alkass Eight [1080p]
 http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8
 #EXTINF:-1 tvg-id="AlkassFive.qa@SD" tvg-name="Alkass Five" tvg-logo="https://i.imgur.com/6RGNGsM.png" tvg-country="QA" tvg-language="Arabic" group-title="Sports",Alkass Five [1080p]
@@ -297,7 +281,7 @@ https://starmenajo.com/hls/almahriah/index.m3u8
 https://ktvlive.online/stream/hls/ch1.m3u8
 #EXTINF:-1 tvg-id="AlraiTV.kw@SD" tvg-name="Alrai TV" tvg-logo="https://i.imgur.com/ZohZFuq.png" tvg-country="KW" tvg-language="Arabic" group-title="Entertainment",Alrai TV [1080p]
 http://edge02.cdn.omxx.net/live/ar/kw/xx/alrai/index.m3u8
-#EXTINF:-1 tvg-id="AlshahedTV.kw@SD" tvg-name="Alshahed TV" tvg-logo="https://i.imgur.com/aiK384O.png" tvg-country="KW" tvg-language="Arabic" group-title="Unclassified",Alshahed TV
+#EXTINF:-1 tvg-id="AlshahedTV.kw@SD" tvg-name="Alshahed TV" tvg-logo="https://i.imgur.com/aiK384O.png" tvg-country="KW" tvg-language="Arabic" group-title="Unclassified",Alshahed TV [1080p]
 http://edge02.cdn.omxx.net/live/ar/kw/xx/alshahed/index.m3u8
 #EXTINF:-1 tvg-id="AltaghierTV.jo@SD" tvg-name="Altaghier TV" tvg-logo="https://i.imgur.com/YTyCBvB.png" tvg-country="JO" tvg-language="Arabic" group-title="News",Altaghier TV
 https://jmc-live.ercdn.net/altaghier/altaghier.m3u8
@@ -305,8 +289,6 @@ https://jmc-live.ercdn.net/altaghier/altaghier.m3u8
 https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Althania.sy@SD" tvg-name="Althania [Mirror 2]" tvg-logo="https://www.althania.tv/themes/custom/althania/assets/images/logo-slogan-dark.svg" tvg-country="SY" tvg-language="Arabic" group-title="General",Althania [Mirror 2] [1080p]
 http://edge02.cdn.omxx.net/live/ar/sy/xx/syria_2/index.m3u8
-#EXTINF:-1 tvg-id="ALWifakNewsTV.lb@SD" tvg-name="ALWifak News TV" tvg-logo="https://i.imgur.com/1vqhmNz.png" tvg-country="LB" tvg-language="Arabic" group-title="News",ALWifak News TV
-http://alwifaklive.info:1935/live/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="AmmanTV.jo@SD" tvg-name="Amman TV" tvg-logo="https://i.imgur.com/5l7kw0b.png" tvg-country="JO" tvg-language="Arabic" group-title="General",Amman TV [720p]
 http://edge02.cdn.omxx.net/live/ar/jo/xx/amman/index.m3u8
 #EXTINF:-1 tvg-id="AmmanTV.jo@SD" tvg-name="Amman TV [Mirror 2]" tvg-logo="https://i.imgur.com/5l7kw0b.png" tvg-country="JO" tvg-language="Arabic" group-title="General",Amman TV [Mirror 2]
@@ -327,9 +309,9 @@ https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist
 #EXTINF:-1 tvg-id="AsharqNews.sa" tvg-name="Asharq News" tvg-logo="https://i.imgur.com/bqRC3sl.png" tvg-country="SA" tvg-language="Arabic" group-title="News",Asharq News [1080p]
 https://orkatv.iptvcdn.tv/mcnc_cdn/ASHARQ_NEWS_ENCODED_ABR/playlist.m3u8
 #EXTINF:-1 tvg-id="AsharqNews.sa@SD" tvg-name="Asharq News [Mirror 2]" tvg-logo="https://i.imgur.com/bqRC3sl.png" tvg-country="SA" tvg-language="Arabic" group-title="Business",Asharq News [Mirror 2] [1080p]
-https://live-news.asharq.com/asharq.m3u8
-#EXTINF:-1 tvg-id="AsharqNews.sa@SD" tvg-name="Asharq News [Mirror 3]" tvg-logo="https://i.imgur.com/bqRC3sl.png" tvg-country="SA" tvg-language="Arabic" group-title="Business",Asharq News [Mirror 3] [1080p]
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-asharq/10ae30c64e21402c8116a7fb1e5aa789/index.m3u8
+#EXTINF:-1 tvg-id="asharqnews" tvg-name="Asharq News [Mirror 3]" tvg-logo="https://i.imgur.com/bqRC3sl.png" tvg-country="SA" tvg-language="Arabic" group-title="News",Asharq News [Mirror 3] [1080p]
+https://d25zvqgcnrbhi2.cloudfront.net/v1/master/5bb30b269f83d6c44f720981f63d8cdf6d94b837/prod-mondoglobo-whaletvplus-channel/mcnc_cdn/ASHARQ_NEWS_ENCODED_ABR/playlist.m3u8?ads.ss_router_id=153035&ads.w=&ads.h=&ads.coppa=0&ads.us_privacy=1YNN&ads.gdpr_consent=&ads.gdpr=0&ads.lmt=&ads.dnt=0&ads.ap=1&ads.mute=0&ads.skip=0&ads.prodq=1&ads.placement=1&ads.ad_pos=7&ads.content_livestream=&ads.rating=12%2B&ads.ua=&ads.tv_language=&ads.language=&ads.did=2c8628e1-0405-4798-b46b-73dd71abba50&ads.tv_model=&ads.url=&ads.cb=1776824314&ads.app_name=Whale+TV%2B&ads.app_store=Browser&ads.device_make=&ads.tv_vendor=&ads.brand_name=&ads.channel_name=Asharq+News&ads.wtv_channel_id=0577&ads.ic=IAB1&ads.content_genre=Featured+MENA&ads.content_id=&ads.content_title=&ads.vid=&ads.sid=2c8628e1-0405-4798-b46b-73dd71abba50&ads.device_model=&ads.inv_partner_domain=whaletvplus.com&ads.network_name=CGTN&ads.content_producer_name=MondoGlobo_MondoGlobo_AsharqNews&ads.content_categories=IAB19-29%2CIAB12%2CIAB12-1&ads.content_len=&ads.content_series=&ads.content_season=&ads.content_episode=&ads.content_custom_1_param=WhaleTVPlus-CGTN&ads.content_custom_2_param=F%2CM&ads.content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49%2C50-54%2C55-59&ads.min_dur=5&ads.max_dur=30
 #EXTINF:-1 tvg-id="AsharqRadio.sa@SD" tvg-name="Asharq Radio" tvg-logo="https://i.imgur.com/M6K8cD3.jpeg" tvg-country="SA" tvg-language="Arabic" group-title="Business",Asharq Radio [1080p]
 https://svs.itworkscdn.net/asharqradiovlive/asharqradiov/playlist.m3u8
 #EXTINF:-1 tvg-id="AsilTV.ir@SD" tvg-name="Asil TV" tvg-logo="https://i.imgur.com/gROQqFD.png" tvg-country="IR" tvg-language="Arabic" group-title="Unclassified",Asil TV [480p]
@@ -337,9 +319,9 @@ https://live.asil.tv/asiltv/index.m3u8
 #EXTINF:-1 tvg-id="AssiratTV.ir@SD" tvg-name="Assirat TV" tvg-logo="https://i.imgur.com/ps4Gtj0.png" tvg-country="IR" tvg-language="Arabic" group-title="Religious",Assirat TV [1080p]
 https://softverse.b-cdn.net/Assirat/assiratobs/playlist.m3u8
 #EXTINF:-1 tvg-id="AtfalMawahebTV.sa@SD" tvg-name="Atfal & Mawaheb TV" tvg-logo="https://i.imgur.com/Y2BqP9m.png" tvg-country="SA" tvg-language="Arabic" group-title="Kids",Atfal & Mawaheb TV [1080p]
-https://5d658d7e9f562.streamlock.net/atfal1.com/atfal2/playlist.m3u8
-#EXTINF:-1 tvg-id="AtfalMawahebTV.sa@SD" tvg-name="Atfal & Mawaheb TV [Mirror 2]" tvg-logo="https://i.imgur.com/Y2BqP9m.png" tvg-country="SA" tvg-language="Arabic" group-title="Kids",Atfal & Mawaheb TV [Mirror 2] [1080p]
 https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8
+#EXTINF:-1 tvg-id="AtfalMawahebTV.sa@SD" tvg-name="Atfal & Mawaheb TV [Mirror 2]" tvg-logo="https://i.imgur.com/Y2BqP9m.png" tvg-country="SA" tvg-language="Arabic" group-title="Kids",Atfal & Mawaheb TV [Mirror 2] [1080p]
+https://5d658d7e9f562.streamlock.net/atfal1.com/atfal2/playlist.m3u8
 #EXTINF:-1 tvg-id="AttessiaTV.tn@SD" tvg-name="Attessia TV" tvg-logo="https://i.imgur.com/kmfRNVy.png" tvg-country="TN" tvg-language="Arabic" group-title="General",Attessia TV [480p]
 http://edge02.cdn.omxx.net/live/ar/tn/xx/attessia/index.m3u8
 #EXTINF:-1 tvg-id="ATVSat.us@SD" tvg-name="ATVSat" tvg-logo="https://i.imgur.com/pwM5txv.png" tvg-country="US" tvg-language="Arabic" group-title="Religious",ATVSat
@@ -364,7 +346,7 @@ http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8
 https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/mobile_wifi_main_hd_abr_v2.m3u8
 #EXTINF:-1 tvg-id="BBCArabic.uk@SD" tvg-name="BBC Arabic [Mirror 2]" tvg-logo="https://i.imgur.com/ScyTG6P.png" tvg-country="GB" tvg-language="Arabic" group-title="News",BBC Arabic [Mirror 2] [480p]
 https://vs-hls-pushb-ww.live.cf.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.m3u8
-#EXTINF:-1 tvg-id="BBCArabic.uk@SD" tvg-name="BBC Arabic [Mirror 3]" tvg-logo="https://i.imgur.com/ScyTG6P.png" tvg-country="GB" tvg-language="Arabic" group-title="News",BBC Arabic [Mirror 3] [480p]
+#EXTINF:-1 tvg-id="BBCArabic.uk@SD" tvg-name="BBC Arabic [Mirror 3]" tvg-logo="https://i.imgur.com/ScyTG6P.png" tvg-country="GB" tvg-language="Arabic" group-title="News",BBC Arabic [Mirror 3]
 https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.m3u8
 #EXTINF:-1 tvg-id="beIN4K.qa@UHD" tvg-name="beIN 4K" tvg-logo="https://i.imgur.com/TTxh9tZ.png" tvg-country="QA" tvg-language="Arabic" group-title="General",beIN 4K [2160p]
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_4k_hdr/index.m3u8
@@ -392,8 +374,6 @@ http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8
 #EXTINF:-1 tvg-id="beINSports2.qa@MENA" tvg-name="beIN Sports 2" tvg-logo="https://i.imgur.com/vUJZSvs.png" tvg-country="QA" tvg-language="Arabic" group-title="Sports",beIN Sports 2 [720p]
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
-#EXTINF:-1 tvg-id="beINSports2.qa@France" tvg-name="beIN Sports 2 France" tvg-logo="https://i.imgur.com/vUJZSvs.png" tvg-country="QA" tvg-language="Arabic" group-title="Sports",beIN Sports 2 France
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422
 #EXTINF:-1 tvg-id="beINSports3.qa@MENA" tvg-name="beIN Sports 3" tvg-logo="https://i.imgur.com/UYSMao3.png" tvg-country="QA" tvg-language="Arabic" group-title="Sports",beIN Sports 3 [720p]
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8
 #EXTINF:-1 tvg-id="beINSports4.qa@MENA" tvg-name="beIN Sports 4" tvg-logo="https://i.imgur.com/vwAgJNi.png" tvg-country="QA" tvg-language="Arabic" group-title="Sports",beIN Sports 4 [720p]
@@ -434,7 +414,7 @@ https://live.beitolabbas.tv/live/beitolabbastv.m3u8
 http://edge02.cdn.omxx.net/live/fr/fr/unit/berbere_tv/index.m3u8
 #EXTINF:-1 tvg-id="BigTimePlus.sa@SD" tvg-name="Big Time Plus" tvg-logo="https://shahid.mbc.net/mediaObject/4e042cb6-500b-4e4c-a8ca-21a5a7a7a71b" tvg-country="SA" tvg-language="Arabic" group-title="Unclassified",Big Time Plus [1080p]
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-big-time-plus/924283f994779a311c1389698ff7e736/index.m3u8
-#EXTINF:-1 tvg-id="CartoonNetworkArabic.ae@SD" tvg-name="Cartoon Network Arabic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Cartoon_Network_Arabic_logo.png/960px-Cartoon_Network_Arabic_logo.png" tvg-country="AE" tvg-language="Arabic" group-title="Animation",Cartoon Network Arabic
+#EXTINF:-1 tvg-id="CartoonNetworkArabic.ae@SD" tvg-name="Cartoon Network Arabic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Cartoon_Network_Arabic_logo.png/960px-Cartoon_Network_Arabic_logo.png" tvg-country="AE" tvg-language="Arabic" group-title="Animation;Kids",Cartoon Network Arabic
 http://149.100.11.252:8000/play/a056/index.m3u8
 #EXTINF:-1 tvg-id="CBC.eg@SD" tvg-name="CBC" tvg-logo="https://i.imgur.com/8apNaLP.png" tvg-country="EG" tvg-language="Arabic" group-title="General",CBC [1080p]
 http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8
@@ -456,13 +436,9 @@ https://ch14.tv/live/ch4teenclip/playlist.m3u8
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=http%3A%2F%2Fch14.tv
 #EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=http%3A%2F%2Fch14.tv
 https://ch14.tv/live/ch4teen1/playlist.m3u8
-#EXTINF:-1 tvg-id="Ch4TeenDocumentary.kw@SD" tvg-name="Ch4Teen Documentary" tvg-logo="https://i.imgur.com/pHpFGeg.png" tvg-country="KW" tvg-language="Arabic" group-title="Religious",Ch4Teen Documentary [1080p]
-https://ch14.tv/live/ch4teendoc/playlist.m3u8
 #EXTINF:-1 tvg-id="ChadaTV.ma@SD" tvg-name="Chada TV" tvg-logo="https://freebox.cdn.scw.iliad.fr/medium_Logo_chada_tv_2ee1412d38.png" tvg-country="MA" tvg-language="Arabic" group-title="General",Chada TV [720p]
-https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8
-#EXTINF:-1 tvg-id="ChadaTV.ma@SD" tvg-name="Chada TV [Mirror 2]" tvg-logo="https://freebox.cdn.scw.iliad.fr/medium_Logo_chada_tv_2ee1412d38.png" tvg-country="MA" tvg-language="Arabic" group-title="General",Chada TV [Mirror 2] [720p]
 https://edge19.vedge.infomaniak.com/livecast/ik:chadatv/playlist.m3u8
-#EXTINF:-1 tvg-id="ChadaTV.ma@SD" tvg-name="Chada TV [Mirror 3]" tvg-logo="https://freebox.cdn.scw.iliad.fr/medium_Logo_chada_tv_2ee1412d38.png" tvg-country="MA" tvg-language="Arabic" group-title="General",Chada TV [Mirror 3] [480p]
+#EXTINF:-1 tvg-id="ChadaTV.ma@SD" tvg-name="Chada TV [Mirror 2]" tvg-logo="https://freebox.cdn.scw.iliad.fr/medium_Logo_chada_tv_2ee1412d38.png" tvg-country="MA" tvg-language="Arabic" group-title="General",Chada TV [Mirror 2] [480p]
 http://edge02.cdn.omxx.net/live/ar/ma/xx/chada/index.m3u8
 #EXTINF:-1 tvg-id="CharityTV.lb@SD" tvg-name="CharityTV" tvg-logo="https://i.imgur.com/U9z8WBY.png" tvg-country="LB" tvg-language="Arabic" group-title="Religious",CharityTV [1080p]
 https://652930de05533.streamlock.net/live/ngrp:livestream_all/playlist.m3u8
@@ -472,13 +448,11 @@ http://185.105.4.236:1935/live/ngrp:livestream_all/live.m3u8
 http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8
 #EXTINF:-1 tvg-id="Cinema2.ae@SD" tvg-name="Cinema 2" tvg-logo="https://i.imgur.com/rOvgTZf.png" tvg-country="AE" tvg-language="Arabic" group-title="Movies",Cinema 2 [480p]
 http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8
-#EXTINF:-1 tvg-id="CNBCArabiya.ae@SD" tvg-name="CNBC Arabiya" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/CNBC_Arabia_2025.svg/960px-CNBC_Arabia_2025.svg.png" tvg-country="AE" tvg-language="Arabic" group-title="Business",CNBC Arabiya [1080p]
-https://cnbc-live.akamaized.net/cnbc/master.m3u8
 #EXTINF:-1 tvg-id="CopticTV.eg@SD" tvg-name="Coptic TV" tvg-logo="https://www.ctvchannel.tv/images/CTV-logo-white.png" tvg-country="EG" tvg-language="Arabic" group-title="Religious",Coptic TV [1080p]
 https://ctv.icopts.app/CTV/index.fmp4.m3u8
-#EXTINF:-1 tvg-id="DabangaTV.sd@SD" tvg-name="Dabanga TV" tvg-logo="https://i.imgur.com/BH1N6TA.png" tvg-country="SD" tvg-language="Arabic" group-title="News",Dabanga TV [1080p]
+#EXTINF:-1 tvg-id="DabangaTV.sd@SD" tvg-name="Dabanga TV" tvg-logo="https://i.imgur.com/BH1N6TA.png" tvg-country="SD" tvg-language="Arabic" group-title="Education;News",Dabanga TV [1080p]
 http://edge02.cdn.omxx.net/live/ar/sd/xx/dabanga/index.m3u8
-#EXTINF:-1 tvg-id="DabangaTV.sd@SD" tvg-name="Dabanga TV [Mirror 2]" tvg-logo="https://i.imgur.com/BH1N6TA.png" tvg-country="SD" tvg-language="Arabic" group-title="Education",Dabanga TV [Mirror 2]
+#EXTINF:-1 tvg-id="DabangaTV.sd@SD" tvg-name="Dabanga TV [Mirror 2]" tvg-logo="https://i.imgur.com/BH1N6TA.png" tvg-country="SD" tvg-language="Arabic" group-title="News",Dabanga TV [Mirror 2]
 https://hls.dabangasudan.org/hls/stream.m3u8
 #EXTINF:-1 tvg-id="DijlahTV.iq@SD" tvg-name="Dijlah TV" tvg-logo="https://i.imgur.com/kyzH3G5.png" tvg-country="IQ" tvg-language="Arabic" group-title="News",Dijlah TV [1080p]
 https://ghaasiflu.online/Dijlah/index.m3u8
@@ -522,8 +496,6 @@ https://mn-nl.mncdn.com/elsharq_live/live/playlist.m3u8
 https://tv.elyssatv.com/live/master.m3u8
 #EXTINF:-1 tvg-id="EnnaharTV.dz@SD" tvg-name="Ennahar TV" tvg-logo="https://i.imgur.com/C0TCA1s.png" tvg-country="DZ" tvg-language="Arabic" group-title="News",Ennahar TV [1080p]
 http://edge02.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8
-#EXTINF:-1 tvg-id="ERiTV1.er@SD" tvg-name="ERi-TV 1" tvg-logo="https://i.imgur.com/bTR0Huw.png" tvg-country="ER" tvg-language="Arabic" group-title="General",ERi-TV 1
-https://jmc-live.ercdn.net/eritreatv/eritreatv.m3u8
 #EXTINF:-1 tvg-id="ExtraLive.eg@SD" tvg-name="Extra Live" tvg-logo="https://i.imgur.com/Cv2O0Cj.png" tvg-country="EG" tvg-language="Arabic" group-title="News",Extra Live [1080p]
 http://edge02.cdn.omxx.net/live/ar/eg/xx/extra_live/index.m3u8
 #EXTINF:-1 tvg-id="ExtraNews.eg@SD" tvg-name="Extra News" tvg-logo="https://i.imgur.com/9HREF7o.png" tvg-country="EG" tvg-language="Arabic" group-title="News",Extra News [1080p]
@@ -536,12 +508,12 @@ https://rp.tactivemedia.com/palestiniantv_source/live/playlist.m3u8
 http://edge02.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8
 #EXTINF:-1 tvg-id="Fatafeat.ae@SD" tvg-name="Fatafeat" tvg-logo="https://i.imgur.com/jCsUXTk.png" tvg-country="AE" tvg-language="Arabic" group-title="Cooking",Fatafeat [720p]
 http://edge02.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8
-#EXTINF:-1 tvg-id="France24.fr@Arabic" tvg-name="France 24 Arabic" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png" tvg-country="FR" tvg-language="Arabic" group-title="News",France 24 Arabic
-https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8
-#EXTINF:-1 tvg-id="France24.fr@Arabic" tvg-name="France 24 Arabic [Mirror 2]" tvg-logo="https://dtil.tmsimg.com/assets/s159111_ld_h15_aa.png?lock=720x540" tvg-country="FR" tvg-language="Arabic" group-title="News",France 24 Arabic [Mirror 2]
+#EXTINF:-1 tvg-id="France24.fr@Arabic" tvg-name="France 24 Arabic" tvg-logo="https://dtil.tmsimg.com/assets/s159111_ld_h15_aa.png?lock=720x540" tvg-country="FR" tvg-language="Arabic" group-title="News",France 24 Arabic
 https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_500.m3u8
-#EXTINF:-1 tvg-id="France24.fr@Arabic" tvg-name="France 24 Arabic [Mirror 3]" tvg-logo="https://dtil.tmsimg.com/assets/s159111_ld_h15_aa.png?lock=720x540" tvg-country="FR" tvg-language="Arabic" group-title="News",France 24 Arabic [Mirror 3]
-https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_900.m3u8
+#EXTINF:-1 tvg-id="France24.fr@Arabic" tvg-name="France 24 Arabic [Mirror 2]" tvg-logo="https://dtil.tmsimg.com/assets/s159111_ld_h15_aa.png?lock=720x540" tvg-country="FR" tvg-language="Arabic" group-title="News",France 24 Arabic [Mirror 2]
+https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_5000.m3u8
+#EXTINF:-1 tvg-id="France24.fr@Arabic" tvg-name="France 24 Arabic [Mirror 3]" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png" tvg-country="FR" tvg-language="Arabic" group-title="News",France 24 Arabic [Mirror 3]
+https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8
 #EXTINF:-1 tvg-id="HalaTV.il@SD" tvg-name="Hala TV" tvg-logo="https://i.imgur.com/028M4Ew.png" tvg-country="IL" tvg-language="Arabic" group-title="General",Hala TV [1080p]
 https://stream.panet.com/edge/halaTV/playlist.m3u8
 #EXTINF:-1 tvg-id="HalabTodayTV.sy@SD" tvg-name="Halab Today TV" tvg-logo="https://pbs.twimg.com/profile_images/1779495135841075200/aPINrLwe_400x400.png" tvg-country="SY" tvg-language="Arabic" group-title="News",Halab Today TV [1080p]
@@ -550,8 +522,6 @@ https://mn-nl.mncdn.com/halabtoday/livestream/index.m3u8
 https://halabtoday-live.lg.mncdn.com/halabtoday/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="HannibalTV.tn@SD" tvg-name="Hannibal TV" tvg-logo="https://i.imgur.com/sIMmkBo.png" tvg-country="TN" tvg-language="Arabic" group-title="General",Hannibal TV [720p]
 http://edge02.cdn.omxx.net/live/ar/tn/xx/hannibal/index.m3u8
-#EXTINF:-1 tvg-id="HolyQuranRadioNablus.ps@SD" tvg-name="Holy Quran Radio Nablus" tvg-logo="https://quran-radio.com/assets/images/site/quran-radio-logo-h-rtl.png" tvg-country="PS" tvg-language="Arabic" group-title="Religious",Holy Quran Radio Nablus [720p]
-http://streaming.zaytonatube.com:8080/holyquran/holyquran/video.m3u8
 #EXTINF:-1 tvg-id="HyaTV.eg@SD" tvg-name="Hya TV" tvg-logo="https://i.imgur.com/XjBIi0e.png" tvg-country="EG" tvg-language="Arabic" group-title="Entertainment",Hya TV [480p]
 http://edge02.cdn.omxx.net/live/ar/eg/xx/hya/index.m3u8
 #EXTINF:-1 tvg-id="i24NEWSArabic.il@SD" tvg-name="i24NEWS Arabic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/960px-LOGO_i24NEWS.png" tvg-country="IL" tvg-language="Arabic" group-title="News",i24NEWS Arabic [1080p]
@@ -582,15 +552,13 @@ https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Comedy/playlist.m3u8
 https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Drama/playlist.m3u8
 #EXTINF:-1 tvg-id="JordanKitchen.jo@SD" tvg-name="Jordan Kitchen" tvg-logo="https://i.imgur.com/B45qcQX.png" tvg-country="JO" tvg-language="Arabic" group-title="Cooking",Jordan Kitchen [1080p]
 https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/cooking/playlist.m3u8
-#EXTINF:-1 tvg-id="JordanTV.jo@SD" tvg-name="Jordan Satellite Channel" tvg-logo="https://i.imgur.com/0XozB5N.png" tvg-country="JO" tvg-language="Arabic" group-title="General",Jordan Satellite Channel
-https://jrtv-live.ercdn.net/jordanhd/jordanhd.m3u8
 #EXTINF:-1 tvg-id="JordanSongs.jo@SD" tvg-name="Jordan Songs" tvg-logo="https://i.imgur.com/1DE7Gmw.png" tvg-country="JO" tvg-language="Arabic" group-title="Music",Jordan Songs [1080p]
 https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Song/playlist.m3u8
 #EXTINF:-1 tvg-id="JordanSport.jo@SD" tvg-name="Jordan Sport" tvg-logo="https://i.imgur.com/2EmrZPQ.png" tvg-country="JO" tvg-language="Arabic" group-title="Sports",Jordan Sport
 https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8
 #EXTINF:-1 tvg-id="JordanTourism.jo@SD" tvg-name="Jordan Tourism" tvg-logo="https://i.imgur.com/gpeIoU9.png" tvg-country="JO" tvg-language="Arabic" group-title="Unclassified",Jordan Tourism [1080p]
 https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Tourism/playlist.m3u8
-#EXTINF:-1 tvg-id="KarbalaDocumentary.iq@HD" tvg-name="Karbala Documentary" tvg-logo="https://www.karbala-tv.iq/documentary/static/img/logo.png" tvg-country="IQ" tvg-language="Arabic" group-title="Documentary",Karbala Documentary
+#EXTINF:-1 tvg-id="KarbalaDocumentary.iq@HD" tvg-name="Karbala Documentary" tvg-logo="https://www.karbala-tv.iq/documentary/static/img/logo.png" tvg-country="IQ" tvg-language="Arabic" group-title="Documentary;Religious",Karbala Documentary
 https://ktvlive.online/stream/hls/ch3.m3u8
 #EXTINF:-1 tvg-id="KoogiTV.eg@SD" tvg-name="Koogi TV" tvg-logo="https://i.imgur.com/zojMTP9.png" tvg-country="EG" tvg-language="Arabic" group-title="Kids",Koogi TV [1080p]
 https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8
@@ -602,8 +570,6 @@ https://cdn-globecast.akamaized.net/live/eds/kuwait_tv1/hls_roku/index.m3u8
 https://cdn-globecast.akamaized.net/live/eds/ktv_al_akhbar/hls_roku/ktv_al_akhbar.m3u8
 #EXTINF:-1 tvg-id="LaayouneTV.ma@SD" tvg-name="Laayoune TV" tvg-logo="https://www.snrt.ma/sites/default/files/2023-04/laayoune.png" tvg-country="MA" tvg-language="Arabic" group-title="General",Laayoune TV [720p]
 http://edge02.cdn.omxx.net/live/ar/ma/xx/laayoune/index.m3u8
-#EXTINF:-1 tvg-id="LanaTV.lb@SD" tvg-name="Lana TV" tvg-logo="https://i.imgur.com/xPoycVY.png" tvg-country="LB" tvg-language="Arabic" group-title="General",Lana TV [480p]
-https://cdn.streamlane.tv/hls/ltv/master.m3u8
 #EXTINF:-1 tvg-id="LBC.sa@SD" tvg-name="LBC" tvg-logo="https://s3.eu-central-1.amazonaws.com/rotana.website/channels/1688402500.webp" tvg-country="SA" tvg-language="Arabic" group-title="General",LBC [480p]
 http://185.9.2.18/chid_327/index.m3u8
 #EXTINF:-1 tvg-id="LBC.sa@SD" tvg-name="LBC [Mirror 2]" tvg-logo="https://s3.eu-central-1.amazonaws.com/rotana.website/channels/1688402500.webp" tvg-country="SA" tvg-language="Arabic" group-title="General",LBC [Mirror 2] [480p]
@@ -634,8 +600,6 @@ https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8
 https://vmi747311.contaboserver.net/hls/livetv.m3u8
 #EXTINF:-1 tvg-id="Maraya.sa@HD" tvg-name="Maraya" tvg-logo="https://shahid.mbc.net/mediaObject/d089a559-4f41-4def-a786-f98fcfbf0464?height=auto&width=288&croppingPoint=&version=1&type=png" tvg-country="SA" tvg-language="Arabic" group-title="Series",Maraya [1080p]
 https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8
-#EXTINF:-1 tvg-id="MarjaeyatTVArabic.iq@SD" tvg-name="Marjaeyat TV Arabic" tvg-logo="https://i.imgur.com/LsYYkUI.png" tvg-country="IQ" tvg-language="Arabic" group-title="Religious",Marjaeyat TV Arabic [1080p]
-https://livefa.marjaeyattv.com/mtv_ar/playlist.m3u8
 #EXTINF:-1 tvg-id="Mazzika.eg@SD" tvg-name="Mazzika" tvg-logo="https://i.imgur.com/P7PUHIx.png" tvg-country="EG" tvg-language="Arabic" group-title="Music",Mazzika [480p]
 http://149.100.11.235:8080/Mazzika/index.m3u8
 #EXTINF:-1 tvg-id="MBC1.ae@SD" tvg-name="MBC 1" tvg-logo="https://i.imgur.com/CiA3plN.png" tvg-country="AE" tvg-language="Arabic" group-title="General",MBC 1 [1080p]
@@ -658,14 +622,6 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8
 #EXTINF:-1 tvg-id="MBCDramaUSA.us@SD" tvg-name="MBC Drama USA" tvg-logo="https://i.imgur.com/g5PWnqp.png" tvg-country="US" tvg-language="Arabic" group-title="Series",MBC Drama USA [1080p]
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama-usa/ea2f5db904aff224b7066e59c7f585a2/index.m3u8
-#EXTINF:-1 tvg-id="KRBB500037T3" tvg-name="MBC every1 별순검" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBB500037T3_20260422T013655SQUARE.png" tvg-country="SA" tvg-language="Arabic" group-title="South Korea",MBC every1 별순검 [1080p]
-https://jmp2.uk/stvp-KRBB500037T3
-#EXTINF:-1 tvg-id="KRBB500034DY" tvg-name="MBC every1 어서와 한국은 처음이지?" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBB500034DY_20260422T013657SQUARE.png" tvg-country="SA" tvg-language="Arabic" group-title="South Korea",MBC every1 어서와 한국은 처음이지? [1080p]
-https://jmp2.uk/stvp-KRBB500034DY
-#EXTINF:-1 tvg-id="KR4500001KZ" tvg-name="MBC HOT CLIP 드라마" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR4500001KZ_20260422T012505SQUARE.png" tvg-country="SA" tvg-language="Arabic" group-title="South Korea",MBC HOT CLIP 드라마 [1080p]
-https://jmp2.uk/stvp-KR4500001KZ
-#EXTINF:-1 tvg-id="KR4500002GS" tvg-name="MBC HOT CLIP 예능" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR4500002GS_20260422T012508SQUARE.png" tvg-country="SA" tvg-language="Arabic" group-title="South Korea",MBC HOT CLIP 예능 [1080p]
-https://jmp2.uk/stvp-KR4500002GS
 #EXTINF:-1 tvg-id="MBCIraq.iq@SD" tvg-name="MBC Iraq" tvg-logo="https://i.imgur.com/D0LxiPE.png" tvg-country="IQ" tvg-language="Arabic" group-title="General",MBC Iraq [1080p]
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8
 #EXTINF:-1 tvg-id="MBCMasr.eg@SD" tvg-name="MBC Masr" tvg-logo="https://i.imgur.com/o2elx0u.png" tvg-country="EG" tvg-language="Arabic" group-title="General",MBC Masr [1080p]
@@ -682,26 +638,6 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-usa/cd8d40acdab28aac
 http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8
 #EXTINF:-1 tvg-id="MBCMood.sa@HD" tvg-name="MBC Mood" tvg-logo="https://shahid.mbc.net/mediaObject/c2b6a882-458b-446e-b0fe-f97f7992149a?height=auto&width=144&croppingPoint=&version=1&type=png" tvg-country="SA" tvg-language="Arabic" group-title="Music",MBC Mood [1080p]
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8
-#EXTINF:-1 tvg-id="KRBC2000010X" tvg-name="MBC 거침없이 하이킥" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBC2000010X_20260422T013700SQUARE.png" tvg-country="SA" tvg-language="Arabic" group-title="South Korea",MBC 거침없이 하이킥 [1080p]
-https://jmp2.uk/stvp-KRBC2000010X
-#EXTINF:-1 tvg-id="KR4800003H0" tvg-name="MBC 구해줘홈즈" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR4800003H0_20260422T012528SQUARE.png" tvg-country="SA" tvg-language="Arabic" group-title="South Korea",MBC 구해줘홈즈 [1080p]
-https://jmp2.uk/stvp-KR4800003H0
-#EXTINF:-1 tvg-id="KRBB5000073UD" tvg-name="MBC 놀면 뭐하니" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBB5000073UD_20260422T013707SQUARE.png" tvg-country="SA" tvg-language="Arabic" group-title="South Korea",MBC 놀면 뭐하니 [1080p]
-https://jmp2.uk/stvp-KRBB5000073UD
-#EXTINF:-1 tvg-id="KR48000047I" tvg-name="MBC 라디오스타" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR48000047I_20260422T012531SQUARE.png" tvg-country="SA" tvg-language="Arabic" group-title="South Korea",MBC 라디오스타 [1080p]
-https://jmp2.uk/stvp-KR48000047I
-#EXTINF:-1 tvg-id="KRBB5000069BS" tvg-name="MBC 무한도전" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBB5000069BS_20260422T012440SQUARE.png" tvg-country="SA" tvg-language="Arabic" group-title="South Korea",MBC 무한도전 [1080p]
-https://jmp2.uk/stvp-KRBB5000069BS
-#EXTINF:-1 tvg-id="KRBB5000070U4" tvg-name="MBC 밤에 피는 꽃" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBB5000070U4_20260422T013714SQUARE.png" tvg-country="SA" tvg-language="Arabic" group-title="South Korea",MBC 밤에 피는 꽃 [1080p]
-https://jmp2.uk/stvp-KRBB5000070U4
-#EXTINF:-1 tvg-id="KRBB50000711L" tvg-name="MBC 심야괴담회" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBB50000711L_20260422T013718SQUARE.png" tvg-country="SA" tvg-language="Arabic" group-title="South Korea",MBC 심야괴담회 [1080p]
-https://jmp2.uk/stvp-KRBB50000711L
-#EXTINF:-1 tvg-id="KRBC20000347" tvg-name="MBC 안싸우면 다행이야" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBC20000347_20260422T013721SQUARE.png" tvg-country="SA" tvg-language="Arabic" group-title="South Korea",MBC 안싸우면 다행이야 [1080p]
-https://jmp2.uk/stvp-KRBC20000347
-#EXTINF:-1 tvg-id="KRBB50000721W" tvg-name="MBC 오은영리포트 결혼지옥" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBB50000721W_20260422T013724SQUARE.png" tvg-country="SA" tvg-language="Arabic" group-title="South Korea",MBC 오은영리포트 결혼지옥 [1080p]
-https://jmp2.uk/stvp-KRBB50000721W
-#EXTINF:-1 tvg-id="KRBC20000418" tvg-name="MBC 전지적 참견 시점" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBC20000418_20260422T013728SQUARE.png" tvg-country="SA" tvg-language="Arabic" group-title="South Korea",MBC 전지적 참견 시점 [1080p]
-https://jmp2.uk/stvp-KRBC20000418
 #EXTINF:-1 tvg-id="MBCPlusDrama.sa@SD" tvg-name="MBC+ Drama" tvg-logo="https://i.imgur.com/lxWdjXG.png" tvg-country="SA" tvg-language="Arabic" group-title="Movies",MBC+ Drama [1080p]
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8
 #EXTINF:-1 tvg-id="MBCPlusDrama.sa@SD" tvg-name="MBC+ Drama [Mirror 2]" tvg-logo="https://i.imgur.com/lxWdjXG.png" tvg-country="SA" tvg-language="Arabic" group-title="Movies",MBC+ Drama [Mirror 2] [1080p]
@@ -720,12 +656,10 @@ https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist_d
 https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="merhaba-arabische-en" tvg-name="Merhaba Arabic Drama" tvg-logo="" tvg-country="SA" tvg-language="Arabic" group-title="Tv-programma's",Merhaba Arabic Drama [1080p]
 https://amg02631-amg02631c3-amgplt0165.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg02631-amg02631c3-amgplt0165/playlist.m3u8?ads_amagi_channel_id=1095&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=drama%2Csoap-opera&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=190.2.155.233&ads_market=nl&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=12&ads_rtv_channel_name=merhaba-arabische-en_nl&ads_rtv_content_id=7775&ads_rtv_content_language=en&ads_rtvid=271863&ads_streaming_id=ecbb9009-9a5b-49a8-b22e-76260ec6174a&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
-#EXTINF:-1 tvg-id="merhaba-arabische-en" tvg-name="Merhaba Arabic Drama [Mirror 2]" tvg-logo="" tvg-country="SA" tvg-language="Arabic" group-title="TV-program",Merhaba Arabic Drama [Mirror 2] [1080p]
-https://amg02631-amg02631c3-amgplt0165.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg02631-amg02631c3-amgplt0165/playlist.m3u8?ads_amagi_channel_id=1095&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=drama%2Csoap-opera&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=185.213.24.190&ads_market=se&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=11&ads_rtv_channel_name=merhaba-arabische-en_se&ads_rtv_content_id=7776&ads_rtv_content_language=en&ads_rtvid=271863&ads_streaming_id=4d38a40e-6dad-4021-b6e0-ef8b533651fa&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
-#EXTINF:-1 tvg-id="merhaba-arabische-en" tvg-name="Merhaba Arabic Drama [Mirror 3]" tvg-logo="" tvg-country="SA" tvg-language="Arabic" group-title="TV-show",Merhaba Arabic Drama [Mirror 3] [1080p]
+#EXTINF:-1 tvg-id="merhaba-arabische-en" tvg-name="Merhaba Arabic Drama [Mirror 2]" tvg-logo="" tvg-country="SA" tvg-language="Arabic" group-title="TV-show",Merhaba Arabic Drama [Mirror 2] [1080p]
 https://amg02631-amg02631c3-amgplt0165.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg02631-amg02631c3-amgplt0165/playlist.m3u8?ads_amagi_channel_id=1095&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=drama%2Csoap-opera&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=217.170.204.82&ads_market=no&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=12&ads_rtv_channel_name=merhaba-arabische-en_no&ads_rtv_content_id=7779&ads_rtv_content_language=en&ads_rtvid=271863&ads_streaming_id=abbe7bdb-d090-4774-a626-dda8a44e6756&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
-#EXTINF:-1 tvg-id="mfm.lb@HD" tvg-name="mfm" tvg-logo="https://www.mtv.com.lb/images/header/mfm-logo.svg" tvg-country="LB" tvg-language="Arabic" group-title="Music",mfm [1080p]
-https://hms.pfs.gdn/hms/v1/broadcast/hlmvmp2hfriode891/playlist.m3u8
+#EXTINF:-1 tvg-id="merhaba-arabische-en" tvg-name="Merhaba Arabic Drama [Mirror 3]" tvg-logo="" tvg-country="SA" tvg-language="Arabic" group-title="TV-program",Merhaba Arabic Drama [Mirror 3] [1080p]
+https://amg02631-amg02631c3-amgplt0165.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg02631-amg02631c3-amgplt0165/playlist.m3u8?ads_amagi_channel_id=1095&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB1&ads_content_genre=drama%2Csoap-opera&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=185.213.24.190&ads_market=se&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=11&ads_rtv_channel_name=merhaba-arabische-en_se&ads_rtv_content_id=7776&ads_rtv_content_language=en&ads_rtvid=271863&ads_streaming_id=4d38a40e-6dad-4021-b6e0-ef8b533651fa&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
 #EXTINF:-1 tvg-id="MiracleChannel.se@SD" tvg-name="Miracle TV" tvg-logo="https://i.imgur.com/yrt7Rw9.png" tvg-country="SE" tvg-language="Arabic" group-title="Religious",Miracle TV [1080p]
 https://live.miracleonline.org/hls/miracle1.m3u8
 #EXTINF:-1 tvg-id="MixBelAraby.eg@SD" tvg-name="Mix Bel Araby" tvg-logo="https://i.imgur.com/KucgM9c.png" tvg-country="EG" tvg-language="Arabic" group-title="Entertainment",Mix Bel Araby [720p]
@@ -734,8 +668,6 @@ http://edge02.cdn.omxx.net/live/ar/eg/xx/mix_bel_araby/index.m3u8
 http://edge02.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8
 #EXTINF:-1 tvg-id="MojTV.tr@SD" tvg-name="Moj TV" tvg-logo="https://tvmoj.com/wp-content/uploads/2026/02/logojadidmoj-1-300x143.png" tvg-country="TR" tvg-language="Arabic" group-title="General",Moj TV
 https://mojhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="MosaiqueFM.tn@SD" tvg-name="Mosaique FM" tvg-logo="https://i.imgur.com/GDUykah.png" tvg-country="TN" tvg-language="Arabic" group-title="Music",Mosaique FM
-https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR
 #EXTINF:-1 tvg-id="MoviesAction.sa@SD" tvg-name="Movies Action" tvg-logo="https://i.imgur.com/NIVhISa.png" tvg-country="SA" tvg-language="Arabic" group-title="Movies",Movies Action [1080p]
 https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8
 #EXTINF:-1 tvg-id="MoviesThriller.sa@SD" tvg-name="Movies Thriller" tvg-logo="https://i.imgur.com/JWihdcl.png" tvg-country="SA" tvg-language="Arabic" group-title="Movies",Movies Thriller [1080p]
@@ -759,24 +691,26 @@ http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8
 http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8
 #EXTINF:-1 tvg-id="NidaeAlIslamRadio.sa@SD" tvg-name="Nidae AlIslam Radio" tvg-logo="https://aloula.faulio.com/storage/mediagallery/0f/c5/fullhd_5da380cdfc304fd7d4672a83aeb6c62bc1d3d3e8.png" tvg-country="SA" tvg-language="Arabic" group-title="Music",Nidae AlIslam Radio [1080p]
 https://live.kwikmotion.com/sbrksanedaradiolive/srpksanedaradio/playlist.m3u8
+#EXTINF:-1 tvg-id="NileDrama.eg@SD" tvg-name="Nile Drama" tvg-logo="https://i.imgur.com/FasJFMM.png" tvg-country="EG" tvg-language="Arabic" group-title="Movies",Nile Drama [480p]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/109.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://entv.dz/
+#EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%20Win64%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%20like%20Gecko%29%20Chrome%2F109.0.0.0%20Safari%2F537.36&Referer=https%3A%2F%2Fentv.dz%2F
+#EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%20Win64%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%20like%20Gecko%29%20Chrome%2F109.0.0.0%20Safari%2F537.36&Referer=https%3A%2F%2Fentv.dz%2F
+http://185.9.2.18/chid_352/index.m3u8
 #EXTINF:-1 tvg-id="NourAlKoddass.lb@SD" tvg-name="Nour Al Koddass" tvg-logo="https://i.imgur.com/dF4Mvts.png" tvg-country="LB" tvg-language="Arabic" group-title="Religious",Nour Al Koddass [1080p]
 https://svs.itworkscdn.net/nour1satlive/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="NourAlSharq.lb@SD" tvg-name="Nour Al Sharq" tvg-logo="https://i.imgur.com/EEy2dUr.png" tvg-country="LB" tvg-language="Arabic" group-title="Religious",Nour Al Sharq [1080p]
 https://svs.itworkscdn.net/nour8satlive/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="Noursat.lb@SD" tvg-name="Noursat" tvg-logo="https://i.imgur.com/6Zs5rx4.png" tvg-country="LB" tvg-language="Arabic" group-title="Religious",Noursat [480p]
 https://svs.itworkscdn.net/nour4satlive/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="OmanTVCultural.om@SD" tvg-name="Oman Althakafia" tvg-logo="https://i.imgur.com/b38wNPK.png" tvg-country="OM" tvg-language="Arabic" group-title="Culture",Oman Althakafia [1080p]
-https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklist.m3u8
-#EXTINF:-1 tvg-id="OmanTVCultural.om@SD" tvg-name="Oman Althakafia [Mirror 2]" tvg-logo="https://i.imgur.com/b38wNPK.png" tvg-country="OM" tvg-language="Arabic" group-title="Culture",Oman Althakafia [Mirror 2] [1080p]
-http://edge02.cdn.omxx.net/live/ar/om/xx/oman_culture/index.m3u8
-#EXTINF:-1 tvg-id="OmanTVMubashir.om@SD" tvg-name="Oman Mubashir" tvg-logo="https://i.imgur.com/UkQTR5b.png" tvg-country="OM" tvg-language="Arabic" group-title="News",Oman Mubashir [1080p]
-https://partwota.cdn.mgmlcdn.com/omlive/smil:omlive.stream.smil/chunklist.m3u8
-#EXTINF:-1 tvg-id="OmanTVMubashir.om@SD" tvg-name="Oman Mubashir [Mirror 2]" tvg-logo="https://i.imgur.com/UkQTR5b.png" tvg-country="OM" tvg-language="Arabic" group-title="News",Oman Mubashir [Mirror 2] [1080p]
-http://edge02.cdn.omxx.net/live/ar/om/xx/oman_live/index.m3u8
 #EXTINF:-1 tvg-id="OmanTV.om@SD" tvg-name="Oman TV" tvg-logo="https://i.imgur.com/rBftT9x.png" tvg-country="OM" tvg-language="Arabic" group-title="General",Oman TV [1080p]
 https://partneta.cdn.mgmlcdn.com/omantv/smil:omantv.stream.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="OmanTV.om@SD" tvg-name="Oman TV [Mirror 2]" tvg-logo="https://i.imgur.com/rBftT9x.png" tvg-country="OM" tvg-language="Arabic" group-title="General",Oman TV [Mirror 2]
 https://cdn-globecast.akamaized.net/live/eds/oman_tv/hls_roku/index.m3u8
+#EXTINF:-1 tvg-id="OmanTVCultural.om@SD" tvg-name="Oman TV Cultural" tvg-logo="https://i.imgur.com/b38wNPK.png" tvg-country="OM" tvg-language="Arabic" group-title="Culture",Oman TV Cultural [1080p]
+http://edge02.cdn.omxx.net/live/ar/om/xx/oman_culture/index.m3u8
+#EXTINF:-1 tvg-id="OmanTVMubashir.om@SD" tvg-name="Oman TV Mubashir" tvg-logo="https://i.imgur.com/UkQTR5b.png" tvg-country="OM" tvg-language="Arabic" group-title="News",Oman TV Mubashir [1080p]
+http://edge02.cdn.omxx.net/live/ar/om/xx/oman_live/index.m3u8
 #EXTINF:-1 tvg-id="OneTV.dz@SD" tvg-name="One TV" tvg-logo="https://i.imgur.com/wluVKm3.png" tvg-country="DZ" tvg-language="Arabic" group-title="Entertainment",One TV [1080p]
 http://edge02.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8
 #EXTINF:-1 tvg-id="OneTV.lb@SD" tvg-name="One TV" tvg-logo="https://i.imgur.com/O4DuR9G.png" tvg-country="LB" tvg-language="Arabic" group-title="Music",One TV [1080p]
@@ -808,32 +742,26 @@ https://cdn-globecast.akamaized.net/live/eds/palestinian_satellite_channel/hls_r
 #EXTINF:-1 tvg-id="PalestineToday.ps@SD" tvg-name="Palestine Today" tvg-logo="https://i.imgur.com/BS8XXug.png" tvg-country="PS" tvg-language="Arabic" group-title="News",Palestine Today [720p]
 https://live.paltodaytv.com/paltv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="PanoramaFM.sa@SD" tvg-name="Panorama FM" tvg-logo="https://i.imgur.com/JkDD3bK.png" tvg-country="SA" tvg-language="Arabic" group-title="Music",Panorama FM [1080p]
-https://d6izdil55uftn.cloudfront.net/out/v1/0a06d1d6377c47edbd48721ed724bd08/index.m3u8
-#EXTINF:-1 tvg-id="PanoramaFM.sa@SD" tvg-name="Panorama FM [Mirror 2]" tvg-logo="https://i.imgur.com/JkDD3bK.png" tvg-country="SA" tvg-language="Arabic" group-title="Music",Panorama FM [Mirror 2] [1080p]
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-panorama-fm/ea22f3856a1b772f793c43eb5d1c0636/index.m3u8
-#EXTINF:-1 tvg-id="Prime.sy@HD" tvg-name="Prime" tvg-logo="https://prime1tv.com/wp-content/uploads/2025/12/7-1.png" tvg-country="SY" tvg-language="Arabic" group-title="General;Sports",Prime
-https://cdn.bestream.io/prime/prime.m3u8
+#EXTINF:-1 tvg-id="PanoramaFM.sa@SD" tvg-name="Panorama FM [Mirror 2]" tvg-logo="https://i.imgur.com/JkDD3bK.png" tvg-country="SA" tvg-language="Arabic" group-title="Music",Panorama FM [Mirror 2] [1080p]
+https://d6izdil55uftn.cloudfront.net/out/v1/0a06d1d6377c47edbd48721ed724bd08/index.m3u8
 #EXTINF:-1 tvg-id="Pulse95Radio.ae@SD" tvg-name="Pulse95 Radio" tvg-logo="https://maraya.faulio.com/storage/mediagallery/60/26/fullhd_d5c3c81b0562a76bc63f073a5e0947f309b0215b.png" tvg-country="AE" tvg-language="Arabic" group-title="Unclassified",Pulse95 Radio [1080p]
 https://svs.itworkscdn.net/pulse95live/pulse96/playlist.m3u8
 #EXTINF:-1 tvg-id="QatarTelevision.qa" tvg-name="Qatar Television" tvg-logo="https://i.imgur.com/N5RB4sp.png" tvg-country="QA" tvg-language="Arabic" group-title="Qatar",Qatar Television [1080p]
 https://qatartv.akamaized.net/hls/live/20000609/qtv1/master.m3u8
-#EXTINF:-1 tvg-id="QatarTelevision2.qa" tvg-name="Qatar Television 2" tvg-logo="https://i.imgur.com/iWJxDUm.png" tvg-country="QA" tvg-language="Arabic" group-title="Qatar",Qatar Television 2 [1080p]
-https://qatartv.akamaized.net/hls/live/20000611/qtv2/master.m3u8
+#EXTINF:-1 tvg-id="QatarTelevision2.qa@SD" tvg-name="Qatar Television 2" tvg-logo="https://i.imgur.com/iWJxDUm.png" tvg-country="QA" tvg-language="Arabic" group-title="General",Qatar Television 2 [1080p]
+https://live.kwikmotion.com/qtv2live/qtv2.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="QatarTelevision2.qa@SD" tvg-name="Qatar Television 2 [Mirror 2]" tvg-logo="https://i.imgur.com/iWJxDUm.png" tvg-country="QA" tvg-language="Arabic" group-title="General",Qatar Television 2 [Mirror 2] [1080p]
 http://edge02.cdn.omxx.net/live/ar/qa/xx/qatar_2/index.m3u8
-#EXTINF:-1 tvg-id="QatarTelevision2.qa@SD" tvg-name="Qatar Television 2 [Mirror 3]" tvg-logo="https://i.imgur.com/iWJxDUm.png" tvg-country="QA" tvg-language="Arabic" group-title="General",Qatar Television 2 [Mirror 3] [480p]
-https://live.kwikmotion.com/qtv2live/qtv2.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="QatarTelevision.qa@SD" tvg-name="Qatar Television [Mirror 2]" tvg-logo="https://i.imgur.com/N5RB4sp.png" tvg-country="QA" tvg-language="Arabic" group-title="General",Qatar Television [Mirror 2] [1080p]
 http://edge02.cdn.omxx.net/live/ar/qa/xx/qatar_1/index.m3u8
 #EXTINF:-1 tvg-id="QatarTelevision.qa@SD" tvg-name="Qatar Television [Mirror 3]" tvg-logo="https://i.imgur.com/N5RB4sp.png" tvg-country="QA" tvg-language="Arabic" group-title="General",Qatar Television [Mirror 3] [720p]
 https://live.kwikmotion.com/qtv1live/qtv1.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="QatarTVTheHolyQuran.qa@HD" tvg-name="Qatar TV The Holy Quran" tvg-logo="https://www.qmc.qa/img/LiveChannels/1ca67a44-9290-4b2a-8a16-d8c6e2260816.jpg" tvg-country="QA" tvg-language="Arabic" group-title="Religious",Qatar TV The Holy Quran [1080p]
-https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master.m3u8
 #EXTINF:-1 tvg-id="QBC.qa@HD" tvg-name="QBC" tvg-logo="https://www.qbc.news/_next/static/media/logo.0~2x9wpd284~a.svg" tvg-country="QA" tvg-language="Arabic" group-title="Business",QBC [1080p]
 https://live.kwikmotion.com/qbusinesslive/qbusiness.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="QudsunaTV.ps@HD" tvg-name="Qudsuna TV" tvg-logo="https://i.imgur.com/rzRs0ed.png" tvg-country="PS" tvg-language="Arabic" group-title="General",Qudsuna TV
 https://qudsunatv-live.cdnnew.com/qudsunatv/qudsuna.m3u8
-#EXTINF:-1 tvg-id="HolyQuranRadio.sa@SD" tvg-name="Quran Radio" tvg-logo="https://aloula.faulio.com/storage/mediagallery/14/da/fullhd_823bc2fe722ede75410492d57fd6c201208b4224.png" tvg-country="SA" tvg-language="Arabic" group-title="General;Religious",Quran Radio [1080p]
+#EXTINF:-1 tvg-id="HolyQuranRadio.sa@SD" tvg-name="Quran Radio" tvg-logo="https://aloula.faulio.com/storage/mediagallery/14/da/fullhd_823bc2fe722ede75410492d57fd6c201208b4224.png" tvg-country="SA" tvg-language="Arabic" group-title="Religious",Quran Radio [1080p]
 https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8
 #EXTINF:-1 tvg-id="RabehSaqer.sa@HD" tvg-name="Rabeh Saqer" tvg-logo="https://shahid.mbc.net/mediaObject/b98b0635-c8ed-4a7c-9efa-5856e278f54b?type=png" tvg-country="SA" tvg-language="Arabic" group-title="Music",Rabeh Saqer [1080p]
 https://shd-amg-fast.edgenextcdn.net/tx004/playlist.m3u8
@@ -847,12 +775,12 @@ http://45.63.116.205/hls2/stream1.m3u8
 http://45.63.116.205/hls4/stream1.m3u8
 #EXTINF:-1 tvg-id="RajeenTV.ps@SD" tvg-name="Rajeen TV" tvg-logo="https://i.imgur.com/6Cx22ya.png" tvg-country="PS" tvg-language="Arabic" group-title="Unclassified",Rajeen TV [1080p]
 https://mn-nl.mncdn.com/palabroad/live/playlist.m3u8
-#EXTINF:-1 tvg-id="RASDTV.eh" tvg-name="RASD TV" tvg-logo="https://graph.facebook.com/televisionsaharaui/picture?width=200&height=200" tvg-country="EH" tvg-language="Arabic" group-title="Int. África",RASD TV [720p]
-https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=12830&live=1
+#EXTINF:-1 tvg-id="RASDTV.eh@SD" tvg-name="RASD TV" tvg-logo="https://i.imgur.com/9Pb8806.png" tvg-country="EH" tvg-language="Arabic" group-title="General",RASD TV [720p]
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=12830
 #EXTINF:-1 tvg-id="RASDTV.eh@SD" tvg-name="RASD TV [Mirror 2]" tvg-logo="https://i.imgur.com/9Pb8806.png" tvg-country="EH" tvg-language="Arabic" group-title="General",RASD TV [Mirror 2] [720p]
 https://cloud.streamingconnect.tv/hls/rasdtv/rasdtv.m3u8
-#EXTINF:-1 tvg-id="RASDTV.eh@SD" tvg-name="RASD TV [Mirror 3]" tvg-logo="https://i.imgur.com/9Pb8806.png" tvg-country="EH" tvg-language="Arabic" group-title="General",RASD TV [Mirror 3] [720p]
-https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=12830
+#EXTINF:-1 tvg-id="RASDTV.eh" tvg-name="RASD TV [Mirror 3]" tvg-logo="https://graph.facebook.com/televisionsaharaui/picture?width=200&height=200" tvg-country="EH" tvg-language="Arabic" group-title="Int. África",RASD TV [Mirror 3] [720p]
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=12830&live=1
 #EXTINF:-1 tvg-id="RedTVLebanon.lb@HD" tvg-name="Red TV Lebanon" tvg-logo="https://i.imgur.com/bWwY885.png" tvg-country="LB" tvg-language="Arabic" group-title="News",Red TV Lebanon [1080p]
 https://live.kwikmotion.com/redtvlive/redtv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="RojavaTV.sy@SD" tvg-name="Rojava TV" tvg-logo="https://i.imgur.com/42noysO.png" tvg-country="SY" tvg-language="Arabic" group-title="General",Rojava TV [1080p]
@@ -879,9 +807,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist
 http://45.63.116.205/hls/stream1.m3u8
 #EXTINF:-1 tvg-id="RotanaTarabJordanCityView.jo@SD" tvg-name="Rotana Tarab Jordan City View" tvg-logo="https://i.imgur.com/NjgOBts.png" tvg-country="JO" tvg-language="Arabic" group-title="Unclassified",Rotana Tarab Jordan City View
 http://45.63.116.205/hls3/stream1.m3u8
-#EXTINF:-1 tvg-id="RTArabic.ru@SD" tvg-name="RT Arabic" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/1000124277-1773408400699.webp" tvg-country="RU" tvg-language="Arabic" group-title="News",RT Arabic [1080p]
-https://rt-arb.rttv.com/live/rtarab/playlist.m3u8
-#EXTINF:-1 tvg-id="RTArabic.ru@SD" tvg-name="RT Arabic [Mirror 2]" tvg-logo="https://i.imgur.com/G8vGrn1.png" tvg-country="RU" tvg-language="Arabic" group-title="News",RT Arabic [Mirror 2] [1080p]
+#EXTINF:-1 tvg-id="RTArabic.ru@SD" tvg-name="RT Arabic" tvg-logo="https://i.imgur.com/G8vGrn1.png" tvg-country="RU" tvg-language="Arabic" group-title="News",RT Arabic [1080p]
 https://rt-arb.rttv.com/dvr/rtarab/playlist.m3u8
 #EXTINF:-1 tvg-id="Sahara24.mr@HD" tvg-name="Sahara 24" tvg-logo="https://i.imgur.com/pnzWYwT.png" tvg-country="MR" tvg-language="Arabic" group-title="News",Sahara 24
 https://live.saharamedias.net:3317/live/shara24live.m3u8
@@ -889,13 +815,13 @@ https://live.saharamedias.net:3317/live/shara24live.m3u8
 https://live.samarra.tv/samarra/ngrp:live_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="Sat7Arabic.cy@SD" tvg-name="Sat 7 Arabic" tvg-logo="https://i.imgur.com/BzDjQeQ.png" tvg-country="CY" tvg-language="Arabic" group-title="Unclassified",Sat 7 Arabic [1080p]
 https://svs.itworkscdn.net/sat7arabiclive/sat7arabic.smil/playlist_dvr.m3u8
-#EXTINF:-1 tvg-id="Sat7Kids.cy@SD" tvg-name="Sat 7 Kids" tvg-logo="https://i.imgur.com/M0ik0i2.png" tvg-country="CY" tvg-language="Arabic" group-title="Kids",Sat 7 Kids [1080p]
+#EXTINF:-1 tvg-id="Sat7Kids.cy@SD" tvg-name="Sat 7 Kids" tvg-logo="https://i.imgur.com/M0ik0i2.png" tvg-country="CY" tvg-language="Arabic" group-title="Kids;Religious",Sat 7 Kids [1080p]
 https://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="SaudiThaqafiyaTV.sa@SD" tvg-name="Saudi Thaqafiya TV" tvg-logo="https://shahid.mbc.net/mediaObject/55f69983-5b4b-47c7-9c25-06ed5ad860a4?height=auto&width=512&croppingPoint=&version=1&type=jpeg" tvg-country="SA" tvg-language="Arabic" group-title="Culture",Saudi Thaqafiya TV [1080p]
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thaqafeyyah/28c0d2a20dbf1dc049ce15d3973f494b/index.m3u8
 #EXTINF:-1 tvg-id="SaudiaRadio.sa@SD" tvg-name="Saudia Radio" tvg-logo="https://aloula.faulio.com/storage/mediagallery/32/f9/fullhd_4c7e170fe0169d36ed17d45a645d4e69fb961793.png" tvg-country="SA" tvg-language="Arabic" group-title="Unclassified",Saudia Radio [1080p]
 https://live.kwikmotion.com/sbrksasaudiaradiolive/srpksasaudiaradio/playlist.m3u8
-#EXTINF:-1 tvg-id="SBC.sa@SD" tvg-name="SBC" tvg-logo="https://i.imgur.com/9JSQglj.png" tvg-country="SA" tvg-language="Arabic" group-title="General",SBC [1080p]
+#EXTINF:-1 tvg-id="SBC.sa" tvg-name="SBC Saudi Arabia" tvg-logo="https://i.imgur.com/9JSQglj.png" tvg-country="SA" tvg-language="Arabic" group-title="Saudi Arabia",SBC Saudi Arabia [1080p]
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sbc/90e09c0c28db26435799b4a14892a167/index.m3u8
 #EXTINF:-1 tvg-id="SensesTV.lb@SD" tvg-name="Senses TV" tvg-logo="https://i.imgur.com/hnTx8eK.png" tvg-country="LB" tvg-language="Arabic" group-title="Unclassified",Senses TV [720p]
 http://31.14.41.69:8080/hls/sensesonline/index.m3u8
@@ -904,12 +830,8 @@ http://31.14.41.69:8080/hls/sensesonline/index.m3u8
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Fwww.alaqsanet.news%2F
 #EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Fwww.alaqsanet.news%2F
 https://43869de4e1a0d641.servers.dvcloud.tv/hls/al_aqsa_channel/6udfi7v8a3eof6nlps6e9ovfrs65c7l7.m3u8
-#EXTINF:-1 tvg-id="IN4600019L1" tvg-name="Series K BY MBC" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4600019L1_20261201T051250SQUARE.png" tvg-country="IN" tvg-language="Arabic" group-title="Entertainment",Series K BY MBC [1080p]
-https://jmp2.uk/stvp-IN4600019L1
 #EXTINF:-1 tvg-id="ShababFM.ps@SD" tvg-name="Shabab FM" tvg-logo="https://i.imgur.com/4Cyz4Bn.png" tvg-country="PS" tvg-language="Arabic" group-title="Unclassified",Shabab FM [1080p]
 https://streaming.zaytonatube.com:8081/ShababFM/shabab/index.m3u8
-#EXTINF:-1 tvg-id="ShamsTV.iq@SD" tvg-name="Shams TV" tvg-logo="https://www.semakurd.net/sites/default/files/imagecache/400xY/shemis-tv.jpg" tvg-country="IQ" tvg-language="Arabic" group-title="News",Shams TV [1080p]
-https://stream.shams.tv/hls/stream.m3u8
 #EXTINF:-1 tvg-id="Sharjah2.ae@SD" tvg-name="Sharjah 2" tvg-logo="https://i.imgur.com/Wd3Xvd1.png" tvg-country="AE" tvg-language="Arabic" group-title="Religious",Sharjah 2 [1080p]
 https://svs.itworkscdn.net/smc2live/smc2tv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="SharjahRadio.ae@SD" tvg-name="Sharjah Radio" tvg-logo="https://i.imgur.com/q7GGALe.png" tvg-country="AE" tvg-language="Arabic" group-title="General",Sharjah Radio
@@ -922,14 +844,15 @@ https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8
 https://cdn-globecast.akamaized.net/live/eds/sharjah_tv/hls_roku/index.m3u8
 #EXTINF:-1 tvg-id="SkyNewsArabia.ae@HD" tvg-name="Sky News Arabia" tvg-logo="https://i.imgur.com/SvjU4h6.png" tvg-country="AE" tvg-language="Arabic" group-title="News",Sky News Arabia [1080p]
 https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8
-#EXTINF:-1 tvg-id="SkyNewsArabia.ae" tvg-name="Sky News Arabia [Mirror 2]" tvg-logo="https://i.imgur.com/SvjU4h6.png" tvg-country="AE" tvg-language="Arabic" group-title="United Arab Emirates",Sky News Arabia [Mirror 2] [1080p]
-https://stream.skynewsarabia.com/hls/sna.m3u8
-#EXTINF:-1 tvg-id="SkyNewsArabia.ae@SD" tvg-name="Sky News Arabia [Mirror 3]" tvg-logo="https://i.imgur.com/SvjU4h6.png" tvg-country="AE" tvg-language="Arabic" group-title="News",Sky News Arabia [Mirror 3] [1080p]
-https://stream.skynewsarabia.com/ott/ott.m3u8
 #EXTINF:-1 tvg-id="SkyNewsArabiaVertical.ae@HD" tvg-name="Sky News Arabia Vertical" tvg-logo="https://i.imgur.com/FjtzQQs.png" tvg-country="AE" tvg-language="Arabic" group-title="News",Sky News Arabia Vertical [1440p]
 https://live-stream.skynewsarabia.com/c-vertical-channel/vertical-stream/index.m3u8
 #EXTINF:-1 tvg-id="SkyNewsArabiaVertical.ae@SD" tvg-name="Sky News Arabia Vertical [Mirror 2]" tvg-logo="https://i.imgur.com/FjtzQQs.png" tvg-country="AE" tvg-language="Arabic" group-title="News",Sky News Arabia Vertical [Mirror 2] [1440p]
 https://stream.skynewsarabia.com/vertical/vertical.m3u8
+#EXTINF:-1 tvg-id="SpacetoonArabic.ae@SD" tvg-name="Spacetoon Arabic" tvg-logo="https://upload.wikimedia.org/wikipedia/en/2/2b/Spacetoon_logo.png" tvg-country="AE" tvg-language="Arabic" group-title="Kids",Spacetoon Arabic [480p]
+#EXTVLCOPT:http-referrer=https://spacetoon.com
+#EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Fspacetoon.com
+#EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Fspacetoon.com
+https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
 #EXTINF:-1 tvg-id="SSBCTV.ss@SD" tvg-name="SSBC TV" tvg-logo="https://i.imgur.com/QpWjbMq.png" tvg-country="SS" tvg-language="Arabic" group-title="General",SSBC TV [1080p]
 http://edge02.cdn.omxx.net/live/ar/sd/xx/ssbc/index.m3u8
 #EXTINF:-1 tvg-id="StarMoviesMiddleEast.ae@SD" tvg-name="Star Movies Middle East" tvg-logo="https://i.imgur.com/JhT3k6R.png" tvg-country="AE" tvg-language="Arabic" group-title="Movies",Star Movies Middle East [720p]
@@ -939,11 +862,11 @@ http://edge02.cdn.omxx.net/live/ar/sd/xx/sudan/index.m3u8
 #EXTINF:-1 tvg-id="SudanTV.sd@SD" tvg-name="Sudan TV [Mirror 2]" tvg-logo="https://i.imgur.com/XUPAYAA.png" tvg-country="SD" tvg-language="Arabic" group-title="Unclassified",Sudan TV [Mirror 2]
 https://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8
 #EXTINF:-1 tvg-id="SyriaTV.sy@SD" tvg-name="Syria TV" tvg-logo="https://i.imgur.com/FjuVuXF.jpeg" tvg-country="SY" tvg-language="Arabic" group-title="News",Syria TV [1080p]
-https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8
+https://svs.itworkscdn.net/syriatvlive/syriatv.smil/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="SyriaTV.sy@SD" tvg-name="Syria TV [Mirror 2]" tvg-logo="https://i.imgur.com/FjuVuXF.jpeg" tvg-country="SY" tvg-language="Arabic" group-title="News",Syria TV [Mirror 2] [1080p]
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=6017
 #EXTINF:-1 tvg-id="SyriaTV.sy@SD" tvg-name="Syria TV [Mirror 3]" tvg-logo="https://i.imgur.com/FjuVuXF.jpeg" tvg-country="SY" tvg-language="Arabic" group-title="News",Syria TV [Mirror 3] [1080p]
-https://svs.itworkscdn.net/syriatvlive/syriatv.smil/playlist_dvr.m3u8
+https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="SyrianNewsChannel.sy@SD" tvg-name="Syrian News Channel" tvg-logo="https://i.imgur.com/G17eCq6.png" tvg-country="SY" tvg-language="Arabic" group-title="News",Syrian News Channel [1080p]
 http://edge02.cdn.omxx.net/live/ar/sy/xx/syria_news/index.m3u8
 #EXTINF:-1 tvg-id="TahaTV.lb@SD" tvg-name="Taha TV" tvg-logo="https://i.imgur.com/hdsrxvX.png" tvg-country="LB" tvg-language="Arabic" group-title="Kids",Taha TV [480p]
@@ -984,14 +907,6 @@ http://185.9.2.18/chid_347/index.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/canal_algerie/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="TV3.dz@SD" tvg-name="TV3" tvg-logo="https://i.imgur.com/EQTGCbm.png" tvg-country="DZ" tvg-language="Arabic" group-title="News",TV3 [1080p]
 http://edge02.cdn.omxx.net/live/ar/dz/xx/a3/index.m3u8
-#EXTINF:-1 tvg-id="NileDrama.eg@SD" tvg-name="TV7" tvg-logo="https://i.imgur.com/FasJFMM.png" tvg-country="DZ" tvg-language="Arabic" group-title="Education",TV7 [480p]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/109.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://entv.dz/
-#EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%20Win64%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%20like%20Gecko%29%20Chrome%2F109.0.0.0%20Safari%2F537.36&Referer=https%3A%2F%2Fentv.dz%2F
-#EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%20Win64%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%20like%20Gecko%29%20Chrome%2F109.0.0.0%20Safari%2F537.36&Referer=https%3A%2F%2Fentv.dz%2F
-http://185.9.2.18/chid_352/index.m3u8
-#EXTINF:-1 tvg-id="UTV.iq@SD" tvg-name="UTV" tvg-logo="https://i.imgur.com/9qFHjnu.png" tvg-country="IQ" tvg-language="Arabic" group-title="Unclassified",UTV [1080p]
-https://utviraqi-live.lg.mncdn.com/utviraqi-live/64c80359/index.m3u8
 #EXTINF:-1 tvg-id="VoiceofLebanon.lb@SD" tvg-name="Voice of Lebanon" tvg-logo="https://i.imgur.com/f8WcqRY.png" tvg-country="LB" tvg-language="Arabic" group-title="News",Voice of Lebanon [1080p]
 https://svs.itworkscdn.net/vdltvlive/vdltv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="WasatTV.ly@SD" tvg-name="Wasat TV" tvg-logo="https://i.imgur.com/f9pL2NE.png" tvg-country="LY" tvg-language="Arabic" group-title="General",Wasat TV [1080p]
@@ -1005,19 +920,15 @@ https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8
 https://svs.itworkscdn.net/smcwatarlive/smcwatar/playlist.m3u8
 #EXTINF:-1 tvg-id="WatarTV.ps@SD" tvg-name="Watar TV" tvg-logo="https://i.imgur.com/jdr22Sk.jpeg" tvg-country="PS" tvg-language="Arabic" group-title="General",Watar TV [720p]
 http://htvint.mada.ps:8889/orient/index.m3u8
-#EXTINF:-1 tvg-id="WatarTV.ps@SD" tvg-name="Watar TV [Mirror 2]" tvg-logo="https://i.imgur.com/jdr22Sk.jpeg" tvg-country="PS" tvg-language="Arabic" group-title="General",Watar TV [Mirror 2] [720p]
-https://htvint.mada.ps/orient/index.m3u8
 #EXTINF:-1 tvg-id="WattanTV.ps@SD" tvg-name="Wattan TV" tvg-logo="https://i.imgur.com/sf2A9vT.png" tvg-country="PS" tvg-language="Arabic" group-title="Unclassified",Wattan TV [720p]
 https://htvmada.mada.ps:4443/wattan/index.m3u8
 #EXTINF:-1 tvg-id="WelatTV.sy@HD" tvg-name="Welat TV" tvg-logo="https://avatars.githubusercontent.com/u/213803648?s=400&u=e27c09d39f813b9698de9c6559cbf7f196bf6fce&v=4" tvg-country="SY" tvg-language="Arabic" group-title="News",Welat TV [1080p]
 https://stream.badinan.xyz/welat/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="YemenShababChannel.ye@SD" tvg-name="Yemen Shabab Channel" tvg-logo="https://i.imgur.com/H5Oi2NS.png" tvg-country="YE" tvg-language="Arabic" group-title="Culture",Yemen Shabab Channel [480p]
 http://edge02.cdn.omxx.net/live/ar/ye/xx/sheba/index.m3u8
-#EXTINF:-1 tvg-id="YemenTodayTV.ye@SD" tvg-name="Yemen Today TV" tvg-logo="https://i.imgur.com/8TzcJu5.png" tvg-country="YE" tvg-language="Arabic" group-title="Unclassified",Yemen Today TV
-https://video.yementdy.tv/hls/yementoday.m3u8
 #EXTINF:-1 tvg-id="ZagrosTV.iq@SD" tvg-name="Zagros TV" tvg-logo="https://i.imgur.com/9Mspf32.png" tvg-country="IQ" tvg-language="Arabic" group-title="General",Zagros TV [1080p]
 https://hlspackager.akamaized.net/live/DB/ZAGROS_TV/HLS/ZAGROS_TV.m3u8
-#EXTINF:-1 tvg-id="ZeeAflam.ae@SD" tvg-name="Zee Aflam" tvg-logo="https://i.imgur.com/ZxknutA.png" tvg-country="AE" tvg-language="Arabic" group-title="Movies",Zee Aflam [1080p]
-https://amg01117-amg01117c7-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c7-amgplt0643/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.dmake=[DEVICE_MAKE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.hoteltype=[HOTEL_TYPE]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]&coppa=0&network_name=REPLACE_ME
+#EXTINF:-1 tvg-id="ZeeAflam.ae@SD" tvg-name="Zee Aflam" tvg-logo="https://i.imgur.com/ZxknutA.png" tvg-country="AE" tvg-language="Arabic" group-title="Movies",Zee Aflam [480p]
+http://edge02.cdn.omxx.net/live/in/in/zee/zee_aflam/index.m3u8
 #EXTINF:-1 tvg-id="ZeeAlwan.ae@SD" tvg-name="Zee Alwan" tvg-logo="https://i.imgur.com/OLuCox7.png" tvg-country="AE" tvg-language="Arabic" group-title="Entertainment;Series",Zee Alwan [1080p]
 https://amg01117-amg01117c8-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c8-amgplt0643/playlist.m3u8

@@ -1,6 +1,4 @@
 #EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz"
-#EXTINF:-1 tvg-id="24.sk@SD" tvg-name=":24" tvg-logo="https://i.imgur.com/tTCuczU.png" tvg-country="SK" tvg-language="Slovak" group-title="News",:24
-http://88.212.15.50/live/test_trojka_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="AntikInfoTV.sk@HD" tvg-name="Antik Info TV" tvg-logo="https://i.imgur.com/Q0qL60o.png" tvg-country="SK" tvg-language="Slovak" group-title="News",Antik Info TV
 https://dash4.antik.sk/live/test_infokanal_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="ducktvPLUS.sk@SD" tvg-name="ducktv PLUS" tvg-logo="https://i.imgur.com/RFhxfOx.png" tvg-country="SK" tvg-language="Slovak" group-title="Kids",ducktv PLUS
@@ -47,12 +45,12 @@ http://88.212.15.50/live/prima_love_avc_25p/playlist.m3u8
 http://88.212.15.50/live/test_prima_plus_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="Senzi.sk@SD" tvg-name="Senzi" tvg-logo="https://i.imgur.com/1qJMmBu.png" tvg-country="SK" tvg-language="Slovak" group-title="Unclassified",Senzi [720p]
 http://lb.streaming.sk/senzi/stream/playlist.m3u8
-#EXTINF:-1 tvg-id="Sport.sk@SD" tvg-name="Sport" tvg-logo="https://i.imgur.com/oAtcxNZ.png" tvg-country="SK" tvg-language="Slovak" group-title="Sports",Sport
-http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="TA3.sk" tvg-name="TA3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/slovakia/ta3-sk.png" tvg-country="SK" tvg-language="Slovak" group-title="Slovakia",TA3 [720p]
 https://sktv.mxnticek.eu/new/stream.php?ch=TA3
 #EXTINF:-1 tvg-id="TeleviziaMocenok.sk@SD" tvg-name="Televízia Močenok" tvg-logo="https://i.imgur.com/psb8GxZ.png" tvg-country="SK" tvg-language="Slovak" group-title="General",Televízia Močenok [720p]
 https://5ca49f2417d90.streamlock.net/mocenok/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="24.sk@SD" tvg-name="Test Trojka 25p" tvg-logo="https://i.imgur.com/tTCuczU.png" tvg-country="Global" tvg-language="Slovak" group-title="News",Test Trojka 25p
+http://88.212.15.50/live/test_trojka_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="TurboTV.sk@SD" tvg-name="Turbo TV" tvg-logo="https://i.imgur.com/HI7bCHq.png" tvg-country="SK" tvg-language="Slovak" group-title="Unclassified",Turbo TV
 https://dash3.antik.sk/live/turbo_tv_avc_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCentral.sk@SD" tvg-name="TV Central" tvg-logo="https://i.imgur.com/LqGT8o9.png" tvg-country="SK" tvg-language="Slovak" group-title="Unclassified",TV Central
@@ -93,5 +91,7 @@ https://5ca49f2417d90.streamlock.net/live/turzovka/playlist.m3u8
 http://88.212.15.50/live/via_tv/index.m3u8
 #EXTINF:-1 tvg-id="ZapadoslovenskaTV.sk@SD" tvg-name="Zapadoslovenska TV" tvg-logo="https://i.imgur.com/D72Y1IB.png" tvg-country="SK" tvg-language="Slovak" group-title="General",Zapadoslovenska TV
 https://dash2.antik.sk/live/test_zapadoslovenska/playlist.m3u8
+#EXTINF:-1 tvg-id="Sport.sk@SD" tvg-name="Šport" tvg-logo="https://i.imgur.com/oAtcxNZ.png" tvg-country="SK" tvg-language="Slovak" group-title="Sports",Šport
+http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="RTVSSport.sk" tvg-name="Šport" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/slovakia/rtvs-sport-sk.png" tvg-country="SK" tvg-language="Slovak" group-title="Slovakia",Šport [1080p]
 https://sktv.mxnticek.eu/new/stream.php?ch=%C5%A0port

@@ -1,6 +1,4 @@
 #EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz"
-#EXTINF:-1 tvg-id="A2CNN.al@SD" tvg-name="A2 CNN" tvg-logo="https://i.imgur.com/TgO3Lzi.png" tvg-country="AL" tvg-language="Albanian" group-title="News",A2 CNN [720p]
-https://livea2cnn.digicom.al/live/smil:a2cnnweb.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlbKanaleMusicTV.al@HD" tvg-name="AlbKanale Music TV HD" tvg-logo="https://i.imgur.com/JdKxscs.png" tvg-country="AL" tvg-language="Albanian" group-title="Music",AlbKanale Music TV HD [1080p]
 https://albportal.net/albkanalemusic.m3u8
 #EXTINF:-1 tvg-id="AlbKanaleMusicTV.al@HD" tvg-name="AlbKanale Music TV HD [Mirror 2]" tvg-logo="https://i.imgur.com/JdKxscs.png" tvg-country="AL" tvg-language="Albanian" group-title="Music",AlbKanale Music TV HD [Mirror 2] [1080p]
@@ -31,7 +29,7 @@ http://tv.balkanweb.com:8081/news24/livestream/playlist.m3u8
 https://protokolldns.xyz/ntv.l.i.v.e5547892023/index.m3u8
 #EXTINF:-1 tvg-id="OraNews.al@SD" tvg-name="Ora News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Ora_News_%28Albania%29.svg/960px-Ora_News_%28Albania%29.svg.png" tvg-country="AL" tvg-language="Albanian" group-title="News",Ora News
 https://live1.mediadesk.al/oranews.m3u8
-#EXTINF:-1 tvg-id="RTSH1.al@SD" tvg-name="RTSH 1" tvg-logo="https://i.imgur.com/Y8wotC4.png" tvg-country="AL" tvg-language="Albanian" group-title="General",RTSH 1 [720p]
+#EXTINF:-1 tvg-id="RTSH1.al@SD" tvg-name="RTSH 1" tvg-logo="https://i.imgur.com/Y8wotC4.png" tvg-country="AL" tvg-language="Albanian" group-title="General",RTSH 1 [480p]
 http://edge02.cdn.omxx.net/live/al/al/unit/rtsh_1/index.m3u8
 #EXTINF:-1 tvg-id="RTSH2.al@SD" tvg-name="RTSH 2" tvg-logo="https://i.imgur.com/AZ43XZn.png" tvg-country="AL" tvg-language="Albanian" group-title="General",RTSH 2 [480p]
 http://edge02.cdn.omxx.net/live/al/al/unit/rtsh_2/index.m3u8

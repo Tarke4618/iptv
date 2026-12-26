@@ -1,9 +1,7 @@
 #EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz"
 #EXTINF:-1 tvg-id="95" tvg-name="America Estereo | EC" tvg-logo="https://cdn.m3u.cl/logo/95_America_Estereo.png" tvg-country="EC" tvg-language="Spanish" group-title="Unclassified",America Estereo | EC [720p]
 https://video2.makrodigital.com/americaestereoquito/americaestereoquito/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="Asomavision.ec@SD" tvg-name="Asomavision" tvg-logo="https://i.imgur.com/VqwyCV1.png" tvg-country="EC" tvg-language="Spanish" group-title="Religious",Asomavision
-https://asomatv.cloud-ip.cc/livestream/stream.m3u8
-#EXTINF:-1 tvg-id="CanalSur.ec@SD" tvg-name="Canal Sur" tvg-logo="https://i.imgur.com/LMoIpU2.jpg" tvg-country="EC" tvg-language="Spanish" group-title="General",Canal Sur [1080p]
+#EXTINF:-1 tvg-id="CanalSur.ec@SD" tvg-name="Canal Sur" tvg-logo="https://i.imgur.com/LMoIpU2.jpg" tvg-country="EC" tvg-language="Spanish" group-title="General",Canal Sur [720p]
 https://canalsur.streamseguro.com/hls/canalsur-master.m3u8
 #EXTINF:-1 tvg-id="CiracuTV.ec@SD" tvg-name="Ciracu TV" tvg-logo="https://i.imgur.com/mkf2TJ6.png" tvg-country="EC" tvg-language="Spanish" group-title="Culture",Ciracu TV [720p]
 https://cloud37.ecuatel.com/ciracutv/live/manifest.m3u8
@@ -56,6 +54,8 @@ https://makrodigitaltv.makrodigital.com/makrodigitaltelevision/iptv/playlist.m3u
 http://iptv.makrodigitaltv.makrodigital.com:8081/makrodigitaltelevision/iptv/playlist.m3u8
 #EXTINF:-1 tvg-id="Manavision.ec@SD" tvg-name="Manavisión" tvg-logo="https://i.imgur.com/mZkW342.png" tvg-country="EC" tvg-language="Spanish" group-title="Culture",Manavisión
 https://play.once.net.ec/play/Ily2oYdd3E1fi9wK2zORoRovFU9P5xM0g3CNVK2MT0M/.m3u8
+#EXTINF:-1 tvg-id="MarcaTV.ec@SD" tvg-name="Marca TV" tvg-logo="https://i.imgur.com/ez1NxwJ.jpg" tvg-country="EC" tvg-language="Spanish" group-title="General",Marca TV
+http://200.7.219.221:8088/live/livetv/index.m3u8
 #EXTINF:-1 tvg-id="MaxivisionCanal8.ec@SD" tvg-name="Maxivision Canal 8" tvg-logo="https://i.imgur.com/rlFAtnO.jpeg" tvg-country="EC" tvg-language="Spanish" group-title="General",Maxivision Canal 8
 http://181.119.97.124:8080/play/a00w/index.m3u8
 #EXTINF:-1 tvg-id="MelRadioTV.ec@SD" tvg-name="Mel Radio TV" tvg-logo="https://i.imgur.com/uu8Clh2.png" tvg-country="EC" tvg-language="Spanish" group-title="Entertainment",Mel Radio TV [720p]
@@ -68,12 +68,8 @@ https://app.viloud.tv/hls/channel/c8984eee3163b175a0c725860f53749d.m3u8
 https://server.asilivehd.com/live/nortvisi.m3u8
 #EXTINF:-1 tvg-id="NukaTV.ec@SD" tvg-name="Nuka TV" tvg-logo="https://i.imgur.com/4r2Ycju.png" tvg-country="EC" tvg-language="Spanish" group-title="General",Nuka TV
 https://cloudvideo.servers10.com:8081/8118/index.m3u8
-#EXTINF:-1 tvg-id="OromarTV.ec@SD" tvg-name="Oromar TV" tvg-logo="https://oromartv.com/images/OTV400.png" tvg-country="EC" tvg-language="Spanish" group-title="General",Oromar TV
-https://stream.oromar.tv/hls/oromartv_hi/index.m3u8
 #EXTINF:-1 tvg-id="OromarTVPlus.ec@SD" tvg-name="Oromar TV+" tvg-logo="https://oromartv.com/images/OTV400.png" tvg-country="EC" tvg-language="Spanish" group-title="General",Oromar TV+
 https://stream.oromar.tv/hls/camriva/index.m3u8
-#EXTINF:-1 tvg-id="1323" tvg-name="Oromar | EC" tvg-logo="https://cdn.m3u.cl/logo/1323_Oromar.png" tvg-country="EC" tvg-language="Spanish" group-title="Unclassified",Oromar | EC
-https://streaming.oromartv.com/hls/oromartv_hi/index.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="PuruwaTV.ec@SD" tvg-name="Puruwa TV" tvg-logo="https://i.imgur.com/CYldC2R.png" tvg-country="EC" tvg-language="Spanish" group-title="General",Puruwa TV [720p]
 https://live.tvcontrolcp.com:1936/puruwatv/puruwatv/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioAlegria985FM.ec@SD" tvg-name="Radio Alegria 98.5 FM" tvg-logo="https://i.imgur.com/N00aS3x.png" tvg-country="EC" tvg-language="Spanish" group-title="Music",Radio Alegria 98.5 FM
@@ -112,22 +108,16 @@ https://tv3ecuador.site/hls/stream/index.m3u8
 http://186.33.57.100:8000/play/a19l/index.m3u8
 #EXTINF:-1 tvg-id="RTU.ec@SD" tvg-name="RTU" tvg-logo="https://i.imgur.com/1OWvMP4.png" tvg-country="EC" tvg-language="Spanish" group-title="News",RTU
 http://186.33.57.100:8000/play/a22c/index.m3u8
-#EXTINF:-1 tvg-id="RTV.ec@SD" tvg-name="RTV" tvg-logo="https://i.imgur.com/DzxGHRZ.png" tvg-country="EC" tvg-language="Spanish" group-title="General",RTV [1080p]
-https://sv72.ecuaradiotv.net/rtvhd/live/manifest.m3u8
 #EXTINF:-1 tvg-id="SonoOndaTV.ec@SD" tvg-name="Sono Onda TV" tvg-logo="https://i.imgur.com/HWHeqWY.png" tvg-country="EC" tvg-language="Spanish" group-title="Unclassified",Sono Onda TV [720p]
 https://live.obslivestream.com/sonoondatv/index.m3u8
-#EXTINF:-1 tvg-id="Sonovision.ec@SD" tvg-name="Sonovision" tvg-logo="https://i.imgur.com/W5eOKif.png" tvg-country="EC" tvg-language="Spanish" group-title="General",Sonovision [480p]
-https://tv.miasonovision.ec/sonovision/index.m3u8
 #EXTINF:-1 tvg-id="TCTelevision.ec@SD" tvg-name="TC Television" tvg-logo="https://i.imgur.com/okK02EN.png" tvg-country="EC" tvg-language="Spanish" group-title="General",TC Television
-http://186.33.57.100:8000/play/a2bn/index.m3u8
-#EXTINF:-1 tvg-id="TCTelevision.ec@SD" tvg-name="TC Television [Mirror 2]" tvg-logo="https://i.imgur.com/okK02EN.png" tvg-country="EC" tvg-language="Spanish" group-title="General",TC Television [Mirror 2]
 http://186.33.57.100:8000/play/a2bd/index.m3u8
+#EXTINF:-1 tvg-id="TCTelevision.ec@SD" tvg-name="TC Television [Mirror 2]" tvg-logo="https://i.imgur.com/okK02EN.png" tvg-country="EC" tvg-language="Spanish" group-title="General",TC Television [Mirror 2]
+http://177.234.218.66:8084/play/a089/index.m3u8
+#EXTINF:-1 tvg-id="TCTelevision.ec@SD" tvg-name="TC Television [Mirror 3]" tvg-logo="https://i.imgur.com/okK02EN.png" tvg-country="EC" tvg-language="Spanish" group-title="General",TC Television [Mirror 3]
+http://186.33.57.100:8000/play/a2bn/index.m3u8
 #EXTINF:-1 tvg-id="Teleamazonas.ec@Quito" tvg-name="Teleamazonas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Teleamazonas_Logo.png/960px-Teleamazonas_Logo.png" tvg-country="EC" tvg-language="Spanish" group-title="General",Teleamazonas [1080p]
 http://45.224.97.181:9999/Teleamazonas/index.m3u8
-#EXTINF:-1 tvg-id="Telemar.ec@SD" tvg-name="Telemar" tvg-logo="https://i.imgur.com/0vX9oJF.png" tvg-country="EC" tvg-language="Spanish" group-title="General",Telemar [720p]
-https://cloudpro.servidoresdestream.com:8081/8020/index.m3u8
-#EXTINF:-1 tvg-id="Telerama.ec@SD" tvg-name="Telerama" tvg-logo="https://i.imgur.com/whIRrjo.png" tvg-country="EC" tvg-language="Spanish" group-title="General",Telerama
-https://play.once.net.ec/telerama/live.tv/538.m3u8
 #EXTINF:-1 tvg-id="TVColorCanal36.ec@SD" tvg-name="TV Color Canal 36" tvg-logo="https://i.imgur.com/QJW6khK.jpg" tvg-country="EC" tvg-language="Spanish" group-title="General",TV Color Canal 36
 https://video.compuwebecuador.com:3067/live/tvcolorlive.m3u8
 #EXTINF:-1 tvg-id="TVLegislativa.ec@SD" tvg-name="TV Legislativa" tvg-logo="https://i.imgur.com/3Y6Lp5l.png" tvg-country="EC" tvg-language="Spanish" group-title="Legislative",TV Legislativa

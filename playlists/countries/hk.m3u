@@ -1,7 +1,5 @@
 #EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz"
-#EXTINF:-1 tvg-id="64305451fc3be5947773c339-685f27cca7111a932d28f1ae" tvg-name="Asian Drama" tvg-logo="https://provider-static.plex.tv/epg/cms/production/4d7c5e34-9335-479e-8d6a-e7a80565e45b/Asian_Drama_whtLogo.png" tvg-country="HK" tvg-language="Yue Chinese" group-title="United Kingdom",Asian Drama [720p]
-https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-685f27cca7111a932d28f1ae/?X-Plex-Token=BmVHRfThTuzVL5D8T5Hb
-#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-685f27cca7111a932d28f1ae" tvg-name="Asian Drama [Mirror 2]" tvg-logo="https://provider-static.plex.tv/epg/cms/production/4d7c5e34-9335-479e-8d6a-e7a80565e45b/Asian_Drama_whtLogo.png" tvg-country="HK" tvg-language="Yue Chinese" group-title="NZ",Asian Drama [Mirror 2] [720p]
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-685f27cca7111a932d28f1ae" tvg-name="Asian Drama" tvg-logo="https://provider-static.plex.tv/epg/cms/production/4d7c5e34-9335-479e-8d6a-e7a80565e45b/Asian_Drama_whtLogo.png" tvg-country="HK" tvg-language="Yue Chinese" group-title="NZ",Asian Drama [720p]
 https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-685f27cca7111a932d28f1ae/?X-Plex-Token=jPW2ynqYXsci2jV3ipds
 #EXTINF:-1 tvg-id="mjh-mood-1289" tvg-name="J2" tvg-logo="https://gizmeon-vod.lg.mncdn.com/thumbnails/fastchannel/1762940270646.png" tvg-country="HK" tvg-language="Yue Chinese" group-title="Nz",J2
 #EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
@@ -17,3 +15,5 @@ https://lightning-petclub-xiaomi.amagi.tv/playlist.m3u8
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-petclub-samsungnz/playlist.m3u8
 #EXTINF:-1 tvg-id="PetClubTV.hk@SD" tvg-name="Petclub [Mirror 3]" tvg-logo="https://i.imgur.com/ykPNNwQ.png" tvg-country="HK" tvg-language="Yue Chinese" group-title="Entertainment",Petclub [Mirror 3] [1080p]
 https://petclub-samsungaus.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="RTHKTV31.hk@SD" tvg-name="RTHK TV 31" tvg-logo="https://i.imgur.com/kf818kM.png" tvg-country="HK" tvg-language="Chinese" group-title="Unclassified",RTHK TV 31 [1080p]
+https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8

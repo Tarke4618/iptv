@@ -1,17 +1,13 @@
 #EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz"
 #EXTINF:-1 tvg-id="AlistiqamaTV.om@SD" tvg-name="Alistiqama TV" tvg-logo="https://i.imgur.com/2FPtYZr.png" tvg-country="OM" tvg-language="Arabic" group-title="Religious",Alistiqama TV [480p]
 https://jmc-live.ercdn.net/alistiqama/alistiqama.m3u8
-#EXTINF:-1 tvg-id="OmanTVCultural.om@SD" tvg-name="Oman Althakafia" tvg-logo="https://i.imgur.com/b38wNPK.png" tvg-country="OM" tvg-language="Arabic" group-title="Culture",Oman Althakafia [1080p]
-https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklist.m3u8
-#EXTINF:-1 tvg-id="OmanTVCultural.om@SD" tvg-name="Oman Althakafia [Mirror 2]" tvg-logo="https://i.imgur.com/b38wNPK.png" tvg-country="OM" tvg-language="Arabic" group-title="Culture",Oman Althakafia [Mirror 2] [1080p]
-http://edge02.cdn.omxx.net/live/ar/om/xx/oman_culture/index.m3u8
-#EXTINF:-1 tvg-id="OmanTVMubashir.om@SD" tvg-name="Oman Mubashir" tvg-logo="https://i.imgur.com/UkQTR5b.png" tvg-country="OM" tvg-language="Arabic" group-title="News",Oman Mubashir [1080p]
-https://partwota.cdn.mgmlcdn.com/omlive/smil:omlive.stream.smil/chunklist.m3u8
-#EXTINF:-1 tvg-id="OmanTVMubashir.om@SD" tvg-name="Oman Mubashir [Mirror 2]" tvg-logo="https://i.imgur.com/UkQTR5b.png" tvg-country="OM" tvg-language="Arabic" group-title="News",Oman Mubashir [Mirror 2] [1080p]
-http://edge02.cdn.omxx.net/live/ar/om/xx/oman_live/index.m3u8
 #EXTINF:-1 tvg-id="OmanSportsTV.om@SD" tvg-name="Oman Sports TV" tvg-logo="https://i.imgur.com/1omi7p8.png" tvg-country="OM" tvg-language="English" group-title="Sports",Oman Sports TV [1080p]
 https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="OmanTV.om@SD" tvg-name="Oman TV" tvg-logo="https://i.imgur.com/rBftT9x.png" tvg-country="OM" tvg-language="Arabic" group-title="General",Oman TV [1080p]
 https://partneta.cdn.mgmlcdn.com/omantv/smil:omantv.stream.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="OmanTV.om@SD" tvg-name="Oman TV [Mirror 2]" tvg-logo="https://i.imgur.com/rBftT9x.png" tvg-country="OM" tvg-language="Arabic" group-title="General",Oman TV [Mirror 2]
 https://cdn-globecast.akamaized.net/live/eds/oman_tv/hls_roku/index.m3u8
+#EXTINF:-1 tvg-id="OmanTVCultural.om@SD" tvg-name="Oman TV Cultural" tvg-logo="https://i.imgur.com/b38wNPK.png" tvg-country="OM" tvg-language="Arabic" group-title="Culture",Oman TV Cultural [1080p]
+http://edge02.cdn.omxx.net/live/ar/om/xx/oman_culture/index.m3u8
+#EXTINF:-1 tvg-id="OmanTVMubashir.om@SD" tvg-name="Oman TV Mubashir" tvg-logo="https://i.imgur.com/UkQTR5b.png" tvg-country="OM" tvg-language="Arabic" group-title="News",Oman TV Mubashir [1080p]
+http://edge02.cdn.omxx.net/live/ar/om/xx/oman_live/index.m3u8

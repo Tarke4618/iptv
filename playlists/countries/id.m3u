@@ -1,6 +1,11 @@
 #EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz"
 #EXTINF:-1 tvg-id="AhsanTV.id@SD" tvg-name="Ahsan TV" tvg-logo="https://i.imgur.com/dZdUbYd.png" tvg-country="ID" tvg-language="Indonesian" group-title="Religious",Ahsan TV [720p]
 https://5bf7b725107e5.streamlock.net/ahsantv/ahsantv/playlist.m3u8
+#EXTINF:-1 tvg-id="AKTV.id@SD" tvg-name="AKTV" tvg-logo="https://i.imgur.com/DUY5WXf.png" tvg-country="ID" tvg-language="Indonesian" group-title="General",AKTV
+#EXTVLCOPT:http-referrer=https://aktvuhfdigital.tv/Livestream/aktv
+#EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Faktvuhfdigital.tv%2FLivestream%2Faktv
+#EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Faktvuhfdigital.tv%2FLivestream%2Faktv
+https://akativi.siar.us/live/akativi.m3u8
 #EXTINF:-1 tvg-id="ananda" tvg-name="Ananda" tvg-logo="" tvg-country="ID" tvg-language="Indonesian" group-title="Unclassified",Ananda [1080p]
 https://vodcdn.bamboo-cloud.com/livehls/68ef86320630444b1f796875/master.m3u8
 #EXTINF:-1 tvg-id="AshiilTV.id@SD" tvg-name="Ashiil TV" tvg-logo="https://i.imgur.com/bTktkcr.png" tvg-country="ID" tvg-language="Indonesian" group-title="Religious",Ashiil TV [480p]
@@ -8,16 +13,24 @@ https://vodcdn.bamboo-cloud.com/livehls/68ef86320630444b1f796875/master.m3u8
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Fashiil.tv%2F
 #EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Fashiil.tv%2F
 https://5bf7b725107e5.streamlock.net/ashiiltv/ashiiltv/playlist.m3u8
+#EXTINF:-1 tvg-id="BalikpapanTV.id@SD" tvg-name="Balikpapan TV" tvg-logo="https://i.imgur.com/P3whqna.png" tvg-country="ID" tvg-language="Indonesian" group-title="General",Balikpapan TV [1080p]
+http://122.248.43.242:1935/BALIKPAPANTV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="BandungTV.id@SD" tvg-name="Bandung TV" tvg-logo="https://i.postimg.cc/JzqSzcj9/200px-Logo-bdg-tv-2016.png" tvg-country="ID" tvg-language="Indonesian" group-title="General",Bandung TV
 http://202.150.153.254:65500/bandungtvWEBSITE.m3u8
 #EXTINF:-1 tvg-id="BanjarTV.id@SD" tvg-name="Banjar TV" tvg-logo="https://i.imgur.com/TA76a10.png" tvg-country="ID" tvg-language="Indonesian" group-title="Unclassified",Banjar TV
 https://banjartv.siar.us/banjartv/live/playlist.m3u8
+#EXTINF:-1 tvg-id="BantenTV.id@SD" tvg-name="Banten TV" tvg-logo="https://i.imgur.com/tbtF40p.png" tvg-country="ID" tvg-language="Indonesian" group-title="Unclassified",Banten TV [720p]
+https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8
 #EXTINF:-1 tvg-id="BMSTV.id@SD" tvg-name="Banyumas TV" tvg-logo="https://i.imgur.com/snMxng5.png" tvg-country="ID" tvg-language="Indonesian" group-title="Unclassified",Banyumas TV [720p]
 https://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8
+#EXTINF:-1 tvg-id="BatamTV.id@SD" tvg-name="Batam TV" tvg-logo="https://i.imgur.com/lo7YXnW.png" tvg-country="ID" tvg-language="Indonesian" group-title="General",Batam TV [720p]
+http://122.248.43.242:1935/BATAMTV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="BRTV.id@SD" tvg-name="BRTV" tvg-logo="https://upload.wikimedia.org/wikipedia/id/1/1f/Logo_BRTV.png" tvg-country="ID" tvg-language="Indonesian" group-title="Unclassified",BRTV [720p]
 https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8
 #EXTINF:-1 tvg-id="BTV.id@SD" tvg-name="BTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/BTV_%28Indonesia%29_logo_%282025%29.svg/960px-BTV_%28Indonesia%29_logo_%282025%29.svg.png" tvg-country="ID" tvg-language="Indonesian" group-title="News",BTV [1080p]
 https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8
+#EXTINF:-1 tvg-id="BungoTV.id@SD" tvg-name="Bungo TV" tvg-logo="https://i.imgur.com/OrCrtDA.png" tvg-country="ID" tvg-language="Indonesian" group-title="General",Bungo TV [720p]
+https://5bf7b725107e5.streamlock.net/bungotv/bungotv/playlist.m3u8
 #EXTINF:-1 tvg-id="DAAITV.id@SD" tvg-name="DAAI TV" tvg-logo="https://i.imgur.com/YC7JCHo.png" tvg-country="ID" tvg-language="Chinese" group-title="Religious",DAAI TV
 https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
 #EXTINF:-1 tvg-id="EfarinaTV.id@SD" tvg-name="Efarina TV" tvg-logo="https://i.imgur.com/iYTimXh.png" tvg-country="ID" tvg-language="Indonesian" group-title="General",Efarina TV
@@ -44,12 +57,14 @@ http://122.248.43.242:1935/JAWAPOSTVJKT/_definst_/myStream/playlist.m3u8
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=http%3A%2F%2Fjektv.co.id%2Flivestreaming%2F
 #EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=http%3A%2F%2Fjektv.co.id%2Flivestreaming%2F
 http://27.124.81.245:1935/jektv/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="JogjaTV.id@SD" tvg-name="Jogja TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/40/Jogjatvnew.png" tvg-country="ID" tvg-language="Indonesian" group-title="General",Jogja TV
+https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8
 #EXTINF:-1 tvg-id="JTV.id@Kediri" tvg-name="JTV Kediri" tvg-logo="https://i.imgur.com/mIDWIQk.png" tvg-country="ID" tvg-language="Indonesian" group-title="General",JTV Kediri [1080p]
 http://122.248.43.242:1935/JTVKEDIRI/_definst_/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="JTV.id@Malang" tvg-name="JTV Malang" tvg-logo="https://i.imgur.com/mIDWIQk.png" tvg-country="ID" tvg-language="Indonesian" group-title="General",JTV Malang [720p]
+http://122.248.43.242:1935/JTVMALANG/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="KilisuciTV.id@SD" tvg-name="Kilisuci TV" tvg-logo="https://upload.wikimedia.org/wikipedia/id/e/e4/Kilisuci_TV_NEW_LOGO_2016.png" tvg-country="ID" tvg-language="Indonesian" group-title="General",Kilisuci TV
 https://5bf7b725107e5.streamlock.net/kstv/kstv/playlist.m3u8
-#EXTINF:-1 tvg-id="LingkarTV.id@SD" tvg-name="Lingkar TV" tvg-logo="https://lingkartv.com/assets/img/logo-square.png" tvg-country="ID" tvg-language="Indonesian" group-title="Music;News;Religious",Lingkar TV
-https://lingkartv.my.id/hls/lingkartv.m3u8
 #EXTINF:-1 tvg-id="MadaniTV.id@SD" tvg-name="Madani TV" tvg-logo="https://i.imgur.com/8aonQ0v.png" tvg-country="ID" tvg-language="Indonesian" group-title="Religious",Madani TV
 https://stream.asianastream.com/madani/madanitv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="MagnaChannel.id@SD" tvg-name="Magna Channel" tvg-logo="https://i.imgur.com/tfJo0SO.png" tvg-country="ID" tvg-language="Indonesian" group-title="General",Magna Channel [1080p]
@@ -73,6 +88,11 @@ https://mic.siar.us/mic/live/mic.m3u8
 https://streaming.id18.tunnel.my.id/hls/stream.m3u8
 #EXTINF:-1 tvg-id="PONTV.id@SD" tvg-name="PONTV" tvg-logo="https://i.imgur.com/P5erWzm.png" tvg-country="ID" tvg-language="Indonesian" group-title="Unclassified",PONTV [720p]
 http://122.248.43.242:1935/PONTV/_definst_/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="PujaTVAceh.id@SD" tvg-name="Puja TV Aceh" tvg-logo="https://i.imgur.com/0TqABCL.png" tvg-country="ID" tvg-language="Indonesian" group-title="Unclassified",Puja TV Aceh
+#EXTVLCOPT:http-referrer=https://www.pujatvaceh.com/
+#EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Fwww.pujatvaceh.com%2F
+#EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Fwww.pujatvaceh.com%2F
+https://pujatv.siar.us/live/pujatv.m3u8
 #EXTINF:-1 tvg-id="RTV.id" tvg-name="Rajawali TV" tvg-logo="https://i.imgur.com/dlsv1sl.png" tvg-country="ID" tvg-language="Indonesian" group-title="Unclassified",Rajawali TV
 https://rtvstream.rtv.co.id:4555/hls/rtv.m3u8
 #EXTINF:-1 tvg-id="RCTI.id@HD" tvg-name="RCTI HD" tvg-logo="https://i.imgur.com/iLFx8ia.png" tvg-country="ID" tvg-language="Indonesian" group-title="General",RCTI HD [720p]
@@ -81,13 +101,6 @@ https://rtvstream.rtv.co.id:4555/hls/rtv.m3u8
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=android-R%2B&Referer=https%3A%2F%2Fwww.rctiplus.com%2F
 #EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=android-R%2B&Referer=https%3A%2F%2Fwww.rctiplus.com%2F
 https://rplus.inisemar.my.id/rcti.m3u8
-#EXTINF:-1 tvg-id="RCTV.id@SD" tvg-name="RCTV" tvg-logo="https://i.imgur.com/CyIlt0y.png" tvg-country="ID" tvg-language="Indonesian" group-title="Unclassified",RCTV
-#EXTVLCOPT:http-referrer=https://www.radarcirebon.tv/livestreaming/
-#EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Fwww.radarcirebon.tv%2Flivestreaming%2F
-#EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Fwww.radarcirebon.tv%2Flivestreaming%2F
-https://v10.siar.us/rctv/live/playlist.m3u8
-#EXTINF:-1 tvg-id="RodjaTV.id@SD" tvg-name="Rodja TV" tvg-logo="https://i.imgur.com/XwCeHlC.png" tvg-country="ID" tvg-language="Indonesian" group-title="Unclassified",Rodja TV [720p]
-https://rodjatv.com/rodjatv/live.m3u8
 #EXTINF:-1 tvg-id="SalamTV.id@SD" tvg-name="Salam TV" tvg-logo="https://i.imgur.com/00Ifzgo.png" tvg-country="ID" tvg-language="Indonesian" group-title="Unclassified",Salam TV
 #EXTVLCOPT:http-referrer=salamtelevisi.com
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=salamtelevisi.com
@@ -95,18 +108,18 @@ https://rodjatv.com/rodjatv/live.m3u8
 https://live.salamtelevisi.com/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="SaliraTV.id@SD" tvg-name="Salira TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6b/Logo_Salira_TV.png" tvg-country="ID" tvg-language="Indonesian" group-title="Lifestyle",Salira TV
 https://live.salira.tv/p/3870/hybrid/play.m3u8
-#EXTINF:-1 tvg-id="SaliraTV.id@SD" tvg-name="Salira TV [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6b/Logo_Salira_TV.png" tvg-country="ID" tvg-language="Indonesian" group-title="Lifestyle",Salira TV [Mirror 2]
-https://live.salira.tv:3870/stream/play.m3u8
 #EXTINF:-1 tvg-id="SangajiTV.id@SD" tvg-name="Sangaji TV" tvg-logo="https://i.imgur.com/4rTNT8F.png" tvg-country="ID" tvg-language="Indonesian" group-title="Unclassified",Sangaji TV
 #EXTVLCOPT:http-referrer=https://sangajitv.co.id/
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Fsangajitv.co.id%2F
 #EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Fsangajitv.co.id%2F
 https://cdn.adyadigitalteknologi.com:8090/vod/relay.m3u8
-#EXTINF:-1 tvg-id="SuaraSurabayaVisualRadio.id@Surabaya" tvg-name="Suara Surabaya Visual Radio" tvg-logo="https://upload.wikimedia.org/wikipedia/id/f/f8/Suara_Surabaya.svg" tvg-country="ID" tvg-language="Indonesian" group-title="Interactive",Suara Surabaya Visual Radio
-#EXTVLCOPT:http-referrer=https://www.suarasurabaya.net/
-#EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Fwww.suarasurabaya.net%2F
-#EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Fwww.suarasurabaya.net%2F
-https://ssfm.siar.us/ssfm/live/playlist.m3u8
+#EXTINF:-1 tvg-id="SMTV.id@SD" tvg-name="SMTV" tvg-logo="https://upload.wikimedia.org/wikipedia/id/6/6e/Logo_SMTV_Sumedang.png" tvg-country="ID" tvg-language="Indonesian" group-title="Unclassified",SMTV [720p]
+http://122.248.43.242:1935/SMTV/_definst_/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="SMTV.id@SD" tvg-name="SMTV [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/id/6/6e/Logo_SMTV_Sumedang.png" tvg-country="ID" tvg-language="Indonesian" group-title="Unclassified",SMTV [Mirror 2]
+#EXTVLCOPT:http-referrer=https://smtv.digital/
+#EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Fsmtv.digital%2F
+#EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Fsmtv.digital%2F
+https://e.siar.us/live/smtv.m3u8
 #EXTINF:-1 tvg-id="SurauTV.id@SD" tvg-name="Surau TV" tvg-logo="https://i.imgur.com/CKoxcWL.png" tvg-country="ID" tvg-language="Indonesian" group-title="Unclassified",Surau TV
 #EXTVLCOPT:http-referrer=https://surau.tv/
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Fsurau.tv%2F
@@ -114,8 +127,8 @@ https://ssfm.siar.us/ssfm/live/playlist.m3u8
 https://surau-tv-rtmp-surautv.ltjafv.easypanel.host/hls/surautv.m3u8
 #EXTINF:-1 tvg-id="DMITV.id@SD" tvg-name="Tawaf TV" tvg-logo="https://static.promediateknologi.id/promedia/network/1167/desktop/images/logo.png" tvg-country="ID" tvg-language="Indonesian" group-title="Religious",Tawaf TV
 https://tvstreamcast.com/tawaftv.m3u8
-#EXTINF:-1 tvg-id="TheIndonesiaChannel.id@SD" tvg-name="The Indonesia Channel" tvg-logo="https://i.imgur.com/jAAPgpV.png" tvg-country="ID" tvg-language="English" group-title="Culture;Education",The Indonesia Channel [720p]
-https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221.m3u8
+#EXTINF:-1 tvg-id="TVMu.id@SD" tvg-name="TV Mu" tvg-logo="https://upload.wikimedia.org/wikipedia/id/d/d0/TvMu.png" tvg-country="ID" tvg-language="Indonesian" group-title="Unclassified",TV Mu
+https://e.siar.us/live/tvmu.m3u8
 #EXTINF:-1 tvg-id="TVTabalong.id@SD" tvg-name="TV Tabalong" tvg-logo="https://i.imgur.com/2YhDH98.png" tvg-country="ID" tvg-language="Indonesian" group-title="Unclassified",TV Tabalong [720p]
 https://5bf7b725107e5.streamlock.net/tvtabalong/tvtabalong/playlist.m3u8
 #EXTINF:-1 tvg-id="TV9Nusantara.id@SD" tvg-name="TV9 Nusantara" tvg-logo="https://upload.wikimedia.org/wikipedia/id/e/ed/TV9_Nusantara.png" tvg-country="ID" tvg-language="Indonesian" group-title="Unclassified",TV9 Nusantara [720p]
@@ -124,14 +137,10 @@ https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8
 https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional.m3u8
 #EXTINF:-1 tvg-id="TVRI.id@Aceh" tvg-name="TVRI Aceh" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png" tvg-country="ID" tvg-language="Indonesian" group-title="General",TVRI Aceh [1080p]
 https://ott-balancer.tvri.go.id/live/eds/Aceh/hls/Aceh.m3u8
-#EXTINF:-1 tvg-id="TVRI.id@Bali" tvg-name="TVRI Bali" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png" tvg-country="ID" tvg-language="Indonesian" group-title="General",TVRI Bali [1080p]
-https://ott-balancer.tvri.go.id/live/eds/Bali/hls/Bali.m3u8
 #EXTINF:-1 tvg-id="TVRI.id@BangkaBelitung" tvg-name="TVRI Bangka Belitung" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png" tvg-country="ID" tvg-language="Indonesian" group-title="General",TVRI Bangka Belitung [1080p]
 https://ott-balancer.tvri.go.id/live/eds/Babel/hls/Babel.m3u8
 #EXTINF:-1 tvg-id="TVRI.id@Bengkulu" tvg-name="TVRI Bengkulu" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png" tvg-country="ID" tvg-language="Indonesian" group-title="General",TVRI Bengkulu [1080p]
 https://ott-balancer.tvri.go.id/live/eds/Bengkulu/hls/Bengkulu.m3u8
-#EXTINF:-1 tvg-id="TVRI.id@EastNusaTenggara" tvg-name="TVRI East Nusa Tenggara" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png" tvg-country="ID" tvg-language="Indonesian" group-title="General",TVRI East Nusa Tenggara [1080p]
-https://ott-balancer.tvri.go.id/live/eds/NTT/hls/NTT.m3u8
 #EXTINF:-1 tvg-id="TVRI.id@Gorontalo" tvg-name="TVRI Gorontalo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png" tvg-country="ID" tvg-language="Javanese" group-title="General",TVRI Gorontalo [1080p]
 https://ott-balancer.tvri.go.id/live/eds/Gorontalo/hls/Gorontalo.m3u8
 #EXTINF:-1 tvg-id="TVRI.id@Jakarta" tvg-name="TVRI Jakarta" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png" tvg-country="ID" tvg-language="Indonesian" group-title="General",TVRI Jakarta [1080p]
@@ -140,6 +149,8 @@ https://ott-balancer.tvri.go.id/live/eds/DKI/hls/DKI.m3u8
 https://ott-balancer.tvri.go.id/live/eds/Jambi/hls/Jambi.m3u8
 #EXTINF:-1 tvg-id="TVRI.id@WestJava" tvg-name="TVRI Jawa Barat" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png" tvg-country="ID" tvg-language="Indonesian" group-title="General",TVRI Jawa Barat [1080p]
 https://ott-balancer.tvri.go.id/live/eds/Jabar/hls/Jabar.m3u8
+#EXTINF:-1 tvg-id="TVRI.id@CentralJava" tvg-name="TVRI Jawa Tengah" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png" tvg-country="ID" tvg-language="Indonesian" group-title="General",TVRI Jawa Tengah [1080p]
+https://ott-balancer.tvri.go.id/live/eds/Jateng/hls/Jateng.m3u8
 #EXTINF:-1 tvg-id="TVRI.id@EastJava" tvg-name="TVRI Jawa Timur" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png" tvg-country="ID" tvg-language="Indonesian" group-title="General",TVRI Jawa Timur [1080p]
 https://ott-balancer.tvri.go.id/live/eds/Jatim/hls/Jatim.m3u8
 #EXTINF:-1 tvg-id="TVRI.id@WestKalimantan" tvg-name="TVRI Kalimantan Barat" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png" tvg-country="ID" tvg-language="Indonesian" group-title="General",TVRI Kalimantan Barat [1080p]
@@ -160,6 +171,8 @@ https://ott-balancer.tvri.go.id/live/eds/Sulut/hls/Sulut.m3u8
 https://ott-balancer.tvri.go.id/live/eds/Sumut/hls/Sumut.m3u8
 #EXTINF:-1 tvg-id="TVRI.id@WestNusaTenggara" tvg-name="TVRI Nusa Tenggara Barat" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png" tvg-country="ID" tvg-language="Indonesian" group-title="General",TVRI Nusa Tenggara Barat [1080p]
 https://ott-balancer.tvri.go.id/live/eds/NTB/hls/NTB.m3u8
+#EXTINF:-1 tvg-id="TVRI.id@EastNusaTenggara" tvg-name="TVRI Nusa Tenggara Timur" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png" tvg-country="ID" tvg-language="Indonesian" group-title="General",TVRI Nusa Tenggara Timur [1080p]
+https://ott-balancer.tvri.go.id/live/eds/NTT/hls/NTT.m3u8
 #EXTINF:-1 tvg-id="TVRI.id@Papua" tvg-name="TVRI Papua" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png" tvg-country="ID" tvg-language="Indonesian" group-title="General",TVRI Papua [1080p]
 https://ott-balancer.tvri.go.id/live/eds/Papua/hls/Papua.m3u8
 #EXTINF:-1 tvg-id="TVRI.id@Riau" tvg-name="TVRI Riau" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png" tvg-country="ID" tvg-language="Indonesian" group-title="General",TVRI Riau [1080p]
@@ -184,11 +197,6 @@ https://ott-balancer.tvri.go.id/live/eds/Pabar/hls/Pabar.m3u8
 https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8
 #EXTINF:-1 tvg-id="TVRI.id@Yogyakarta" tvg-name="TVRI Yogyakarta" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png" tvg-country="ID" tvg-language="Indonesian" group-title="General",TVRI Yogyakarta [1080p]
 https://ott-balancer.tvri.go.id/live/eds/Jogjakarta/hls/Jogjakarta.m3u8
-#EXTINF:-1 tvg-id="UChannel.id@SD" tvg-name="U Channel" tvg-logo="https://i.imgur.com/qxkb0cy.png" tvg-country="ID" tvg-language="Indonesian" group-title="Unclassified",U Channel
-#EXTVLCOPT:http-referrer=https://www.u-channel.tv
-#EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Fwww.u-channel.tv
-#EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Fwww.u-channel.tv
-https://srs.u-channel.tv/live/uchannel-tv.m3u8
 #EXTINF:-1 tvg-id="UGTV.id@SD" tvg-name="UGTV" tvg-logo="https://i.imgur.com/iEKDH26.png" tvg-country="ID" tvg-language="Indonesian" group-title="Unclassified",UGTV
 https://cdn.gunadarma.ac.id/streams/ugtv/ingestugtv.m3u8
 #EXTINF:-1 tvg-id="USMTV.id@SD" tvg-name="USM TV" tvg-logo="https://usmtv.id/wp-content/uploads/2024/01/logo-large-1.png" tvg-country="ID" tvg-language="Indonesian" group-title="Unclassified",USM TV

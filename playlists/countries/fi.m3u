@@ -1,6 +1,4 @@
 #EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz"
-#EXTINF:-1 tvg-id="IRRTV.fi" tvg-name="Alfa Ⓢ" tvg-logo="https://upload.wikimedia.org/wikipedia/fi/9/93/IRR-TV-1.png" tvg-country="FI" tvg-language="Finnish" group-title="Finland",Alfa Ⓢ [480p]
-https://irrtv2.digitacdn.net/live/ott/irrtv/playlist.m3u8?organizationId=229401409&suiteItemId=230439940
 #EXTINF:-1 tvg-id="Eveo.fi@SD" tvg-name="Eveo" tvg-logo="https://i.imgur.com/fFIq7tY.png" tvg-country="FI" tvg-language="Finnish" group-title="General",Eveo
 https://live-fi.tvkaista.net/eveo/live.m3u8?hd=true
 #EXTINF:-1 tvg-id="Eveo.fi" tvg-name="Eveo [Mirror 2]" tvg-logo="https://i.imgur.com/sR8nA8w.png" tvg-country="FI" tvg-language="Finnish" group-title="Finland",Eveo [Mirror 2]
@@ -13,10 +11,10 @@ https://live-fi.tvkaista.net/hero/live.m3u8?hd=true
 https://vod.tv7.fi/tv7-se/smil:tv7-se.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="HimlenTV7.fi" tvg-name="Himlen TV7 [Mirror 2]" tvg-logo="https://i.imgur.com/a4iNVXA.png" tvg-country="FI" tvg-language="Swedish" group-title="Finland",Himlen TV7 [Mirror 2] [1080p]
 https://vod.tv7.fi/tv7-se/_definst_/smil:tv7-se.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Jim.fi" tvg-name="Jim" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/92/Jim_color_RGB.png" tvg-country="FI" tvg-language="Finnish" group-title="Finland",Jim
-https://live-fi.tvkaista.net/jim/live.m3u8?src=freetv
-#EXTINF:-1 tvg-id="Jim.fi@SD" tvg-name="Jim [Mirror 2]" tvg-logo="https://i.imgur.com/PkMgY0K.png" tvg-country="FI" tvg-language="Finnish" group-title="Entertainment",Jim [Mirror 2]
+#EXTINF:-1 tvg-id="Jim.fi@SD" tvg-name="Jim" tvg-logo="https://i.imgur.com/PkMgY0K.png" tvg-country="FI" tvg-language="Finnish" group-title="Entertainment",Jim
 https://live-fi.tvkaista.net/jim/live.m3u8?hd=true
+#EXTINF:-1 tvg-id="Jim.fi" tvg-name="Jim [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/92/Jim_color_RGB.png" tvg-country="FI" tvg-language="Finnish" group-title="Finland",Jim [Mirror 2]
+https://live-fi.tvkaista.net/jim/live.m3u8?src=freetv
 #EXTINF:-1 tvg-id="JRTVJarviradio.fi@SD" tvg-name="JRTV Jarviradio" tvg-logo="https://jarviradio.fi/jrtv2/wp-content/uploads/2022/01/jrtv1.jpg" tvg-country="FI" tvg-language="Finnish" group-title="Music",JRTV Jarviradio [1080p]
 https://streamer.radiotaajuus.fi/memfs/47f113bf-04ea-493b-a9d4-52945fd9db31.m3u8
 #EXTINF:-1 tvg-id="Kutonen.fi" tvg-name="Kutonen" tvg-logo="https://i.imgur.com/4giVyxb.png" tvg-country="FI" tvg-language="Finnish" group-title="Finland",Kutonen
@@ -35,12 +33,10 @@ https://live-fi.tvkaista.net/sub/live.m3u8
 https://live-fi.tvkaista.net/sub/live.m3u8?src=freetv
 #EXTINF:-1 tvg-id="MTVUutiset.fi" tvg-name="MTV Uutiset Live" tvg-logo="https://i.imgur.com/IyB6mIb.png" tvg-country="FI" tvg-language="Finnish" group-title="Finland",MTV Uutiset Live [720p]
 https://live.streaming.a2d.tv/content/channels/uutiset/cmaf.m3u8
-#EXTINF:-1 tvg-id="MTV3.fi" tvg-name="MTV3" tvg-logo="https://i.imgur.com/kNbmc8n.png" tvg-country="FI" tvg-language="Finnish" group-title="Finland",MTV3
-https://live-fi.tvkaista.net/mtv3/live.m3u8?src=freetv
-#EXTINF:-1 tvg-id="MTV3.fi@HD" tvg-name="MTV3 [Mirror 2]" tvg-logo="https://i.imgur.com/C5rQbBM.png" tvg-country="FI" tvg-language="Finnish" group-title="General",MTV3 [Mirror 2]
+#EXTINF:-1 tvg-id="MTV3.fi@HD" tvg-name="MTV3" tvg-logo="https://i.imgur.com/C5rQbBM.png" tvg-country="FI" tvg-language="Finnish" group-title="General",MTV3
 https://live-fi.tvkaista.net/mtv3/live.m3u8
-#EXTINF:-1 tvg-id="NavahangTV.fi@SD" tvg-name="Navahang TV" tvg-logo="https://i.imgur.com/YteKXJy.png" tvg-country="FI" tvg-language="Persian" group-title="Music",Navahang TV
-https://hls.navahang.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="MTV3.fi" tvg-name="MTV3 [Mirror 2]" tvg-logo="https://i.imgur.com/kNbmc8n.png" tvg-country="FI" tvg-language="Finnish" group-title="Finland",MTV3 [Mirror 2]
+https://live-fi.tvkaista.net/mtv3/live.m3u8?src=freetv
 #EXTINF:-1 tvg-id="Nelonen.fi" tvg-name="Nelonen" tvg-logo="https://i.imgur.com/BFbCyfY.png" tvg-country="FI" tvg-language="Finnish" group-title="Finland",Nelonen
 https://live-fi.tvkaista.net/nelonen/live.m3u8?src=freetv
 #EXTINF:-1 tvg-id="Nelonen.fi@SD" tvg-name="Nelonen [Mirror 2]" tvg-logo="https://i.imgur.com/BFbCyfY.png" tvg-country="FI" tvg-language="Finnish" group-title="General",Nelonen [Mirror 2]
@@ -55,10 +51,10 @@ https://onnitv.digitacdn.net/live/ott/onnitv/playlist.m3u8
 https://onnitv.digitacdn.net/live/ott/onnitv/playlist.m3u8?organizationId=83459409&suiteItemId=83459780
 #EXTINF:-1 tvg-id="TaevasTV7.fi@SD" tvg-name="Taevas TV7" tvg-logo="https://i.imgur.com/usXedIj.png" tvg-country="FI" tvg-language="Estonian" group-title="Religious",Taevas TV7 [1080p]
 https://vod.tv7.fi/tv7-ee/smil:tv7-ee.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TaivasTV7.fi@SD" tvg-name="Taivas TV7" tvg-logo="https://i.imgur.com/JyJNiXy.png" tvg-country="FI" tvg-language="Finnish" group-title="Religious",Taivas TV7 [1080p]
-https://vod.tv7.fi/tv7-fi/smil:tv7-fi.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="taivastv7.fi" tvg-name="Taivas TV7 [Mirror 2]" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/taivastv7.png" tvg-country="FI" tvg-language="Finnish" group-title="International",Taivas TV7 [Mirror 2] [1080p]
+#EXTINF:-1 tvg-id="taivastv7.fi" tvg-name="Taivas TV7" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/taivastv7.png" tvg-country="FI" tvg-language="Finnish" group-title="International",Taivas TV7 [1080p]
 https://vod.tv7.fi/tv7-fi/_definst_/smil:tv7-fi.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TaivasTV7.fi@SD" tvg-name="Taivas TV7 [Mirror 2]" tvg-logo="https://i.imgur.com/JyJNiXy.png" tvg-country="FI" tvg-language="Finnish" group-title="Religious",Taivas TV7 [Mirror 2] [1080p]
+https://vod.tv7.fi/tv7-fi/smil:tv7-fi.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Taivas TV7" tvg-name="Taivas TV7 [Mirror 3]" tvg-logo="https://i.imgur.com/pIYSEUN.jpg" tvg-country="FI" tvg-language="Finnish" group-title="FINLAND",Taivas TV7 [Mirror 3]
 http://vod.tv7.fi:1935/tv7-fi/tv7-fi.stream_720p/chunklist_w2131949141.m3u8
 #EXTINF:-1 tvg-id="TLCFinland.fi" tvg-name="TLC Finland" tvg-logo="https://i.imgur.com/0d5hP3A.png" tvg-country="FI" tvg-language="English" group-title="Finland",TLC Finland
@@ -73,9 +69,7 @@ http://edge02.cdn.omxx.net/live/fi/fi/unit/yle_teema_fem_hd/index.m3u8
 https://live-fi.tvkaista.net/yle-teema-fem/live.m3u8
 #EXTINF:-1 tvg-id="yle1.fi" tvg-name="YLE TV 1" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/yletv1.png" tvg-country="FI" tvg-language="Finnish" group-title="International",YLE TV 1 [1080p]
 https://yletvworld.akamaized.net/hls/live/622540/yletv1w/index.m3u8
-#EXTINF:-1 tvg-id="yle2.fi" tvg-name="YLE TV 2" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/yletv2.png" tvg-country="FI" tvg-language="Finnish" group-title="International",YLE TV 2 [1080p]
-https://yletvworld.akamaized.net/hls/live/622541/yletv2w/index.m3u8
-#EXTINF:-1 tvg-id="YleTV1.fi@SD" tvg-name="Yle TV1" tvg-logo="https://i.imgur.com/6yXZwUL.png" tvg-country="FI" tvg-language="Finnish" group-title="Unclassified",Yle TV1 [720p]
+#EXTINF:-1 tvg-id="YleTV1.fi@SD" tvg-name="Yle TV1" tvg-logo="https://i.imgur.com/6yXZwUL.png" tvg-country="FI" tvg-language="Finnish" group-title="Unclassified",Yle TV1 [1080p]
 http://edge02.cdn.omxx.net/live/fi/fi/unit/yle_tv1_hd/index.m3u8
 #EXTINF:-1 tvg-id="YleTV1.fi@SD" tvg-name="Yle TV1 [Mirror 2]" tvg-logo="https://i.imgur.com/6yXZwUL.png" tvg-country="FI" tvg-language="Finnish" group-title="Unclassified",Yle TV1 [Mirror 2]
 https://live-fi.tvkaista.net/yle-tv1/live.m3u8
