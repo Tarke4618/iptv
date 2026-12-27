@@ -36,17 +36,13 @@ https://cloudvideo.servers10.com:8081/8030/index.m3u8
 #EXTINF:-1 tvg-id="CristoVisionCanal31.cr@SD" tvg-name="Cristo Vision Canal 31" tvg-logo="https://i.imgur.com/CFXZ8j0.png" tvg-country="CR" tvg-language="Spanish" group-title="Religious",Cristo Vision Canal 31
 https://3a310f6ec721e6b362fcd22772b57f36a2fe6bb2.tabeelcr.com:8080/cristovision31/iptv.m3u8
 #EXTINF:-1 tvg-id="Enlace.cr@SD" tvg-name="Enlace" tvg-logo="https://i.imgur.com/YwUVTmS.png" tvg-country="CR" tvg-language="English" group-title="Religious",Enlace
-http://200.115.120.1:8000/play/ca114/index.m3u8
+http://201.207.54.159:8000/play/a0ea/index.m3u8
 #EXTINF:-1 tvg-id="Enlace.cr@SD" tvg-name="Enlace" tvg-logo="https://i.imgur.com/YwUVTmS.png" tvg-country="CR" tvg-language="Spanish" group-title="Religious",Enlace [720p]
 https://streaming.onnethn.com/ENLACE/playlist.m3u8
 #EXTINF:-1 tvg-id="Enlace.cr@SD" tvg-name="Enlace [Mirror 2]" tvg-logo="https://i.imgur.com/YwUVTmS.png" tvg-country="CR" tvg-language="Spanish" group-title="Religious",Enlace [Mirror 2] [480p]
-http://177.234.247.66:9975/Enlace/index.m3u8
-#EXTINF:-1 tvg-id="Enlace.cr@SD" tvg-name="Enlace [Mirror 2]" tvg-logo="https://i.imgur.com/YwUVTmS.png" tvg-country="CR" tvg-language="English" group-title="Religious",Enlace [Mirror 2]
-http://181.78.106.127:5000/play/ca042/index.m3u8
-#EXTINF:-1 tvg-id="Enlace.cr@SD" tvg-name="Enlace [Mirror 3]" tvg-logo="https://i.imgur.com/YwUVTmS.png" tvg-country="CR" tvg-language="Spanish" group-title="Religious",Enlace [Mirror 3] [480p]
 http://138.121.15.230:9002/ENLACE/index.m3u8
-#EXTINF:-1 tvg-id="Enlace.cr@SD" tvg-name="Enlace [Mirror 3]" tvg-logo="https://i.imgur.com/YwUVTmS.png" tvg-country="CR" tvg-language="English" group-title="Religious",Enlace [Mirror 3]
-http://201.207.54.159:8000/play/a0ea/index.m3u8
+#EXTINF:-1 tvg-id="Enlace.cr@SD" tvg-name="Enlace [Mirror 3]" tvg-logo="https://i.imgur.com/YwUVTmS.png" tvg-country="CR" tvg-language="Spanish" group-title="Religious",Enlace [Mirror 3] [480p]
+http://177.234.247.66:9975/Enlace/index.m3u8
 #EXTINF:-1 tvg-id="ExtremaKidsTV.cr@HD" tvg-name="Extrema Kids TV" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3027-294x165-FFFFFF.jpg" tvg-country="CR" tvg-language="Spanish" group-title="Kids",Extrema Kids TV [1080p]
 https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/playlist.m3u8
 #EXTINF:-1 tvg-id="ExtremaTV.cr@SD" tvg-name="Extrema TV" tvg-logo="https://i.imgur.com/E9AuhOU.png" tvg-country="CR" tvg-language="Spanish" group-title="Religious",Extrema TV [720p]
@@ -67,13 +63,13 @@ https://rtmp.info/iqtv/envivo/playlist.m3u8
 https://latamvdo.com:3626/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="LimonTV.cr@SD" tvg-name="Limón TV" tvg-logo="https://i.ibb.co/rdpcv7C/1689421727166.jpg" tvg-country="CR" tvg-language="Spanish" group-title="General",Limón TV [1080p]
 http://k4.usastreams.com/limontv1/limontv1/playlist.m3u8
-#EXTINF:-1 tvg-id="LosSantosTV.cr@SD" tvg-name="Los Santos TV" tvg-logo="https://i.imgur.com/5xw86wu.png" tvg-country="CR" tvg-language="Spanish" group-title="General",Los Santos TV
-https://lstv.duckdns.org:449/hls/lstv.m3u8
-#EXTINF:-1 tvg-id="LosSantosTV.cr@SD" tvg-name="Los Santos TV [Mirror 2]" tvg-logo="https://lossantostv.com/logolstv.png" tvg-country="CR" tvg-language="Spanish" group-title="General",Los Santos TV [Mirror 2]
+#EXTINF:-1 tvg-id="LosSantosTV.cr@SD" tvg-name="Los Santos TV" tvg-logo="https://lossantostv.com/logolstv.png" tvg-country="CR" tvg-language="Spanish" group-title="General",Los Santos TV
 #EXTVLCOPT:http-referrer=https://lossantostv.com
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Flossantostv.com
 #EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Flossantostv.com
 https://tiquiciatv.com/hls/lstv.m3u8
+#EXTINF:-1 tvg-id="LosSantosTV.cr@SD" tvg-name="Los Santos TV [Mirror 2]" tvg-logo="https://i.imgur.com/5xw86wu.png" tvg-country="CR" tvg-language="Spanish" group-title="General",Los Santos TV [Mirror 2]
+https://lstv.duckdns.org:449/hls/lstv.m3u8
 #EXTINF:-1 tvg-id="LuzNacienteTV.cr@SD" tvg-name="Luz Naciente TV" tvg-logo="https://i.imgur.com/GC2lubh.png" tvg-country="CR" tvg-language="Spanish" group-title="Religious",Luz Naciente TV
 https://streeming.protoscr.com:3858/live/streeminglive.m3u8
 #EXTINF:-1 tvg-id="NicoyaTV.cr@SD" tvg-name="Nicoya TV" tvg-logo="https://i.imgur.com/Lj2jRn3.png" tvg-country="CR" tvg-language="Spanish" group-title="General",Nicoya TV [720p]
@@ -129,12 +125,12 @@ http://k4.usastreams.com/videotour/videotour/playlist.m3u8
 https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8
 #EXTINF:-1 tvg-id="VMLatino.cr@SD" tvg-name="VM Latino" tvg-logo="https://i.imgur.com/Dvo1b82.png" tvg-country="CR" tvg-language="Spanish" group-title="Music",VM Latino
 http://45.163.139.42:8000/play/a03d/index.m3u8
+#EXTINF:-1 tvg-id="VMLatino.cr@SD" tvg-name="VM Latino [Mirror 2]" tvg-logo="https://graph.facebook.com/vmlatinocr/picture?width=200&height=200" tvg-country="CR" tvg-language="Spanish" group-title="Musicales",VM Latino [Mirror 2] [720p]
+https://59ef525c24caa.streamlock.net/vmtv/vmlatino/playlist.m3u8
 #EXTINF:-1 tvg-id="VoiceOverRadioTV.cr@SD" tvg-name="Voice Over Radio TV" tvg-logo="https://i.imgur.com/HzGs1Eh.png" tvg-country="CR" tvg-language="Spanish" group-title="Music",Voice Over Radio TV [720p]
 https://cloudvideo.servers10.com:8081/8198/index.m3u8
 #EXTINF:-1 tvg-id="voiceover-radiotv" tvg-name="Voice Over Radio TV [Mirror 2]" tvg-logo="https://neotv.energeek.cl/assets/img/channels/voiceOver-radiotv.png" tvg-country="CR" tvg-language="Spanish" group-title="Internacional",Voice Over Radio TV [Mirror 2] [720p]
 https://tvservices.fullhd-streaming.com:3941/multi_web/play.m3u8
-#EXTINF:-1 tvg-id="XperTV.cr@SD" tvg-name="XperTV" tvg-logo="https://i.imgur.com/0Aftiln.png" tvg-country="CR" tvg-language="Spanish" group-title="Entertainment",XperTV
-http://45.163.139.42:8000/play/a02x/index.m3u8
 #EXTINF:-1 tvg-id="ZurquiTV.cr@SD" tvg-name="Zurquí TV" tvg-logo="https://i.imgur.com/XvktUBB.jpg" tvg-country="CR" tvg-language="Spanish" group-title="General",Zurquí TV
 https://videoserver.tmcreativos.com:19360/gesfnvpamn/gesfnvpamn.m3u8
 #EXTINF:-1 tvg-id="OPA.cr@SD" tvg-name="¡OPA!" tvg-logo="https://i.imgur.com/300c1ZH.png" tvg-country="CR" tvg-language="Spanish" group-title="Entertainment",¡OPA! [1080p]

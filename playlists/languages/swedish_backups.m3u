@@ -23,7 +23,7 @@ http://edge02.cdn.omxx.net/live/se/se/nat_geo/nat_geo/index.m3u8
 http://edge02.cdn.omxx.net/live/se/se/nickelodeon/nickelodeon/index.m3u8
 #EXTINF:-1 tvg-id="NarTV.fi@SD" tvg-name="NärTV" tvg-logo="https://i.imgur.com/Ht5yePq.png" tvg-country="FI" tvg-language="Swedish" group-title="General",NärTV
 https://streaming.nartv.fi/live/ngrp:NAR_TV.stream_all/playlist.m3u8
-#EXTINF:-1 tvg-id="SFkanalen.se@SD" tvg-name="SF-kanalen" tvg-logo="https://i.imgur.com/YpnN63k.png" tvg-country="SE" tvg-language="Swedish" group-title="Unclassified",SF-kanalen [480p]
+#EXTINF:-1 tvg-id="SFkanalen.se@SD" tvg-name="SF-kanalen" tvg-logo="https://i.imgur.com/YpnN63k.png" tvg-country="SE" tvg-language="Swedish" group-title="Unclassified",SF-kanalen [1080p]
 http://edge02.cdn.omxx.net/live/se/se/unit/sf_kanalen/index.m3u8
 #EXTINF:-1 tvg-id="Sjuan.se@SD" tvg-name="Sjuan" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Sjuan_2018.svg/960px-Sjuan_2018.svg.png" tvg-country="SE" tvg-language="Swedish" group-title="Unclassified",Sjuan [720p]
 http://edge02.cdn.omxx.net/live/se/se/unit/sjuan/index.m3u8
@@ -31,16 +31,18 @@ http://edge02.cdn.omxx.net/live/se/se/unit/sjuan/index.m3u8
 https://stream.sundskanalen.se/live/view/index.m3u8
 #EXTINF:-1 tvg-id="SVT1.se@SD" tvg-name="SVT1" tvg-logo="https://i.imgur.com/j6KusQX.png" tvg-country="SE" tvg-language="Swedish" group-title="Unclassified",SVT1 [720p]
 http://edge02.cdn.omxx.net/live/se/se/unit/svt_1/index.m3u8
-#EXTINF:-1 tvg-id="SVT2.se@SD" tvg-name="SVT2" tvg-logo="https://i.imgur.com/pGWvCxp.png" tvg-country="SE" tvg-language="Swedish" group-title="Unclassified",SVT2 [1080p]
+#EXTINF:-1 tvg-id="SVT2.se@SD" tvg-name="SVT2" tvg-logo="https://i.imgur.com/pGWvCxp.png" tvg-country="SE" tvg-language="Swedish" group-title="Unclassified",SVT2 [720p]
 http://edge02.cdn.omxx.net/live/se/se/unit/svt_2/index.m3u8
-#EXTINF:-1 tvg-id="TV4.se@SD" tvg-name="TV4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/TV4sweden_logo.svg/960px-TV4sweden_logo.svg.png" tvg-country="SE" tvg-language="Swedish" group-title="Unclassified",TV4 [1080p]
+#EXTINF:-1 tvg-id="TV4.se@SD" tvg-name="TV4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/TV4sweden_logo.svg/960px-TV4sweden_logo.svg.png" tvg-country="SE" tvg-language="Swedish" group-title="Unclassified",TV4 [720p]
 http://edge02.cdn.omxx.net/live/se/se/unit/tv4/index.m3u8
 #EXTINF:-1 tvg-id="TV4Fakta.se@SD" tvg-name="TV4 Fakta" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ef/TV4_Fakta_Logo_2023.svg" tvg-country="SE" tvg-language="Swedish" group-title="Documentary",TV4 Fakta [1080p]
 http://edge02.cdn.omxx.net/live/se/se/unit/tv4_fakta/index.m3u8
-#EXTINF:-1 tvg-id="TV4Film.se@SD" tvg-name="TV4 Film" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ac/TV4_Film_Logo_2023.svg" tvg-country="SE" tvg-language="Swedish" group-title="Movies",TV4 Film [720p]
+#EXTINF:-1 tvg-id="TV4Film.se@SD" tvg-name="TV4 Film" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ac/TV4_Film_Logo_2023.svg" tvg-country="SE" tvg-language="Swedish" group-title="Movies",TV4 Film [1080p]
 http://edge02.cdn.omxx.net/live/se/se/unit/tv4_film/index.m3u8
 #EXTINF:-1 tvg-id="TV4Guld.se@SD" tvg-name="TV4 Guld" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c1/TV4_Guld_Logo_2023.svg" tvg-country="SE" tvg-language="Swedish" group-title="Classic",TV4 Guld [480p]
 http://edge02.cdn.omxx.net/live/se/se/unit/tv4_guld/index.m3u8
+#EXTINF:-1 tvg-id="TV4Hits.se@SD" tvg-name="TV4 Hits" tvg-logo="https://i.imgur.com/EPYOSwZ.png" tvg-country="SE" tvg-language="Swedish" group-title="Music",TV4 Hits [1080p]
+http://edge02.cdn.omxx.net/live/no/no/unit/c_more_hits_hd/index.m3u8
 #EXTINF:-1 tvg-id="TV4Hockey.se@SD" tvg-name="TV4 Hockey" tvg-logo="https://i.imgur.com/GZ0rLfa.png" tvg-country="SE" tvg-language="Swedish" group-title="Sports",TV4 Hockey [720p]
 http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_hockey/index.m3u8
 #EXTINF:-1 tvg-id="TV4Motor.se@SD" tvg-name="TV4 Motor" tvg-logo="https://i.imgur.com/IWEOuwZ.png" tvg-country="SE" tvg-language="Swedish" group-title="Sports",TV4 Motor [720p]
@@ -63,6 +65,10 @@ http://edge02.cdn.omxx.net/live/se/se/unit/v_film_hits/index.m3u8
 http://edge02.cdn.omxx.net/live/se/se/unit/v_film_premiere/index.m3u8
 #EXTINF:-1 tvg-id="VSeries.se@SD" tvg-name="V Series" tvg-logo="https://i.imgur.com/IXWuXB0.png" tvg-country="SE" tvg-language="Swedish" group-title="Series",V Series [1080p]
 http://edge02.cdn.omxx.net/live/se/se/unit/v_series/index.m3u8
+#EXTINF:-1 tvg-id="VSportExtra.se@SD" tvg-name="V Sport Extra" tvg-logo="https://i.imgur.com/xwdHxtk.png" tvg-country="SE" tvg-language="Swedish" group-title="Sports",V Sport Extra [1080p]
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_extra/index.m3u8
+#EXTINF:-1 tvg-id="VSportFootball.se@SD" tvg-name="V Sport Football" tvg-logo="https://i.imgur.com/8zupSOw.png" tvg-country="SE" tvg-language="Swedish" group-title="Sports",V Sport Football [720p]
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_football/index.m3u8
 #EXTINF:-1 tvg-id="VSportGolf.se@SD" tvg-name="V Sport Golf" tvg-logo="https://i.imgur.com/wCw8Pmz.png" tvg-country="SE" tvg-language="Swedish" group-title="Sports",V Sport Golf [480p]
 http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_golf/index.m3u8
 #EXTINF:-1 tvg-id="VSportMotor.se@SD" tvg-name="V Sport Motor" tvg-logo="https://i.imgur.com/zspl8AY.png" tvg-country="SE" tvg-language="Swedish" group-title="Sports",V Sport Motor [1080p]
