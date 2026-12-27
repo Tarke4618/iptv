@@ -3,13 +3,13 @@
 https://cdn4.mjunoon.tv:8087/streamtest/146M/chunks.m3u8
 #EXTINF:-1 tvg-id="365News.pk@SD" tvg-name="365 News" tvg-logo="https://i.imgur.com/8I6PWof.png" tvg-country="PK" tvg-language="Urdu" group-title="News",365 News
 https://cdn4.mjunoon.tv:8087/streamtest/140M/chunks.m3u8
-#EXTINF:-1 tvg-id="4TVNews.in@SD" tvg-name="4TV News" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/4_TV.png" tvg-country="IN" tvg-language="Urdu" group-title="News",4TV News [480p]
-https://cdn.pishow.tv/ott/live/1007/master.m3u8
-#EXTINF:-1 tvg-id="647" tvg-name="4TV News [Mirror 2]" tvg-logo="https://i.imgur.com/DSAaC2b.png" tvg-country="IN" tvg-language="Urdu" group-title="News",4TV News [Mirror 2] [480p]
+#EXTINF:-1 tvg-id="647" tvg-name="4TV News" tvg-logo="https://i.imgur.com/DSAaC2b.png" tvg-country="IN" tvg-language="Urdu" group-title="News",4TV News [480p]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F147.0.0.0%20Safari%2F537.36
 #EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F147.0.0.0%20Safari%2F537.36
 https://fta.ektv.in/live/647/master.m3u8
+#EXTINF:-1 tvg-id="4TVNews.in@SD" tvg-name="4TV News [Mirror 2]" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/4_TV.png" tvg-country="IN" tvg-language="Urdu" group-title="News",4TV News [Mirror 2] [480p]
+https://cdn.pishow.tv/ott/live/1007/master.m3u8
 #EXTINF:-1 tvg-id="8XM.pk" tvg-name="8XM HD" tvg-logo="https://i.ibb.co/Kc0xHyBb/8XM-Logo.png" tvg-country="PK" tvg-language="Urdu" group-title="Music",8XM HD
 https://cdn4.mjunoon.tv:8087/streamtest/135M/chunks.m3u8
 #EXTINF:-1 tvg-id="APlusTV.pk@SD" tvg-name="A-Plus TV" tvg-logo="https://i.imgur.com/uu0UJme.png" tvg-country="PK" tvg-language="Urdu" group-title="Entertainment",A-Plus TV
@@ -91,7 +91,7 @@ https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta2_euro
 https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta6_asia/prod_mta6_asia-origin-v1/index-hls.m3u8
 #EXTINF:-1 tvg-id="MTA7Asia.uk@SD" tvg-name="MTA7 Asia" tvg-logo="https://i.imgur.com/3Nl8Tpu.png" tvg-country="GB" tvg-language="Urdu" group-title="Religious",MTA7 Asia [1080p]
 https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta7_asia/prod_mta7_asia-origin-v1/index-hls.m3u8
-#EXTINF:-1 tvg-id="MunsifTV.in@SD" tvg-name="Munsif TV" tvg-logo="https://i.imgur.com/FQLqnE8.png" tvg-country="IN" tvg-language="Urdu" group-title="News",Munsif TV [720p]
+#EXTINF:-1 tvg-id="MunsifTV.in" tvg-name="Munsif TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Munsif_TV.png" tvg-country="IN" tvg-language="Urdu" group-title="News",Munsif TV [720p]
 https://samitaorigin.tangotv.in/MUNSIFTV/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="MunsifTV.in@SD" tvg-name="Munsif TV [Mirror 2]" tvg-logo="https://i.imgur.com/FQLqnE8.png" tvg-country="IN" tvg-language="Urdu" group-title="News",Munsif TV [Mirror 2] [720p]
 https://live1.ottlive.co.in/munsiftv/munsiftv/index.m3u8
@@ -107,9 +107,9 @@ https://n18syndication.akamaized.net/bpk-tv/News18_Urdu_NW18_MOB/output01/master
 https://sscsott.com/srt/noortvuk/index.m3u8
 #EXTINF:-1 tvg-id="PaighamTelevision.pk@SD" tvg-name="Paigham Television" tvg-logo="https://papaji.freetvindia.com/media/1655_FreeTV_Paigam.png" tvg-country="PK" tvg-language="Urdu" group-title="Unclassified",Paigham Television [720p]
 https://samitaorigin.tangotv.in/PAIGAMTV/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="PaighanTV.pk@SD" tvg-name="Paighan TV" tvg-logo="https://i.imgur.com/zokC3gO.png" tvg-country="PK" tvg-language="Urdu" group-title="Education",Paighan TV
+#EXTINF:-1 tvg-id="PaighanTV.pk@SD" tvg-name="Paighan TV" tvg-logo="https://i.imgur.com/zokC3gO.png" tvg-country="PK" tvg-language="Urdu" group-title="Education;Religious",Paighan TV
 https://cdn4.mjunoon.tv:8087/streamtest/107M/chunks.m3u8
-#EXTINF:-1 tvg-id="PeaceTVUrdu.ae@SD" tvg-name="Peace TV Urdu" tvg-logo="https://github.com/fawazahmed0/tiger/raw/master/peace/urdu.jpg" tvg-country="AE" tvg-language="Urdu" group-title="Religious",Peace TV Urdu
+#EXTINF:-1 tvg-id="PeaceTVUrdu.ae@SD" tvg-name="Peace TV Urdu" tvg-logo="https://github.com/fawazahmed0/tiger/raw/master/peace/urdu.jpg" tvg-country="AE" tvg-language="Urdu" group-title="Religious",Peace TV Urdu [1080p]
 https://dzkyvlfyge.erbvr.com/PeaceTvUrdu/index.m3u8
 #EXTINF:-1 tvg-id="SalaamTV.in@SD" tvg-name="Salaam TV" tvg-logo="https://dtil.tmsimg.com/assets/s144466_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Urdu" group-title="News",Salaam TV
 https://d2o3r1shda7xvv.cloudfront.net/index_5.m3u8

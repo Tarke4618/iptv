@@ -44,8 +44,12 @@ https://edge.essastream.com/borealtelevision/tracks-v1a1/mono.m3u8
 https://183.giatvcdn.com/ssh101/ssh101/camutv/playlist.m3u8
 #EXTINF:-1 tvg-id="CanaTVDigital.do@SD" tvg-name="Cana TV Digital" tvg-logo="https://i.imgur.com/k8jxt12.png" tvg-country="DO" tvg-language="Spanish" group-title="General",Cana TV Digital [720p]
 https://cdnfox.hostlagarto.com/canatvdigital/index.m3u8
+#EXTINF:-1 tvg-id="Canal17RTVD.do" tvg-name="Canal 17 RTVD" tvg-logo="https://i.ibb.co/2YvKhjW4/Quisqueya-17-AZUL.png" tvg-country="DO" tvg-language="Spanish" group-title="Culture",Canal 17 RTVD [1080p]
+https://cdn.protvradiostream.com/rtvd17/ngrp:rtvd17_all/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal4RD.do@SD" tvg-name="Canal 4 RD" tvg-logo="https://i.imgur.com/3AqCAji.png" tvg-country="DO" tvg-language="Spanish" group-title="General",Canal 4 RD [1080p]
 https://cdn.protvradiostream.com/canal4rd-1/ngrp:canal4rd-1_all/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal56.do" tvg-name="Canal 56" tvg-logo="https://i.imgur.com/HcLs5eM.png" tvg-country="DO" tvg-language="Spanish" group-title="General",Canal 56
+https://vdopanel.jlahozconsulting.com/p/3124/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="CanalCatorce.do@SD" tvg-name="Canal Catorce" tvg-logo="https://i.imgur.com/iKLGBbA.png" tvg-country="DO" tvg-language="Spanish" group-title="General",Canal Catorce
 https://stream.haislin.com/14tv/index.m3u8
 #EXTINF:-1 tvg-id="CanaldelSol.do@SD" tvg-name="Canal del Sol" tvg-logo="https://i.imgur.com/gK0M1jB.png" tvg-country="DO" tvg-language="Spanish" group-title="General",Canal del Sol
@@ -110,33 +114,26 @@ https://eu1.servers10.com:8081/8128/index.m3u8
 https://cnn.hostlagarto.com/telesiglo/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="DeUltimoMinutoTV.do@SD" tvg-name="De Ultimo Minuto TV" tvg-logo="https://i.imgur.com/6ML2z17.png" tvg-country="DO" tvg-language="Spanish" group-title="News",De Ultimo Minuto TV
 https://soportedvb.click:3620/live/deultimominutomedialive.m3u8
-#EXTINF:-1 tvg-id="DelPuebloTV.do" tvg-name="Del Pueblo TV" tvg-logo="https://imgur.com/Pw7ZUT1.jpg" tvg-country="DO" tvg-language="Spanish" group-title="General",Del Pueblo TV
-https://vdopanel.jlahozconsulting.com:3869/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="DeltaTVCanal50.do@SD" tvg-name="Delta TV Canal 50" tvg-logo="https://imgur.com/Z1K1tyl.jpg" tvg-country="DO" tvg-language="Spanish" group-title="General",Delta TV Canal 50
 https://fox.hostlagarto.com:8081/deltatv50/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Digital15.do@SD" tvg-name="Digital 15" tvg-logo="https://i.imgur.com/v3mkmZa.png" tvg-country="DO" tvg-language="Spanish" group-title="General",Digital 15
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.131 Safari/537.36
-#EXTVLCOPT:http-referrer=https://telemicro.com.do/players/5tv/
-#EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20WOW64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F92.0.4515.131%20Safari%2F537.36&Referer=https%3A%2F%2Ftelemicro.com.do%2Fplayers%2F5tv%2F
-#EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20WOW64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F92.0.4515.131%20Safari%2F537.36&Referer=https%3A%2F%2Ftelemicro.com.do%2Fplayers%2F5tv%2F
-https://live4.telemicro.com.do/live/digital15cast_1080p/playlist.m3u8
-#EXTINF:-1 tvg-id="Digital15.do@SD" tvg-name="Digital 15 [Mirror 2]" tvg-logo="https://i.imgur.com/v3mkmZa.png" tvg-country="DO" tvg-language="Spanish" group-title="General",Digital 15 [Mirror 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:152.0) Gecko/20100101 Firefox/152.0
 #EXTVLCOPT:http-referrer=https://telemicro.com.do/players/15tv/index_pc.php
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Macintosh%3B%20Intel%20Mac%20OS%20X%2010.15%3B%20rv%3A152.0%29%20Gecko%2F20100101%20Firefox%2F152.0&Referer=https%3A%2F%2Ftelemicro.com.do%2Fplayers%2F15tv%2Findex_pc.php
 #EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Macintosh%3B%20Intel%20Mac%20OS%20X%2010.15%3B%20rv%3A152.0%29%20Gecko%2F20100101%20Firefox%2F152.0&Referer=https%3A%2F%2Ftelemicro.com.do%2Fplayers%2F15tv%2Findex_pc.php
 https://live2.telemicro.com.do/live/digital15cast_1080p/playlist.m3u8
+#EXTINF:-1 tvg-id="Digital15.do@SD" tvg-name="Digital 15 [Mirror 2]" tvg-logo="https://i.imgur.com/v3mkmZa.png" tvg-country="DO" tvg-language="Spanish" group-title="General",Digital 15 [Mirror 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.131 Safari/537.36
+#EXTVLCOPT:http-referrer=https://telemicro.com.do/players/5tv/
+#EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20WOW64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F92.0.4515.131%20Safari%2F537.36&Referer=https%3A%2F%2Ftelemicro.com.do%2Fplayers%2F5tv%2F
+#EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20WOW64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F92.0.4515.131%20Safari%2F537.36&Referer=https%3A%2F%2Ftelemicro.com.do%2Fplayers%2F5tv%2F
+https://live4.telemicro.com.do/live/digital15cast_1080p/playlist.m3u8
 #EXTINF:-1 tvg-id="DigitalVision63.do@SD" tvg-name="Digital Vision 63" tvg-logo="https://i.imgur.com/FQkLIMR.png" tvg-country="DO" tvg-language="Spanish" group-title="General",Digital Vision 63 [1080p]
 https://ss2.tvrdomi.com:1936/digitalvision/digitalvision/playlist.m3u8
 #EXTINF:-1 tvg-id="EcosCanal57.do@HD" tvg-name="Ecos Canal 57" tvg-logo="https://imgur.com/ccFwraQ.png" tvg-country="DO" tvg-language="Spanish" group-title="General",Ecos Canal 57 [1080p]
 https://live.obitv.com.do/canal57.m3u8
-#EXTINF:-1 tvg-id="Ecovision.do@SD" tvg-name="Ecovisión" tvg-logo="https://imgur.com/Y4ahiYu.png" tvg-country="DO" tvg-language="Spanish" group-title="Documentary",Ecovisión
+#EXTINF:-1 tvg-id="Ecovision.do@SD" tvg-name="Ecovision" tvg-logo="https://imgur.com/Y4ahiYu.png" tvg-country="DO" tvg-language="Spanish" group-title="Documentary",Ecovision
 https://streaming.grupomediosdelnorte.com:19360/ecovision/ecovision.m3u8
-#EXTINF:-1 tvg-id="ElNuevoDiarioTV.do@SD" tvg-name="El Nuevo Diario TV" tvg-logo="https://i.imgur.com/yjuTl6N.png" tvg-country="DO" tvg-language="Spanish" group-title="News",El Nuevo Diario TV
-#EXTVLCOPT:http-referrer=https://nuevodiario01.streamprolive.com/i/cp/hls/player.html
-#EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Fnuevodiario01.streamprolive.com%2Fi%2Fcp%2Fhls%2Fplayer.html
-#EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Fnuevodiario01.streamprolive.com%2Fi%2Fcp%2Fhls%2Fplayer.html
-https://nuevodiario01.streamprolive.com/hls/live.m3u8
 #EXTINF:-1 tvg-id="ElPitucoTV.do@HD" tvg-name="El Pituco TV" tvg-logo="https://elpituco.com/wp-content/uploads/2021/04/ElPituco.png" tvg-country="DO" tvg-language="Spanish" group-title="General",El Pituco TV
 https://imagenuniversaltv.net:3439/live/elpitucolive.m3u8
 #EXTINF:-1 tvg-id="ElPuertoTV.do@SD" tvg-name="El Puerto TV" tvg-logo="https://i.imgur.com/FnshExB.jpg" tvg-country="DO" tvg-language="Spanish" group-title="Religious",El Puerto TV [1080p]
@@ -151,8 +148,6 @@ https://edge.essastream.com/enntivision/playlist.m3u8
 https://stream.haislin.com/entelevision/index.m3u8
 #EXTINF:-1 tvg-id="EnterateRD.do@HD" tvg-name="Enterate RD" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3508-294x165-FFFFFF.jpg" tvg-country="DO" tvg-language="Spanish" group-title="General",Enterate RD [1080p]
 https://5790d294af2dc.streamlock.net/enteraterd/enteraterd/playlist.m3u8
-#EXTINF:-1 tvg-id="EntunoTV.do@HD" tvg-name="Entuno TV" tvg-logo="https://imgur.com/U9OsybQ.jpg" tvg-country="DO" tvg-language="Spanish" group-title="General",Entuno TV
-https://soportedvb.click:3442/live/entunotvlive.m3u8
 #EXTINF:-1 tvg-id="Extra86TV.do@HD" tvg-name="Extra 86 TV" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3780-294x165-FFFFFF.jpg" tvg-country="DO" tvg-language="Spanish" group-title="General",Extra 86 TV
 https://video-eu1.streamerr.co/hls/sb77f834a54/live.m3u8
 #EXTINF:-1 tvg-id="Farovision.do@SD" tvg-name="Farovisión" tvg-logo="https://i.imgur.com/YtdOXWb.png" tvg-country="DO" tvg-language="Spanish" group-title="General",Farovisión [1080p]
@@ -163,7 +158,7 @@ https://streamtv.intervenhosting.net:3754/hybrid/play.m3u8
 https://vdopanel.jlahozconsulting.com:3706/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="FuegoTV.do@SD" tvg-name="Fuego TV" tvg-logo="https://i.imgur.com/T9vWjeB.png" tvg-country="DO" tvg-language="Spanish" group-title="Music",Fuego TV
 https://streamunoapp.com:3553/live/cromtvlive.m3u8
-#EXTINF:-1 tvg-id="GalaxiATeVe.do@SD" tvg-name="Galaxia TV" tvg-logo="https://grupomediosdelnorte.com/iptv/galaxia.png" tvg-country="DO" tvg-language="Spanish" group-title="Entertainment",Galaxia TV
+#EXTINF:-1 tvg-id="GalaxiATeVe.do@SD" tvg-name="GalaxiATeVe" tvg-logo="https://grupomediosdelnorte.com/iptv/galaxia.png" tvg-country="DO" tvg-language="Spanish" group-title="Entertainment",GalaxiATeVe
 https://streaming.grupomediosdelnorte.com:19360/galaxiateve/galaxiateve.m3u8
 #EXTINF:-1 tvg-id="GHTelevision.do@SD" tvg-name="GH Television" tvg-logo="https://i.imgur.com/xhkiiO3.png" tvg-country="DO" tvg-language="Spanish" group-title="General",GH Television
 https://fox.hostlagarto.com:8081/ghtelevision/tracks-v1a1/mono.m3u8
@@ -205,16 +200,20 @@ https://streamunoapp.com:3616/live/juniorrodrigueztvlive.m3u8
 https://video.udwn.net:19360/ladescargatv/ladescargatv.m3u8
 #EXTINF:-1 tvg-id="LaHoraTV.do@HD" tvg-name="La Hora TV" tvg-logo="https://lahoratv.org/imagen/lahora.jpeg" tvg-country="DO" tvg-language="Spanish" group-title="General",La Hora TV [720p]
 https://edge.enhdtv.com/8206/index.m3u8
-#EXTINF:-1 tvg-id="LaReinaTV.do@HD" tvg-name="La Reina TV" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3386-294x165-FFFFFF.jpg" tvg-country="DO" tvg-language="Spanish" group-title="General",La Reina TV
+#EXTINF:-1 tvg-id="LaReinaTV.do@HD" tvg-name="La Reina TV" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3386-294x165-FFFFFF.jpg" tvg-country="DO" tvg-language="Spanish" group-title="General",La Reina TV [720p]
 https://cloud2.streaminglivehd.com:1936/lareinatv/lareinatv/playlist.m3u8
 #EXTINF:-1 tvg-id="LaRutaTV.do@HD" tvg-name="La Ruta TV" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/2896-294x165-FFFFFF.jpg" tvg-country="DO" tvg-language="Spanish" group-title="General",La Ruta TV
 https://streamunoapp.com:3983/live/larutatvlive.m3u8
+#EXTINF:-1 tvg-id="LaVozdeJesusHD.do@HD" tvg-name="La Voz de Jesus HD" tvg-logo="https://gia.tv/streams/pstream/208429.png" tvg-country="DO" tvg-language="English" group-title="Religious",La Voz de Jesus HD [720p]
+https://183.giatvcdn.com/giatvplayout7/giatv-208429/playlist.m3u8
 #EXTINF:-1 tvg-id="LaVozdeMaria.do@SD" tvg-name="La Voz de Maria" tvg-logo="https://i.imgur.com/Zv8CxZX.png" tvg-country="DO" tvg-language="Spanish" group-title="Religious",La Voz de Maria
 https://live.lavozdemaria.com:3436/live/lavozdemarialive.m3u8
 #EXTINF:-1 tvg-id="LagunaTV.do@HD" tvg-name="Laguna TV" tvg-logo="https://dominicanchannels.com/wp-content/uploads/lagunatv.jpg" tvg-country="DO" tvg-language="Spanish" group-title="General",Laguna TV [1080p]
 https://cnn.hostlagarto.com/lagutv/playlist.m3u8
 #EXTINF:-1 tvg-id="LarivisionTV.do@HD" tvg-name="Larivision TV" tvg-logo="https://www.larivision.com/web/wp-content/uploads/2025/07/logow.png" tvg-country="DO" tvg-language="Spanish" group-title="General",Larivision TV
 https://live.larivision.net/livelan/live.m3u8
+#EXTINF:-1 tvg-id="LatinaTVInternacional.do@SD" tvg-name="Latina TV Internacional" tvg-logo="https://i.imgur.com/UAfyeYT.png" tvg-country="DO" tvg-language="Spanish" group-title="General",Latina TV Internacional
+https://5790d294af2dc.streamlock.net/latinatv/latinatv/chunklist.m3u8
 #EXTINF:-1 tvg-id="LenaTV.do@SD" tvg-name="Lena TV" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3232-294x165-FFFFFF.jpg" tvg-country="DO" tvg-language="Spanish" group-title="General",Lena TV [480p]
 https://5790d294af2dc.streamlock.net/lenaratv/lenaratv/playlist.m3u8
 #EXTINF:-1 tvg-id="LinierosTV.do@SD" tvg-name="Linieros TV" tvg-logo="https://i.imgur.com/bLutjkf.png" tvg-country="DO" tvg-language="Spanish" group-title="News",Linieros TV
@@ -241,9 +240,9 @@ https://5790d294af2dc.streamlock.net/markatv/markatv/playlist.m3u8
 https://cnn.hostlagarto.com/megacinetv/playlist.m3u8
 #EXTINF:-1 tvg-id="MegaCineTV.do" tvg-name="Mega Cine Tv [Mirror 2]" tvg-logo="https://image-cdn.metaxplay.tv/cmsMediaImage/202605/14052_720p_f_16x9.webp?v=1779431755" tvg-country="DO" tvg-language="Spanish" group-title="Drama",Mega Cine Tv [Mirror 2] [1080p]
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=6a0fce9c112c6f469705e876&AV_CHANNEL_NAME=Mega-Cine-TV&AV_CONTENT_LANGUAGE=es&AV_CONTENT_RATING=TV-G&cb=MX_CACHEBUSTER&AV_APPPKGNAME=MX_APP_BUNDLE&AV_APPNAME=MX_APP_NAME&AV_APPSTOREURL=MX_APP_STORE_URL&AV_WIDTH=MX_WIDTH&AV_HEIGHT=MX_HEIGHT&AV_LANGUAGE=MX_DEVICE_LANGUAGE&AV_IFA_TYPE=MX_IFA_TYPE&AV_CATEGORY=IAB1-5&AV_TITLE=Mega-Cine-TV&AV_EPISODE=MX_CONTENT_EPISODE&AV_CONTENT_GENRE=Drama&AV_GDPR=MX_GDPR&AV_CONSENT=MX_CONSENT&AV_COPPA=MX_COPPA&AV_IDFA=MX_IFA&AV_CCPA=MX_US_PRIVACY&AV_CONTENT_CHANNEL=Mega-Cine-TV&AV_CUSTOM17=Google--520678__204__14052__0__0__0____MP&AV_CUSTOM18=MX_GIVN
-#EXTINF:-1 tvg-id="MegaVisionTV.do@SD" tvg-name="Megavisión TV" tvg-logo="https://i.imgur.com/u5ECnZd.png" tvg-country="DO" tvg-language="Spanish" group-title="General",Megavisión TV [1080p]
+#EXTINF:-1 tvg-id="MegaVisionTV.do@SD" tvg-name="MegaVision TV" tvg-logo="https://i.imgur.com/u5ECnZd.png" tvg-country="DO" tvg-language="Spanish" group-title="General",MegaVision TV [1080p]
 https://server2grupocam.com/megavision/MV/playlist.m3u8
-#EXTINF:-1 tvg-id="MegaVisionTV.do@SD" tvg-name="Megavisión TV [Mirror 2]" tvg-logo="https://i.imgur.com/u5ECnZd.png" tvg-country="DO" tvg-language="Spanish" group-title="General",Megavisión TV [Mirror 2] [1080p]
+#EXTINF:-1 tvg-id="MegaVisionTV.do@SD" tvg-name="MegaVision TV [Mirror 2]" tvg-logo="https://i.imgur.com/u5ECnZd.png" tvg-country="DO" tvg-language="Spanish" group-title="General",MegaVision TV [Mirror 2] [1080p]
 http://server3.prostudionetwork.com:1943/megavision/MV/playlist.m3u8
 #EXTINF:-1 tvg-id="MITurnoTV.do@SD" tvg-name="MI Turno TV" tvg-logo="https://imgur.com/uODDaEY.png" tvg-country="DO" tvg-language="Spanish" group-title="General",MI Turno TV
 https://video.udwn.net:19360/miturnotv/miturnotv.m3u8
@@ -279,12 +278,12 @@ https://cnn.hostlagarto.com/orbittv/tracks-v1a1/mono.m3u8
 https://5790d294af2dc.streamlock.net/oxitv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="PalmarTV.do@SD" tvg-name="Palmar TV" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3328-294x165-FFFFFF.jpg" tvg-country="DO" tvg-language="Spanish" group-title="General",Palmar TV
 https://streamunoapp.com:3255/live/palmartvlive.m3u8
+#EXTINF:-1 tvg-id="PeraviaVision.do@SD" tvg-name="Peravia Vision" tvg-logo="https://i.imgur.com/k1Wj5ka.png" tvg-country="DO" tvg-language="Spanish" group-title="General",Peravia Vision [720p]
+https://ss2.tvrdomi.com:1936/peraviavision/peraviavision/playlist.m3u8
 #EXTINF:-1 tvg-id="PortalDigitalTV.do@HD" tvg-name="Portal Digital TV" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3664-294x165-FFFFFF.jpg" tvg-country="DO" tvg-language="Spanish" group-title="General",Portal Digital TV [720p]
 https://edge.essastream.com/portaldigital/index.m3u8
 #EXTINF:-1 tvg-id="PronemsTV.do@SD" tvg-name="Pronems TV" tvg-logo="https://i.imgur.com/a9ORO1G.png" tvg-country="DO" tvg-language="Spanish" group-title="Entertainment",Pronems TV [1080p]
 https://fox.hostlagarto.com:8081/pronemstv/playlist.m3u8
-#EXTINF:-1 tvg-id="PuntaCanaTV.do@SD" tvg-name="Punta Cana TV" tvg-logo="https://i.imgur.com/KF7fLTx.png" tvg-country="DO" tvg-language="Spanish" group-title="General",Punta Cana TV [720p]
-https://fox.hostlagarto.com:8081/puntacanatv/index.m3u8
 #EXTINF:-1 tvg-id="PuntoTV.do@SD" tvg-name="Punto TV" tvg-logo="https://imgur.com/vfvN6ox.png" tvg-country="DO" tvg-language="Spanish" group-title="General",Punto TV [720p]
 https://fox.hostlagarto.com:8081/puntotv/index.m3u8
 #EXTINF:-1 tvg-id="RTelevision.do@HD" tvg-name="R Television" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3039-294x165-FFFFFF.jpg" tvg-country="DO" tvg-language="Spanish" group-title="General",R Television
@@ -305,8 +304,6 @@ https://live.obitv.com.do/canal27.m3u8
 https://live.obitv.com.do/canal67.m3u8
 #EXTINF:-1 tvg-id="RocavisionTV.do@SD" tvg-name="Rocavision TV" tvg-logo="https://imgur.com/FkHqqsi.jpg" tvg-country="DO" tvg-language="Spanish" group-title="General",Rocavision TV
 https://streamunoapp.com:3331/live/rocavisiontvlive.m3u8
-#EXTINF:-1 tvg-id="RomanaTVCanal42.do@SD" tvg-name="Romana TV Canal 42" tvg-logo="https://i.imgur.com/EXnsmhx.png" tvg-country="DO" tvg-language="Spanish" group-title="General",Romana TV Canal 42
-https://videoserver.tmcreativos.com:19360/cvmhbyrcat/cvmhbyrcat.m3u8
 #EXTINF:-1 tvg-id="SanIsidroTV.do@SD" tvg-name="San Isidro TV" tvg-logo="https://i.imgur.com/pwmJrsm.jpg" tvg-country="DO" tvg-language="Spanish" group-title="General",San Isidro TV [720p]
 https://5790d294af2dc.streamlock.net/expresooriental/expresooriental/playlist.m3u8
 #EXTINF:-1 tvg-id="SantaCruzTV.do@HD" tvg-name="Santa Cruz TV" tvg-logo="https://santacruztv8.com/assets/images/logo.png" tvg-country="DO" tvg-language="Spanish" group-title="General",Santa Cruz TV
@@ -336,7 +333,7 @@ https://tainolivetv.com/hls/taino2026.m3u8
 #EXTINF:-1 tvg-id="TarimaTV.do@HD" tvg-name="Tarima TV" tvg-logo="https://vercanalesdominicanos.com/wp-content/uploads/2026/03/tarima.png" tvg-country="DO" tvg-language="Spanish" group-title="Music",Tarima TV
 http://190.122.104.210:5080/LiveApp/streams/tarima.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-5fc705e47c6557002ee1e769" tvg-name="Tarima TV [Mirror 2]" tvg-logo="https://provider-static.plex.tv/d/epg/channels/logos/gracenote/d62015bd6ac8210dd3c09b87410367fd.png" tvg-country="DO" tvg-language="Spanish" group-title="Canada",Tarima TV [Mirror 2] [1080p]
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-5fc705e47c6557002ee1e769/?X-Plex-Token=D6NALvz3fDHokPkzqmt1
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-5fc705e47c6557002ee1e769/?X-Plex-Token=qwEasKyFbcCZrBuixJgk
 #EXTINF:-1 tvg-id="TDNMedios.do@SD" tvg-name="TDN Medios" tvg-logo="https://i.imgur.com/C8dSJM7.png" tvg-country="DO" tvg-language="Spanish" group-title="Unclassified",TDN Medios
 https://castv10.plugstreaming.com:19360/tdntv/tdntv.m3u8
 #EXTINF:-1 tvg-id="TeleAzul.do@HD" tvg-name="Tele Azul" tvg-logo="https://i.imgur.com/MR127FE.jpeg" tvg-country="DO" tvg-language="Spanish" group-title="General",Tele Azul
@@ -349,7 +346,7 @@ https://vdopanel.jlahozconsulting.com/p/3417/hybrid/play.m3u8
 https://teleola.ddns.net/hls/stream.m3u8
 #EXTINF:-1 tvg-id="TelePoderTV.do@HD" tvg-name="Tele Poder TV" tvg-logo="https://www.telepoder.online/wp-content/uploads/2024/02/cropped-cropped-Logo-PoderTV2.png" tvg-country="DO" tvg-language="Spanish" group-title="General",Tele Poder TV
 https://cdn.telepoder.online:3229/dash/stream.m3u8
-#EXTINF:-1 tvg-id="TeleProyectoTV.do@HD" tvg-name="Tele Proyecto TV" tvg-logo="https://imgur.com/LmBxN5x.png" tvg-country="DO" tvg-language="Spanish" group-title="General",Tele Proyecto TV [480p]
+#EXTINF:-1 tvg-id="TeleProyectoTV.do@HD" tvg-name="Tele Proyecto TV" tvg-logo="https://imgur.com/LmBxN5x.png" tvg-country="DO" tvg-language="Spanish" group-title="General",Tele Proyecto TV [720p]
 https://5790d294af2dc.streamlock.net/Teleproyecto/Teleproyecto/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleBendicion.do@SD" tvg-name="TeleBendicion" tvg-logo="https://i.imgur.com/nh4sNVI.png" tvg-country="DO" tvg-language="Spanish" group-title="Religious",TeleBendicion [720p]
 https://ss2.tvrdomi.com:1936/telebendicion/telebendicion/playlist.m3u8
@@ -381,8 +378,6 @@ https://vpss2003.streamprolive.com/hls/live.m3u8
 https://edge.essastream.com/telemax/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="TelemediosCanal8.do@SD" tvg-name="Telemedios Canal 8" tvg-logo="https://i.imgur.com/xhEAw7z.png" tvg-country="DO" tvg-language="Spanish" group-title="General",Telemedios Canal 8
 https://canalesdominicanos.live/s.php?c=008&f=stream.m3u8
-#EXTINF:-1 tvg-id="TelemetroTV.do@SD" tvg-name="Telemetro TV" tvg-logo="https://imgur.com/Ck2NL0t.png" tvg-country="DO" tvg-language="Spanish" group-title="General",Telemetro TV
-https://streamunoapp.com:3366/live/telemetrolive.m3u8
 #EXTINF:-1 tvg-id="Telemicro.do@HD" tvg-name="Telemicro HD" tvg-logo="https://i.imgur.com/WhgySAk.png" tvg-country="DO" tvg-language="Spanish" group-title="General",Telemicro HD
 https://cdn4.wind.do/streams/telemicro/telemicro_1080.m3u8
 #EXTINF:-1 tvg-id="TelemicroInternacional.do" tvg-name="Telemicro Internacional" tvg-logo="https://i.imgur.com/507tvMY.png" tvg-country="DO" tvg-language="Spanish" group-title="Unclassified",Telemicro Internacional
@@ -414,13 +409,19 @@ http://server2grupocam.com:1945/teleunion/TU/playlist.m3u8
 http://server3.prostudionetwork.com:1945/teleunion/TU/playlist.m3u8
 #EXTINF:-1 tvg-id="Telever.do@SD" tvg-name="Telever" tvg-logo="https://imgur.com/ejKctXc.png" tvg-country="DO" tvg-language="Spanish" group-title="General",Telever
 https://soportedvb.click:3413/live/televerlive.m3u8
+#EXTINF:-1 tvg-id="TeleviaductoCanal14.do@SD" tvg-name="Televiaducto Canal 14" tvg-logo="https://i.imgur.com/M9A6hqR.png" tvg-country="DO" tvg-language="Spanish" group-title="General",Televiaducto Canal 14 [1080p]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.131 Safari/537.36
+#EXTVLCOPT:http-referrer=https://player.castr.com/
+#EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20WOW64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F92.0.4515.131%20Safari%2F537.36&Referer=https%3A%2F%2Fplayer.castr.com%2F
+#EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20WOW64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F92.0.4515.131%20Safari%2F537.36&Referer=https%3A%2F%2Fplayer.castr.com%2F
+https://stream.castr.com/5ec16b5935bd933ad25fdd37/live_a193cbb0a9f711f199075bad3dcd9dda/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="Televida.do@SD" tvg-name="Televida" tvg-logo="https://i.imgur.com/S8Zdn41.png" tvg-country="DO" tvg-language="Spanish" group-title="Religious",Televida [1080p]
 https://cnn.hostlagarto.com/televida/playlist.m3u8
 #EXTINF:-1 tvg-id="TelevisiondelEste.do@SD" tvg-name="Television del Este" tvg-logo="https://i.imgur.com/mmjbcGr.png" tvg-country="DO" tvg-language="Spanish" group-title="News",Television del Este
 https://edge.essastream.com/televisiondeleste/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="TenarensesTV.do@SD" tvg-name="Tenarenses TV" tvg-logo="https://i.imgur.com/cPIgs0v.png" tvg-country="DO" tvg-language="Spanish" group-title="General",Tenarenses TV [1080p]
 https://edge.essastream.com/tenarensestvrd/playlist.m3u8
-#EXTINF:-1 tvg-id="TigueritoTV.do@HD" tvg-name="Tiguerito TV" tvg-logo="https://dominicanchannels.com/wp-content/uploads/tigueritos-tv.jpg" tvg-country="DO" tvg-language="Spanish" group-title="Kids",Tiguerito TV [720p]
+#EXTINF:-1 tvg-id="TigueritoTV.do@HD" tvg-name="Tiguerito TV" tvg-logo="https://dominicanchannels.com/wp-content/uploads/tigueritos-tv.jpg" tvg-country="DO" tvg-language="Spanish" group-title="Animation;Kids",Tiguerito TV [720p]
 https://ss2.tvrdomi.com:1936/tigueritostv/tigueritostv/playlist.m3u8
 #EXTINF:-1 tvg-id="TNICanal51.do@SD" tvg-name="TNI Canal51" tvg-logo="https://i.imgur.com/jizId9Z.png" tvg-country="DO" tvg-language="Spanish" group-title="Unclassified",TNI Canal51 [1080p]
 https://ss2.tvrdomi.com:1936/nuevaisabelatv/nuevaisabelatv/playlist.m3u8
@@ -448,10 +449,6 @@ https://183.giatvcdn.com/ssh101/ssh101/tvmontana10tv/playlist.m3u8
 https://ss2.tvrdomi.com:1936/tvplata/tvplata/playlist.m3u8
 #EXTINF:-1 tvg-id="TVN.do@HD" tvg-name="TVN" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/4037-294x165-FFFFFF.jpg" tvg-country="DO" tvg-language="Spanish" group-title="General",TVN [1080p]
 https://5790d294af2dc.streamlock.net/tvn/tvn/playlist.m3u8
-#EXTINF:-1 tvg-id="TVN24.do@SD" tvg-name="TVN24" tvg-logo="https://i.imgur.com/bu6bQMa.png" tvg-country="DO" tvg-language="Spanish" group-title="News",TVN24 [480p]
-https://edge.essastream.com/vozzmedia/index.m3u8
-#EXTINF:-1 tvg-id="TVO.do@SD" tvg-name="TVO" tvg-logo="https://i.imgur.com/MhloaFB.png" tvg-country="DO" tvg-language="Spanish" group-title="General",TVO
-https://videoserver.tmcreativos.com:19360/gkemzxrrmr/gkemzxrrmr.m3u8
 #EXTINF:-1 tvg-id="TVS.do@SD" tvg-name="TVS" tvg-logo="https://i.imgur.com/a2YX1oj.jpg" tvg-country="DO" tvg-language="Spanish" group-title="Entertainment",TVS
 https://imagenuniversaltv.net:3741/live/tvslive.m3u8
 #EXTINF:-1 tvg-id="UVATV.do@HD" tvg-name="UVA TV" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3918-294x165-FFFFFF.jpg" tvg-country="DO" tvg-language="Spanish" group-title="General",UVA TV
@@ -466,6 +463,8 @@ https://cloud5.livescast.com:19360/canalvegateve/canalvegateve.m3u8
 https://fox.hostlagarto.com:8081/canal26/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="VillaAltagraciaTV.do@SD" tvg-name="Villa Altagracia TV" tvg-logo="https://i.imgur.com/uQAeKKa.png" tvg-country="DO" tvg-language="Spanish" group-title="General",Villa Altagracia TV
 https://cdn.streamrd.cloud/watch/villa-altagracia-tv.m3u8
+#EXTINF:-1 tvg-id="Vision3000.do@SD" tvg-name="Vision 3000" tvg-logo="https://i.imgur.com/mogsnzp.png" tvg-country="DO" tvg-language="Spanish" group-title="General",Vision 3000 [720p]
+https://ss2.tvrdomi.com:1936/vision3000/vision3000/playlist.m3u8
 #EXTINF:-1 tvg-id="VisionNDV.do@SD" tvg-name="Vision NDV" tvg-logo="https://i.imgur.com/4gj5NMa.png" tvg-country="DO" tvg-language="Spanish" group-title="Entertainment",Vision NDV
 https://soportedvb.click:3891/live/visionndvlive.m3u8
 #EXTINF:-1 tvg-id="XtraTv.do@HD" tvg-name="Xtra Tv" tvg-logo="https://xtratvrd.com/logo512.png" tvg-country="DO" tvg-language="Spanish" group-title="General",Xtra Tv [1080p]

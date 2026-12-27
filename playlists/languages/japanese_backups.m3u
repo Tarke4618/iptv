@@ -6,8 +6,6 @@
 https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8
 #EXTINF:-1 tvg-id="FilmRiseAnime.us@SD" tvg-name="FilmRise Anime" tvg-logo="https://i.imgur.com/3wqeGXM.png" tvg-country="US" tvg-language="Japanese" group-title="Animation",FilmRise Anime [720p]
 https://dvu7aia8rjlfm.cloudfront.net/master.m3u8
-#EXTINF:-1 tvg-id="rch_108" tvg-name="FNNプライムオンライン" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/105_fnn.png" tvg-country="JP" tvg-language="Japanese" group-title="日本 / Japan",FNNプライムオンライン [1080p]
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news4-cmaf-rakutenjp/playlist.m3u8
 #EXTINF:-1 tvg-id="FujiTV.jp@JOCXDTV" tvg-name="Fuji TV" tvg-logo="https://i.imgur.com/sEWDmMD.png" tvg-country="JP" tvg-language="Japanese" group-title="General",Fuji TV
 #EXTVLCOPT:http-referrer=https://mov3.co/
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Fmov3.co%2F
@@ -27,10 +25,10 @@ https://nhk.lls.pbs.org/index.m3u8
 https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
 #EXTINF:-1 tvg-id="NHKWorldJapan.jp@SD" tvg-name="NHK World-Japan HD [Mirror 3]" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NHK_World_Japan.png" tvg-country="JP" tvg-language="Japanese" group-title="Culture",NHK World-Japan HD [Mirror 3] [1080p]
 https://cdn.pishow.tv/ott/live/455/master.m3u8
-#EXTINF:-1 tvg-id="5f7790b3ed0c88000720b241" tvg-name="One Piece" tvg-logo="https://images.pluto.tv/channels/5f7790b3ed0c88000720b241/colorLogoPNG_1731837233662.png" tvg-country="US" tvg-language="Japanese" group-title="United States",One Piece
-https://jmp2.uk/plu-5f7790b3ed0c88000720b241.m3u8
-#EXTINF:-1 tvg-id="5f7790b3ed0c88000720b241" tvg-name="One Piece [Mirror 2]" tvg-logo="https://images.pluto.tv/channels/5f7790b3ed0c88000720b241/colorLogoPNG.png" tvg-country="US" tvg-language="Japanese" group-title="Unclassified",One Piece [Mirror 2]
+#EXTINF:-1 tvg-id="5f7790b3ed0c88000720b241" tvg-name="One Piece" tvg-logo="https://images.pluto.tv/channels/5f7790b3ed0c88000720b241/colorLogoPNG.png" tvg-country="US" tvg-language="Japanese" group-title="United States",One Piece
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5f7790b3ed0c88000720b241/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-id="5f7790b3ed0c88000720b241" tvg-name="One Piece [Mirror 2]" tvg-logo="https://images.pluto.tv/channels/5f7790b3ed0c88000720b241/colorLogoPNG_1731837233662.png" tvg-country="US" tvg-language="Japanese" group-title="United States",One Piece [Mirror 2]
+https://jmp2.uk/plu-5f7790b3ed0c88000720b241.m3u8
 #EXTINF:-1 tvg-id="OnePiece.us@US" tvg-name="One Piece [Mirror 3]" tvg-logo="https://images.pluto.tv/channels/5f7790b3ed0c88000720b241/colorLogoPNG_1731837233662.png" tvg-country="US" tvg-language="Japanese" group-title="Animation",One Piece [Mirror 3]
 https://jmp2.uk/plu-69affcad8940750a23a7231a.m3u8
 #EXTINF:-1 tvg-id="OnePiece.us@BR" tvg-name="One Piece BR" tvg-logo="https://i.imgur.com/XsvbAWR.png" tvg-country="US" tvg-language="Japanese" group-title="Animation",One Piece BR
@@ -85,7 +83,7 @@ https://livetv.fastv.jp/channel_assembly/696095BC725E0FE5F3E9/master.m3u8
 https://live2.fastv.jp/channel_assembly/6960965C64B80F2C027D/master.m3u8
 #EXTINF:-1 tvg-id="rch_47" tvg-name="日テレNEWS" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/104_ntvnews.png" tvg-country="JP" tvg-language="Japanese" group-title="日本 / Japan",日テレNEWS [1080p]
 https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news1hlscmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="samri" tvg-name="時代劇" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/samri/channel_logo" tvg-country="JP" tvg-language="Japanese" group-title="Unclassified",時代劇 [1080p]
+#EXTINF:-1 tvg-id="samri" tvg-name="時代劇" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/samri/channel_logo" tvg-country="JP" tvg-language="Japanese" group-title="Unclassified",時代劇
 https://live2.fastv.jp/channel_assembly/696074B664B80F46A876/master.m3u8
 #EXTINF:-1 tvg-id="tokai" tvg-name="東海" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/tokai/channel_logo" tvg-country="JP" tvg-language="Japanese" group-title="Unclassified",東海 [1080p]
 https://live2.fastv.jp/channel_assembly/69998DB5725E30535DA6/master.m3u8
@@ -95,7 +93,7 @@ https://live2.fastv.jp/channel_assembly/69608EE9725E0F73BF30/master.m3u8
 https://live2.fastv.jp/channel_assembly/696078CF64B81069221E/master.m3u8
 #EXTINF:-1 tvg-id="entns" tvg-name="ｴﾝﾀﾒﾆｭｰｽ" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/entns/channel_logo" tvg-country="JP" tvg-language="Japanese" group-title="Unclassified",ｴﾝﾀﾒﾆｭｰｽ [1080p]
 https://live2.fastv.jp/channel_assembly/6960899D64B80F9C740C/master.m3u8
-#EXTINF:-1 tvg-id="snyon" tvg-name="ﾌｧｯｼｮﾝ" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/snyon/channel_logo" tvg-country="JP" tvg-language="Japanese" group-title="Unclassified",ﾌｧｯｼｮﾝ [1080p]
+#EXTINF:-1 tvg-id="snyon" tvg-name="ﾌｧｯｼｮﾝ" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/snyon/channel_logo" tvg-country="JP" tvg-language="Japanese" group-title="Unclassified",ﾌｧｯｼｮﾝ
 https://live2.fastv.jp/channel_assembly/69609952725E0FA3B987/master.m3u8
 #EXTINF:-1 tvg-id="NHKWorldJapan.jp@SD" tvg-name="NHK World-Japan HD [Mirror 4]" tvg-logo="https://graph.facebook.com/nhkworld/picture?width=200&height=200" tvg-country="JP" tvg-language="Japanese" group-title="Int. Asia",NHK World-Japan HD [Mirror 4] [720p]
 https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8

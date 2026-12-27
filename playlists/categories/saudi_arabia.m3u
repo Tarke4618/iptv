@@ -3,9 +3,24 @@
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8
 #EXTINF:-1 tvg-id="AlSaudiya.sa" tvg-name="Al Saudiya" tvg-logo="https://i.imgur.com/GRQTndk.png" tvg-country="SA" tvg-language="Arabic" group-title="Saudi Arabia",Al Saudiya [1080p]
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8
-#EXTINF:-1 tvg-id="AlSunnahAlNabawiyahTV.sa" tvg-name="Al Sunnah Al Nabawiyah TV" tvg-logo="https://i.imgur.com/S6LcTJv.png" tvg-country="SA" tvg-language="Arabic" group-title="Saudi Arabia",Al Sunnah Al Nabawiyah TV [720p]
+#EXTINF:-1 tvg-id="AlSunnahAlNabawiyahTV.sa" tvg-name="Al Sunnah Al Nabawiyah TV [Mirror 3]" tvg-logo="https://i.imgur.com/S6LcTJv.png" tvg-country="SA" tvg-language="Arabic" group-title="Saudi Arabia",Al Sunnah Al Nabawiyah TV [Mirror 3] [720p]
 http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8
+#EXTINF:-1 tvg-id="RotanaClip.sa@SD" tvg-name="Rotana Ciip" tvg-logo="https://i.imgur.com/nhREk0o.png" tvg-country="SA" tvg-language="Arabic" group-title="Saudi Arabia",Rotana Ciip [480p]
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_clip/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="RotanaClip.sa" tvg-name="Rotana Ciip [Mirror 2]" tvg-logo="https://i.imgur.com/nhREk0o.png" tvg-country="SA" tvg-language="Arabic" group-title="Saudi Arabia",Rotana Ciip [Mirror 2] [1080p]
+#EXTVLCOPT:http-referrer=https://rotana.net/
+#EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Frotana.net%2F
+#EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Frotana.net%2F
+https://rotana.hibridcdn.net/rotananet/clip_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:-1 tvg-id="RotanaCinemaKSA.sa" tvg-name="Rotana Cinema KSA [Mirror 2]" tvg-logo="https://i.imgur.com/pGgp38I.png" tvg-country="SA" tvg-language="Arabic" group-title="Saudi Arabia",Rotana Cinema KSA [Mirror 2] [1080p]
+#EXTVLCOPT:http-referrer=https://rotana.net/
+#EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Frotana.net%2F
+#EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Frotana.net%2F
+https://rotana.hibridcdn.net/rotananet/cinema_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:-1 tvg-id="RotanaMusic.sa" tvg-name="Rotana Music [Mirror 2]" tvg-logo="https://i.imgur.com/2zFQbQi.png" tvg-country="SA" tvg-language="Arabic" group-title="Saudi Arabia",Rotana Music [Mirror 2] [1080p]
+#EXTVLCOPT:http-referrer=https://rotana.net/
+#EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Frotana.net%2F
+#EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Frotana.net%2F
+https://rotana.hibridcdn.net/rotananet/music_net-7Y83PP5adWixDF93/playlist.m3u8
 #EXTINF:-1 tvg-id="SBC.sa" tvg-name="SBC" tvg-logo="https://i.imgur.com/9JSQglj.png" tvg-country="SA" tvg-language="Arabic" group-title="Saudi Arabia",SBC [1080p]
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sbc/90e09c0c28db26435799b4a14892a167/index.m3u8
-#EXTINF:-1 tvg-id="ThikrayatTV.sa" tvg-name="Thikrayat" tvg-logo="https://i.imgur.com/AKa1X9d.png" tvg-country="SA" tvg-language="Arabic" group-title="Saudi Arabia",Thikrayat [1080p]
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thikrayat/8cfa8fe0c96275735745b89c683b27e3/index.m3u8
