@@ -1,4 +1,6 @@
 #EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz"
+#EXTINF:-1 tvg-id="1013" tvg-name="1013 Coimbatore" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1733334938_IMG-20241204-WA0141.jpg" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",1013 Coimbatore
+http://brightmeltech.in/kchannel/kchannel.m3u8
 #EXTINF:-1 tvg-id="11" tvg-name="11 TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1787366653_1777712105_MTV%201.png" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",11 TV [720p]
 https://stream.ashokadigital.net/mtvlive/mtvlive/index.m3u8
 #EXTINF:-1 tvg-id="180" tvg-name="180 BHAGAVATH TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1796820516_WhatsApp%20Image%202026-12-09%20at%206.14.12%20PM.jpeg" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",180 BHAGAVATH TV [480p]
@@ -29,12 +31,14 @@ http://premium.7starcloud.com:1935/live/7starmusic/playlist.m3u8
 http://balatvdgl-asoka.tamilstream.in/balatvdgl/balatvdgl/playlist.m3u8
 #EXTINF:-1 tvg-id="1035" tvg-name="7GREEN 4K" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1739599670_IMG_20250215_113627_583.png" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",7GREEN 4K
 https://account33.livebox.co.in/7GREEN4Khls/live.m3u8
-#EXTINF:-1 tvg-id="771" tvg-name="7S Music" tvg-logo="https://i.imgur.com/zDiIhdN.png" tvg-country="IN" tvg-language="Tamil" group-title="Music",7S Music [480p]
+#EXTINF:-1 tvg-id="7SMusic.in@SD" tvg-name="7S Music" tvg-logo="https://i.imgur.com/zDiIhdN.png" tvg-country="IN" tvg-language="Tamil" group-title="Music",7S Music [480p]
+https://cdn.pishow.tv/ott/live/1257/master.m3u8
+#EXTINF:-1 tvg-id="7SMusic.in" tvg-name="7S Music [Mirror 2]" tvg-logo="https://i.imgur.com/zDiIhdN.png" tvg-country="IN" tvg-language="Tamil" group-title="Music",7S Music [Mirror 2] [480p]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F147.0.0.0%20Safari%2F537.36
 #EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F147.0.0.0%20Safari%2F537.36
 https://fta.ektv.in/live/771/master.m3u8
-#EXTINF:-1 tvg-id="7SMUSIC" tvg-name="7S Music [Mirror 2]" tvg-logo="http://casomsapi.smartmobiletv.in/uploads/channels/channel-logo-C720-1760172614.png" tvg-country="IN" tvg-language="Tamil" group-title="Music",7S Music [Mirror 2] [720p]
+#EXTINF:-1 tvg-id="7SMUSIC" tvg-name="7S Music [Mirror 3]" tvg-logo="http://casomsapi.smartmobiletv.in/uploads/channels/channel-logo-C720-1760172614.png" tvg-country="IN" tvg-language="Tamil" group-title="Music",7S Music [Mirror 3] [720p]
 https://mumbai-edge.smartplaytv.in/7SMusic/index.m3u8
 #EXTINF:-1 tvg-id="264" tvg-name="7Star TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1771775927.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",7Star TV [1080p]
 http://premium.7starcloud.com:1935/live/7star/live.m3u8
@@ -72,12 +76,18 @@ https://bk7l2z5nlx53-hls-live.5centscdn.com/alpha/55f071ebe5152828fdcc330c765659
 https://annainew.livebox.co.in/ammatvhls/live.m3u8
 #EXTINF:-1 tvg-id="AngelTV.in@Australia" tvg-name="Angel TV Australia" tvg-logo="https://i.imgur.com/qKLEGU7.png" tvg-country="IN" tvg-language="Tamil" group-title="Religious",Angel TV Australia [720p]
 https://janya-digimix.akamaized.net/vglive-sk-310787/australia/ngrp:angelaustralia_all/playlist.m3u8
+#EXTINF:-1 tvg-id="AngelTV.in@Indonesia" tvg-name="Angel TV Indonesia" tvg-logo="https://i.imgur.com/qKLEGU7.png" tvg-country="IN" tvg-language="Tamil" group-title="Religious",Angel TV Indonesia [720p]
+https://janya-digimix.akamaized.net/vglive-sk-234616/indonesia/ngrp:angelindonesia_all/playlist.m3u8
 #EXTINF:-1 tvg-id="AngelTV.in@Nepal" tvg-name="Angel TV Nepal" tvg-logo="https://i.imgur.com/qKLEGU7.png" tvg-country="IN" tvg-language="Tamil" group-title="Religious",Angel TV Nepal [720p]
 https://janya-digimix.akamaized.net/vglive-sk-109639/nepali/ngrp:angelnepali_all/playlist.m3u8
+#EXTINF:-1 tvg-id="AngelTV.in@Portuguese" tvg-name="Angel TV Portuguese" tvg-logo="https://i.imgur.com/qKLEGU7.png" tvg-country="IN" tvg-language="Tamil" group-title="Religious",Angel TV Portuguese [720p]
+https://janya-digimix.akamaized.net/vglive-sk-382409/portuese/ngrp:angelportuguese_all/playlist.m3u8
+#EXTINF:-1 tvg-id="AngelTV.in@Russian" tvg-name="Angel TV Russian" tvg-logo="https://i.imgur.com/qKLEGU7.png" tvg-country="IN" tvg-language="Tamil" group-title="Religious",Angel TV Russian [720p]
+https://janya-digimix.akamaized.net/vglive-sk-955415/russia/ngrp:angelrussia_all/playlist.m3u8
+#EXTINF:-1 tvg-id="AngelTV.in@Spanish" tvg-name="Angel TV Spanish" tvg-logo="https://i.imgur.com/qKLEGU7.png" tvg-country="IN" tvg-language="Tamil" group-title="Religious",Angel TV Spanish [720p]
+https://janya-digimix.akamaized.net/vglive-sk-351398/spanish/ngrp:angelspanish_all/playlist.m3u8
 #EXTINF:-1 tvg-id="509" tvg-name="ANJAI TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1789198483.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",ANJAI TV [480p]
 https://web.applelive.in/stream/anjaitv/index.m3u8
-#EXTINF:-1 tvg-id="annai.tv" tvg-name="Annai TV" tvg-logo="" tvg-country="IN" tvg-language="Tamil" group-title="Unclassified",Annai TV
-https://annainew.livebox.co.in/annailivehls/live.m3u8
 #EXTINF:-1 tvg-id="183" tvg-name="APPLE TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1788595193_Apple%20TV%20copy.png" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",APPLE TV [1080p]
 https://live.applelive.in/appletv/appletv/index.m3u8
 #EXTINF:-1 tvg-id="4" tvg-name="APPLE TV [Mirror 2]" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/apple_tv_1770712629.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",APPLE TV [Mirror 2] [1080p]
@@ -92,12 +102,14 @@ https://account33.livebox.co.in/jesushelpshls/live.m3u8
 https://live-stream.in/ashokatv/ashokatv/index.m3u8
 #EXTINF:-1 tvg-id="6" tvg-name="Ashoka Tv [Mirror 2]" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1797639436_ASHOKA%20CLASSIH%20HD%20LOGO%20PNG.png" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",Ashoka Tv [Mirror 2] [480p]
 https://live-stream.in/archanatv/archanatv/index.m3u8
+#EXTINF:-1 tvg-id="270" tvg-name="AYYAVAIKUNDAR TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1786948001.webp" tvg-country="IN" tvg-language="Tamil" group-title="Regional",AYYAVAIKUNDAR TV [480p]
+https://stream.onecloudlive.in/samuthirapandi/ayyavaikundartv/index.m3u8
 #EXTINF:-1 tvg-id="94" tvg-name="Azstar TV" tvg-logo="" tvg-country="IN" tvg-language="Tamil" group-title="Devotional",Azstar TV [1080p]
 https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8
 #EXTINF:-1 tvg-id="504" tvg-name="Baby shark" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1789198566.webp" tvg-country="IN" tvg-language="Tamil" group-title="Kids",Baby shark [720p]
 https://c0c65b821b3542c3a4dca92702f59944.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BabySharkTV/playlist.m3u8
-#EXTINF:-1 tvg-id="105" tvg-name="Banijay Mr Bean Classic" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1787212024.webp" tvg-country="IN" tvg-language="Tamil" group-title="Kids",Banijay Mr Bean Classic [1080p]
-https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/playlist.m3u8
+#EXTINF:-1 tvg-id="533" tvg-name="BALA TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1789654600.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",BALA TV [480p]
+http://balatv.phoenixcreations.online/balatv/bala/playlist.m3u8
 #EXTINF:-1 tvg-id="106" tvg-name="Beyblade" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1787211821.webp" tvg-country="IN" tvg-language="Tamil" group-title="Kids",Beyblade [1080p]
 https://amg01796-amg01796c6-rakuten-fr-5334.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-beybladefr-rakutenfr/playlist.m3u8
 #EXTINF:-1 tvg-id="BhagyamTV.in@SD" tvg-name="Bhagyam TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/aanadhamtvtamil.png" tvg-country="IN" tvg-language="Tamil" group-title="Religious",Bhagyam TV [1080p]
@@ -108,12 +120,8 @@ https://rtmphub.in/hls/bharathichannel/live/6NJr4zhjW3Dctj7aoEbvQ85CfhVokwPR/ind
 https://account33.livebox.co.in/bibletvhls/live.m3u8
 #EXTINF:-1 tvg-id="big.j.tv" tvg-name="Big J TV" tvg-logo="" tvg-country="IN" tvg-language="Tamil" group-title="Unclassified",Big J TV
 https://bigjtv.livebox.co.in/bigjtvhls/live.m3u8
-#EXTINF:-1 tvg-id="453" tvg-name="bigtv" tvg-logo="" tvg-country="IN" tvg-language="Tamil" group-title="Music",bigtv
-https://d2gvyg6lvauoko.cloudfront.net/230226/bigtvmalyalam/chunks.m3u8
 #EXTINF:-1 tvg-id="56" tvg-name="Billiards+" tvg-logo="" tvg-country="IN" tvg-language="Tamil" group-title="Unclassified",Billiards+ [1080p]
 https://streams2.sofast.tv/WiseM3U8_18/sofast/cleanhls/master.m3u8
-#EXTINF:-1 tvg-id="167" tvg-name="boobsh tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1743337212_1000035047-removebg-preview.png" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",boobsh tv [1080p]
-https://live.applelive.in/boobsh/boobsh/index.m3u8
 #EXTINF:-1 tvg-id="133" tvg-name="BOSE TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1794547561_..jpeg" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",BOSE TV [1080p]
 http://stream.dureshtech.com/vtv/vtv/index.m3u8
 #EXTINF:-1 tvg-id="577" tvg-name="boys tv" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1791983572.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",boys tv [1080p]
@@ -124,8 +132,8 @@ http://rtmp.applelive.in/boystv/boystv/index.m3u8
 https://amg02703-leadstory-leadstory-samsungau-rr75f.amagi.tv/playlist/amg02703-leadstory-leadstory-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-id="91" tvg-name="BRITAIN TAMIL BHAKTHI" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1740571804_Britain%20Tamil-Logo%20Bhakthi.png" tvg-country="IN" tvg-language="Tamil" group-title="Bakthi",BRITAIN TAMIL BHAKTHI [480p]
 http://btc.inet.moe/live/btctv/video.m3u8
-#EXTINF:-1 tvg-id="147" tvg-name="BSC OLD tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1771731192_bsc%20tv.png" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",BSC OLD tv [480p]
-https://app.ashokadigital.net/app/dd82e91b/index.m3u8
+#EXTINF:-1 tvg-id="323" tvg-name="BRITISH SCREEN CLASSIC" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1786947470.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",BRITISH SCREEN CLASSIC [1080p]
+https://amg00654-itv-amg00654c25-samsung-gb-4838.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="901" tvg-name="Chanakya up/uk" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1748443446_1748378448_3.png" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",Chanakya up/uk [1080p]
 https://newsliveindia.com:4433/chanakyaup/index.m3u8
 #EXTINF:-1 tvg-id="Chithiram.in@SD" tvg-name="Chithiram" tvg-logo="https://i.imgur.com/xv9cWSh.png" tvg-country="IN" tvg-language="Tamil" group-title="Kids",Chithiram [480p]
@@ -160,20 +168,20 @@ https://d2lk5u59tns74c.cloudfront.net/out/v1/c313674ffced4c9a90f1bba436df2b9b/in
 https://cdn.pishow.tv/ott/live/1161/master.m3u8
 #EXTINF:-1 tvg-id="DDSports.in@SD" tvg-name="DD Sports HD [Mirror 2]" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_SPORTS_HD/images/LOGO_HD/LOGO_HD_image.png" tvg-country="IN" tvg-language="Tamil" group-title="Sports",DD Sports HD [Mirror 2] [480p]
 https://cdn.pishow.tv/ott/live/13/master.m3u8
-#EXTINF:-1 tvg-id="DDTamil.in@HD" tvg-name="DD Tamil HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_TAMIL/images/LOGO_HD/image.png" tvg-country="IN" tvg-language="Tamil" group-title="General",DD Tamil HD [1080p]
-https://cdn.pishow.tv/ott/live/1737/master.m3u8
-#EXTINF:-1 tvg-id="DDTamil.in" tvg-name="DD Tamil HD [Mirror 2]" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/PHOTO-_HD_2000_X_1125_Transpharent.png" tvg-country="IN" tvg-language="Tamil" group-title="General",DD Tamil HD [Mirror 2] [1080p]
+#EXTINF:-1 tvg-id="DDTamil.in@HD" tvg-name="DD Tamil HD" tvg-logo="https://dtil.tmsimg.com/assets/s142797_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Tamil" group-title="General",DD Tamil HD [1080p]
 https://d2lk5u59tns74c.cloudfront.net/out/v1/abf46b14847e45499f4a47f3a9afe93d/index.m3u8
+#EXTINF:-1 tvg-id="DDTamil.in@HD" tvg-name="DD Tamil HD [Mirror 2]" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_TAMIL/images/LOGO_HD/image.png" tvg-country="IN" tvg-language="Tamil" group-title="General",DD Tamil HD [Mirror 2] [1080p]
+https://cdn.pishow.tv/ott/live/1737/master.m3u8
 #EXTINF:-1 tvg-id="DDTamil.in" tvg-name="DD Tamil HD [Mirror 3]" tvg-logo="https://dtil.tmsimg.com/assets/s142797_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Tamil" group-title="General",DD Tamil HD [Mirror 3] [720p]
 https://mumt04.tangotv.in/m18aqlK4DDTAMIL/index.m3u8
-#EXTINF:-1 tvg-id="548" tvg-name="DEIVEEGAM TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1790662919.webp" tvg-country="IN" tvg-language="Tamil" group-title="Regional",DEIVEEGAM TV [480p]
+#EXTINF:-1 tvg-id="96" tvg-name="DEIVEEGAM TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1790782567_Glossy%20Golden%20Tamil%20Temple%20Emblem.png" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",DEIVEEGAM TV [480p]
+https://app.ashokadigital.net/app/6196d7ff/index.m3u8
+#EXTINF:-1 tvg-id="548" tvg-name="DEIVEEGAM TV [Mirror 2]" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1790662919.webp" tvg-country="IN" tvg-language="Tamil" group-title="Regional",DEIVEEGAM TV [Mirror 2] [480p]
 http://deiveegam.live3.onecloudlive.in/deiveegam/deiveegamtv/index.m3u8
 #EXTINF:-1 tvg-id="DhoolTV.in@SD" tvg-name="Dhool TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/DhoolTV.png" tvg-country="IN" tvg-language="Tamil" group-title="Music",Dhool TV
 https://d1msejlow1t3l4.cloudfront.net/fta/subhartitv/playlist.m3u8
 #EXTINF:-1 tvg-id="63" tvg-name="Divine Music TV" tvg-logo="http://phoenixcreations.online/ott/joshuaott/uploads/1781788530_Divine Music TV.webp" tvg-country="IN" tvg-language="Tamil" group-title="Music",Divine Music TV [720p]
 https://ipcloud.live/novamani/divinetv/index.m3u8
-#EXTINF:-1 tvg-id="154" tvg-name="DURAI CLASSIC TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1771244954.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",DURAI CLASSIC TV [480p]
-https://stream.onecloudlive.in/duraitv/classic/index.m3u8
 #EXTINF:-1 tvg-id="2" tvg-name="DURESH TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1787471596.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",DURESH TV [720p]
 http://srvvii.nellaiiptv.com:8033/app-restream/e434f1-dureshtv/index.m3u8
 #EXTINF:-1 tvg-id="e.news.tv" tvg-name="E News TV" tvg-logo="" tvg-country="IN" tvg-language="Tamil" group-title="News",E News TV
@@ -182,32 +190,16 @@ https://account10.livebox.co.in/enewstvnoonechannelomsairamhls/live.m3u8
 https://rtmp.bmlive.net/bms/eagletv/index.m3u8
 #EXTINF:-1 tvg-id="EETTV.ca@SD" tvg-name="EET TV" tvg-logo="https://i.imgur.com/rntSEDZ.png" tvg-country="CA" tvg-language="Tamil" group-title="Culture",EET TV
 https://eu.streamjo.com/eetlive/eettv.m3u8
-#EXTINF:-1 tvg-id="EKAMRA_CINEMA" tvg-name="EKAMRA CINEMA" tvg-logo="http://casomsapi.smartmobiletv.in/uploads/channels/channel-logo-C709-1771588231.png" tvg-country="IN" tvg-language="Tamil" group-title="ODIYA CHANNELS",EKAMRA CINEMA
-https://mumbai-edge.smartplaytv.in/ekamracinema/index.m3u8
-#EXTINF:-1 tvg-id="Ekamra_Manoranjan" tvg-name="Ekamra Manoranjan" tvg-logo="http://casomsapi.smartmobiletv.in/uploads/channels/channel-logo-C728-1771589348.png" tvg-country="IN" tvg-language="Tamil" group-title="ODIYA CHANNELS",Ekamra Manoranjan
-https://mumbai-edge.smartplaytv.in/EkamraManoranjan/index.m3u8
-#EXTINF:-1 tvg-id="EKAMRA_MUSIC" tvg-name="EKAMRA MUSIC" tvg-logo="http://casomsapi.smartmobiletv.in/uploads/channels/channel-logo-C719-1771588057.png" tvg-country="IN" tvg-language="Tamil" group-title="ODIYA CHANNELS",EKAMRA MUSIC
-https://mumbai-edge.smartplaytv.in/ekamramusic/index.m3u8
-#EXTINF:-1 tvg-id="609" tvg-name="Ekamra One Paschima" tvg-logo="http://casomsapi.smartmobiletv.in/uploads/channels/channel-logo-C609-1771588881.png" tvg-country="IN" tvg-language="Tamil" group-title="ODIYA CHANNELS",Ekamra One Paschima
-https://mumbai-edge.smartplaytv.in/ekamraonepaschima/index.m3u8
 #EXTINF:-1 tvg-id="442" tvg-name="EPICMUSIC" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0032BWBW.png?lock=720x540" tvg-country="IN" tvg-language="Tamil" group-title="Music",EPICMUSIC [720p]
 https://mumt04.tangotv.in/m18aqlK4EPICMUSIC/index.m3u8
-#EXTINF:-1 tvg-id="81" tvg-name="ESAN TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1774590851_esyan%20tv.png" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",ESAN TV [480p]
-https://app.ashokadigital.net/app/c29cd7a3/index.m3u8
 #EXTINF:-1 tvg-id="411" tvg-name="EYE TV HD" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1787553796.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",EYE TV HD [1080p]
 http://eyetv.live.mystreams.in/live/eyetv/index.m3u8
-#EXTINF:-1 tvg-id="168" tvg-name="ezhil hd" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1740735792_SAVE_20250228_143607.jpg" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",ezhil hd [720p]
+#EXTINF:-1 tvg-id="168" tvg-name="EZHIL TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1740735792_SAVE_20250228_143607.jpg" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",EZHIL TV [720p]
 https://rtmp.notvstream.in/ezhiltv/ezhiltv/index.m3u8
-#EXTINF:-1 tvg-id="255" tvg-name="ezhil hd [Mirror 2]" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1795962235_Ezhil%20TV%20copy.png" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",ezhil hd [Mirror 2] [480p]
-https://app.ashokadigital.net/app/c96edc06/index.m3u8
-#EXTINF:-1 tvg-id="65" tvg-name="Ezra Bible Network TV" tvg-logo="http://phoenixcreations.online/ott/joshuaott/uploads/1790853712_white1.png" tvg-country="IN" tvg-language="Tamil" group-title="Unclassified",Ezra Bible Network TV [1080p]
-https://riotv.stream.onecloudlive.in/riotv/riotvmax/index.m3u8
 #EXTINF:-1 tvg-id="12" tvg-name="Faith Tv" tvg-logo="http://phoenixcreations.online/ott/joshuaott/uploads/1761238152_faith.png" tvg-country="IN" tvg-language="Tamil" group-title="Religious",Faith Tv [720p]
 https://stream.iplive.xyz/faithtv/faithtv/index.m3u8
 #EXTINF:-1 tvg-id="43" tvg-name="Family Channel" tvg-logo="http://phoenixcreations.online/ott/joshuaott/uploads/1762165879_channels4_profile.jpg" tvg-country="IN" tvg-language="Tamil" group-title="Unclassified",Family Channel
 https://2-fss-2.streamhoster.com/pl_118/203324-1410936-1/chunklist.m3u8
-#EXTINF:-1 tvg-id="495" tvg-name="G TV HD" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1788507469.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",G TV HD [1080p]
-https://gopuram.stream.onecloudlive.in/gopuram/gopuramhd/index.m3u8
 #EXTINF:-1 tvg-id="GemTV.in@SD" tvg-name="Gem TV" tvg-logo="https://gemlive.tv/wp-content/uploads/2024/01/final-logo.png" tvg-country="IN" tvg-language="Tamil" group-title="News",Gem TV [1080p]
 https://gemtv.circle7stream.com/gem/fcce47a8559e30755582c396ce7fce9e.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="30" tvg-name="GJV TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/gjv_tv_1770713443.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",GJV TV [480p]
@@ -228,8 +220,6 @@ http://gracetvcgl.livebox.co.in/Gracetvhls/Gracetv.m3u8
 https://gracetvcgl.livebox.co.in/Gracetvhls/Gracetv.m3u8
 #EXTINF:-1 tvg-id="1036" tvg-name="Hansitha Tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1767717103_H1.png" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",Hansitha Tv [480p]
 https://air.rojatv.cloud/hanshitha/tv/index.m3u8
-#EXTINF:-1 tvg-id="53" tvg-name="harin tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1790229561_2.png" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",harin tv [480p]
-https://app.ashokadigital.net/app/ce3ffe97/index.m3u8
 #EXTINF:-1 tvg-id="30" tvg-name="Heaven TV" tvg-logo="http://phoenixcreations.online/ott/joshuaott/uploads/1762083112_images (2).png" tvg-country="IN" tvg-language="Tamil" group-title="Unclassified",Heaven TV
 https://heaventv.livebox.co.in/heaventvhls/live.m3u8
 #EXTINF:-1 tvg-id="HebronTV.in@SD" tvg-name="Hebron TV" tvg-logo="https://i0.wp.com/hebrontv.in/wp-content/uploads/2023/11/hebron-.png?w=512" tvg-country="IN" tvg-language="Tamil" group-title="Religious",Hebron TV
@@ -244,8 +234,6 @@ https://ibc.massstream.net/IBC/index.m3u8
 https://mumbai-edge.smartplaytv.in/IBCTamil/index.m3u8
 #EXTINF:-1 tvg-id="65" tvg-name="ilantv" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1786948052.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",ilantv [480p]
 https://rtmphub.in/hls/ilantv/live/YesMTyuJdQmyMeWf4ktWAQ3ELJSBSDTR/index.m3u8
-#EXTINF:-1 tvg-id="ImaiTV.lk@SD" tvg-name="Imai TV" tvg-logo="https://i.imgur.com/9tODclu.png" tvg-country="LK" tvg-language="Tamil" group-title="Culture",Imai TV [720p]
-https://jalworldiptv.vercel.app/iptv/imaitv/playlist.m3u8
 #EXTINF:-1 tvg-id="0" tvg-name="Info" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1757781783_0%20.%20ASHOKA%20DIGITAL%20LOGO.png" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",Info [480p]
 https://stream.ashokadigital.net/ashokaslm/live/index.m3u8
 #EXTINF:-1 tvg-id="1" tvg-name="Info [Mirror 2]" tvg-logo="http://phoenixcreations.online/ott/vinayagaott/uploads/1782740489_logo.png" tvg-country="IN" tvg-language="Tamil" group-title="Unclassified",Info [Mirror 2] [480p]
@@ -264,8 +252,6 @@ https://ipcloud.live/novamani/jctv/index.m3u8
 https://jaeppiyar.livebox.co.in/jeevaolitvhls/live.m3u8
 #EXTINF:-1 tvg-id="53" tvg-name="Jeevaneerodai Tv" tvg-logo="http://phoenixcreations.online/ott/joshuaott/uploads/1767870431_JN LOGO.png" tvg-country="IN" tvg-language="Tamil" group-title="Unclassified",Jeevaneerodai Tv [1080p]
 http://web.applelive.in/jeevaneerodaitv/jeevaneerodaitv/index.m3u8
-#EXTINF:-1 tvg-id="392" tvg-name="JEYA SUBBU TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1786379346.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",JEYA SUBBU TV [480p]
-https://srv-i.maduraiiptv.in/live/JEYASUBBUTV/index.m3u8
 #EXTINF:-1 tvg-id="241" tvg-name="JEYAM PLUS" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1787210298.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",JEYAM PLUS [480p]
 https://ipcloud.live/mmtv/jeyamplus/index.m3u8
 #EXTINF:-1 tvg-id="8" tvg-name="Jeyam Tv" tvg-logo="http://phoenixcreations.online/ott/joshuaott/uploads/1761222571_jeyam tv.png" tvg-country="IN" tvg-language="Tamil" group-title="Unclassified",Jeyam Tv
@@ -314,14 +300,14 @@ https://rtmp.bmlive.net/bms/kctv/index.m3u8
 https://rtmp.notvstream.in/kingtv/kingtv/index.m3u8
 #EXTINF:-1 tvg-id="277" tvg-name="KING TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1771779405.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",KING TV [480p]
 https://rtmp.bmlive.net/kingtv/kingtv/index.m3u8
+#EXTINF:-1 tvg-id="213" tvg-name="LEO TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1771301765.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",LEO TV [480p]
+https://ipcloud.live/leotv/leotvhd/index.m3u8
 #EXTINF:-1 tvg-id="LifeTV.in@SD" tvg-name="Life TV" tvg-logo="https://i.ibb.co/v1C0bdR/logo-1.png" tvg-country="IN" tvg-language="Tamil" group-title="Religious",Life TV
 https://lifetv.livebox.co.in/lifetvhls/lifetv.m3u8
 #EXTINF:-1 tvg-id="life.tv.plus" tvg-name="Life TV Plus" tvg-logo="" tvg-country="IN" tvg-language="Tamil" group-title="Unclassified",Life TV Plus
 https://lifetv.livebox.co.in/lifetvtamilhls/live.m3u8
 #EXTINF:-1 tvg-id="14" tvg-name="LIKE TV HD" tvg-logo="http://phoenixcreations.online/ott/vinayagaott/uploads/1796809385_1003605258.jpg" tvg-country="IN" tvg-language="Tamil" group-title="Unclassified",LIKE TV HD [480p]
 https://stream.apcloud.in/liketv/liketvhd/index.m3u8?origin=github.com/amazeyourself
-#EXTINF:-1 tvg-id="43" tvg-name="Lord TV" tvg-logo="http://phoenixcreations.online/ott/joshuaott/uploads/1762083626_images (3).jpg" tvg-country="IN" tvg-language="Tamil" group-title="Unclassified",Lord TV
-https://f-tx-edge-86.christianworldmedia.com/lordtvministries/mp4:lordtvministries/chunklist_w616847470.m3u8
 #EXTINF:-1 tvg-id="177" tvg-name="Lotus Tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1759064671_WhatsApp_Image_2025-09-28_at_5.56.32_PM-removebg-preview.png" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",Lotus Tv [720p]
 https://hlsstream.olidigital.in/kodumudi/tv/index.m3u8
 #EXTINF:-1 tvg-id="345" tvg-name="LOURDES TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1781266470.webp" tvg-country="IN" tvg-language="Tamil" group-title="Devotional",LOURDES TV [1080p]
@@ -334,17 +320,17 @@ https://cloudcdnplayer.mslivestream.net/mslivecdn/mnadu/index.m3u8
 https://mumbai-edge.smartplaytv.in/mnadu/index.m3u8
 #EXTINF:-1 tvg-id="406" tvg-name="M TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1790750974.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",M TV [720p]
 https://deva1.nellaiiptv.com/Mercury/tv/index.m3u8
+#EXTINF:-1 tvg-id="6" tvg-name="M TV [Mirror 2]" tvg-logo="http://phoenixcreations.online/ott/jayamott/uploads/1775654900_WhatsApp Image 2026-04-08 at 6.18.png" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",M TV [Mirror 2] [480p]
+https://ipcloud.live/mtv/menhd/index.m3u8
 #EXTINF:-1 tvg-id="MadhaTV.in@SD" tvg-name="Madha TV" tvg-logo="https://dtil.tmsimg.com/assets/s143287_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Tamil" group-title="Religious",Madha TV [480p]
 https://cdn.pishow.tv/ott/live/1265/master.m3u8
 #EXTINF:-1 tvg-id="MadhaTV.in@SD" tvg-name="Madha TV [Mirror 2]" tvg-logo="https://dtil.tmsimg.com/assets/s143287_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Tamil" group-title="Religious",Madha TV [Mirror 2]
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/MadhaTV.m3u8
 #EXTINF:-1 tvg-id="581" tvg-name="MADHAN TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1793195356.webp" tvg-country="IN" tvg-language="Tamil" group-title="International",MADHAN TV [480p]
 http://madhantv.phoenixcreations.online/madhantv/madhantv/index.m3u8
-#EXTINF:-1 tvg-id="MadhimugamTV.in" tvg-name="Madhimugam TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Madhimugam_TV.png" tvg-country="IN" tvg-language="Tamil" group-title="News",Madhimugam TV [720p]
-https://mumt01.tangotv.in/O5aw8Zn3MATHIMUGAMTV/index.m3u8
-#EXTINF:-1 tvg-id="MadhimugamTV.in@SD" tvg-name="Madhimugam TV [Mirror 2]" tvg-logo="https://i.imgur.com/YKCo0hU.png" tvg-country="IN" tvg-language="Tamil" group-title="News",Madhimugam TV [Mirror 2] [480p]
+#EXTINF:-1 tvg-id="MadhimugamTV.in" tvg-name="Madhimugam TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Madhimugam_TV.png" tvg-country="IN" tvg-language="Tamil" group-title="News",Madhimugam TV [480p]
 https://cdn.pishow.tv/ott/live/1476/master.m3u8
-#EXTINF:-1 tvg-id="MadhimugamTV.in@SD" tvg-name="Madhimugam TV [Mirror 3]" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Madhimugam_TV.png" tvg-country="IN" tvg-language="Tamil" group-title="News",Madhimugam TV [Mirror 3] [480p]
+#EXTINF:-1 tvg-id="MadhimugamTV.in@SD" tvg-name="Madhimugam TV [Mirror 2]" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Madhimugam_TV.png" tvg-country="IN" tvg-language="Tamil" group-title="News",Madhimugam TV [Mirror 2] [480p]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F147.0.0.0%20Safari%2F537.36
 #EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F147.0.0.0%20Safari%2F537.36
@@ -362,17 +348,14 @@ https://mumt01.tangotv.in/O5aw8Zn3MAKKALTV/index.m3u8
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F147.0.0.0%20Safari%2F537.36
 #EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F147.0.0.0%20Safari%2F537.36
 https://fta.ektv.in/live/683/master.m3u8
-#EXTINF:-1 tvg-id="makkaltv" tvg-name="Makkal TV [Mirror 3]" tvg-logo="http://casomsapi.smartmobiletv.in/uploads/channels/channel_600_1739451757.png" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",Makkal TV [Mirror 3]
-https://mumbai-edge.smartplaytv.in/MakkalTV/index.m3u8
-#EXTINF:-1 tvg-id="MalaiMurasuTV.in@SD" tvg-name="Malai Murasu TV" tvg-logo="https://dtil.tmsimg.com/assets/s143297_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Tamil" group-title="News",Malai Murasu TV [720p]
-https://mumt04.tangotv.in/m18aqlK4MALAIMURASUSEITHIGAL/index.m3u8
+#EXTINF:-1 tvg-id="MakkalTV.in@SD" tvg-name="Makkal TV [Mirror 3]" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MAKKAL_TV/images/LOGO_HD/image.png" tvg-country="IN" tvg-language="Tamil" group-title="General",Makkal TV [Mirror 3]
+https://5k8q87azdy4v-hls-live.wmncdn.net/MAKKAL/271ddf829afeece44d8732757fba1a66.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="MalaiMurasuTV.in" tvg-name="Malai Murasu TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/MalaiMurasu%20Seithigal.png" tvg-country="IN" tvg-language="Tamil" group-title="News",Malai Murasu TV [1080p]
+https://amg17783-amg17783c1-amgplt0173.playout.now3.amagi.tv/playlist/amg17783-amg17783c1-amgplt0173/playlist.m3u8
 #EXTINF:-1 tvg-id="MalaiMurasuTV.in@SD" tvg-name="Malai Murasu TV [Mirror 2]" tvg-logo="https://dtil.tmsimg.com/assets/s143297_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Tamil" group-title="News",Malai Murasu TV [Mirror 2] [720p]
 https://streams.tangotv.in/MALAIMURASUSEITHIGAL/ORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="MalaiMurasuTV.in@SD" tvg-name="Malai Murasu TV [Mirror 3]" tvg-logo="https://i.imgur.com/OC5TQxp.png" tvg-country="IN" tvg-language="Tamil" group-title="News",Malai Murasu TV [Mirror 3] [480p]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F147.0.0.0%20Safari%2F537.36
-#EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F147.0.0.0%20Safari%2F537.36
-https://fta.ektv.in/live/690/master.m3u8
+#EXTINF:-1 tvg-id="MalaiMurasuTV.in@SD" tvg-name="Malai Murasu TV [Mirror 3]" tvg-logo="https://dtil.tmsimg.com/assets/s143297_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Tamil" group-title="News",Malai Murasu TV [Mirror 3] [720p]
+https://mumt04.tangotv.in/m18aqlK4MALAIMURASUSEITHIGAL/index.m3u8
 #EXTINF:-1 tvg-id="18" tvg-name="MANGALAM TV" tvg-logo="http://phoenixcreations.online/ott/vinayagaott/uploads/1797176431_1003616959.jpg" tvg-country="IN" tvg-language="Tamil" group-title="Unclassified",MANGALAM TV [480p]
 http://mangalamtv.phoenixcreations.online/mangalamtv/mangalam/index.m3u8
 #EXTINF:-1 tvg-id="102" tvg-name="Matha Tv" tvg-logo="http://phoenixcreations.online/ott/joshuaott/uploads/1761240647_matha tv.png" tvg-country="IN" tvg-language="Tamil" group-title="Devotional",Matha Tv [1080p]
@@ -381,6 +364,12 @@ https://live.mathatv.in/mathatv/mathatv/index.m3u8
 https://ipcloud.live/mathantv/mathantv/index.m3u8
 #EXTINF:-1 tvg-id="163" tvg-name="MATHI TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1771244420.webp" tvg-country="IN" tvg-language="Tamil" group-title="Movies",MATHI TV [1080p]
 https://notvstream.in/mathitv/mathitv/index.m3u8
+#EXTINF:-1 tvg-id="493" tvg-name="Mathimugam TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1789368082.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",Mathimugam TV [720p]
+https://mumt01.tangotv.in/O5aw8Zn3MATHIMUGAMTV/index.m3u8
+#EXTINF:-1 tvg-id="10" tvg-name="MAYA TV" tvg-logo="http://phoenixcreations.online/ott/jayamott/uploads/1795667681_WhatsApp Image 2026-11-26 at 9.59.28 AM.jpeg" tvg-country="IN" tvg-language="Tamil" group-title="Music",MAYA TV [480p]
+https://rtmphub.in/hls/mayatv/live/boBU27hMXnkmyZvnEZZCxzaER8A6UG8k/index.m3u8?cookieCheck=1
+#EXTINF:-1 tvg-id="238" tvg-name="MAYA TV [Mirror 2]" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1794827296.webp" tvg-country="IN" tvg-language="Tamil" group-title="Music",MAYA TV [Mirror 2] [480p]
+https://rtmphub.in/hls/mayatv/live/boBU27hMXnkmyZvnEZZCxzaER8A6UG8k/index.m3u8
 #EXTINF:-1 tvg-id="6" tvg-name="MAYIL TV" tvg-logo="http://phoenixcreations.online/ott/vinayagaott/uploads/1782824649_mayil tv logo ip tv copy.jpg" tvg-country="IN" tvg-language="Tamil" group-title="Unclassified",MAYIL TV [480p]
 http://103.186.231.25:8080/stream1/mayil/index.m3u8
 #EXTINF:-1 tvg-id="470" tvg-name="Mazavilmanorama HD TV" tvg-logo="" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",Mazavilmanorama HD TV [1080p]
@@ -401,8 +390,6 @@ https://cdn.pishow.tv/ott/live/1253/master.m3u8
 https://account19.livebox.co.in/mmtvhls/live.m3u8
 #EXTINF:-1 tvg-id="MarutamTV.in@SD" tvg-name="MNTV" tvg-logo="https://i.imgur.com/cFNw4Af.png" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",MNTV
 https://mntv.livebox.co.in/mntvhls/live.m3u8
-#EXTINF:-1 tvg-id="285" tvg-name="MNTV [Mirror 2]" tvg-logo="http://casomsapi.smartmobiletv.in/uploads/channels/channel_235_1721475445.png" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",MNTV [Mirror 2] [720p]
-https://mumbai-edge.smartplaytv.in/MNTV/index.m3u8
 #EXTINF:-1 tvg-id="95" tvg-name="Mojitv" tvg-logo="" tvg-country="IN" tvg-language="Tamil" group-title="Kids",Mojitv [1080p]
 https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
 #EXTINF:-1 tvg-id="MoonTV.in@SD" tvg-name="Moon TV" tvg-logo="https://i.imgur.com/3l25EZI.png" tvg-country="IN" tvg-language="Tamil" group-title="News",Moon TV [720p]
@@ -439,22 +426,22 @@ https://segment.yuppcdn.net/240122/news7/playlist.m3u8
 https://cdn.pishow.tv/ott/live/1498/master.m3u8
 #EXTINF:-1 tvg-id="NewsJ.in@SD" tvg-name="News J" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News_J.png" tvg-country="IN" tvg-language="Tamil" group-title="News",News J [480p]
 https://cdn.pishow.tv/ott/live/1279/master.m3u8
-#EXTINF:-1 tvg-id="NewsTamil24x7.in@SD" tvg-name="NEWS TAMIL 24x7" tvg-logo="https://dtil.tmsimg.com/assets/s143623_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Tamil" group-title="News",NEWS TAMIL 24x7 [1080p]
-https://vglivessai.akamaized.net/ptnr-yupptv/title-News_Tamil/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/bc657abd-5bf5-4526-9038-d42bbb9ca249/index.m3u8
-#EXTINF:-1 tvg-id="NewsTamil24x7.in@SD" tvg-name="NEWS TAMIL 24x7 [Mirror 2]" tvg-logo="https://dtil.tmsimg.com/assets/s143623_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Tamil" group-title="News",NEWS TAMIL 24x7 [Mirror 2] [720p]
+#EXTINF:-1 tvg-id="NewsTamil24x7.in@SD" tvg-name="News Tamil 24x7" tvg-logo="https://dtil.tmsimg.com/assets/s143623_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Tamil" group-title="News",News Tamil 24x7 [720p]
 https://streams.tangotv.in/NEWSTAMIL24X7/ORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="NewsTamil24x7.in@SD" tvg-name="NEWS TAMIL 24x7 [Mirror 3]" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS_TAMIL_24X7/images/LOGO_HD/image.png" tvg-country="IN" tvg-language="Tamil" group-title="News",NEWS TAMIL 24x7 [Mirror 3] [1080p]
+#EXTINF:-1 tvg-id="NewsTamil24x7.in" tvg-name="News Tamil 24x7 [Mirror 2]" tvg-logo="https://d2aqhkzukipl76.cloudfront.net/news-tamil-24x7/logo/News_Tamil_logo_400x200.png" tvg-country="IN" tvg-language="Tamil" group-title="News",News Tamil 24x7 [Mirror 2] [1080p]
+https://vglivessai.akamaized.net/ptnr-lg/title-NewsTamil_LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/6b4230cd-0a95-4f83-bf79-4dd2eb13bd41/index.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNT]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.live=[CONTENT_LIVE]&ads.resolution=[RESOLUTION]&ads.webosversion=[WEBOS_VERSION]&ads.firmwareversion=[FIRMWARE_VERSION]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.parentalControls=[PCS]&ads.givn=[NONCE]&ads.xdid=[XDID]&ads.xdmodel=[XDMODEL]
+#EXTINF:-1 tvg-id="NewsTamil24x7.in@SD" tvg-name="News Tamil 24x7 [Mirror 3]" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS_TAMIL_24X7/images/LOGO_HD/image.png" tvg-country="IN" tvg-language="Tamil" group-title="News",News Tamil 24x7 [Mirror 3] [1080p]
 https://stream.ottlive.co.in/newstamil/index.m3u8
 #EXTINF:-1 tvg-id="News18TamilNadu.in@SD" tvg-name="News18 Tamil Nadu" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_TAMIL_NADU/images/LOGO_HD/image.png" tvg-country="IN" tvg-language="Tamil" group-title="News",News18 Tamil Nadu [1080p]
 https://n18syndication.akamaized.net/bpk-tv/News18_Tamil_Nadu_NW18_MOB/output01/master.m3u8
-#EXTINF:-1 tvg-id="INBD25000148M" tvg-name="News18 Tamil Nadu [Mirror 2]" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBD25000148M_20260623T015502SQUARE.png" tvg-country="IN" tvg-language="Tamil" group-title="News",News18 Tamil Nadu [Mirror 2] [1080p]
-https://jmp2.uk/stvp-INBD25000148M
-#EXTINF:-1 tvg-id="News18TamilNadu.in" tvg-name="News18 Tamil Nadu [Mirror 3]" tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/NW18/News18Tamil/News18_TamilNadu_Logo_resized_400x200.png" tvg-country="IN" tvg-language="Tamil" group-title="News",News18 Tamil Nadu [Mirror 3] [1080p]
+#EXTINF:-1 tvg-id="News18TamilNadu.in" tvg-name="News18 Tamil Nadu [Mirror 2]" tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/NW18/News18Tamil/News18_TamilNadu_Logo_resized_400x200.png" tvg-country="IN" tvg-language="Tamil" group-title="News",News18 Tamil Nadu [Mirror 2] [1080p]
 https://amg00866-amg00866c6-lg-in-3522.playouts.now.amagi.tv/playlist/amg00866-tv18broadcastlimitedfast-news18tamilnadu-lgin/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&coppa=0&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]
-#EXTINF:-1 tvg-id="IN400061DB" tvg-name="NH Tamil Gold" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN400061DB_20260623T015348SQUARE.png" tvg-country="IN" tvg-language="Tamil" group-title="Movies",NH Tamil Gold [1080p]
-https://jmp2.uk/stvp-IN400061DB
-#EXTINF:-1 tvg-id="NHTamilGold.in@HD" tvg-name="NH Tamil Gold [Mirror 2]" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN400061DB_20260623T015348SQUARE.png" tvg-country="IN" tvg-language="Tamil" group-title="Movies",NH Tamil Gold [Mirror 2] [1080p]
+#EXTINF:-1 tvg-id="INBD25000148M" tvg-name="News18 Tamil Nadu [Mirror 3]" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBD25000148M_20260623T015502SQUARE.png" tvg-country="IN" tvg-language="Tamil" group-title="News",News18 Tamil Nadu [Mirror 3] [1080p]
+https://jmp2.uk/stvp-INBD25000148M
+#EXTINF:-1 tvg-id="NHTamilGold.in@HD" tvg-name="NH Tamil Gold" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN400061DB_20260623T015348SQUARE.png" tvg-country="IN" tvg-language="Tamil" group-title="Movies",NH Tamil Gold [1080p]
 https://d3arbp6l7f096k.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-gv6wgpbb4mgwk/playlist.m3u8?ads.ads_cdn=cf&ads.app_domain=APP_DOMAIN&ads.cdn=cf
+#EXTINF:-1 tvg-id="IN400061DB" tvg-name="NH Tamil Gold [Mirror 2]" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN400061DB_20260623T015348SQUARE.png" tvg-country="IN" tvg-language="Tamil" group-title="Movies",NH Tamil Gold [Mirror 2] [1080p]
+https://jmp2.uk/stvp-IN400061DB
 #EXTINF:-1 tvg-id="NijamTV.in@SD" tvg-name="Nijam Tv" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/nijamtv.png" tvg-country="IN" tvg-language="Tamil" group-title="Religious",Nijam Tv
 https://nijamtv.indiamatrix.in/nijamtv/nijamtv.m3u8
 #EXTINF:-1 tvg-id="4" tvg-name="Nijam Tv [Mirror 2]" tvg-logo="http://phoenixcreations.online/ott/joshuaott/uploads/1761745671_nijam.png" tvg-country="IN" tvg-language="Tamil" group-title="Religious",Nijam Tv [Mirror 2] [720p]
@@ -479,6 +466,8 @@ https://notvstream.in/orangetv/orangetv/index.m3u8
 https://live.onecloudlive.in/palaartv/palaartv/index.m3u8?token=github.com/amazeyourself
 #EXTINF:-1 tvg-id="60" tvg-name="params tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1777263574_params%202.png" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",params tv [480p]
 http://shreeparams.7starcloud.com:1935/live/paramstv/live.m3u8
+#EXTINF:-1 tvg-id="90" tvg-name="PBS Science" tvg-logo="" tvg-country="IN" tvg-language="Tamil" group-title="International",PBS Science [1080p]
+https://amg02333-pbs-amg02333c13-samsung-au-6858.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="156" tvg-name="PCN CHANNEL TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1771244873.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",PCN CHANNEL TV
 https://pcntv.wmsdigital.in/hls/gtv/stream.m3u8
 #EXTINF:-1 tvg-id="28" tvg-name="Peniel TV" tvg-logo="http://phoenixcreations.online/ott/joshuaott/uploads/1762081497_unnamed.jpg" tvg-country="IN" tvg-language="Tamil" group-title="Unclassified",Peniel TV
@@ -489,7 +478,7 @@ https://cdn.pishow.tv/ott/live/1383/master.m3u8
 https://d1msejlow1t3l4.cloudfront.net/fta/peppers/playlist.m3u8
 #EXTINF:-1 tvg-id="PolimerNews.in@SD" tvg-name="Polimer News" tvg-logo="https://dtil.tmsimg.com/assets/s143664_ld_h9_aa.png?lock=720x540" tvg-country="IN" tvg-language="Tamil" group-title="News",Polimer News [720p]
 https://streams.tangotv.in/POLIMERNEWS/ORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="PolimerNews.in@SD" tvg-name="Polimer News [Mirror 2]" tvg-logo="https://dtil.tmsimg.com/assets/s143664_ld_h9_aa.png?lock=720x540" tvg-country="IN" tvg-language="Tamil" group-title="News",Polimer News [Mirror 2] [720p]
+#EXTINF:-1 tvg-id="PolimerNews.in" tvg-name="Polimer News [Mirror 2]" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Polimer%20News.png" tvg-country="IN" tvg-language="Tamil" group-title="News",Polimer News [Mirror 2] [720p]
 https://mumt05.tangotv.in/87NeALx2POLIMERNEWS/index.m3u8
 #EXTINF:-1 tvg-id="PolimerNews.in@SD" tvg-name="Polimer News [Mirror 3]" tvg-logo="https://dtil.tmsimg.com/assets/s143664_ld_h9_aa.png?lock=720x540" tvg-country="IN" tvg-language="Tamil" group-title="News",Polimer News [Mirror 3] [480p]
 https://cdn.pishow.tv/ott/live/1245/master.m3u8
@@ -531,18 +520,14 @@ https://mumt04.tangotv.in/m18aqlK4PUTHUYUGAMTV/index.m3u8
 https://rtmp.notvstream.in/queens/queens/index.m3u8
 #EXTINF:-1 tvg-id="379" tvg-name="RAAGAM TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1784922537.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",RAAGAM TV [720p]
 https://stream.onecloudlive.in/raagamtv/raagamtvhd/index.m3u8
-#EXTINF:-1 tvg-id="52" tvg-name="RAINBOW TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1731942805_RAINBOW%20TV.png" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",RAINBOW TV [480p]
+#EXTINF:-1 tvg-id="52" tvg-name="Rainbow Tv" tvg-logo="" tvg-country="IN" tvg-language="Tamil" group-title="Unclassified",Rainbow Tv [480p]
 https://live.cloudvu.in/rainbowtv/ssdslive/playlist.m3u8
-#EXTINF:-1 tvg-id="110" tvg-name="RAINBOW TV [Mirror 2]" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1731942805_RAINBOW%20TV.png" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",RAINBOW TV [Mirror 2] [480p]
-https://live.cloudvu.in/rainbowtv/ssdslive/playlist.m3u8?mso=24b86437142a
 #EXTINF:-1 tvg-id="RajDigitalPlus.in@SD" tvg-name="Raj Digital Plus" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RAJ_DIGITAL_PLUS/images/LOGO_HD/image.png" tvg-country="IN" tvg-language="Tamil" group-title="Movies",Raj Digital Plus [1080p]
 https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RajTV_Digital_plus/master_1.m3u8
 #EXTINF:-1 tvg-id="RajMusixTamil.in@SD" tvg-name="Raj Musix Tamil" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RAJ_MUSIX_TAMIL/images/LOGO_HD/image.png" tvg-country="IN" tvg-language="Tamil" group-title="Music",Raj Musix Tamil [1080p]
 https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/Raj_Musix/master_1.m3u8
 #EXTINF:-1 tvg-id="RajTV.in@SD" tvg-name="Raj TV" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RAJ_TV/images/LOGO_HD/image.png" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",Raj TV [1080p]
 https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RAJTV/master_1.m3u8
-#EXTINF:-1 tvg-id="523" tvg-name="RAJMUSIXMALAYALAM TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1789309979.webp" tvg-country="IN" tvg-language="Tamil" group-title="Music",RAJMUSIXMALAYALAM TV [720p]
-https://mumt04.tangotv.in/m18aqlK4RAJMUSIXMALAYALAM/index.m3u8
 #EXTINF:-1 tvg-id="515" tvg-name="ramya TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1789198579.webp" tvg-country="IN" tvg-language="Tamil" group-title="Unclassified",ramya TV
 http://live.brightmeltech.in/ramyatv/ramyatv.m3u8
 #EXTINF:-1 tvg-id="92" tvg-name="RCM" tvg-logo="" tvg-country="IN" tvg-language="Tamil" group-title="Movies",RCM [1080p]
@@ -557,20 +542,18 @@ https://ktismaservers.in:3647/live/rhematvlive.m3u8
 https://srv-i.maduraiiptv.in/live/righttv-hd/index.m3u8
 #EXTINF:-1 tvg-id="395" tvg-name="RIGHT TV HD [Mirror 2]" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1787209055.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",RIGHT TV HD [Mirror 2] [480p]
 https://srv-i.maduraiiptv.in/live/righttv-sd/index.m3u8
-#EXTINF:-1 tvg-id="149" tvg-name="RIO MAX TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1771245052.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",RIO MAX TV [1080p]
-https://stream.onecloudlive.in/riotv/riotvmax/index.m3u8
 #EXTINF:-1 tvg-id="165" tvg-name="RIYA TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1771244344.webp" tvg-country="IN" tvg-language="Tamil" group-title="Movies",RIYA TV [720p]
 https://applelive.in/riyatv/riyatv/index.m3u8
-#EXTINF:-1 tvg-id="18" tvg-name="RJ TAMIL TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1771734587.webp" tvg-country="IN" tvg-language="Tamil" group-title="Unclassified",RJ TAMIL TV [1080p]
-https://ipcloud.live/rjtamiltv/rjtamil/index.m3u8
 #EXTINF:-1 tvg-id="120" tvg-name="ROJA MOVICE" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1795962704_1793087527_roja%20movice-Photoroom.png" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",ROJA MOVICE [1080p]
 http://198.144.149.206:8080/DINESH/rojamovies/index.m3u8?token=IBC
 #EXTINF:-1 tvg-id="RojaMovies" tvg-name="Roja Movies" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/IMG-20260331-WA0002-1774979228956.webp" tvg-country="IN" tvg-language="Tamil" group-title="Movies",Roja Movies [1080p]
 https://cdn.rojatv.cloud/rojamovies/rojamovies/index.m3u8
-#EXTINF:-1 tvg-id="119" tvg-name="Roja TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1795962688_1793087439_roja%20hd%20(2)-Photoroom.png" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",Roja TV [1080p]
-http://198.144.149.206:8080/DINESH/rojatv/index.m3u8?token=IBC
-#EXTINF:-1 tvg-id="RojaTV" tvg-name="Roja TV [Mirror 2]" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/rojatv-1796357669705.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",Roja TV [Mirror 2] [1080p]
+#EXTINF:-1 tvg-id="RojaTV" tvg-name="ROJA TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/rojatv-1796357669705.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",ROJA TV [1080p]
 https://cdn.rojatv.cloud/rojatv/rojatv/index.m3u8
+#EXTINF:-1 tvg-id="RojaTV.in" tvg-name="ROJA TV [Mirror 2]" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/rojatv.png" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",ROJA TV [Mirror 2] [1080p]
+https://live.rojatv.cloud/rojatv/rojatv/index.m3u8
+#EXTINF:-1 tvg-id="119" tvg-name="ROJA TV [Mirror 3]" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1795962688_1793087439_roja%20hd%20(2)-Photoroom.png" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",ROJA TV [Mirror 3] [1080p]
+http://198.144.149.206:8080/DINESH/rojatv/index.m3u8?token=IBC
 #EXTINF:-1 tvg-id="179" tvg-name="ROYAL TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1796872717_WhatsApp%20Image%202026-12-10%20at%208.42.44%20AM.jpeg" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",ROYAL TV [480p]
 https://applelive.in/royaltv/royaltv/index.m3u8
 #EXTINF:-1 tvg-id="27" tvg-name="ROYAL TV [Mirror 2]" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/royal_tv_1770713037.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",ROYAL TV [Mirror 2] [480p]
@@ -583,8 +566,6 @@ https://live.applelive.in/ruhashatv/ruhashatv/index.m3u8
 http://srvvii.nellaiiptv.com:8033/app-restream/rwtcaa-stv/index.m3u8
 #EXTINF:-1 tvg-id="257" tvg-name="SACHIN TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1777319576.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",SACHIN TV [480p]
 https://ipcloud.live/sachintv/sachintvhd/index.m3u8
-#EXTINF:-1 tvg-id="124" tvg-name="SAHARA TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1771246596.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",SAHARA TV [720p]
-https://ipcloud.live/saharatv/saharatvhd/index.m3u8
 #EXTINF:-1 tvg-id="256" tvg-name="SAI BABA TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1786948177.webp" tvg-country="IN" tvg-language="Tamil" group-title="Regional",SAI BABA TV [720p]
 https://singamcloud.in/saibaba/livekovai/index.m3u8
 #EXTINF:-1 tvg-id="SaiTV.in@SD" tvg-name="Sai TV" tvg-logo="https://i.imgur.com/3e0tsrx.png" tvg-country="IN" tvg-language="Tamil" group-title="Unclassified",Sai TV [720p]
@@ -595,16 +576,8 @@ https://cdn.pishow.tv/ott/live/1235/master.m3u8
 https://mumt04.tangotv.in/m18aqlK4SAIRAMTV/index.m3u8
 #EXTINF:-1 tvg-id="SairamTV.in@SD" tvg-name="Sairam TV [Mirror 2]" tvg-logo="" tvg-country="IN" tvg-language="Tamil" group-title="Religious",Sairam TV [Mirror 2] [480p]
 https://cdn.pishow.tv/ott/live/1611/master.m3u8
-#EXTINF:-1 tvg-id="SanaPlus.in" tvg-name="Sana Plus" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/SANA-PLUS-LOGO_2000_X_1125_Transpharent.png" tvg-country="IN" tvg-language="Tamil" group-title="Music",Sana Plus [1080p]
-https://stream.ottlive.co.in/sanaplus/index.m3u8
-#EXTINF:-1 tvg-id="SanaPlus.in@SD" tvg-name="Sana Plus [Mirror 2]" tvg-logo="https://i.imgur.com/N6tKUZv.png" tvg-country="IN" tvg-language="Tamil" group-title="Music",Sana Plus [Mirror 2] [1080p]
-https://mumbai-edge.smartplaytv.in/SanaPlusHD/index.m3u8
-#EXTINF:-1 tvg-id="SanaPlus.in@SD" tvg-name="Sana Plus [Mirror 3]" tvg-logo="https://i.imgur.com/N6tKUZv.png" tvg-country="IN" tvg-language="Tamil" group-title="Music",Sana Plus [Mirror 3] [1080p]
-https://galaxyott.live/hls/sanaplus.m3u8
 #EXTINF:-1 tvg-id="SanaTV.in@SD" tvg-name="Sana TV" tvg-logo="https://i.imgur.com/CR7DGBv.png" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",Sana TV [1080p]
 https://vglivessai.akamaized.net/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b6d9e864-ec16-410a-804d-ccf8f720bfaa/index.m3u8
-#EXTINF:-1 tvg-id="48" tvg-name="sarah tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1794756037_Sarah%20Transparent.png" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",sarah tv
-http://sarah.7starcloud.com:1935/live/sarahtv/live.m3u8
 #EXTINF:-1 tvg-id="SBNews24x7.in" tvg-name="SB News 24x7" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SB_News_24x7.png" tvg-country="IN" tvg-language="Tamil" group-title="News",SB News 24x7
 https://sbnews.livebox.co.in/sbnewshls/live.m3u8
 #EXTINF:-1 tvg-id="215" tvg-name="SHA TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1771301751.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",SHA TV [480p]
@@ -615,8 +588,6 @@ https://cloudstream4k.com/shakthihd/bsk/playlist.m3u8
 https://mumbai-edge.smartplaytv.in/ShakthiTV/index.m3u8
 #EXTINF:-1 tvg-id="119" tvg-name="SHARK TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/shark_tv_1770713207.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",SHARK TV [1080p]
 http://srvvii.nellaiiptv.com:8033/app-restream/av4i2-sharktv/index.m3u8
-#EXTINF:-1 tvg-id="37" tvg-name="Sharon TV" tvg-logo="http://phoenixcreations.online/ott/joshuaott/uploads/1762082757_unnamed (1).jpg" tvg-country="IN" tvg-language="Tamil" group-title="Unclassified",Sharon TV [720p]
-https://sscloud7.com/live/sharontv/index.m3u8
 #EXTINF:-1 tvg-id="59" tvg-name="Shekhinah TV" tvg-logo="http://phoenixcreations.online/ott/joshuaott/uploads/1781673730_Shekhinah TV.webp" tvg-country="IN" tvg-language="Tamil" group-title="Unclassified",Shekhinah TV
 https://iptvhls.inet.moe/hls/newchannel_src/index.m3u8
 #EXTINF:-1 tvg-id="256" tvg-name="sikaram tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1797621414_6da93b7b-abf6-450e-86b1-04c8323bd2d1-Photoroom.png" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",sikaram tv [1080p]
@@ -641,7 +612,7 @@ https://mumbai-edge.smartplaytv.in/smartsri/index.m3u8
 http://srvvii.nellaiiptv.com:8033/app-restream/vf2ynq-smstv/index.m3u8
 #EXTINF:-1 tvg-id="24" tvg-name="spice tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1735633715_IMG-20241231-WA0070(1).jpg" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",spice tv [480p]
 https://app.ashokadigital.net/app/0ea078fe/index.m3u8
-#EXTINF:-1 tvg-id="201" tvg-name="SR MUSIC" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1786437944_1773995120_WhatsApp%20Image%202026-03-20%20at%201.49.08%20PM-Photoroom.png" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",SR MUSIC [1080p]
+#EXTINF:-1 tvg-id="201" tvg-name="SR MUSIC" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1786437944_1773995120_WhatsApp%20Image%202026-03-20%20at%201.49.08%20PM-Photoroom.png" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",SR MUSIC [480p]
 http://srnet.bmlive.net:1935/srmusic/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="556" tvg-name="SR TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1791617787.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",SR TV [480p]
 https://web.applelive.in/stream/srtv/index.m3u8
@@ -651,22 +622,24 @@ https://annainew.livebox.co.in/srisaihls/live.m3u8
 http://sritv.phoenixcreations.online/sritv/sri/playlist.m3u8
 #EXTINF:-1 tvg-id="4" tvg-name="SRI VINAYAGA MOVIES" tvg-logo="http://phoenixcreations.online/ott/vinayagaott/uploads/1782804280_1002948171.jpg" tvg-country="IN" tvg-language="Tamil" group-title="Movies",SRI VINAYAGA MOVIES [480p]
 http://112.133.198.71:1935/srivinayagatv/movies/playlist.m3u8
+#EXTINF:-1 tvg-id="69" tvg-name="Sss hd" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1736392738_cf77d13b-c021-40e7-9596-ce3964e03fc9.png" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",Sss hd [1080p]
+https://app.ashokadigital.net/app/74f6070c/index.m3u8
 #EXTINF:-1 tvg-id="185" tvg-name="star media" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1773809677_WhatsApp%20Image%202026-03-18%20at%209.42.26%20AM.jpeg" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",star media [480p]
 https://rtmp.notvstream.in/starmedia/starmedia/index.m3u8
 #EXTINF:-1 tvg-id="StarVijay.in@UK" tvg-name="Star Vijay" tvg-logo="https://i.imgur.com/dZtJHAe.png" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",Star Vijay [720p]
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starvijayuk.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="187" tvg-name="STN TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1784715603_WhatsApp%20Image%202026-07-22%20at%201.23.21%20PM-Photoroom.png" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",STN TV [1080p]
-https://app.ashokadigital.net/app/e025edbe/index.m3u8
 #EXTINF:-1 tvg-id="307" tvg-name="STRABERRY TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1777319950.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",STRABERRY TV [480p]
 https://strawberrytvhd.stream.onecloudlive.in/strawberrytvhd/strawberryhd/index.m3u8
 #EXTINF:-1 tvg-id="13" tvg-name="STRAWBERRY TV HD" tvg-logo="http://phoenixcreations.online/ott/vinayagaott/uploads/1796805248_1003605115.jpg" tvg-country="IN" tvg-language="Tamil" group-title="Unclassified",STRAWBERRY TV HD [480p]
 https://stream.onecloudlive.in/strawberrytvhd/strawberryhd/index.m3u8?origin=github.com/amazeyourself
-#EXTINF:-1 tvg-id="SubinTV.in" tvg-name="Subin TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/SUBIN-logo_2000_X_1125_Transpharent.png" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",Subin TV [1080p]
+#EXTINF:-1 tvg-id="SubinTV.in@SD" tvg-name="Subin TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/subintvtamil.png" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",Subin TV [1080p]
 https://stream.ottlive.co.in/subintvtamil/index.m3u8
 #EXTINF:-1 tvg-id="SubinTV.in@SD" tvg-name="Subin TV [Mirror 2]" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/subintvtamil.png" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",Subin TV [Mirror 2] [1080p]
 https://stream.galaxyott.live/live/subintv/index.m3u8
 #EXTINF:-1 tvg-id="511" tvg-name="SUPER TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1789198530.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",SUPER TV [480p]
 https://stream.onecloudlive.in/superstartv/superstarhd/index.m3u8
+#EXTINF:-1 tvg-id="SuriyaTV.in@SD" tvg-name="Suriya TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/suryatvtamil.png" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",Suriya TV [1080p]
+https://stream.ottlive.co.in/suryatvtamil/index.m3u8
 #EXTINF:-1 tvg-id="SVBC2.in@SD" tvg-name="SVBC 2" tvg-logo="https://dtil.tmsimg.com/assets/s143890_ld_h9_aa.png?lock=720x540" tvg-country="IN" tvg-language="Tamil" group-title="Religious",SVBC 2 [1080p]
 https://player.mslivestream.net/tamil/ac206e74d75b285755ee4924df87d951.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="85" tvg-name="Swasthik Tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1794730184_WhatsApp%20Image%202026-11-15%20at%201.28.25%20PM.jpeg" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",Swasthik Tv [1080p]
@@ -683,9 +656,11 @@ http://view.rcserver.in/tmp_hls7/tamilolitv/index.m3u8
 https://mumt04.tangotv.in/m18aqlK4TAMILRATNAM/index.m3u8
 #EXTINF:-1 tvg-id="39" tvg-name="Tamil TV" tvg-logo="http://phoenixcreations.online/ott/joshuaott/uploads/1762083346_71rRTMNMujL.png" tvg-country="IN" tvg-language="Tamil" group-title="Unclassified",Tamil TV
 https://ktismaservers.in:3220/hybrid/play.m3u8
-#EXTINF:-1 tvg-id="TamilanTV.in@SD" tvg-name="Tamilan TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Tamilan_Television.png" tvg-country="IN" tvg-language="Tamil" group-title="Unclassified",Tamilan TV [720p]
+#EXTINF:-1 tvg-id="TamilanTV.in" tvg-name="Tamilan TV" tvg-logo="https://i.imgur.com/xdnNAJn.png" tvg-country="IN" tvg-language="Tamil" group-title="Unclassified",Tamilan TV [1080p]
+https://cdn.zionmediait.com/zionmediaitserver2024/97484f5ce6da96e496a9b87c439835d0.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="TamilanTV.in@SD" tvg-name="Tamilan TV [Mirror 2]" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Tamilan_Television.png" tvg-country="IN" tvg-language="Tamil" group-title="Unclassified",Tamilan TV [Mirror 2] [720p]
 https://mumt04.tangotv.in/m18aqlK4TAMILANTELEVISION/index.m3u8
-#EXTINF:-1 tvg-id="TamilanTV.in" tvg-name="Tamilan TV [Mirror 2]" tvg-logo="https://i.imgur.com/xdnNAJn.png" tvg-country="IN" tvg-language="Tamil" group-title="Unclassified",Tamilan TV [Mirror 2]
+#EXTINF:-1 tvg-id="TamilanTV.in" tvg-name="Tamilan TV [Mirror 3]" tvg-logo="https://i.imgur.com/xdnNAJn.png" tvg-country="IN" tvg-language="Tamil" group-title="Unclassified",Tamilan TV [Mirror 3] [480p]
 https://cdn.pishow.tv/ott/live/1259/master.m3u8
 #EXTINF:-1 tvg-id="TamilVisionTV.ca@SD" tvg-name="TamilVision-TV" tvg-logo="https://i.imgur.com/DodsLuW.png" tvg-country="CA" tvg-language="Tamil" group-title="Unclassified",TamilVision-TV [1080p]
 https://live.cmr24.fm/TVI/HD/chunks.m3u8
@@ -693,7 +668,7 @@ https://live.cmr24.fm/TVI/HD/chunks.m3u8
 https://streams2.sofast.tv/ptnr-yupptv/title-THALAA-TV-TAM_yupptv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2069c593-3c07-4d62-9d44-746be5c3a5d6/manifest.m3u8
 #EXTINF:-1 tvg-id="ThalaaTV.in" tvg-name="Thalaa TV [Mirror 2]" tvg-logo="https://d2aqhkzukipl76.cloudfront.net/THALAA-TV-TAM/logo/Thalaatv-400x200.png" tvg-country="IN" tvg-language="Tamil" group-title="Movies",Thalaa TV [Mirror 2] [1080p]
 https://vglivessai.akamaized.net/ptnr-lg/title-THALAA_TV-LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/97b07f99-8cd9-47d2-b572-4779795c22c2/manifest.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNT]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.live=[CONTENT_LIVE]&ads.resolution=[RESOLUTION]&ads.webosversion=[WEBOS_VERSION]&ads.firmwareversion=[FIRMWARE_VERSION]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.parentalControls=[PCS]&ads.givn=[NONCE]&ads.xdid=[XDID]&ads.xdmodel=[XDMODEL]
-#EXTINF:-1 tvg-id="ThalaaTV.in" tvg-name="Thalaa TV [Mirror 3]" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/thalaa-tv.png" tvg-country="IN" tvg-language="Tamil" group-title="Movies",Thalaa TV [Mirror 3] [1080p]
+#EXTINF:-1 tvg-id="ThalaaTV.in@HD" tvg-name="Thalaa TV [Mirror 3]" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/thalaa-tv.png" tvg-country="IN" tvg-language="Tamil" group-title="Movies",Thalaa TV [Mirror 3] [1080p]
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2069c593-3c07-4d62-9d44-746be5c3a5d6/manifest.m3u8
 #EXTINF:-1 tvg-id="ThanthiTV.in" tvg-name="Thanthi TV" tvg-logo="https://dtil.tmsimg.com/assets/s144000_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Tamil" group-title="News",Thanthi TV [720p]
 https://streams.tangotv.in/THANTHITV/ORIGIN/index.m3u8
@@ -703,7 +678,9 @@ https://cdn.pishow.tv/ott/live/1612/master.m3u8
 https://streaming.livebox.co.in/Tharunmovieshls/live.m3u8
 #EXTINF:-1 tvg-id="16" tvg-name="Thendral TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1784602360_ashoka-digital-560x315.gif" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",Thendral TV [480p]
 https://app.ashokadigital.net/app/320fe68e/index.m3u8
-#EXTINF:-1 tvg-id="ThendralTV.in@SD" tvg-name="Thendral TV [Mirror 2]" tvg-logo="https://i.imgur.com/kQK80gB.png" tvg-country="IN" tvg-language="Tamil" group-title="Unclassified",Thendral TV [Mirror 2] [480p]
+#EXTINF:-1 tvg-id="82" tvg-name="Thendral TV [Mirror 2]" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1774794281_thendral%20tv%20chennai.png" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",Thendral TV [Mirror 2] [1080p]
+https://stream.ashokadigital.net/thendraltv/thendraltv/index.m3u8
+#EXTINF:-1 tvg-id="ThendralTV.in@SD" tvg-name="Thendral TV [Mirror 3]" tvg-logo="https://i.imgur.com/kQK80gB.png" tvg-country="IN" tvg-language="Tamil" group-title="Unclassified",Thendral TV [Mirror 3] [480p]
 https://hls.thendraltv.in/thendraltv_1210b43d/index.m3u8
 #EXTINF:-1 tvg-id="12" tvg-name="THENDRAL TV MDU" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/thentral_tv_1771226071.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",THENDRAL TV MDU [1080p]
 http://thendraltvhd.live.mystreams.in/live/thendraltv-hd/index.m3u8
@@ -713,12 +690,8 @@ https://sscloud7.com/live/thendraltv/index.m3u8
 http://srvvii.nellaiiptv.com:8033/app-restream/j0tt23-thendraltv/index.m3u8
 #EXTINF:-1 tvg-id="23" tvg-name="Thuthi Tv" tvg-logo="http://phoenixcreations.online/ott/joshuaott/uploads/1761832262_thuthi tv.png" tvg-country="IN" tvg-language="Tamil" group-title="Unclassified",Thuthi Tv
 https://nijamtv.indiamatrix.in/thuthitv/thuthitv.m3u8
-#EXTINF:-1 tvg-id="152" tvg-name="Tiruchengode" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1795843560_Gokul%20TV%20Logo%20Out.png" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",Tiruchengode [480p]
-https://app.ashokadigital.net/app/63351686/index.m3u8
 #EXTINF:-1 tvg-id="580" tvg-name="TNSE TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1792500208.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",TNSE TV [720p]
 https://5790d294af2dc.streamlock.net/mchanneltv24/mchanneltv24/playlist.m3u8
-#EXTINF:-1 tvg-id="283" tvg-name="TUNES 6 MUSIC TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1771917533.webp" tvg-country="IN" tvg-language="Tamil" group-title="Music",TUNES 6 MUSIC TV [720p]
-https://stream.d6-pro.com/Tunes6music/live/index.m3u8
 #EXTINF:-1 tvg-id="299" tvg-name="TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1787365985_1775814267_CRAYONZ%20TV%20LOGO%20NEW(2).png" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",TV [1080p]
 http://sanplayout.xyz/live2/crayonztv/index.m3u8
 #EXTINF:-1 tvg-id="355" tvg-name="U TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1782116863.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",U TV [480p]
@@ -741,6 +714,8 @@ https://live-stream.in/vaagaitv/vaagaitv/index.m3u8
 https://mumt01.tangotv.in/O5aw8Zn3VAANAVILTV/index.m3u8
 #EXTINF:-1 tvg-id="VaanavilTV.in@SD" tvg-name="Vaanavil TV [Mirror 2]" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Vaanavil_TV.png" tvg-country="IN" tvg-language="Tamil" group-title="Music",Vaanavil TV [Mirror 2]
 https://6n3yope4d9ok-hls-live.5centscdn.com/vaanavil/TV.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="50" tvg-name="Vaanmalar TV" tvg-logo="http://phoenixcreations.online/ott/joshuaott/uploads/1762179895_channels4_profile (1).jpg" tvg-country="IN" tvg-language="Tamil" group-title="Unclassified",Vaanmalar TV
+https://31.liveserv.in/hls/vaanmalar/live.m3u8
 #EXTINF:-1 tvg-id="VasanthTV.in" tvg-name="Vasanth TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Vasanth%20TV.png" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",Vasanth TV [720p]
 https://mumt04.tangotv.in/m18aqlK4VASANTHTV/index.m3u8
 #EXTINF:-1 tvg-id="VasanthTV.in@SD" tvg-name="Vasanth TV [Mirror 2]" tvg-logo="https://dtil.tmsimg.com/assets/s144068_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",Vasanth TV [Mirror 2] [480p]
@@ -750,16 +725,12 @@ https://mumt04.tangotv.in/m18aqlK4VASANTHTV/index.m3u8
 https://fta.ektv.in/live/228/master.m3u8
 #EXTINF:-1 tvg-id="5" tvg-name="VEERALI TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/veerali_tv_1770715202.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",VEERALI TV [480p]
 https://ipcloud.live/veerali/veeralitv/index.m3u8
-#EXTINF:-1 tvg-id="17" tvg-name="VELAMUGAM TV" tvg-logo="http://phoenixcreations.online/ott/vinayagaott/uploads/1797176280_1003616955.jpg" tvg-country="IN" tvg-language="Tamil" group-title="Unclassified",VELAMUGAM TV [1080p]
-https://iptv.mintv.in/vezhamugam/live/playlist.m3u8
 #EXTINF:-1 tvg-id="13" tvg-name="velan tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1784299507_ashoka-digital-320x180.gif" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",velan tv
 https://account8.livebox.co.in/velantvhls/live.m3u8
 #EXTINF:-1 tvg-id="VelichamTV.in" tvg-name="Velicham TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Velicham_Tv.png" tvg-country="IN" tvg-language="Tamil" group-title="News",Velicham TV [720p]
 https://mumt05.tangotv.in/87NeALx2VALICHAMPLUS/index.m3u8
 #EXTINF:-1 tvg-id="VelichamTV.in@SD" tvg-name="Velicham TV [Mirror 2]" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Velicham_Tv.png" tvg-country="IN" tvg-language="Tamil" group-title="News",Velicham TV [Mirror 2] [480p]
 https://cdn.pishow.tv/ott/live/461/master.m3u8
-#EXTINF:-1 tvg-id="VelichamTV.in@SD" tvg-name="Velicham TV [Mirror 3]" tvg-logo="https://upload.wikimedia.org/wikipedia/en/e/e4/Logo_of_Velicham_TV.png" tvg-country="IN" tvg-language="Tamil" group-title="News",Velicham TV [Mirror 3]
-https://mumbai-edge.smartplaytv.in/Velichamtv/index.m3u8
 #EXTINF:-1 tvg-id="VendharTV.in" tvg-name="Vendhar TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Vendhar-transparent.png" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",Vendhar TV [720p]
 https://mumt04.tangotv.in/m18aqlK4VENDHARTV/index.m3u8
 #EXTINF:-1 tvg-id="VendharTV.in@SD" tvg-name="Vendhar TV [Mirror 2]" tvg-logo="https://i.imgur.com/okesED3.png" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",Vendhar TV [Mirror 2] [480p]
@@ -771,8 +742,6 @@ https://cdn.pishow.tv/ott/live/1271/master.m3u8
 https://fta.ektv.in/live/223/master.m3u8
 #EXTINF:-1 tvg-id="VerbumTV.lk@SD" tvg-name="Verbum TV" tvg-logo="https://i.imgur.com/YEKEaB4.png" tvg-country="LK" tvg-language="Tamil" group-title="Unclassified",Verbum TV
 https://video-eu1.streamerr.co/hls/scb80244b91/live.m3u8
-#EXTINF:-1 tvg-id="336" tvg-name="VEZHAMUGAM TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1778775017.webp" tvg-country="IN" tvg-language="Tamil" group-title="Regional",VEZHAMUGAM TV [480p]
-https://iptv.vezhamugam.com/hls/vezhamugam/live_hd.m3u8
 #EXTINF:-1 tvg-id="vidiyal.tv" tvg-name="Vidiyal TV" tvg-logo="" tvg-country="IN" tvg-language="Tamil" group-title="Unclassified",Vidiyal TV
 https://account11.livebox.co.in/vidyaltvhls/live.m3u8?psk=stream
 #EXTINF:-1 tvg-id="78" tvg-name="Village TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1752934778_amen%20tv%201.png" tvg-country="IN" tvg-language="Tamil" group-title="Christian Tv Channels",Village TV [480p]
@@ -793,8 +762,6 @@ http://whistletv1.stream.nellaiiptv.com/live/whistletv1/index.m3u8
 https://vtvhd.stream.onecloudlive.in/vtvhd/vtvhd/index.m3u8
 #EXTINF:-1 tvg-id="68" tvg-name="vtvhd" tvg-logo="http://phoenixcreations.online/ott/jayamott/uploads/1796568074_V TV copy.png" tvg-country="IN" tvg-language="Tamil" group-title="Unclassified",vtvhd [480p]
 https://vtvhd.stream.onecloudlive.in/vtvhd/rtv/index.m3u8
-#EXTINF:-1 tvg-id="107" tvg-name="Wasabi la chaîne anime" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1787211152.webp" tvg-country="IN" tvg-language="Tamil" group-title="Kids",Wasabi la chaîne anime [1080p]
-https://amg01796-amg01796c3-rakuten-uk-2555.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-wasabii-rakutenuk/playlist.m3u8
 #EXTINF:-1 tvg-id="122" tvg-name="Y TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1795685792_Y%20TV.png" tvg-country="IN" tvg-language="Tamil" group-title="Tamil Nadu Channels",Y TV
 http://ajkmadurai.ridsys.in:84/playout/channel/Y_TV/hls/stream.m3u8
 #EXTINF:-1 tvg-id="11" tvg-name="YAAL TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/aalaya_magimai_tv_1771225296.webp" tvg-country="IN" tvg-language="Tamil" group-title="Regional",YAAL TV [1080p]
@@ -811,6 +778,8 @@ http://sanplayout.xyz/live2/idhayamkidz/index.m3u8
 http://sanplayout.xyz/live2/idhayamtv/index.m3u8
 #EXTINF:-1 tvg-id="7" tvg-name="கார்த்திக் டிவி" tvg-logo="http://phoenixcreations.online/ott/jayamott/uploads/1775656421_WhatsApp Image 2026-04-08 at 7.01.05 PM (1).jpeg" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",கார்த்திக் டிவி [720p]
 https://ipcloud.live/karthick/karthicktvhd/index.m3u8
+#EXTINF:-1 tvg-id="20" tvg-name="கிங் டிவி" tvg-logo="http://phoenixcreations.online/ott/jayamott/uploads/1775659863_WhatsApp Image 2026-04-08 at 7.01.04 PM (1).jpeg" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",கிங் டிவி [480p]
+https://server.sscloud7.in/kingtv/kingtv/index.m3u8
 #EXTINF:-1 tvg-id="18" tvg-name="சக்திடிவி" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/shakthi_tv_1770713832.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",சக்திடிவி [480p]
 https://stream.onecloudlive.in/sachintv/sakthitv/index.m3u8
 #EXTINF:-1 tvg-id="25" tvg-name="சர்விக் டிவி" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1777319611.webp" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",சர்விக் டிவி [720p]
@@ -831,9 +800,12 @@ https://live.apcloud.in/mullaitv/live/index.m3u8
 https://rojatv.cloud/rojatv/rojatv/index.m3u8
 #EXTINF:-1 tvg-id="39" tvg-name="லக்கி டிவி" tvg-logo="http://phoenixcreations.online/ott/jayamott/uploads/1785637267_WhatsApp Image 2026-08-01 at 10.32.07 PM (1).jpeg" tvg-country="IN" tvg-language="Tamil" group-title="Unclassified",லக்கி டிவி [480p]
 https://live3.onecloudlive.in/luckytv/luckytvhd/index.m3u8
-#EXTINF:-1 tvg-id="46" tvg-name="வேழமுகம்" tvg-logo="" tvg-country="IN" tvg-language="Tamil" group-title="Unclassified",வேழமுகம் [1080p]
-http://live.mintv.in/vezhamugam/live/playlist.m3u8
-#EXTINF:-1 tvg-id="MalaiMurasuTV.in@SD" tvg-name="Malai Murasu TV [Mirror 4]" tvg-logo="https://dtil.tmsimg.com/assets/s143297_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Tamil" group-title="News",Malai Murasu TV [Mirror 4] [480p]
+#EXTINF:-1 tvg-id="MalaiMurasuTV.in@SD" tvg-name="Malai Murasu TV [Mirror 4]" tvg-logo="https://i.imgur.com/OC5TQxp.png" tvg-country="IN" tvg-language="Tamil" group-title="News",Malai Murasu TV [Mirror 4] [480p]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F147.0.0.0%20Safari%2F537.36
+#EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F147.0.0.0%20Safari%2F537.36
+https://fta.ektv.in/live/690/master.m3u8
+#EXTINF:-1 tvg-id="MalaiMurasuTV.in@SD" tvg-name="Malai Murasu TV [Mirror 5]" tvg-logo="https://dtil.tmsimg.com/assets/s143297_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Tamil" group-title="News",Malai Murasu TV [Mirror 5] [480p]
 https://cdn.pishow.tv/ott/live/1606/master.m3u8
 #EXTINF:-1 tvg-id="DDTamil.in@SD" tvg-name="DD Tamil HD [Mirror 4]" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_TAMIL/images/LOGO_HD/image.png" tvg-country="IN" tvg-language="Tamil" group-title="General",DD Tamil HD [Mirror 4] [480p]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
@@ -848,8 +820,6 @@ https://mumbai-edge.smartplaytv.in/Puthiyathalaimurai/index.m3u8
 https://streams2.sofast.tv/ptnr-khabriya/title-THALAA-TV-TAM_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/c9d5c8a0-8c52-47bc-954d-e64a11314de2/manifest.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
 #EXTINF:-1 tvg-id="ThalaaTV.in@HD" tvg-name="Thalaa TV [Mirror 5]" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/thalaa-tv.png" tvg-country="IN" tvg-language="Tamil" group-title="Movies",Thalaa TV [Mirror 5] [1080p]
 https://streams2.sofast.tv/ptnr-khabriya/title-THALAA-TV-TAM_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/c9d5c8a0-8c52-47bc-954d-e64a11314de2/manifest.m3u8
-#EXTINF:-1 tvg-id="MakkalTV.in@SD" tvg-name="Makkal TV [Mirror 4]" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MAKKAL_TV/images/LOGO_HD/image.png" tvg-country="IN" tvg-language="Tamil" group-title="General",Makkal TV [Mirror 4]
-https://5k8q87azdy4v-hls-live.wmncdn.net/MAKKAL/271ddf829afeece44d8732757fba1a66.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="PolimerNews.in@SD" tvg-name="Polimer News [Mirror 4]" tvg-logo="https://dtil.tmsimg.com/assets/s143664_ld_h9_aa.png?lock=720x540" tvg-country="IN" tvg-language="Tamil" group-title="News",Polimer News [Mirror 4]
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/PolimerNews.m3u8
 #EXTINF:-1 tvg-id="113" tvg-name="Polimer News [Mirror 5]" tvg-logo="https://files.catbox.moe/jn8jwc.jpg" tvg-country="IN" tvg-language="Tamil" group-title="News",Polimer News [Mirror 5]
@@ -858,7 +828,5 @@ https://segment.yuppcdn.net/110322/polimernews/playlist.m3u8
 https://samitaorigin.tangotv.in/ONTV/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="VendharTV.in@SD" tvg-name="Vendhar TV [Mirror 4]" tvg-logo="https://i.imgur.com/okesED3.png" tvg-country="IN" tvg-language="Tamil" group-title="Entertainment",Vendhar TV [Mirror 4]
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/VendharTV.m3u8
-#EXTINF:-1 tvg-id="NewsTamil24x7.in@SD" tvg-name="NEWS TAMIL 24x7 [Mirror 4]" tvg-logo="https://dtil.tmsimg.com/assets/s143623_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Tamil" group-title="News",NEWS TAMIL 24x7 [Mirror 4] [480p]
+#EXTINF:-1 tvg-id="NewsTamil24x7.in@SD" tvg-name="News Tamil 24x7 [Mirror 4]" tvg-logo="https://dtil.tmsimg.com/assets/s143623_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Tamil" group-title="News",News Tamil 24x7 [Mirror 4] [480p]
 https://cdn.pishow.tv/ott/live/1433/master.m3u8
-#EXTINF:-1 tvg-id="NewsTamil24x7.in" tvg-name="NEWS TAMIL 24x7 [Mirror 5]" tvg-logo="https://d2aqhkzukipl76.cloudfront.net/news-tamil-24x7/logo/News_Tamil_logo_400x200.png" tvg-country="IN" tvg-language="Tamil" group-title="News",NEWS TAMIL 24x7 [Mirror 5] [1080p]
-https://vglivessai.akamaized.net/ptnr-lg/title-NewsTamil_LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/6b4230cd-0a95-4f83-bf79-4dd2eb13bd41/index.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNT]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.live=[CONTENT_LIVE]&ads.resolution=[RESOLUTION]&ads.webosversion=[WEBOS_VERSION]&ads.firmwareversion=[FIRMWARE_VERSION]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.parentalControls=[PCS]&ads.givn=[NONCE]&ads.xdid=[XDID]&ads.xdmodel=[XDMODEL]
