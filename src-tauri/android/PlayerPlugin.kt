@@ -253,6 +253,7 @@ class PlayerActivity : Activity(), Player.Listener {
     }
 
     private var firstSelection = true
+    private var inspectRenditions = false
     override fun onTracksChanged(tracks: Tracks) {
         val engine = player ?: return
         val choices = audioTracks(tracks)
@@ -286,6 +287,7 @@ class PlayerActivity : Activity(), Player.Listener {
                     history.edit().putLong(k, System.currentTimeMillis()).putLong("$k:ms", now-startedAt).apply()
                 }
             } else if (now - lastProgress > when {
+                    !playing && inspectRenditions -> 16000L
                     streams.length() == 1 -> 10000L
                     playing -> 3000L
                     else -> 6000L
@@ -414,7 +416,7 @@ class PlayerActivity : Activity(), Player.Listener {
         super.onStart()
         val buffers = DefaultLoadControl.Builder()
             .setBufferDurationsMs(5000, 24000, 750, 1500).build()
-        player = ExoPlayer.Builder(this).setLoadControl(buffers).build().also {
+        player = ExoPlayer.Builder(this, Mp2Renderers(this)).setLoadControl(buffers).build().also {
             view.player = it
             it.addListener(this)
         }
@@ -449,7 +451,14 @@ class PlayerActivity : Activity(), Player.Listener {
             .setForceLowestBitrate(low || stream.optBoolean("prefer_low")).build()
         val item = MediaItem.Builder().setUri(stream.getString("url"))
             .setMimeType(MimeTypes.APPLICATION_M3U8).build()
-        engine.setMediaSource(HlsMediaSource.Factory(http).createMediaSource(item))
+        // A master can advertise only the default audio codec (e.g. AC-3)
+        // while the other languages actually use MP2. Inspect the media for
+        // those tracks before Media3 decides which languages are supported.
+        val audio = stream.optJSONArray("audio")
+        inspectRenditions = audio != null && audio.length() > 1 &&
+            (0 until audio.length()).any { audio.optString(it) == "Telugu" }
+        engine.setMediaSource(HlsMediaSource.Factory(http)
+            .setAllowChunklessPreparation(!inspectRenditions).createMediaSource(item))
         firstSelection = true
         updateStatus()
         engine.prepare()

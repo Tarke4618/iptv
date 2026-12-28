@@ -185,7 +185,9 @@ function render() {
   if (q && tab === "featured") {
     results = entries;
   } else if (tab === "featured") {
-    results = ["special/telugu_tested", "special/multilingual_tested", "special/editions_tested", native && library?.special.documentaries_native?.count ? "special/documentaries_native" : "special/documentaries_tested", "special/telugu_multi_audio", "special/telugu_hub_backups", "special/sports_live", "categories/News", "special/fast_movies_tv", "categories/Music",
+    const tested=key=>`special/${key}_${native && library?.special[`${key}_native`]?.count ? "native" : "tested"}`;
+    results = ["special/telugu_tested", tested("multilingual"), "special/editions_tested", tested("documentaries"),
+      "special/telugu_multi_audio", "special/telugu_hub_backups", "special/sports_live", "categories/News", "special/fast_movies_tv", "categories/Music",
       "special/hd_1080p", "special/multi_audio", "categories/Movies", "special/with_backups"]
       .map(key => entries.find(item => item.id.toLowerCase() === key.toLowerCase())).filter(item=>item?.count);
   } else if (tab === "saved") {
@@ -311,7 +313,7 @@ async function load(onDevice = false, background = false) {
     if (!data?.special?.all || !data.total_channels) throw new Error("Empty catalog");
     if (!onDevice) watch.store("index", { data, webRoot });
     if (background && library?.generated_at === data.generated_at && library.stations?.sha256===data.stations?.sha256 &&
-        ["multilingual_tested","editions_tested","telugu_tested","documentaries_tested","documentaries_native"]
+        ["multilingual_tested","multilingual_native","editions_tested","telugu_tested","documentaries_tested","documentaries_native"]
           .every(key=>library.special[key]?.checked_at===data.special[key]?.checked_at)) {
       $("status").textContent = "Published · Verified M3U";
     } else display(data, onDevice);

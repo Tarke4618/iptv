@@ -25,13 +25,14 @@ const homePage=(()=>{
     ["NBC News NOW","city","News"],["VEEPS Concert Pass","shows","Music"],["Game Show Central","gaming","Entertainment"]
   ];
   const telugu=[
+    ...(native ? [["Discovery Channel India","earth"]] : []),
     ["ETV Telugu HD","shows"],["TV9 Telugu","news"],["Star Maa HD","media"],
     ["ETV Cinema HD","movie"],["NTV Telugu","city"],["Star Maa Movies HD","night"],
     ["ETV Music","concert"],["ETV Andhra Pradesh","news"],["ETV Telangana","city"],
     ["V6 News"],["Sakshi TV"],["ABN Andhra Jyoti"],["TV5 News"],["DD Saptagiri"],["DD Yadagiri"]
   ];
   const docs=[
-    ["Sony BBC Earth HD","animals"],["History TV18 HD","summit"],["Discovery Channel HD","coast"],
+    ["Discovery Channel India","earth"],["Sony BBC Earth HD","animals"],["History TV18 HD","summit"],["Discovery Channel HD","coast"],
     ["National Geographic","travel"],["BBC Earth","earth"],["Nat Geo Predators","wild"],
     ["Discovery Science","space"],["Discovery Turbo","race"],["Discovery World HD","surf"],
     ["Animal Planet Latin America HD","animals"],["CGTN Documentary","city"],["Mythbusters","speed"],

@@ -8,6 +8,7 @@ src = app / "src/main"
 plugin = src / "java/io/github/tarke4618/iptv/PlayerPlugin.kt"
 plugin.parent.mkdir(parents=True, exist_ok=True)
 shutil.copyfile(here / plugin.name, plugin)
+shutil.copyfile(here / "Mp2Renderers.java", plugin.parent / "Mp2Renderers.java")
 banner = src / "res/drawable-xhdpi/tv_banner.png"
 banner.parent.mkdir(parents=True, exist_ok=True)
 shutil.copyfile(here / banner.name, banner)
@@ -63,4 +64,5 @@ activity = 'android:name=".PlayerActivity"'
 if 'android:screenOrientation=' not in text.split(activity, 1)[1].split(">", 1)[0]:
     text = text.replace(activity, activity + '\n            android:screenOrientation="sensorLandscape"', 1)
 manifest.write_text(text)
-(app / "player.pro").write_text("-keep class io.github.tarke4618.iptv.PlayerPlugin { *; }\n")
+(app / "player.pro").write_text("-keep class io.github.tarke4618.iptv.PlayerPlugin { *; }\n"
+                                "-keep class io.github.tarke4618.iptv.Mp2Decoder { *; }\n")

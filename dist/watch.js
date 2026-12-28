@@ -44,8 +44,10 @@ const watch = (() => {
   function languageLabel(row) {
     const labels=checkedLanguages(row.id);
     if (labels.length) {
+      const first=labels.includes("Telugu") ? "Telugu" : $("preferred").value;
+      const visible=labels.includes(first) ? [first,...labels.filter(t=>t!==first)] : labels;
       const suffix=labels.length>3 ? ` +${labels.length-3}` : "";
-      return labels.slice(0,3).join(" / ")+suffix;
+      return visible.slice(0,3).join(" / ")+suffix;
     }
     return row.telugu_audio && row.language!=="Telugu" ? `${row.language} · Telugu audio` : row.language;
   }
@@ -213,8 +215,8 @@ const watch = (() => {
     tested=data.special.telugu_tested;
     collections={};
     for (const key of ["telugu","multilingual","editions","documentaries"]) {
-      const entry=native && key==="documentaries" && data.special.documentaries_native?.count
-        ? data.special.documentaries_native : data.special[`${key}_tested`];
+      const installed=native && data.special[`${key}_native`];
+      const entry=installed?.count ? installed : data.special[`${key}_tested`];
       if (entry?.count && entry.routes) collections[key]=entry;
     }
     refreshLists();
@@ -394,12 +396,13 @@ const watch = (() => {
     if (watching() && current?.edition) return current.edition;
     const options=checkedLanguages(row.id);
     if (watching() && options.includes(current?.language)) return current.language;
+    if (watching() && $("list").value==="telugu" && tested?.routes[row.id]) return "Telugu";
     if (options.includes($("preferred").value)) return $("preferred").value;
+    if (tested?.routes[row.id] && (tab==="home" || options.includes("Telugu"))) return "Telugu";
     if (options.length && collections.editions?.routes[row.id]) return options.includes(row.language)?row.language:options[0];
     if (options.length) return "";
     if (row.language==="Telugu" || $("preferred").value==="Telugu" ||
-        watching() && (current?.language==="Telugu" || $("list").value==="telugu") ||
-        tab==="home" && tested?.routes[row.id]) return "Telugu";
+        watching() && (current?.language==="Telugu" || $("list").value==="telugu")) return "Telugu";
     return (watching() && current?.language) || $("preferred").value || "";
   }
   function play(row, mirror=null, audio=preferredAudio(row)) {

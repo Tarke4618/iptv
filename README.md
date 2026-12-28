@@ -325,7 +325,8 @@
 | Multi-audio · Playback tested | 24 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/multilingual_tested.m3u) | — |
 | Language editions · Playback tested | 19 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/editions_tested.m3u) | — |
 | Documentaries · Playback tested | 13 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/documentaries_tested.m3u) | — |
-| Documentaries · Native players | 16 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/documentaries_native.m3u) | — |
+| Documentaries · Native players | 17 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/documentaries_native.m3u) | — |
+| Multi-audio · Native players | 25 | [M3U](https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/multilingual_native.m3u) | — |
 
 ## Source Statistics
 

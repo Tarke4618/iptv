@@ -34,6 +34,18 @@ if [[ "$1" == build ]]; then
   "$tools/aapt" dump xmltree "$apk" AndroidManifest.xml > "$RUNNER_TEMP/manifest.txt"
   grep -F 'android.permission.REQUEST_INSTALL_PACKAGES' "$RUNNER_TEMP/manifest.txt"
   grep -F 'io.github.tarke4618.iptv.updates' "$RUNNER_TEMP/manifest.txt"
+  # Both sides of the MP2 JNI bridge must survive release packaging.
+  python3 - "$apk" <<'PY'
+import sys
+import zipfile
+with zipfile.ZipFile(sys.argv[1]) as apk:
+    lib = apk.read("lib/arm64-v8a/libiptv_app_lib.so")
+    if b"Java_io_github_tarke4618_iptv_Mp2Decoder_decodeFrame" not in lib:
+        raise SystemExit("Missing MP2 decoder entry point")
+    if not any(b"Lio/github/tarke4618/iptv/Mp2Decoder;" in apk.read(name)
+               for name in apk.namelist() if name.endswith(".dex")):
+        raise SystemExit("Missing MP2 renderer class")
+PY
   exit 0
 fi
 

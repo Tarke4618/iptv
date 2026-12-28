@@ -5,8 +5,8 @@
   "total_channels": 25408,
   "stations": {
     "count": 19023,
-    "bytes": 3489085,
-    "sha256": "cddae9003adf7514c622c02642d77d1fa7efe15b9448f1412ab350309b1c28bc",
+    "bytes": 3489098,
+    "sha256": "41887999c89c9df2d1af841716d6e9de17b98f6b38a8cdcda18cfbfa744d55e3",
     "with_backups": 4194,
     "multiple_hosts": 3440
   },
@@ -7131,11 +7131,14 @@
     },
     "documentaries_native": {
       "title": "Documentaries · Native players",
-      "count": 16,
+      "count": 17,
       "path": "special/documentaries_native.m3u",
       "url": "https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/documentaries_native.m3u",
       "checked_at": "2026-12-28T05:55:38+00:00",
       "routes": {
+        "_1p0W4IXi3K1LHrPB8ahPA": [
+          0
+        ],
         "D_TzNAA5rd7Q6XiPyMOF6Q": [
           0
         ],
@@ -7186,6 +7189,12 @@
         ]
       },
       "languages": {
+        "_1p0W4IXi3K1LHrPB8ahPA": [
+          "English",
+          "Hindi",
+          "Tamil",
+          "Telugu"
+        ],
         "D_TzNAA5rd7Q6XiPyMOF6Q": [
           "English"
         ],
@@ -7221,6 +7230,232 @@
         "5SKl1LYR5Ovei2jHXMLgow": "Sony BBC Earth HD",
         "iCkVRYfukrUWImDyXiwbww": "Nat Geo Predators"
       }
+    },
+    "multilingual_native": {
+      "title": "Multi-audio · Native players",
+      "count": 25,
+      "path": "special/multilingual_native.m3u",
+      "url": "https://raw.githubusercontent.com/Tarke4618/iptv/main/playlists/special/multilingual_native.m3u",
+      "checked_at": "2026-12-28T05:55:38+00:00",
+      "routes": {
+        "_1p0W4IXi3K1LHrPB8ahPA": [
+          0
+        ],
+        "Dt0FOsakoO2V2oE9uwHwSQ": [
+          2
+        ],
+        "KM5Y8zJIesVuOtlWAaLa8A": [
+          0
+        ],
+        "lIeKZEUoiwJ9hU5Q4phYEQ": [
+          0
+        ],
+        "PG7WeJKw3pdxXtJm4ay8lw": [
+          0
+        ],
+        "V858DZLeME8mvav59PLklA": [
+          0
+        ],
+        "eBLSp73XGuGC4BbFfeZoPA": [
+          0
+        ],
+        "Ks1plaKVaSQOiMOvi1QMWQ": [
+          0
+        ],
+        "y_4N6-drVOC3a1J-nLt3Sw": [
+          0
+        ],
+        "dsgzJad__HYOfAEKoMNFIw": [
+          0
+        ],
+        "q1DMvCnAsNd0qIIPnD51ZA": [
+          1
+        ],
+        "MwLJ1o2wyCzlP8QRttrqvQ": [
+          1
+        ],
+        "zpQG35VG-jyDdZFjK8nvig": [
+          0
+        ],
+        "KbD1-0Ls4v3yxoH8QZD-fQ": [
+          0
+        ],
+        "uGcW0W-rwlbGKQpFQ-Camg": [
+          0
+        ],
+        "yc2AsIsBfV_7FNd_HSfAlw": [
+          0
+        ],
+        "viPRlQEn81x3Hnd65aOYCA": [
+          0
+        ],
+        "d2QTxH1wU3Q00tKDdqLIVQ": [
+          0
+        ],
+        "X27HZt53xDQ1B_50iETT9w": [
+          0
+        ],
+        "uX934pqC6dls4rXBxeMAhQ": [
+          0
+        ],
+        "AHzS4s59H8MmVqn39oYcrg": [
+          0
+        ],
+        "mEnu9iMqWPCW35UeWnaMaA": [
+          0
+        ],
+        "ZMKTmOtl63P4Iz3PHkAZGA": [
+          0
+        ],
+        "xV8_by47fOEEnB132mKc9Q": [
+          1
+        ],
+        "530026QbVJijpzwrbgaMcg": [
+          1
+        ]
+      },
+      "languages": {
+        "_1p0W4IXi3K1LHrPB8ahPA": [
+          "English",
+          "Hindi",
+          "Tamil",
+          "Telugu"
+        ],
+        "Dt0FOsakoO2V2oE9uwHwSQ": [
+          "Hindi",
+          "English"
+        ],
+        "KM5Y8zJIesVuOtlWAaLa8A": [
+          "English",
+          "Urdu",
+          "French",
+          "German",
+          "Arabic",
+          "Bengali"
+        ],
+        "lIeKZEUoiwJ9hU5Q4phYEQ": [
+          "English",
+          "Urdu",
+          "French",
+          "German",
+          "Arabic",
+          "Russian",
+          "Swedish",
+          "Spanish"
+        ],
+        "PG7WeJKw3pdxXtJm4ay8lw": [
+          "English",
+          "Yoruba",
+          "Twi",
+          "Hausa"
+        ],
+        "V858DZLeME8mvav59PLklA": [
+          "English",
+          "Urdu",
+          "Bengali",
+          "Indonesian",
+          "Tamil",
+          "Malayalam"
+        ],
+        "eBLSp73XGuGC4BbFfeZoPA": [
+          "English",
+          "Urdu",
+          "Arabic",
+          "Bengali",
+          "Tamil",
+          "Malayalam"
+        ],
+        "Ks1plaKVaSQOiMOvi1QMWQ": [
+          "English",
+          "Japanese"
+        ],
+        "y_4N6-drVOC3a1J-nLt3Sw": [
+          "English",
+          "Japanese",
+          "German",
+          "Spanish"
+        ],
+        "dsgzJad__HYOfAEKoMNFIw": [
+          "English",
+          "Russian",
+          "Kazakh",
+          "Kyrgyz",
+          "Uzbek",
+          "Turkish"
+        ],
+        "q1DMvCnAsNd0qIIPnD51ZA": [
+          "English",
+          "French",
+          "Swahili",
+          "Yoruba"
+        ],
+        "MwLJ1o2wyCzlP8QRttrqvQ": [
+          "English",
+          "Urdu",
+          "French",
+          "German",
+          "Arabic",
+          "Bengali",
+          "Spanish"
+        ],
+        "zpQG35VG-jyDdZFjK8nvig": [
+          "English",
+          "Spanish"
+        ],
+        "KbD1-0Ls4v3yxoH8QZD-fQ": [
+          "English",
+          "Spanish"
+        ],
+        "uGcW0W-rwlbGKQpFQ-Camg": [
+          "English",
+          "Spanish"
+        ],
+        "yc2AsIsBfV_7FNd_HSfAlw": [
+          "English",
+          "Spanish"
+        ],
+        "viPRlQEn81x3Hnd65aOYCA": [
+          "English",
+          "Spanish"
+        ],
+        "d2QTxH1wU3Q00tKDdqLIVQ": [
+          "English",
+          "Urdu",
+          "French",
+          "German",
+          "Arabic",
+          "Bengali"
+        ],
+        "X27HZt53xDQ1B_50iETT9w": [
+          "Ukrainian",
+          "Russian"
+        ],
+        "uX934pqC6dls4rXBxeMAhQ": [
+          "English",
+          "Russian"
+        ],
+        "AHzS4s59H8MmVqn39oYcrg": [
+          "English",
+          "Spanish"
+        ],
+        "mEnu9iMqWPCW35UeWnaMaA": [
+          "English",
+          "Spanish"
+        ],
+        "ZMKTmOtl63P4Iz3PHkAZGA": [
+          "English",
+          "Bulgarian"
+        ],
+        "xV8_by47fOEEnB132mKc9Q": [
+          "English",
+          "Spanish"
+        ],
+        "530026QbVJijpzwrbgaMcg": [
+          "English",
+          "Spanish"
+        ]
+      },
+      "titles": {}
     }
   },
   "geoblocked": {

@@ -193,17 +193,13 @@ impl Mpv {
             .join(",");
         self.option("http-header-fields", &fields)?;
         // Use libmpv's memory stream for a paired HLS manifest. Restrict
-        // nested resources to HTTPS and restore normal probing on failover.
+        // nested resources to that protocol and restore probing on failover.
         let split = program.is_some();
         self.option("demuxer-lavf-hacks", if split { "no" } else { "yes" })?;
         self.option("demuxer-lavf-format", if split { "hls" } else { "" })?;
         self.option(
             "demuxer-lavf-o",
-            if split {
-                "protocol_whitelist=[https,tls,tcp],http_multiple=0"
-            } else {
-                ""
-            },
+            program.map_or("", audio::Program::demux_options),
         )?;
         let manifest = program.map(audio::Program::manifest);
         self.cmd(&[
@@ -434,7 +430,7 @@ fn mpv_plays_two_languages_from_one_group() -> Result<()> {
     let url = std::env::var("IPTV_TEST_SPLIT_HLS")?;
     let code = std::env::var("IPTV_TEST_LANGUAGE")?;
     let stream: Stream = serde_json::from_value(serde_json::json!({
-        "url":url, "audio":[code,"other"], "height":720, "score":100,
+        "url":url, "audio":[if code=="tel" {"Telugu"} else {&code},"other"], "height":720, "score":100,
         "checks":1, "successes":1, "latency":0
     }))?;
     let mut program = audio::Program::open(&stream, true, std::slice::from_ref(&code))

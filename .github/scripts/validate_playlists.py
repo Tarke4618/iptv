@@ -48,14 +48,18 @@ def validate_collections(root, data, rows):
     names = {"multilingual_tested", "editions_tested", "documentaries_tested"}
     if not names.intersection(data["special"]):
         return  # Older catalogs predate all three collections.
-    if "documentaries_native" in data["special"]:
-        from multilingual import native_feed
-        names.add("documentaries_native")
-        by_id = {r["id"]: r for r in rows}
-        native = data["special"]["documentaries_native"]
-        for key, routes in data["special"]["documentaries_tested"]["routes"].items():
-            if native["routes"].get(key) != routes:
-                raise ValueError("Missing HTTPS documentary in native collection")
+    from multilingual import native_audio_feed, native_feed
+    by_id = {r["id"]: r for r in rows}
+    telugu = data["special"].get("telugu_tested", {}).get("routes", {})
+    for group in ("documentaries", "multilingual"):
+        name = group + "_native"
+        if name in data["special"]:
+            names.add(name)
+            native = data["special"][name]
+            secure = data["special"][group + "_tested"]
+            for key, routes in secure["routes"].items():
+                if native["routes"].get(key) != routes or native["languages"].get(key) != secure["languages"][key]:
+                    raise ValueError(f"Missing HTTPS {group} entry in native collection")
     for name in sorted(names):
         entry = data["special"].get(name)
         if (not entry or set(entry["routes"]) != set(entry["languages"]) or not entry.get("checked_at")
@@ -70,8 +74,8 @@ def validate_collections(root, data, rows):
                 raise ValueError(f"{name}: invalid route")
             if len(set(languages)) != len(languages) or not all(data["audio_codes"].get(t) for t in languages):
                 raise ValueError(f"{name}: missing or repeated language")
-            if name == "multilingual_tested" and (len(languages) < 2 or len(indices) != 1
-                                                  or streams[indices[0]].get("audio") != languages):
+            if name.startswith("multilingual_") and (len(languages) < 2 or len(indices) != 1
+                                                     or streams[indices[0]].get("audio") != languages):
                 raise ValueError(f"{name}: switchable languages must share one stream")
             if name == "editions_tested" and (len(languages) != len(indices)
                                               or len(indices) > 1 and any(
@@ -85,6 +89,8 @@ def validate_collections(root, data, rows):
                 url = streams[i]["url"]
                 extra = (name == "documentaries_native" and len(languages) == 1
                          and native_feed(by_id[key], streams[i]))
+                if name.endswith("_native") and i in telugu.get(key, []) and native_audio_feed(by_id[key], streams[i]):
+                    extra = languages == streams[i]["audio"]
                 if not (extra or url.startswith("https://")) or url in expected:
                     raise ValueError(f"{name}: invalid direct stream")
                 expected[url] = [languages[j]] if name == "editions_tested" else languages

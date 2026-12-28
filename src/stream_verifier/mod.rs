@@ -516,6 +516,7 @@ fn split_audio(text: &str, base: &Url) -> Result<Vec<Variant>> {
             .starts_with("#EXTM3U")
             && ![
                 "#EXT-X-SESSION-KEY:",
+                "#EXT-X-KEY:",
                 "#EXT-X-DEFINE:",
                 "SUBTITLES=",
                 "VIDEO="
@@ -524,16 +525,27 @@ fn split_audio(text: &str, base: &Url) -> Result<Vec<Variant>> {
             .any(|tag| text.contains(tag)),
         "Use the original master"
     );
+    // Never downgrade an HTTPS master. A cleartext master may only pair
+    // renditions from its own origin, without credentials or redirects.
+    let allowed = |url: &Url| {
+        url.username().is_empty()
+            && url.password().is_none()
+            && match base.scheme() {
+                "https" => url.scheme() == "https",
+                "http" => url.origin() == base.origin(),
+                _ => false,
+            }
+    };
     Ok(parse_master_playlist(text, base)
         .0
         .into_iter()
         .filter(|v| {
             v.bandwidth > 0
-                && v.url.scheme() == "https"
+                && allowed(&v.url)
                 && v.tracks.len() >= 2
                 && v.tracks
                     .iter()
-                    .all(|track| track.uri.starts_with("https://"))
+                    .all(|track| Url::parse(&track.uri).is_ok_and(|u| allowed(&u)))
         })
         .collect())
 }
@@ -705,6 +717,36 @@ sd.m3u8
         }
         let subtitles = master.replace("BANDWIDTH=", "SUBTITLES=\"cc\",BANDWIDTH=");
         assert!(split_audio(&subtitles, &base).is_err());
+    }
+
+    #[test]
+    fn cleartext_pairing_is_limited_to_the_original_origin() {
+        let base = Url::parse("http://example.test:8096/live/index.m3u8").unwrap();
+        let master = r#"#EXTM3U
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="aac",LANGUAGE="eng",URI="tracks-a1/mono.m3u8"
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="aac",LANGUAGE="tel",URI="tracks-a4/mono.m3u8"
+#EXT-X-STREAM-INF:BANDWIDTH=2900000,AUDIO="aac"
+tracks-v1a1/mono.m3u8
+"#;
+        let variants = split_audio(master, &base).unwrap();
+        assert_eq!(variants.len(), 1);
+        assert_eq!(variants[0].tracks[1].language, "Telugu");
+        for path in ["tracks-v1a1", "tracks-a4"] {
+            for target in [
+                "//other.test:8096",
+                "//example.test:8097",
+                "//user@example.test:8096",
+                "https://example.test:8096",
+                "file:///tmp",
+            ] {
+                assert!(
+                    split_audio(&master.replace(path, target), &base)
+                        .unwrap()
+                        .is_empty()
+                );
+            }
+        }
+        assert!(split_audio(&format!("{master}#EXT-X-KEY:METHOD=AES-128"), &base).is_err());
     }
 
     #[test]

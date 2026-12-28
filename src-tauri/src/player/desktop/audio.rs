@@ -11,6 +11,11 @@ pub(super) struct Program {
 }
 
 fn matches(track: &AudioTrack, codes: &[String]) -> bool {
+    if track.language == "Telugu" {
+        return codes
+            .iter()
+            .any(|s| matches!(s.as_str(), "te" | "tel" | "Telugu" | "తెలుగు"));
+    }
     let code = track.language.split('-').next().unwrap_or_default();
     if matches!(code, "" | "und" | "unknown") {
         return codes
@@ -24,8 +29,9 @@ fn matches(track: &AudioTrack, codes: &[String]) -> bool {
 
 impl Program {
     pub(super) fn open(stream: &Stream, low: bool, codes: &[String]) -> Option<Self> {
+        let clear = stream.url.starts_with("http://");
         if stream.audio.len() < 2
-            || !stream.url.starts_with("https://")
+            || (clear && !stream.audio.iter().any(|lang| lang == "Telugu"))
             || stream.headers.keys().any(|key| key != "User-Agent")
         {
             return None;
@@ -37,13 +43,19 @@ impl Program {
             .get("User-Agent")
             .map_or("Mozilla/5.0", String::as_str);
         let mut variants = tauri::async_runtime::block_on(async {
-            let client = http_client()
-                .https_only(true)
-                .user_agent(agent)
-                .timeout(Duration::from_secs(5))
-                .build()
-                .ok()?;
+            let client = if clear {
+                http_client().redirect(reqwest::redirect::Policy::none())
+            } else {
+                http_client().https_only(true)
+            }
+            .user_agent(agent)
+            .timeout(Duration::from_secs(5))
+            .build()
+            .ok()?;
             let response = client.get(&stream.url).send().await.ok()?;
+            if !response.status().is_success() {
+                return None;
+            }
             split_audio_variants(response).await.ok()
         })?;
         if !low {
@@ -84,8 +96,18 @@ impl Program {
         }
     }
 
+    pub(super) fn demux_options(&self) -> &'static str {
+        if self.variant.url.scheme() == "http" {
+            // These short live windows can drop the third-last segment
+            // while the alternate audio is still being opened.
+            "protocol_whitelist=[http,tcp],http_multiple=0,live_start_index=-2"
+        } else {
+            "protocol_whitelist=[https,tls,tcp],http_multiple=0"
+        }
+    }
+
     pub(super) fn manifest(&self) -> String {
-        // Only the parsed HTTPS URLs, a language tag and a numeric bitrate
+        // Only the parsed URLs, a language tag and a numeric bitrate
         // enter the generated playlist. Labels can contain quotes or commas.
         let language = self.language();
         format!(
@@ -111,4 +133,7 @@ fn explicit_language_wins_over_display_name() {
     assert!(!matches(&track, &["Telugu".into()]));
     track.language = "und".into();
     assert!(matches(&track, &["Telugu".into()]));
+    track.language = "Telugu".into();
+    assert!(matches(&track, &["tel".into()]));
+    assert!(!matches(&track, &["eng".into()]));
 }

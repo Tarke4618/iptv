@@ -30,6 +30,68 @@ URL = "https://cdn.example/live/master.m3u8"
 
 
 class Languages(unittest.TestCase):
+    def test_native_multilingual_routes_and_https_separation(self):
+        streams = [dict(url=url, audio=labels, height=height, source="iptv-org Global Master")
+                   for (url, labels), height in zip(m.NATIVE_AUDIO.items(), (1080, 576))]
+        row = dict(id="discovery", name="Discovery Channel India", country="IN",
+                   tvg="DiscoveryChannel.in@HD", streams=streams)
+        tested = {row["id"]: [0, 1]}
+        special = {"telugu_tested": {"routes": tested}, "all": {"url": "https://example.org/all.m3u"}}
+        data = {"stations": {}, "special": special}
+        masters = {}
+        for stream, codes in zip(streams, ["eng hin tam tel", "hin eng ben tel"]):
+            masters[stream["url"]] = "#EXTM3U\n" + "".join(
+                f'#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="aac",LANGUAGE="{tag}",URI="tracks-a{i}/mono.m3u8"\n'
+                for i, tag in enumerate(codes.split(), 1)) + (
+                '#EXT-X-STREAM-INF:BANDWIDTH=2900000,AUDIO="aac"\ntracks-v1a1/mono.m3u8\n')
+
+        def manifest(url, **kwargs):
+            self.assertTrue(kwargs["native"])
+            return url, masters[url]
+
+        with patch.object(m, "manifest", side_effect=manifest), patch.object(m, "sample", return_value=True) as sample:
+            collections = m.select([row], set())
+            m.add_native([row], special, collections)
+            self.assertEqual(sample.call_count, 5)
+            for group in ("documentaries", "multilingual"):
+                self.assertEqual(collections[group + "_tested"], [])
+                self.assertEqual(collections[group + "_native"], [(row, 0, streams[0]["audio"])])
+            sample.side_effect = lambda url, *a, **kw: "/DISCOVERY_HD/tracks-a4/" not in url
+            self.assertEqual(m.native_audio([row], tested), [(row, 1, streams[1]["audio"])])
+            self.assertEqual(m.native_audio([row], {"discovery": [0]}), [])
+            sample.side_effect = None
+            hd = streams[0]["url"]
+            original = masters[hd]
+            for bad in [original.replace('LANGUAGE="tel"', 'NAME="Telugu"'),
+                        original.replace("tracks-a4", "http://other.example/tracks-a4"),
+                        original.replace("tracks-a4", "tracks-a2")]:
+                masters[hd] = bad
+                self.assertEqual(m.native_audio([row], {"discovery": [0]}), [])
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "special").mkdir()
+            (root / "all.m3u").write_text("#EXTM3U\n")
+            m.write(root, data, [row], collections, None)
+            validate_collections(root, data, [row])
+            tested["discovery"] = [1]
+            with self.assertRaisesRegex(ValueError, "invalid direct stream"):
+                validate_collections(root, data, [row])
+            tested["discovery"] = [0, 1]
+            streams[0]["url"] += "?redirect=1"
+            with self.assertRaisesRegex(ValueError, "invalid direct stream"):
+                validate_collections(root, data, [row])
+
+    def test_http_sample_rejects_external_segments_and_unlisted_masters(self):
+        url = next(iter(m.NATIVE_AUDIO))
+        with patch.object(m, "build_opener") as opener:
+            for bad in (url+"?token=test", url.replace("index", "other"), url.replace(":8096", ":8000")):
+                self.assertIsNone(m.manifest(bad, native=True))
+            for segment in ("../chunk.ts", "http://other.test/1.ts", "file:///1.ts"):
+                with patch.object(m, "manifest", return_value=(url, "#EXTM3U\n#EXTINF:4,\n"+segment)):
+                    self.assertFalse(m.sample(url, "a", native=True))
+            opener.assert_not_called()
+
     def test_labels_belong_to_one_video_group(self):
         variants = list(m.variants(URL, MASTER))
         self.assertEqual(variants, [("https://cdn.example/live/v.m3u8", {

@@ -84,6 +84,9 @@ pub async fn voice_search(app: AppHandle) -> Result<Value, String> {
 #[cfg(not(target_os = "android"))]
 mod desktop;
 
+#[cfg(any(target_os = "android", test))]
+mod mp2;
+
 #[cfg(target_os = "android")]
 struct Mobile(tauri::plugin::PluginHandle<Wry>);
 

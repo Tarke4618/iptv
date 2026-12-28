@@ -21,13 +21,14 @@ from telugu import public
 
 COLLECTIONS = {
     "multilingual_tested": "Multi-audio · Playback tested",
+    "multilingual_native": "Multi-audio · Native players",
     "editions_tested": "Language editions · Playback tested",
     "documentaries_tested": "Documentaries · Playback tested",
     "documentaries_native": "Documentaries · Native players",
 }
 DOCUMENTARY = re.compile(
     r"^(?:(?:sony )?bbc earth|history tv18(?: hd)?|national geographic|nat geo predators|"
-    r"discovery(?: (?:channel|science|turbo|world))?|animal planet|history(?: 2)? latin america|"
+    r"discovery(?: (?:channel(?: india)?|science|turbo|world))?|animal planet|history(?: 2)? latin america|"
     r"wild ?earth|real wild|pbs nature|cgtn documentary|mythbusters|science is amazing)"
     r"(?: latin america)?(?: hd)?$", re.I)
 ATTR = re.compile(r'(?:^|,)\s*([\w-]+)=("[^"]*"|[^,]*)')
@@ -46,13 +47,14 @@ class PublicRedirect(HTTPRedirectHandler):
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
-def manifest(url):
-    if not public(url):
+def manifest(url, *, native=False):
+    allowed = (url in NATIVE_AUDIO or NATIVE_RENDITION.fullmatch(url)) if native else public(url)
+    if not allowed:
         return None
     request = Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    with build_opener(PublicRedirect).open(request, timeout=6) as response:
+    with build_opener(NoRedirect if native else PublicRedirect).open(request, timeout=6) as response:
         raw = response.read(256 * 1024 + 1)
-        if not public(response.url) or len(raw) > 256 * 1024:
+        if len(raw) > 256 * 1024 or (response.url != url if native else not public(response.url)):
             return None
         text = raw.decode("utf-8-sig")
         # A METHOD=NONE tag explicitly marks the following segments as clear.
@@ -62,7 +64,7 @@ def manifest(url):
         return response.url, text
 
 
-def variants(base, text, multi_only=True):
+def variants(base, text, multi_only=True, *, require_language=False):
     """A language is switchable only inside the video variant's own AUDIO group."""
     groups, videos = {}, []
     lines = [s.strip() for s in text.splitlines() if s.strip()]
@@ -74,7 +76,7 @@ def variants(base, text, multi_only=True):
         if key == "#EXT-X-MEDIA" and attrs.get("TYPE") == "AUDIO" and attrs.get("GROUP-ID"):
             group = groups.setdefault(attrs["GROUP-ID"], {})
             label = language(telugu.track_label({"language": attrs.get("LANGUAGE", ""),
-                                                 "title": attrs.get("NAME", "")})[1])
+                                                 "title": "" if require_language else attrs.get("NAME", "")})[1])
             if label and attrs.get("URI"):
                 uri = urljoin(base, attrs["URI"])
                 if uri not in group.values():
@@ -87,22 +89,37 @@ def variants(base, text, multi_only=True):
             yield url, tracks
 
 
-def sample(url, kind):
+def sample(url, kind, *, native=False):
     # Open the rendition directly. Opening a 30-language master for each
     # language makes FFmpeg fetch all 30 renditions on every attempt.
     try:
-        media = manifest(url)
+        media = manifest(url, native=True) if native else manifest(url)
         if not media or "#EXTINF:" not in media[1]:
             return False
+        content = None
+        source = ["-protocol_whitelist", "https,tls,tcp", "-rw_timeout", "5000000",
+                  "-tls_verify", "1", "-user_agent", "Mozilla/5.0"]
+        fmt, path = "hls", media[0]
+        if native:
+            # Fetch a bounded, same-directory TS segment ourselves. An HTTP
+            # playlist must not direct FFmpeg to another host or a local file.
+            segments = [s.strip() for s in media[1].splitlines() if s.strip() and not s.startswith("#")]
+            if not segments or not all(re.fullmatch(r"(?:\d+/)*[\d-]+\.ts", s) for s in segments):
+                return False
+            request = Request(urljoin(url, segments[-1]), headers={"User-Agent": "Mozilla/5.0"})
+            with build_opener(NoRedirect).open(request, timeout=8) as response:
+                content = response.read(8 * 1024 * 1024 + 1)
+            if not content or len(content) > 8 * 1024 * 1024:
+                return False
+            source, fmt, path = ["-protocol_whitelist", "pipe"], "mpegts", "pipe:0"
         options = (["-vf", "scale=64:36", "-fps_mode", "passthrough", "-f", "framecrc"]
                    if kind == "v" else ["-ac", "1", "-ar", "16000", "-f", "s16le"])
         result = subprocess.run([
-            "ffmpeg", "-nostdin", "-v", "error", "-protocol_whitelist", "https,tls,tcp",
-            "-rw_timeout", "5000000", "-tls_verify", "1", "-user_agent", "Mozilla/5.0",
+            "ffmpeg", "-nostdin", "-v", "error", *source,
             "-analyzeduration", "1600000", "-probesize", "800000", "-threads", "1",
-            "-f", "hls", "-i", media[0], "-map", f"0:{kind}:0", "-t", "4",
+            "-f", fmt, "-i", path, "-map", f"0:{kind}:0", "-t", "4",
             "-threads", "1", "-filter_threads", "1", *options, "-",
-        ], timeout=22, capture_output=True)
+        ], timeout=22, capture_output=True, input=content)
         if result.returncode:
             return False
         if kind == "v":
@@ -229,6 +246,63 @@ NATIVE_FEEDS = {
     "DISCOVERY TURBO": ("C89", "Discovery Turbo"),
     "DISCOVERY WORLD HD": ("C91", "Discovery World HD"),
 }
+
+# Only consider these public directory routes after the Telugu checker
+# has decoded that same route with its explicitly tagged Telugu track.
+NATIVE_AUDIO = {
+    "http://45.251.32.131:8096/DISCOVERY_HD/index.m3u8": ["English", "Hindi", "Tamil", "Telugu"],
+    "http://45.251.32.131:8096/DISCOVERY_CHANNEL/index.m3u8": ["Bengali", "English", "Hindi", "Telugu"],
+}
+NATIVE_RENDITION = re.compile(
+    r"http://45\.251\.32\.131:8096/DISCOVERY_(?:HD|CHANNEL)/tracks-(?:a[1-4]|v1a1)/mono\.m3u8")
+
+
+class NoRedirect(HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
+
+
+def native_audio_feed(row, stream):
+    return (row.get("tvg", "").split("@")[0] == "DiscoveryChannel.in" and row.get("country") == "IN"
+            and stream.get("source") == "iptv-org Global Master" and not stream.get("headers")
+            and stream["url"] in NATIVE_AUDIO and stream.get("audio") == NATIVE_AUDIO[stream["url"]])
+
+
+def native_audio(rows, tested):
+    entries = []
+    for row in rows:
+        for i in tested.get(row["id"], []):
+            stream = row["streams"][i]
+            if not native_audio_feed(row, stream):
+                continue
+            url = stream["url"]
+            try:
+                master = manifest(url, native=True)
+                if not master:
+                    continue
+                groups = list(variants(*master, require_language=True))
+                if len(groups) != 1:
+                    continue
+                video, tracks = groups[0]
+                if sorted(tracks) != stream["audio"] or not all(
+                        u.startswith(url.rsplit("/", 1)[0] + "/") and NATIVE_RENDITION.fullmatch(u)
+                        for u in [video, *tracks.values()]):
+                    continue
+                if sample(video, "v", native=True) and all(sample(u, "a", native=True) for u in tracks.values()):
+                    entries.append((row, i, stream["audio"]))
+                    print(row["name"], stream["height"], stream["audio"], flush=True)
+                    break
+            except (ValueError, OSError, HTTPException):
+                continue
+    return entries
+
+
+def add_native(rows, special, collections):
+    extra = native_audio(rows, special.get("telugu_tested", {}).get("routes", {}))
+    for key, secure in (("multilingual", collections["multilingual_tested"]),
+                        ("documentaries", native_documentaries(rows, collections["documentaries_tested"]))):
+        included = {r["id"] for r, _, _ in secure}
+        collections[key + "_native"] = [e for e in extra if e[0]["id"] not in included] + secure
 
 
 def native_feed(row, stream):
@@ -412,7 +486,7 @@ if __name__ == "__main__":
     rows = json.loads(gzip.decompress(bundle))
     hints = set((args.root / "special/multi_audio.m3u").read_text(encoding="utf-8").splitlines())
     result = select(rows, hints)
-    result["documentaries_native"] = native_documentaries(rows, result["documentaries_tested"])
+    add_native(rows, data["special"], result)
     if json.loads(index.read_bytes()) != data:
         raise ValueError("Library changed during testing; please retry")
     write(args.root, data, rows, result, args.readme)
