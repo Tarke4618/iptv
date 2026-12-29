@@ -1,6 +1,10 @@
 #EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz"
+#EXTINF:-1 tvg-id="1001Noites.br@SD" tvg-name="1001 Noites" tvg-logo="https://i.imgur.com/dWA9y2J.png" tvg-country="BR" tvg-language="Portuguese" group-title="Shop",1001 Noites [480p]
+https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
 #EXTINF:-1 tvg-id="30ATheBeachShow.us@SD" tvg-name="30A The Beach Show" tvg-logo="https://i.imgur.com/0j5Aget.png" tvg-country="US" tvg-language="English" group-title="Shop",30A The Beach Show [720p]
 https://30a-tv.com/beachy.m3u8
+#EXTINF:-1 tvg-id="BajoTechoTV.do@SD" tvg-name="Bajo Techo TV" tvg-logo="https://i.imgur.com/I2wRq88.png" tvg-country="DO" tvg-language="Spanish" group-title="Shop",Bajo Techo TV
+https://fox.hostlagarto.com:8081/bajotechotv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="CasaItalia53.it@SD" tvg-name="Casa Italia 53" tvg-logo="https://i.imgur.com/X8BI1Md.png" tvg-country="IT" tvg-language="Italian" group-title="Shop",Casa Italia 53 [480p]
 https://ovp-live.akamaized.net/ac115_live/canale3.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="CJOnStyle.kr@SD" tvg-name="CJ OnStyle" tvg-logo="https://i.imgur.com/JiSfEBv.png" tvg-country="KR" tvg-language="Korean" group-title="Shop",CJ OnStyle [480p]
@@ -37,11 +41,15 @@ https://986a99ca.wurl.com/v1/hsn_samsung/vizio_us/latest/main/hls/playlist.m3u8
 https://a-cdn.klowdtv.com/live2/hsn_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="HSN.us" tvg-name="HSN [Mirror 2]" tvg-logo="https://companieshouse.sgp1.cdn.digitaloceanspaces.com/companieshouse.ph/brand-logos/hsn-home-shopping-network-inc--42004006053_7ba45e2874914ab628d53bbc665bb066_c02c9fb9e6.jpg" tvg-country="US" tvg-language="English" group-title="Shop",HSN [Mirror 2] [1080p]
 https://bc47bae2.wurl.com/v1/qvchsn_hsn_2/tcltvplus_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="HSN.us@East" tvg-name="HSN [Mirror 3]" tvg-logo="https://companieshouse.sgp1.cdn.digitaloceanspaces.com/companieshouse.ph/brand-logos/hsn-home-shopping-network-inc--42004006053_7ba45e2874914ab628d53bbc665bb066_c02c9fb9e6.jpg" tvg-country="US" tvg-language="English" group-title="Shop",HSN [Mirror 3] [720p]
+https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn1us/master.m3u8
 #EXTINF:-1 tvg-id="HSN.us@West" tvg-name="HSN West" tvg-logo="https://m.media-amazon.com/images/I/419RyCp4+WL.png" tvg-country="US" tvg-language="English" group-title="Shop",HSN West [720p]
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn1uswest/master.m3u8
 #EXTINF:-1 tvg-id="HSN2.us@SD" tvg-name="HSN2" tvg-logo="https://i.imgur.com/uXBPJHZ.png" tvg-country="US" tvg-language="English" group-title="Shop",HSN2 [720p]
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn2us/master.m3u8
-#EXTINF:-1 tvg-id="HyundaiHomeShoppingPlusShop.kr@SD" tvg-name="Hyundai Home Shopping + Shop" tvg-logo="https://i.imgur.com/DoNOuZE.png" tvg-country="KR" tvg-language="Korean" group-title="Shop",Hyundai Home Shopping + Shop
+#EXTINF:-1 tvg-id="HyundaiHomeShopping.kr@SD" tvg-name="Hyundai Home Shopping" tvg-logo="https://i.imgur.com/NJpECmq.png" tvg-country="KR" tvg-language="Korean" group-title="Shop",Hyundai Home Shopping [720p]
+https://livejj.hyundaihmall.com:8443/live/ngrp:hmall.stream_pc/playlist.m3u8
+#EXTINF:-1 tvg-id="HyundaiHomeShoppingPlusShop.kr@SD" tvg-name="Hyundai Home Shopping Plus" tvg-logo="https://i.imgur.com/DoNOuZE.png" tvg-country="KR" tvg-language="Korean" group-title="Shop",Hyundai Home Shopping Plus
 https://dtvstreaming.hyundaihmall.com/newcjp3/_definst_/newcjpstream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="IntheKitchen.us@SD" tvg-name="In the kitchen" tvg-logo="https://i.imgur.com/HrRUd6r.png" tvg-country="US" tvg-language="English" group-title="Shop",In the kitchen [720p]
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc4us/master.m3u8
@@ -59,14 +67,14 @@ https://sdn-global-live-streaming-packager-cache.3qsdn.com/7841/7841_264_live.m3
 https://elephant.t62a.com/hls/8103/index.m3u8
 #EXTINF:-1 tvg-id="LaoThaiTV.us@SD" tvg-name="Lao-Thai TV" tvg-logo="https://i.imgur.com/q6cQzbv.png" tvg-country="US" tvg-language="Vietnamese" group-title="Shop",Lao-Thai TV [720p]
 https://livefta.malimarcdn.com/ftaedge00/laothaius.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="Leomax24.ru@SD" tvg-name="Leomax 24" tvg-logo="https://i.imgur.com/qU9ohQu.png" tvg-country="RU" tvg-language="Russian" group-title="Shop",Leomax 24 [1080p]
-https://tvshops.bonus-tv.ru/cdn/shop24/playlist.m3u8
 #EXTINF:-1 tvg-id="LotteHomeShopping.kr@SD" tvg-name="Lotte Home Shopping" tvg-logo="https://i.imgur.com/dJeNehc.png" tvg-country="KR" tvg-language="Korean" group-title="Shop",Lotte Home Shopping [720p]
 https://pchlslivesw.lotteimall.com/live/livestream/lotteimalllive_mp4.m3u8
 #EXTINF:-1 tvg-id="LotteOneTV.kr@SD" tvg-name="Lotte OneTV" tvg-logo="https://i.imgur.com/bXe7tYE.png" tvg-country="KR" tvg-language="Korean" group-title="Shop",Lotte OneTV [720p]
 https://onetvhlslive.lotteimall.com/lotteonetvlive/lotteonetvlive.mp4.m3u8
 #EXTINF:-1 tvg-id="LSTV.la@SD" tvg-name="LS TV" tvg-logo="https://i.imgur.com/fs3dQ6J.png" tvg-country="LA" tvg-language="Lao" group-title="Shop",LS TV [720p]
 https://livefta.malimarcdn.com/ftaedge00/laostv.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="Moymir.ru@SD" tvg-name="Moy mir" tvg-logo="https://www.cableman.ru/sites/default/files/MM-TV_logo-1%5B1509%5D.png" tvg-country="RU" tvg-language="Russian" group-title="Shop",Moy mir
+https://moymir.ru/hls/onair.m3u8
 #EXTINF:-1 tvg-id="OnTV4U.us@SD" tvg-name="ONTV4U" tvg-logo="https://i.imgur.com/yaCK1Mh.png" tvg-country="US" tvg-language="English" group-title="Shop",ONTV4U [1080p]
 https://ontv4u-orka.b-cdn.net/ONTV4U-ORKA/index.m3u8
 #EXTINF:-1 tvg-id="OnTV4U.us@SD" tvg-name="ONTV4U [Mirror 2]" tvg-logo="https://i.imgur.com/NcEygU5.png" tvg-country="US" tvg-language="English" group-title="Shop",ONTV4U [Mirror 2] [1080p]
@@ -79,10 +87,8 @@ https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc2us/master.m3u8
 #EXTINF:-1 tvg-id="QVC3.us@SD" tvg-name="QVC 3" tvg-logo="https://i.imgur.com/edswdOO.png" tvg-country="US" tvg-language="English" group-title="Shop",QVC 3 [720p]
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc3us/master.m3u8
-#EXTINF:-1 tvg-id="QVC.us@SD" tvg-name="QVC [Mirror 2]" tvg-logo="https://i.pinimg.com/1200x/61/92/cb/6192cba239c6e3cb475c4ea8b53f0c54.jpg" tvg-country="US" tvg-language="English" group-title="Shop",QVC [Mirror 2] [720p]
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc1us/master.m3u8
 #EXTINF:-1 tvg-id="QVC.us@SD" tvg-name="QVC [Mirror 3]" tvg-logo="https://i.pinimg.com/1200x/61/92/cb/6192cba239c6e3cb475c4ea8b53f0c54.jpg" tvg-country="US" tvg-language="English" group-title="Shop",QVC [Mirror 3] [720p]
-https://a-cdn.klowdtv.com/live2/qvclive_720p/playlist.m3u8
+https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc1us/master.m3u8
 #EXTINF:-1 tvg-id="QVC.uk@SD" tvg-name="QVC UK" tvg-logo="https://i.imgur.com/6TWUVrh.png" tvg-country="GB" tvg-language="English" group-title="Shop",QVC UK [480p]
 https://qvcuk-live.akamaized.net/hls/live/2097112/qvc/master.m3u8
 #EXTINF:-1 tvg-id="QVCBeauty.uk@SD" tvg-name="QVC UK Beauty" tvg-logo="https://i.imgur.com/ZBHtqk1.png" tvg-country="GB" tvg-language="English" group-title="Shop",QVC UK Beauty [480p]
@@ -96,17 +102,19 @@ https://master.tucableip.com/redtvshop/index.m3u8
 #EXTINF:-1 tvg-id="RVTV.us@HD" tvg-name="RVTV" tvg-logo="https://i.imgur.com/pBBb0wx.png" tvg-country="US" tvg-language="English" group-title="Shop",RVTV [1080p]
 https://rvtv-on-freecast.b-cdn.net/RVTV-on-Freecast/index.m3u8
 #EXTINF:-1 tvg-id="RVTV.us@HD" tvg-name="RVTV [Mirror 2]" tvg-logo="https://i.imgur.com/pBBb0wx.png" tvg-country="US" tvg-language="English" group-title="Shop",RVTV [Mirror 2] [1080p]
-https://rvtv-stirr.b-cdn.net/rvtv-on-stirr/playlist.m3u8
-#EXTINF:-1 tvg-id="RVTV.us@HD" tvg-name="RVTV [Mirror 3]" tvg-logo="https://i.imgur.com/pBBb0wx.png" tvg-country="US" tvg-language="English" group-title="Shop",RVTV [Mirror 3] [1080p]
 https://rvtv-orka.b-cdn.net/RVTV-ORKA/index.m3u8
-#EXTINF:-1 tvg-id="ShinsegaeTVShopping.kr@SD" tvg-name="Shinsegae TV Shopping" tvg-logo="https://i.imgur.com/Hq3yjqA.png" tvg-country="KR" tvg-language="Korean" group-title="Shop",Shinsegae TV Shopping [1080p]
+#EXTINF:-1 tvg-id="RVTV.us@HD" tvg-name="RVTV [Mirror 3]" tvg-logo="https://i.imgur.com/pBBb0wx.png" tvg-country="US" tvg-language="English" group-title="Shop",RVTV [Mirror 3] [1080p]
+https://rvtv-stirr.b-cdn.net/rvtv-on-stirr/playlist.m3u8
+#EXTINF:-1 tvg-id="ShinsegaeTVShopping.kr@SD" tvg-name="Shinsegae Shopping TV" tvg-logo="https://i.imgur.com/Hq3yjqA.png" tvg-country="KR" tvg-language="Korean" group-title="Shop",Shinsegae Shopping TV [1080p]
 https://liveout.catenoid.net/live-02-shinsegaetvshopping/shinsegaetvshopping_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="ShopChannel.jp@SD" tvg-name="Shop Channel" tvg-logo="https://www.shopch.jp/com/images/common/logo_2021.png" tvg-country="JP" tvg-language="Japanese" group-title="Shop",Shop Channel
+https://stream3.shopch.jp/HLS/master.m3u8
 #EXTINF:-1 tvg-id="ShopLC.us@SD" tvg-name="Shop LC" tvg-logo="https://i.imgur.com/mpFF1Ki.png" tvg-country="US" tvg-language="English" group-title="Shop",Shop LC [1080p]
-https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(ott)/master.m3u8
-#EXTINF:-1 tvg-id="ShopLC.us@SD" tvg-name="Shop LC [Mirror 2]" tvg-logo="https://i.imgur.com/mpFF1Ki.png" tvg-country="US" tvg-language="English" group-title="Shop",Shop LC [Mirror 2] [1080p]
 https://cdn-shop-lc-01.vos360.video/Content/HLS_HLS/Live/channel(ShopLCStirrTV)/master.m3u8
+#EXTINF:-1 tvg-id="ShopLC.us@SD" tvg-name="Shop LC [Mirror 2]" tvg-logo="https://i.imgur.com/mpFF1Ki.png" tvg-country="US" tvg-language="English" group-title="Shop",Shop LC [Mirror 2] [1080p]
+https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(ott)/master.m3u8
 #EXTINF:-1 tvg-id="ShopLC.us@SD" tvg-name="Shop LC [Mirror 3]" tvg-logo="https://i.imgur.com/mpFF1Ki.png" tvg-country="US" tvg-language="English" group-title="Shop",Shop LC [Mirror 3] [1080p]
-https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(xumo)/index.m3u8
+https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(ott)/index.m3u8
 #EXTINF:-1 tvg-id="ShoppingLive.ru@SD" tvg-name="Shopping Live" tvg-logo="https://i.imgur.com/EMmGnjV.png" tvg-country="RU" tvg-language="Russian" group-title="Shop",Shopping Live [1080p]
 https://nonmirya7cc.a.trbcdn.net/livemaster/tzrz5_sazlypl5ot.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ShoppingLive.ru@SD" tvg-name="Shopping Live [Mirror 2]" tvg-logo="https://i.imgur.com/EMmGnjV.png" tvg-country="RU" tvg-language="Russian" group-title="Shop",Shopping Live [Mirror 2] [480p]
@@ -115,7 +123,7 @@ http://serv30.vintera.tv:8081/shoppinglive/shoppinglive_stream/playlist.m3u8
 https://live.shoppingntmall.com/live/10011.m3u8
 #EXTINF:-1 tvg-id="TeaTV.vn@SD" tvg-name="Tea TV" tvg-logo="https://i.imgur.com/WorbnyD.jpg" tvg-country="VN" tvg-language="Vietnamese" group-title="Shop",Tea TV [720p]
 https://livefta.malimarcdn.com/ftaedge00/teatv.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="TimelessTV.us@SD" tvg-name="Timeless TV" tvg-logo="https://i.imgur.com/bjcpeVH.png" tvg-country="US" tvg-language="English" group-title="Classic;Shop",Timeless TV
+#EXTINF:-1 tvg-id="TimelessTV.us@SD" tvg-name="Timeless TV" tvg-logo="https://i.imgur.com/bjcpeVH.png" tvg-country="US" tvg-language="English" group-title="Shop",Timeless TV
 https://timelesstv1.b-cdn.net/hls/TimelessTV.m3u8
 #EXTINF:-1 tvg-id="TJC.uk@SD" tvg-name="TJC" tvg-logo="https://i.imgur.com/fk5rEje.png" tvg-country="GB" tvg-language="English" group-title="Shop",TJC [1080p]
 https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(TJCOTT)/index.m3u8
@@ -127,10 +135,14 @@ https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel%28TJCOTT%29/in
 https://tscamd.akamaized.net/hls/live/503340/TSCLive/master.m3u8
 #EXTINF:-1 tvg-id="TSC.ca@SD" tvg-name="Today's Shopping Choice (TSC) [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/TSC_logo.svg/960px-TSC_logo.svg.png" tvg-country="CA" tvg-language="English" group-title="Shop",Today's Shopping Choice (TSC) [Mirror 2] [720p]
 https://tscstreaming-lh.akamaihd.net/i/TSCLiveStreaming_1@91031/master.m3u8
-#EXTINF:-1 tvg-id="TVSConsumerDirect.us@SD" tvg-name="TVS Consumer Direct" tvg-logo="https://www.watchyour.tv/channels/logo/tvs-consumer-direct.jpg" tvg-country="US" tvg-language="English" group-title="Shop",TVS Consumer Direct [480p]
+#EXTINF:-1 tvg-id="TVSConsumerDirect.us@SD" tvg-name="TVSConsumerDirect" tvg-logo="https://www.watchyour.tv/channels/logo/tvs-consumer-direct.jpg" tvg-country="US" tvg-language="English" group-title="Shop",TVSConsumerDirect [720p]
 https://rpn.bozztv.com/gusa/gusa-ConsumerDirect/index.m3u8
 #EXTINF:-1 tvg-id="UniquelyThai.vn@SD" tvg-name="Uniquely Thai" tvg-logo="https://i.imgur.com/cTSDB8O.png" tvg-country="VN" tvg-language="Vietnamese" group-title="Shop",Uniquely Thai [720p]
 https://livefta.malimarcdn.com/ftaedge00/uniquely.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="VitrinaTV.ru@SD" tvg-name="Vitrina TV" tvg-logo="https://i.imgur.com/lzQsVfn.png" tvg-country="RU" tvg-language="Russian" group-title="Shop",Vitrina TV [1080p]
+https://live-11cinema.cdnvideo.ru/11cinema/11cinema/playlist.m3u8
+#EXTINF:-1 tvg-id="WShopping.kr@SD" tvg-name="W Shopping" tvg-logo="https://i.imgur.com/hfXjVJd.png" tvg-country="KR" tvg-language="Korean" group-title="Shop",W Shopping [720p]
+https://liveout.catenoid.net/live-05-wshopping/wshopping_1500k/playlist.m3u8
 #EXTINF:-1 tvg-id="Magnat.ru@SD" tvg-name="Магнат ТВ" tvg-logo="https://i.imgur.com/r485aZL.png" tvg-country="RU" tvg-language="Russian" group-title="Shop",Магнат ТВ [1080p]
 https://s1.tv-nano.com/Magnat_HD_5119705/video.m3u8
 #EXTINF:-1 tvg-id="Yuvelirochka.ru@SD" tvg-name="Ювелирочка ТВ" tvg-logo="https://i.imgur.com/IcWtXCZ.png" tvg-country="RU" tvg-language="Russian" group-title="Shop",Ювелирочка ТВ [1080p]

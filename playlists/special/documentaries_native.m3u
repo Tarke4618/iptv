@@ -1,12 +1,6 @@
 #EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz"
-#EXTINF:-1 tvg-language="Bengali;English;Hindi;Telugu" group-title="Documentaries · Native players",Discovery Channel India · Bengali, English, Hindi, Telugu
-http://45.251.32.131:8096/DISCOVERY_CHANNEL/index.m3u8
-#EXTINF:-1 tvg-language="English" group-title="Documentaries · Native players",Discovery Science · English
-http://maxotts.maxdigitaltv.com/x-media/C90/master.m3u8
-#EXTINF:-1 tvg-language="English" group-title="Documentaries · Native players",Discovery Turbo · English
-http://maxotts.maxdigitaltv.com/x-media/C89/master.m3u8
-#EXTINF:-1 tvg-language="English" group-title="Documentaries · Native players",Sony BBC Earth HD · English
-http://maxotts.maxdigitaltv.com/x-media/C59/master.m3u8
+#EXTINF:-1 tvg-language="English;Hindi;Tamil;Telugu" group-title="Documentaries · Native players",Discovery Channel India · English, Hindi, Tamil, Telugu
+http://45.251.32.131:8096/DISCOVERY_HD/index.m3u8
 #EXTINF:-1 tvg-language="English" group-title="Documentaries · Native players",History TV18 HD · English
 https://amg01448-amg01448c16-samsung-in-3495.playouts.now.amagi.tv/playlist/amg01448-samsungindia-historychannelenglish-samsungin/playlist.m3u8
 #EXTINF:-1 group-title="Documentaries · Native players",Mythbusters
@@ -18,15 +12,15 @@ https://amg00497-amg00497c38-amgplt0023.playout.now3.amagi.tv/ts-us-e2-n2/playli
 #EXTINF:-1 group-title="Documentaries · Native players",BBC Earth
 https://amg00793-amg00793c6-firetv-us-4067.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Documentaries · Native players",CGTN Documentary
-https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
+https://english-livebkali.cgtn.com/live/doccgtn.m3u8
 #EXTINF:-1 group-title="Documentaries · Native players",National Geographic
 https://tvsen3.aynaott.com/7mm4pwCy/index.m3u8
 #EXTINF:-1 group-title="Documentaries · Native players",PBS Nature
 https://amg01597-wnetnewyorkpubl-pbsnature-xumo-8xorq.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Documentaries · Native players",WildEarth
-https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8
 #EXTINF:-1 group-title="Documentaries · Native players",Science Is Amazing
-https://amg00136-wbd-amg00136c20-firetv-us-10132.playouts.now.amagi.tv/playlist.m3u8
+https://amg00136-wbd-amg00136c20-tablo-us-7190.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="Documentaries · Native players",WildEarth
+https://wildearth-ono.amagi.tv/playlist/amg01290-wildearth-oando/playlist.m3u8
 #EXTINF:-1 group-title="Documentaries · Native players",Animal Planet Latin America HD
 https://streaming.onnethn.com/ANIMAL_PLANET_HD/playlist.m3u8
 #EXTINF:-1 tvg-language="Italian" group-title="Documentaries · Native players",Discovery Channel HD · Italian
