@@ -1,4 +1,6 @@
 #EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz"
+#EXTINF:-1 tvg-id="APlusGuate.gt@SD" tvg-name="A+ Guate" tvg-logo="https://i.imgur.com/BtGK7iZ.png" tvg-country="GT" tvg-language="Spanish" group-title="General",A+ Guate
+http://45.130.161.15:8000/play/a012/index.m3u8
 #EXTINF:-1 tvg-id="AmigosTVChiquimula.gt@SD" tvg-name="Amigos TV Chiquimula" tvg-logo="https://i.ibb.co/tLhcNTD/amigos-tv-chiquimula.png" tvg-country="GT" tvg-language="Spanish" group-title="Religious",Amigos TV Chiquimula
 https://antmedia.cablevisionrobles.com:5443/LiveApp/streams/CqwAgRagMvBNYN8c1731608980342.m3u8
 #EXTINF:-1 tvg-id="AmigosTVChiquimula.gt@SD" tvg-name="Amigos TV Chiquimula [Mirror 2]" tvg-logo="https://i.ibb.co/tLhcNTD/amigos-tv-chiquimula.png" tvg-country="GT" tvg-language="Spanish" group-title="Religious",Amigos TV Chiquimula [Mirror 2]
@@ -9,8 +11,10 @@ https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8
 https://183.giatvcdn.com/giatv/giatv-chinique100tvenvivo/chinique100tvenvivo/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal11.gt@SD" tvg-name="Canal 11" tvg-logo="https://i.imgur.com/N4DM2YO.png" tvg-country="GT" tvg-language="Spanish" group-title="General",Canal 11
 http://179.60.224.196:8000/play/a0dv/index.m3u8
-#EXTINF:-1 tvg-id="canal.13" tvg-name="Canal 13" tvg-logo="" tvg-country="GT" tvg-language="Spanish" group-title="Unclassified",Canal 13
+#EXTINF:-1 tvg-id="Canal13.gt@SD" tvg-name="Canal 13" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f2/Canal_13_Guatemala_Logo.svg" tvg-country="GT" tvg-language="Spanish" group-title="General",Canal 13
 http://168.196.127.137:6001/play/a064/index.m3u8
+#EXTINF:-1 tvg-id="Canal13.gt@SD" tvg-name="Canal 13 [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f2/Canal_13_Guatemala_Logo.svg" tvg-country="GT" tvg-language="Spanish" group-title="General",Canal 13 [Mirror 2]
+http://190.61.101.11:7050/play/a07f/index.m3u8
 #EXTINF:-1 tvg-id="Canal13Esquipulas.gt@SD" tvg-name="Canal 13 Esquipulas" tvg-logo="https://i.imgur.com/INKZvlN.png" tvg-country="GT" tvg-language="Spanish" group-title="General",Canal 13 Esquipulas
 https://tv91.hostingnuclear.com:19360/intercable/intercable.m3u8
 #EXTINF:-1 tvg-id="Canal3.gt@SD" tvg-name="Canal 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Canal3Guatemala%282022Logo%29.webp/1280px-Canal3Guatemala%282022Logo%29.webp.png" tvg-country="GT" tvg-language="Spanish" group-title="General",Canal 3
@@ -39,11 +43,11 @@ http://streamingcontrol.com:1935/ectv/ectv/playlist.m3u8
 http://173.249.60.54/hls/jubilotv.m3u8
 #EXTINF:-1 tvg-id="MASTV.gt@SD" tvg-name="MAS TV" tvg-logo="https://i.imgur.com/3XuwlkQ.jpg" tvg-country="GT" tvg-language="Spanish" group-title="General",MAS TV
 https://cdn.streamhispanatv.net:3011/live/mastvgtlive.m3u8
-#EXTINF:-1 tvg-id="MaxivisionTV.gt@SD" tvg-name="Maxivisión TV" tvg-logo="https://i.imgur.com/UC8WrEN.jpg" tvg-country="GT" tvg-language="Spanish" group-title="Entertainment",Maxivisión TV [1080p]
+#EXTINF:-1 tvg-id="MaxivisionTV.gt@SD" tvg-name="Maxivisión TV" tvg-logo="https://i.imgur.com/UC8WrEN.jpg" tvg-country="GT" tvg-language="Spanish" group-title="Entertainment",Maxivisión TV [720p]
 https://video03.logicahost.com.br/maxivisiontv/maxivisiontv/playlist.m3u8
 #EXTINF:-1 tvg-id="NimTV.gt@SD" tvg-name="Nim TV" tvg-logo="https://i.imgur.com/mBNOSzl.png" tvg-country="GT" tvg-language="Spanish" group-title="General",Nim TV
 https://cdn.streamhispanatv.net:3210/live/nimtvgtlive.m3u8
-#EXTINF:-1 tvg-id="PenielKY.gt@SD" tvg-name="Peniel Kids & Young" tvg-logo="https://i.imgur.com/YtPRKmS.png" tvg-country="GT" tvg-language="Spanish" group-title="Religious",Peniel Kids & Young [480p]
+#EXTINF:-1 tvg-id="PenielKY.gt@SD" tvg-name="Peniel K&Y" tvg-logo="https://i.imgur.com/YtPRKmS.png" tvg-country="GT" tvg-language="Spanish" group-title="Religious",Peniel K&Y [480p]
 https://s.emisoras.tv:8081/penielkids/index.m3u8
 #EXTINF:-1 tvg-id="PenielMusical.gt@SD" tvg-name="Peniel Musical" tvg-logo="https://i.imgur.com/IFQbGEf.png" tvg-country="GT" tvg-language="Spanish" group-title="Religious",Peniel Musical [480p]
 https://s.emisoras.tv:8081/penielmusical/index.m3u8
@@ -65,8 +69,6 @@ https://cdn.streamhispanatv.net:3390/live/sastvgtlive.m3u8
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20como%20Gecko%29%20Chrome&Referer=https%3A%2F%2Fwww.facebook.com%2FSiltv32
 #EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20como%20Gecko%29%20Chrome&Referer=https%3A%2F%2Fwww.facebook.com%2FSiltv32
 https://183.giatvcdn.com/giatv/giatv-SilTvOnline/SilTvOnline/playlist.m3u8
-#EXTINF:-1 tvg-id="SolTV.gt@SD" tvg-name="Sol TV" tvg-logo="https://i.ibb.co/YXYv8sf/logo-soltv2.png" tvg-country="GT" tvg-language="Spanish" group-title="General",Sol TV
-https://cdn.streamhispanatv.net:3409/live/soltvlive.m3u8
 #EXTINF:-1 tvg-id="Telecosta.gt@SD" tvg-name="Telecosta" tvg-logo="https://www.telecostaescuintla.com/gallery_gen/f57408fa00aca6d969248be4b56b48e6.png" tvg-country="GT" tvg-language="Spanish" group-title="Unclassified",Telecosta
 https://tv91.hostingnuclear.com:19360/telecosta/telecosta.m3u8
 #EXTINF:-1 tvg-id="TVFlorencia.gt@SD" tvg-name="TV Florencia" tvg-logo="https://i.imgur.com/jsbwnRb.png" tvg-country="GT" tvg-language="Spanish" group-title="General",TV Florencia

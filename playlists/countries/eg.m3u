@@ -21,5 +21,11 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d4724
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8
 #EXTINF:-1 tvg-id="MBCMasr.eg@SD" tvg-name="MBC Masr [Mirror 2]" tvg-logo="https://i.imgur.com/o2elx0u.png" tvg-country="EG" tvg-language="Arabic" group-title="General",MBC Masr [Mirror 2] [480p]
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mbc_masr/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="NileDrama.eg@SD" tvg-name="Nile Drama" tvg-logo="https://i.imgur.com/FasJFMM.png" tvg-country="EG" tvg-language="Arabic" group-title="Movies",Nile Drama [480p]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/109.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://entv.dz/
+#EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%20Win64%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%20like%20Gecko%29%20Chrome%2F109.0.0.0%20Safari%2F537.36&Referer=https%3A%2F%2Fentv.dz%2F
+#EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%20Win64%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%20like%20Gecko%29%20Chrome%2F109.0.0.0%20Safari%2F537.36&Referer=https%3A%2F%2Fentv.dz%2F
+http://185.9.2.18/chid_352/index.m3u8
 #EXTINF:-1 tvg-id="WatanTV.eg@SD" tvg-name="Watan TV" tvg-logo="https://i.imgur.com/pZyKaUH.png" tvg-country="EG" tvg-language="Arabic" group-title="General",Watan TV [1080p]
 https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8
