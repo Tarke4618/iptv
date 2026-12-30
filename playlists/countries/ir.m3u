@@ -1,10 +1,14 @@
 #EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz"
 #EXTINF:-1 tvg-id="247BoxTV.ir@SD" tvg-name="247 Box TV" tvg-logo="https://i.imgur.com/t5AUthL.png" tvg-country="IR" tvg-language="Persian" group-title="Entertainment",247 Box TV
 https://hls.247box.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="AFNTV.ir@SD" tvg-name="AFN TV" tvg-logo="https://i.imgur.com/LctanF8.png" tvg-country="IR" tvg-language="Persian" group-title="Music",AFN TV [720p]
+https://bozztv.com/1gbw5/tintv2/tintv2/playlist.m3u8
 #EXTINF:-1 tvg-id="AfraFilm.ir@SD" tvg-name="Afra Film" tvg-logo="" tvg-country="IR" tvg-language="Persian" group-title="Movies",Afra Film
 https://afrafhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="AlWilayah.ir@SD" tvg-name="Al Wilayah" tvg-logo="https://i.imgur.com/OI1HQv5.png" tvg-country="IR" tvg-language="Arabic" group-title="Religious",Al Wilayah
 https://nl.livekadeh.com/hls2/alwilayah_tv.m3u8
+#EXTINF:-1 tvg-id="AlalamNewsChannel.ir" tvg-name="Al-Alam News Network Ⓢ" tvg-logo="https://i.imgur.com/UbD0Ndr.png" tvg-country="IR" tvg-language="English" group-title="Iran",Al-Alam News Network Ⓢ [480p]
+https://live2.alalam.ir/alalam.m3u8
 #EXTINF:-1 tvg-id="AraxTV.ir@SD" tvg-name="Arax TV" tvg-logo="" tvg-country="IR" tvg-language="Persian" group-title="Unclassified",Arax TV
 https://araxhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ArkoTV.ir@SD" tvg-name="Arko TV" tvg-logo="" tvg-country="IR" tvg-language="Persian" group-title="Unclassified",Arko TV
@@ -21,6 +25,8 @@ https://avaserieshls.wns.live/hls/stream.m3u8
 https://cafefhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ClassicTV.ir@SD" tvg-name="Classic TV" tvg-logo="" tvg-country="IR" tvg-language="Persian" group-title="Classic",Classic TV
 https://clshls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="DatisTV.ir" tvg-name="Datis TV" tvg-logo="" tvg-country="IR" tvg-language="Persian" group-title="Unclassified",Datis TV
+https://dathls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="DejTV.ir@SD" tvg-name="Dej TV" tvg-logo="" tvg-country="IR" tvg-language="Persian" group-title="Unclassified",Dej TV
 https://rdejhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="FX2.ir@SD" tvg-name="FX TV 2" tvg-logo="" tvg-country="IR" tvg-language="Persian" group-title="Entertainment",FX TV 2
@@ -43,6 +49,10 @@ http://fa.imamhossaintv.com/live/ih1.m3u8
 http://iran620.com:1935/live/IranJewishTv/playlist.m3u8
 #EXTINF:-1 tvg-id="IRINN.ir" tvg-name="IRINN" tvg-logo="https://i.imgur.com/7HL4joq.png" tvg-country="IR" tvg-language="Persian" group-title="Iran",IRINN [480p]
 http://185.9.2.18/chid_926/index.m3u8
+#EXTINF:-1 tvg-id="MetaFilmTV.ir@SD" tvg-name="Meta Film TV" tvg-logo="" tvg-country="IR" tvg-language="Persian" group-title="Movies",Meta Film TV
+https://metafilmhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="MihanTV.ir@SD" tvg-name="Mihan TV" tvg-logo="https://i.imgur.com/XEMsM7w.png" tvg-country="IR" tvg-language="Persian" group-title="News",Mihan TV [1080p]
+https://iptv.mihantv.com/mihantv/playlist.m3u8
 #EXTINF:-1 tvg-id="OXIRTV.ir@SD" tvg-name="OXIR TV" tvg-logo="https://i.imgur.com/MGMhUDx.png" tvg-country="IR" tvg-language="Persian" group-title="Entertainment",OXIR TV
 https://hls.oxir.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="PayvandTV.ir@SD" tvg-name="Payvand TV" tvg-logo="https://i.imgur.com/o2Ww77N.png" tvg-country="IR" tvg-language="Persian" group-title="Religious",Payvand TV [720p]
@@ -56,12 +66,16 @@ https://cloud.odysee.live/content/26bcbcc342a5b143578f27dbfaf000201f06e417/maste
 https://live.presstv.co.uk/hls/presstv.m3u8
 #EXTINF:-1 tvg-id="PressTVFrench.ir@SD" tvg-name="Press TV French" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Press_TV_logo.svg/960px-Press_TV_logo.svg.png" tvg-country="IR" tvg-language="French" group-title="News",Press TV French
 https://live4.presstv.ir/live/smil:presstvfr.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="SL1.ir@SD" tvg-name="SL 1" tvg-logo="https://i.imgur.com/n9cuM2W.jpg" tvg-country="IR" tvg-language="Persian" group-title="Movies",SL 1
+https://slonehls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="SL2.ir@SD" tvg-name="SL 2" tvg-logo="https://i.imgur.com/BVuUx5R.jpg" tvg-country="IR" tvg-language="Persian" group-title="Movies",SL 2
 https://sltwohls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="T2TV.ir@SD" tvg-name="T2 TV" tvg-logo="https://i.imgur.com/Wu8MBb7.png" tvg-country="IR" tvg-language="Persian" group-title="Music",T2 TV
 https://t2hls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="TBNNejatTV.ir@SD" tvg-name="TBN Nejat TV" tvg-logo="https://i.imgur.com/e4WffQA.png" tvg-country="IR" tvg-language="Persian" group-title="Unclassified",TBN Nejat TV
 https://hls.nejat.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="TVITN.ir@SD" tvg-name="TV ITN" tvg-logo="https://i.imgur.com/U4sKHWy.png" tvg-country="IR" tvg-language="Persian" group-title="Entertainment",TV ITN
+https://itnhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="YourTimeTV.ir@SD" tvg-name="YourTime TV" tvg-logo="https://i.imgur.com/X38vWJ1.png" tvg-country="IR" tvg-language="Persian" group-title="Entertainment",YourTime TV [1080p]
 https://live.yourtime.tv/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ZedTV.ir@SD" tvg-name="Zed TV" tvg-logo="" tvg-country="IR" tvg-language="Persian" group-title="Unclassified",Zed TV

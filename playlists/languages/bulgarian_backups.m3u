@@ -18,10 +18,16 @@ https://shift03.isp.bg/BNT3_HD/index.m3u8
 https://shift03.isp.bg/BNT4_HD/index.m3u8
 #EXTINF:-1 tvg-id="bTV.bg@SD" tvg-name="bTV" tvg-logo="https://i.imgur.com/l47z7gw.png" tvg-country="BG" tvg-language="Bulgarian" group-title="General",bTV [480p]
 http://85.11.189.178:8080/bTV/index.m3u8
+#EXTINF:-1 tvg-id="ChassePeche.fr@SD" tvg-name="Chasse & Peche" tvg-logo="https://i.imgur.com/ZIS2ZQ1.png" tvg-country="FR" tvg-language="Bulgarian" group-title="Outdoor",Chasse & Peche [480p]
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="CityTV.bg@SD" tvg-name="City TV" tvg-logo="https://i.imgur.com/mFL452f.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Music",City TV [1080p]
+https://tv.city.bg/play/tshls/citytv/index.m3u8
 #EXTINF:-1 tvg-id="CodeFashionTV.bg@SD" tvg-name="Code Fashion TV" tvg-logo="https://i.imgur.com/mVc2g64.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Lifestyle",Code Fashion TV [1080p]
 https://cdn2.invivo.bg/Codefashion_5500/index.m3u8
 #EXTINF:-1 tvg-id="CodeHealthTV.bg@SD" tvg-name="Code Health TV" tvg-logo="https://i.imgur.com/NXBMzGV.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Lifestyle",Code Health TV [1080p]
 https://cdn2.invivo.bg/codehealth_test/index.m3u8
+#EXTINF:-1 tvg-id="DiemaSport.bg@SD" tvg-name="Diema Sport" tvg-logo="https://i.imgur.com/NFsWTVp.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Sports",Diema Sport [1080p]
+https://cdn.bulgariatv.workers.dev/diemasport.m3u8
 #EXTINF:-1 tvg-id="DSTV.bg@SD" tvg-name="DSTV" tvg-logo="https://i.imgur.com/YMgzzkf.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Music",DSTV
 http://46.249.95.140:8081/hls/data.m3u8
 #EXTINF:-1 tvg-id="filmbox.one.ukraine.baltics" tvg-name="FILMBOX+ One Ukraine & Baltics" tvg-logo="" tvg-country="PL" tvg-language="Bulgarian" group-title="Movies",FILMBOX+ One Ukraine & Baltics [480p]
@@ -43,6 +49,8 @@ https://shift03.isp.bg/MovieStar/index.m3u8
 http://78.130.149.196:1935/live/pptv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="RMTV.bg@SD" tvg-name="RMTV" tvg-logo="https://rmtv.bg/img/logo.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Unclassified",RMTV
 https://transcoder1.bitcare.eu/streaming/rimextv/rmtv.m3u8
+#EXTINF:-1 tvg-id="TheVoice.bg@SD" tvg-name="The Voice TV" tvg-logo="https://i.imgur.com/OoJSmoj.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Music",The Voice TV [720p]
+https://bss1.neterra.tv/thevoice/thevoice.m3u8
 #EXTINF:-1 tvg-id="ThisisBulgariaHD.bg@SD" tvg-name="This is Bulgaria HD" tvg-logo="https://i.imgur.com/062jkXw.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Entertainment",This is Bulgaria HD [1080p]
 https://streamer103.neterra.tv/thisisbulgaria/live.m3u8
 #EXTINF:-1 tvg-id="TiankovFolk.bg@SD" tvg-name="Tiankov Folk" tvg-logo="https://i.imgur.com/VKY4q64.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Music",Tiankov Folk [480p]
