@@ -11,10 +11,6 @@ https://streamtv.as3sport.online:3394/hybrid/play.m3u8
 https://cloud.fastchannel.es/manifiest/hls/prog9/btatv.m3u8
 #EXTINF:-1 tvg-id="CanalCdelZulia.ve@HD" tvg-name="Canal C del Zulia" tvg-logo="https://i.imgur.com/ew44KOZ.png" tvg-country="VE" tvg-language="Spanish" group-title="General",Canal C del Zulia
 https://183.giatvcdn.com/ssh101/ssh101/canalczulia/chunks.m3u8
-#EXTINF:-1 tvg-id="CanalCdelZulia.ve" tvg-name="Canal C del Zulia [Mirror 2]" tvg-logo="https://i.imgur.com/ew44KOZ.png" tvg-country="VE" tvg-language="Spanish" group-title="General",Canal C del Zulia [Mirror 2]
-https://calm-forest-3478.cristianbracho904.workers.dev/master.m3u8
-#EXTINF:-1 tvg-id="CanalDiplomatico.ve@SD" tvg-name="Canal Diplomatico" tvg-logo="https://i.ibb.co/34vsSzS/1439-Canal-Diplomatico.png" tvg-country="VE" tvg-language="Spanish" group-title="Culture",Canal Diplomatico
-https://master.myplaytv.com:2020/hls/canaldiplomatico/canaldiplomatico.m3u8
 #EXTINF:-1 tvg-id="CanalI.ve@SD" tvg-name="Canal I" tvg-logo="https://i.imgur.com/vKfOavW.png" tvg-country="VE" tvg-language="Spanish" group-title="News",Canal I [720p]
 https://streaming.canal-i.com/canal-i/live/master.m3u8
 #EXTINF:-1 tvg-id="CatatumboTV.ve@SD" tvg-name="Catatumbo TV" tvg-logo="https://i.imgur.com/LBI2la0.png" tvg-country="VE" tvg-language="Spanish" group-title="General",Catatumbo TV
@@ -33,6 +29,8 @@ https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.m3u8
 http://200.59.191.177:8000/play/a0lh/index.m3u8
 #EXTINF:-1 tvg-id="Globovision.ve" tvg-name="Globovision [Mirror 3]" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/47/Globovisi%C3%B3n_logo_2013.png" tvg-country="VE" tvg-language="Spanish" group-title="Venezuela",Globovision [Mirror 3]
 http://181.78.8.199:8000/play/a09k/index.m3u8
+#EXTINF:-1 tvg-id="GuaroTV.ve@SD" tvg-name="Guaro TV" tvg-logo="https://i.ibb.co/LN92K6h/IMG-20230705-154347.jpg" tvg-country="VE" tvg-language="Spanish" group-title="Entertainment",Guaro TV
+https://stream.guarotv.net:3592/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="InterTV.ve@SD" tvg-name="interTV" tvg-logo="https://i.ibb.co/HG2DM8G/IMG-20230705-153952.jpg" tvg-country="VE" tvg-language="Spanish" group-title="Entertainment",interTV
 https://streamtv.intervenhosting.net:3439/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="IslaTV.ve@SD" tvg-name="Isla TV" tvg-logo="https://i.imgur.com/l11Ixhi.jpeg" tvg-country="VE" tvg-language="Spanish" group-title="General",Isla TV [720p]
@@ -61,8 +59,6 @@ https://vcp.myplaytv.com/glowtv/glowtv/playlist.m3u8
 https://streamtv.intervenhosting.net:3789/live/portutvlive.m3u8
 #EXTINF:-1 tvg-id="PromarTV.ve@SD" tvg-name="PromarTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9f/Promar_Television.png" tvg-country="VE" tvg-language="Spanish" group-title="General",PromarTV [480p]
 https://vcp.myplaytv.com/promar/promar/playlist.m3u8
-#EXTINF:-1 tvg-id="PromarTV.ve@SD" tvg-name="PromarTV [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9f/Promar_Television.png" tvg-country="VE" tvg-language="Spanish" group-title="General",PromarTV [Mirror 2] [480p]
-http://vcp1.myplaytv.com:1935/promar/promar/playlist.m3u8
 #EXTINF:-1 tvg-id="ReformaTV.ve@SD" tvg-name="Reforma TV" tvg-logo="https://i.imgur.com/iZMDddR.png" tvg-country="VE" tvg-language="Spanish" group-title="Religious",Reforma TV [1080p]
 https://5bf8041cb3fed.streamlock.net/ReformaTV/ReformaTV/playlist.m3u8
 #EXTINF:-1 tvg-id="ShowVenTV.ve@SD" tvg-name="ShowVen TV" tvg-logo="https://i.imgur.com/AJIN8Dc.png" tvg-country="VE" tvg-language="Spanish" group-title="Culture;Music",ShowVen TV
@@ -77,6 +73,11 @@ https://rtmp.tamtv.com.ve/tmp_hls/stream/index.m3u8
 http://45.173.198.59:8080/hls/nginx3.m3u8?tla=
 #EXTINF:-1 tvg-id="Telecentro.ve@SD" tvg-name="Telecentro" tvg-logo="https://i.imgur.com/QtRNfaj.png" tvg-country="VE" tvg-language="Spanish" group-title="General",Telecentro
 https://streamtv.intervenhosting.net:3531/live/telecentrovelive.m3u8
+#EXTINF:-1 tvg-id="Teleguarico.ve@SD" tvg-name="Teleguarico" tvg-logo="https://i.imgur.com/omZQfq0.jpeg" tvg-country="VE" tvg-language="Spanish" group-title="General",Teleguarico [720p]
+#EXTVLCOPT:http-referrer=https://teleguarico.com/
+#EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Fteleguarico.com%2F
+#EXTKODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Fteleguarico.com%2F
+https://streaming5.globalhostla.com/rtplive/teleguarico/playlist.m3u8
 #EXTINF:-1 tvg-id="Telesur.ve@SD" tvg-name="Telesur" tvg-logo="https://i.imgur.com/P50VjRX.png" tvg-country="VE" tvg-language="Spanish" group-title="News",Telesur [720p]
 https://streaming.onnethn.com/TELESUR/playlist.m3u8
 #EXTINF:-1 tvg-id="Telesur.ve@SD" tvg-name="Telesur [Mirror 2]" tvg-logo="https://i.imgur.com/P50VjRX.png" tvg-country="VE" tvg-language="Spanish" group-title="News",Telesur [Mirror 2]
@@ -87,6 +88,8 @@ https://mblenmain01.telesur.ultrabase.net/mblivev3/480p/playlist.m3u8
 https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/playlist.m3u8
 #EXTINF:-1 tvg-id="Telesur.ve@HD" tvg-name="Telesur HD" tvg-logo="https://i.imgur.com/P50VjRX.png" tvg-country="VE" tvg-language="English" group-title="News",Telesur HD [1080p]
 https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
+#EXTINF:-1 tvg-id="Telesur.ve@SD" tvg-name="Telesur HD [Mirror 2]" tvg-logo="https://i.imgur.com/P50VjRX.png" tvg-country="VE" tvg-language="English" group-title="News",Telesur HD [Mirror 2]
+https://mblesmain01.telesur.ultrabase.net/mbliveMain/480p/playlist.m3u8
 #EXTINF:-1 tvg-id="Televen.ve@SD" tvg-name="Televen" tvg-logo="https://i.imgur.com/cxvkUvK.png" tvg-country="VE" tvg-language="Spanish" group-title="General",Televen
 http://200.59.191.177:8000/play/a00k/index.m3u8
 #EXTINF:-1 tvg-id="Televen.ve@SD" tvg-name="Televen [Mirror 2]" tvg-logo="https://i.imgur.com/cxvkUvK.png" tvg-country="VE" tvg-language="Spanish" group-title="General",Televen [Mirror 2]
@@ -95,8 +98,6 @@ http://186.33.57.100:8000/play/a2pz/index.m3u8
 http://38.134.250.110:8000/play/a02i/index.m3u8
 #EXTINF:-1 tvg-id="TelevisoradeOriente.ve@SD" tvg-name="Televisora de Oriente" tvg-logo="https://i.imgur.com/wFC6Xxq.png" tvg-country="VE" tvg-language="Spanish" group-title="General",Televisora de Oriente
 https://cloud.fastchannel.es/manifiest/hls/prog9/tvo.m3u8
-#EXTINF:-1 tvg-id="TRT.ve@SD" tvg-name="TRT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/67/Canal_trt_logo.PNG" tvg-country="VE" tvg-language="Spanish" group-title="General",TRT [720p]
-https://vcp12.myplaytv.com/trt/trt/playlist.m3u8
 #EXTINF:-1 tvg-id="TuTV.ve@SD" tvg-name="Tu TV" tvg-logo="https://i.imgur.com/OBEmXQF.png" tvg-country="VE" tvg-language="Spanish" group-title="General",Tu TV [720p]
 https://astl-mainstr.qvixsolutions.com/asltvtu_ext/index.m3u8
 #EXTINF:-1 tvg-id="TVFamilia.ve@SD" tvg-name="TV Familia" tvg-logo="https://i.imgur.com/A3bU5e7.png" tvg-country="VE" tvg-language="Spanish" group-title="Family",TV Familia [480p]
@@ -107,8 +108,8 @@ http://200.59.191.177:8000/play/a0le/index.m3u8
 https://live.teve.pro/live/tvoasis/index.m3u8
 #EXTINF:-1 tvg-id="TVes.ve@SD" tvg-name="TVes" tvg-logo="https://i.imgur.com/QX5DVUB.png" tvg-country="VE" tvg-language="Spanish" group-title="General",TVes
 http://45.226.205.96:48000/play/a0dn/index.m3u8
-#EXTINF:-1 tvg-id="TVS.ve@SD" tvg-name="TVS" tvg-logo="https://i.imgur.com/J8ztiAN.png" tvg-country="VE" tvg-language="Spanish" group-title="General",TVS [1080p]
-https://vcp10.myplaytv.com/tvs/tvs/playlist.m3u8
+#EXTINF:-1 tvg-id="TVMparati.ve@SD" tvg-name="TVM para ti" tvg-logo="https://intervenhosting.net/imagenes/tvmparati.jpg" tvg-country="VE" tvg-language="Spanish" group-title="General",TVM para ti
+https://streamtv.intervenhosting.net:3529/live/tvmparatilive.m3u8
 #EXTINF:-1 tvg-id="UN24.ve@SD" tvg-name="UN24" tvg-logo="https://i.imgur.com/nGJlulj.png" tvg-country="VE" tvg-language="Spanish" group-title="News",UN24 [720p]
 #EXTVLCOPT:http-referrer=https://un24.tv/
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Fun24.tv%2F
@@ -122,6 +123,8 @@ https://59d39900ebfb8.streamlock.net/valetv_480/valetv_480/playlist.m3u8
 http://200.59.191.177:8000/play/a0li/index.m3u8
 #EXTINF:-1 tvg-id="Venevision.ve@SD" tvg-name="Venevision [Mirror 2]" tvg-logo="https://i.imgur.com/gm1m8hW.png" tvg-country="VE" tvg-language="Spanish" group-title="General",Venevision [Mirror 2]
 http://181.78.8.199:8000/play/a0if/index.m3u8
+#EXTINF:-1 tvg-id="VenevisionInternacional.ve@SD" tvg-name="Venevisión Internacional" tvg-logo="https://i.imgur.com/vtGED07.jpg" tvg-country="VE" tvg-language="Spanish" group-title="General",Venevisión Internacional [1080p]
+https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-bd43-79afe715e1b3.m3u8
 #EXTINF:-1 tvg-id="VenezolanadeTelevision.ve@SD" tvg-name="Venezolana de Television" tvg-logo="https://i.imgur.com/FeRTDqz.png" tvg-country="VE" tvg-language="Spanish" group-title="General",Venezolana de Television
 http://200.59.191.177:8000/play/a0l5/index.m3u8
 #EXTINF:-1 tvg-id="VepacoTV.ve@SD" tvg-name="Vepaco TV" tvg-logo="https://i.imgur.com/0bqJksL.png" tvg-country="VE" tvg-language="Spanish" group-title="General",Vepaco TV
@@ -130,5 +133,5 @@ https://cloud.fastchannel.es/manifiest/hls/prog9/vepacotv.m3u8
 http://200.59.191.177:8000/play/a0l6/index.m3u8
 #EXTINF:-1 tvg-id="WataVision.ve@SD" tvg-name="Wata Vision" tvg-logo="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/6957c378f20b5c77b1942a25/240b9ab5a_IMG_1222.jpeg" tvg-country="VE" tvg-language="Spanish" group-title="General",Wata Vision
 https://183.giatvcdn.com/giatv/giatv-watavision/watavision/chunks.m3u8
-#EXTINF:-1 tvg-id="ZutTV.ve" tvg-name="Zut Tv" tvg-logo="https://image-cdn.metaxplay.tv/cmsMediaImage/202409/12927_720p_f_16x9.webp?v=1725347126" tvg-country="VE" tvg-language="Spanish" group-title="AR | Classics",Zut Tv
+#EXTINF:-1 tvg-id="ZutTV.ve" tvg-name="Zut Tv" tvg-logo="https://image-cdn.metaxplay.tv/cmsMediaImage/202409/12927_720p_f_16x9.webp?v=1725347126" tvg-country="VE" tvg-language="Spanish" group-title="AR | Classics",Zut Tv [1080p]
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=66d13b9f7d8040a397042029&AV_CHANNEL_NAME=ZUT-TV&AV_CONTENT_LANGUAGE=es&AV_CONTENT_RATING=TV-PG&cb=MX_CACHEBUSTER&AV_APPPKGNAME=MX_APP_BUNDLE&AV_APPNAME=MX_APP_NAME&AV_APPSTOREURL=MX_APP_STORE_URL&AV_WIDTH=MX_WIDTH&AV_HEIGHT=MX_HEIGHT&AV_LANGUAGE=MX_DEVICE_LANGUAGE&AV_IFA_TYPE=MX_IFA_TYPE&AV_CATEGORY=IAB1-6&AV_TITLE=ZUT-TV&AV_EPISODE=MX_CONTENT_EPISODE&AV_CONTENT_GENRE=Classics&AV_GDPR=MX_GDPR&AV_CONSENT=MX_CONSENT&AV_COPPA=MX_COPPA&AV_IDFA=MX_IFA&AV_CCPA=MX_US_PRIVACY&AV_CONTENT_CHANNEL=ZUT-TV&AV_CUSTOM17=Google--520678__86__12927__0__0__0____MP&AV_CUSTOM18=MX_GIVN&AV_CUSTOM19=pn%3D2v2lTwj4%26context%3Dmid-12927
