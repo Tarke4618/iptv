@@ -9,6 +9,8 @@ https://canalsur.streamseguro.com/hls/canalsur-master.m3u8
 https://cloud37.ecuatel.com/ciracutv/live/manifest.m3u8
 #EXTINF:-1 tvg-id="EcotelTV.ec@SD" tvg-name="Ecotel TV" tvg-logo="https://i.imgur.com/pVlZUSV.png" tvg-country="EC" tvg-language="Spanish" group-title="News",Ecotel TV
 https://ecoteltv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8
+#EXTINF:-1 tvg-id="EcuaStereoRadioTV.ec@SD" tvg-name="Ecua Stereo Radio TV" tvg-logo="https://i.imgur.com/tnFZY5O.png" tvg-country="EC" tvg-language="Spanish" group-title="Music",Ecua Stereo Radio TV
+https://video.misistemareseller.com:3027/live/ecuastereotvlive.m3u8
 #EXTINF:-1 tvg-id="EcuadorTV.ec@SD" tvg-name="Ecuador TV" tvg-logo="https://i.imgur.com/hj6EYwe.png" tvg-country="EC" tvg-language="Spanish" group-title="General",Ecuador TV
 https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8
 #EXTINF:-1 tvg-id="EcuadorTV.ec@SD" tvg-name="Ecuador TV [Mirror 2]" tvg-logo="https://i.imgur.com/hj6EYwe.png" tvg-country="EC" tvg-language="Spanish" group-title="General",Ecuador TV [Mirror 2]
@@ -19,10 +21,10 @@ https://redirector.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/e
 http://186.33.57.100:8000/play/a2cl/index.m3u8
 #EXTINF:-1 tvg-id="Ecuavisa.ec@Guayaquil" tvg-name="Ecuavisa Guayaquil" tvg-logo="https://i.imgur.com/Hl5wowk.png" tvg-country="EC" tvg-language="Spanish" group-title="General",Ecuavisa Guayaquil [1080p]
 https://dai.google.com/linear/hls/event/GyPkTVDZSXGhpOvxPK7m2g/master.m3u8
-#EXTINF:-1 tvg-id="1567" tvg-name="Ecuavisa | EC" tvg-logo="https://cdn.m3u.cl/logo/1567_Ecuavisa.png" tvg-country="EC" tvg-language="Spanish" group-title="Unclassified",Ecuavisa | EC [1080p]
-https://origin.dpsgo.com/ssai/event/GyPkTVDZSXGhpOvxPK7m2g/master.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="1324" tvg-name="Ecuavisa | EC [Mirror 2]" tvg-logo="https://cdn.m3u.cl/logo/1324_Ecuavisa.png" tvg-country="EC" tvg-language="Spanish" group-title="Unclassified",Ecuavisa | EC [Mirror 2] [1080p]
+#EXTINF:-1 tvg-id="1324" tvg-name="Ecuavisa | EC" tvg-logo="https://cdn.m3u.cl/logo/1324_Ecuavisa.png" tvg-country="EC" tvg-language="Spanish" group-title="Unclassified",Ecuavisa | EC [1080p]
 https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa.smil/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-id="1567" tvg-name="Ecuavisa | EC [Mirror 2]" tvg-logo="https://cdn.m3u.cl/logo/1567_Ecuavisa.png" tvg-country="EC" tvg-language="Spanish" group-title="Unclassified",Ecuavisa | EC [Mirror 2] [1080p]
+https://origin.dpsgo.com/ssai/event/GyPkTVDZSXGhpOvxPK7m2g/master.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="EducaTV.ec@SD" tvg-name="Educa TV" tvg-logo="https://i.imgur.com/nDRVsIc.png" tvg-country="EC" tvg-language="Spanish" group-title="Education",Educa TV [720p]
 https://avm.ecuamedia.net/educatv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="ElCanaldelFutbol.ec@SD" tvg-name="El Canal del Futbol" tvg-logo="https://i.imgur.com/Wj5ZaJw.png" tvg-country="EC" tvg-language="Spanish" group-title="Sports",El Canal del Futbol
@@ -30,12 +32,12 @@ http://186.33.57.100:8000/play/a2bk/index.m3u8
 #EXTINF:-1 tvg-id="ElSolNetworkTV.ec@SD" tvg-name="El Sol Network TV" tvg-logo="https://i.imgur.com/TIH3zlP.png" tvg-country="EC" tvg-language="Spanish" group-title="Music",El Sol Network TV
 https://streamtv.wnetwork.app/elsolnetworktv.m3u8
 #EXTINF:-1 tvg-id="Gamavision.ec@SD" tvg-name="Gamavision" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/94/Gamavisi%C3%B3n2018new.png" tvg-country="EC" tvg-language="Spanish" group-title="General",Gamavision
-http://186.33.57.100:8000/play/a19i/index.m3u8
-#EXTINF:-1 tvg-id="Gamavision.ec@SD" tvg-name="Gamavision [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/94/Gamavisi%C3%B3n2018new.png" tvg-country="EC" tvg-language="Spanish" group-title="General",Gamavision [Mirror 2]
 http://181.78.211.244:8000/play/a0a2/index.m3u8
+#EXTINF:-1 tvg-id="Gamavision.ec@SD" tvg-name="Gamavision [Mirror 2]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/94/Gamavisi%C3%B3n2018new.png" tvg-country="EC" tvg-language="Spanish" group-title="General",Gamavision [Mirror 2]
+http://186.33.57.100:8000/play/a19i/index.m3u8
 #EXTINF:-1 tvg-id="HechosEcuador.ec@SD" tvg-name="Hechos Ecuador" tvg-logo="https://i.imgur.com/koMQZNX.png" tvg-country="EC" tvg-language="Spanish" group-title="General",Hechos Ecuador
 https://online.hechosecuador.com:5443/WebRTCApp/streams/hechosecuador.m3u8
-#EXTINF:-1 tvg-id="IeanJesusEcuador.ec@SD" tvg-name="IeanJesus Ecuador" tvg-logo="https://i.imgur.com/TyckDSV.png" tvg-country="EC" tvg-language="Spanish" group-title="Religious",IeanJesus Ecuador [720p]
+#EXTINF:-1 tvg-id="IeanJesusEcuador.ec@SD" tvg-name="IeanJesus Ecuador" tvg-logo="https://i.imgur.com/TyckDSV.png" tvg-country="EC" tvg-language="Spanish" group-title="Religious",IeanJesus Ecuador [480p]
 https://cloud37.ecuatel.com/iglesia2020/Stream1/playlist.m3u8
 #EXTINF:-1 tvg-id="InfinitaTV.ec@SD" tvg-name="Infinita TV" tvg-logo="https://i.imgur.com/1nHxdkR.png" tvg-country="EC" tvg-language="Spanish" group-title="Music",Infinita TV
 https://s2.tvdatta.com:3753/hybrid/play.m3u8
@@ -72,7 +74,7 @@ https://stream.oromar.tv/hls/oromartv_hi/index.m3u8
 https://stream.oromar.tv/hls/camriva/index.m3u8
 #EXTINF:-1 tvg-id="1323" tvg-name="Oromar | EC" tvg-logo="https://cdn.m3u.cl/logo/1323_Oromar.png" tvg-country="EC" tvg-language="Spanish" group-title="Unclassified",Oromar | EC
 https://streaming.oromartv.com/hls/oromartv_hi/index.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="PuruwaTV.ec@SD" tvg-name="Puruwa TV" tvg-logo="https://i.imgur.com/CYldC2R.png" tvg-country="EC" tvg-language="Spanish" group-title="General",Puruwa TV [720p]
+#EXTINF:-1 tvg-id="PuruwaTV.ec@SD" tvg-name="Puruwa TV" tvg-logo="https://i.imgur.com/CYldC2R.png" tvg-country="EC" tvg-language="Spanish" group-title="General",Puruwa TV
 https://live.tvcontrolcp.com:1936/puruwatv/puruwatv/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioAlegria985FM.ec@SD" tvg-name="Radio Alegria 98.5 FM" tvg-logo="https://i.imgur.com/N00aS3x.png" tvg-country="EC" tvg-language="Spanish" group-title="Music",Radio Alegria 98.5 FM
 https://video.compuwebecuador.com:3844/stream/play.m3u8
@@ -132,5 +134,9 @@ https://cdn.mycloudstream.io/hls/live/broadcast/uwcedjt2/index.m3u8
 http://186.33.57.100:8000/play/a19k/index.m3u8
 #EXTINF:-1 tvg-id="TvOro.ec@SD" tvg-name="TvOro" tvg-logo="https://i.imgur.com/9d02qUU.jpeg" tvg-country="EC" tvg-language="Spanish" group-title="General",TvOro [720p]
 http://45.187.0.19:9090/tvusa/index.m3u8
+#EXTINF:-1 tvg-id="UCSGTV.ec@SD" tvg-name="UCSG TV" tvg-logo="https://i.imgur.com/ligysaM.jpg" tvg-country="EC" tvg-language="Spanish" group-title="Education",UCSG TV [1080p]
+https://webcato.laouy.win/canal/index.m3u8
+#EXTINF:-1 tvg-id="UnsionTV.ec@SD" tvg-name="Unsion TV" tvg-logo="https://i.imgur.com/HQGBqGU.png" tvg-country="EC" tvg-language="Spanish" group-title="Unclassified",Unsion TV [1080p]
+http://provedores.unsion.tv:8081/srt/1/playlist.m3u8
 #EXTINF:-1 tvg-id="WuanPlus.ec@SD" tvg-name="Wuan+" tvg-logo="https://i.imgur.com/pJNx1za.png" tvg-country="EC" tvg-language="Spanish" group-title="General",Wuan+
 https://7.innovatestream.pe:19360/ecuadortest/ecuadortest.m3u8
