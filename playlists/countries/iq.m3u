@@ -1,7 +1,7 @@
 #EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz"
 #EXTINF:-1 tvg-id="ABNsat.iq@SD" tvg-name="ABNsat" tvg-logo="https://i.imgur.com/WhPlJzh.jpeg" tvg-country="IQ" tvg-language="Arabic" group-title="Religious",ABNsat
 https://mediaserver.abnvideos.com/streams/abnsat.m3u8
-#EXTINF:-1 tvg-id="AfarinTV.iq@SD" tvg-name="Afarin TV" tvg-logo="https://i.imgur.com/6MnXD7g.png" tvg-country="IQ" tvg-language="Kurdish" group-title="Kids",Afarin TV [1080p]
+#EXTINF:-1 tvg-id="AfarinTV.iq@SD" tvg-name="Afarin TV" tvg-logo="https://i.postimg.cc/QCRGLPBS/Afarin-Kids-200.png" tvg-country="IQ" tvg-language="Kurdish" group-title="Kids",Afarin TV [1080p]
 https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="AlIraqia.iq@SD" tvg-name="Al Iraqia" tvg-logo="https://i.imgur.com/8qQouTW.jpg" tvg-country="IQ" tvg-language="Arabic" group-title="General",Al Iraqia
 https://imn-live.esite-lab.com/hls/iraqia-general.m3u8
@@ -42,6 +42,8 @@ https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8
 https://ghaasiflu.online/Dijlah/index.m3u8
 #EXTINF:-1 tvg-id="Dijlah TV" tvg-name="Dijlah TV [Mirror 2]" tvg-logo="https://i.imgur.com/x5sxSVE.png" tvg-country="IQ" tvg-language="Arabic" group-title="IRAQ",Dijlah TV [Mirror 2]
 https://ghaasiflu.online/Dijlah/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="EmanTv.iq@HD" tvg-name="EmanTv" tvg-logo="https://i.imgur.com/QmgaPSi.png" tvg-country="IQ" tvg-language="Kurdish" group-title="Family",EmanTv [1080p]
+https://avr.host247.net/live/emantv/playlist.m3u8
 #EXTINF:-1 tvg-id="FarmodaTV.iq@HD" tvg-name="FarmodaTV" tvg-logo="https://i.imgur.com/x4KCQlH.png" tvg-country="IQ" tvg-language="Kurdish" group-title="Religious",FarmodaTV [1080p]
 https://avr.host247.net/live/FarmodaTV/playlist.m3u8
 #EXTINF:-1 tvg-id="ImamHusseinTV5.iq@SD" tvg-name="Imam Hussein TV 5" tvg-logo="https://i.imgur.com/Oq2Ve7C.png" tvg-country="IQ" tvg-language="Turkish" group-title="Religious",Imam Hussein TV 5 [720p]
@@ -64,12 +66,14 @@ http://ur.imamhossaintv.com/live/ih4.m3u8
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_040/Stream/playlist.m3u8
 #EXTINF:-1 tvg-id="IshtarTV.iq@SD" tvg-name="Ishtar TV" tvg-logo="https://i.imgur.com/qzApokm.png" tvg-country="IQ" tvg-language="Assyrian Neo-aramaic" group-title="Culture",Ishtar TV [1080p]
 https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8
-#EXTINF:-1 tvg-id="KarbalaDocumentary.iq@HD" tvg-name="Karbala Documentary" tvg-logo="https://www.karbala-tv.iq/documentary/static/img/logo.png" tvg-country="IQ" tvg-language="Arabic" group-title="Documentary",Karbala Documentary
+#EXTINF:-1 tvg-id="KarbalaDocumentary.iq@HD" tvg-name="Karbala Documentary" tvg-logo="https://www.karbala-tv.iq/documentary/static/img/logo.png" tvg-country="IQ" tvg-language="Arabic" group-title="Documentary;Religious",Karbala Documentary
 https://ktvlive.online/stream/hls/ch3.m3u8
 #EXTINF:-1 tvg-id="KurdChannel.iq@SD" tvg-name="Kurd Channel" tvg-logo="https://i.imgur.com/xPwzad9.png" tvg-country="IQ" tvg-language="Kurdish" group-title="Unclassified",Kurd Channel
 https://kurdchhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="Kurdistan24.iq@SD" tvg-name="Kurdistan 24" tvg-logo="https://i.imgur.com/9QWs2ms.png" tvg-country="IQ" tvg-language="Kurdish" group-title="News",Kurdistan 24 [1080p]
 https://hlspackager.akamaized.net/live/DB/K24/HLS/K24.m3u8
+#EXTINF:-1 tvg-id="KurdistanTV.iq@SD" tvg-name="Kurdistan TV" tvg-logo="https://i.imgur.com/mjQptpc.png" tvg-country="IQ" tvg-language="Kurdish" group-title="General",Kurdistan TV [1080p]
+https://5a3ed7a72ed4b.streamlock.net/live/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="Kurdsat.iq@SD" tvg-name="Kurdsat" tvg-logo="https://i.imgur.com/UAbSwYA.png" tvg-country="IQ" tvg-language="Kurdish" group-title="Entertainment",Kurdsat [1080p]
 https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8
 #EXTINF:-1 tvg-id="KurdsatNews.iq@SD" tvg-name="Kurdsat News" tvg-logo="https://i.imgur.com/F3XRwkt.png" tvg-country="IQ" tvg-language="Kurdish" group-title="News",Kurdsat News [1080p]
@@ -80,8 +84,6 @@ https://live.mahdawioun.tv/stream/mahdawioun/playlist.m3u8
 https://vmi747311.contaboserver.net/hls/livetv.m3u8
 #EXTINF:-1 tvg-id="MarjaeyatTVArabic.iq@SD" tvg-name="Marjaeyat TV Arabic" tvg-logo="https://i.imgur.com/LsYYkUI.png" tvg-country="IQ" tvg-language="Arabic" group-title="Religious",Marjaeyat TV Arabic [1080p]
 https://livefa.marjaeyattv.com/mtv_ar/playlist.m3u8
-#EXTINF:-1 tvg-id="MarjaeyatTVEnglish.iq@SD" tvg-name="Marjaeyat TV English" tvg-logo="https://i.imgur.com/Dvf61Jp.png" tvg-country="IQ" tvg-language="English" group-title="Religious",Marjaeyat TV English [1080p]
-https://livefa.marjaeyattv.com/mtv_en/playlist.m3u8
 #EXTINF:-1 tvg-id="MarjaeyatTVPersian.iq@SD" tvg-name="Marjaeyat TV Persian" tvg-logo="https://i.imgur.com/fCj05f0.png" tvg-country="IQ" tvg-language="Persian" group-title="Religious",Marjaeyat TV Persian [1080p]
 https://livefa.marjaeyattv.com/mtv_fa/playlist.m3u8
 #EXTINF:-1 tvg-id="MBCIraq.iq@SD" tvg-name="MBC Iraq" tvg-logo="https://i.imgur.com/D0LxiPE.png" tvg-country="IQ" tvg-language="Arabic" group-title="General",MBC Iraq [1080p]

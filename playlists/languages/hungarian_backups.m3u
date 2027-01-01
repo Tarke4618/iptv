@@ -170,11 +170,15 @@ http://88.212.7.14/live/test_m_5_hun_atk_1200/playlist.m3u8
 http://88.212.7.14/live/mozi/index.m3u8
 #EXTINF:-1 tvg-id="MakoiVarosiTelevizio.hu@SD" tvg-name="Makói Városi" tvg-logo="https://i.imgur.com/PF3BP4X.png" tvg-country="HU" tvg-language="Hungarian" group-title="General",Makói Városi
 http://makomedia.mikrohalo.hu/hls/makotv.m3u8
+#EXTINF:-1 tvg-id="MarosvasarhelyiRadioRomania.ro@SD" tvg-name="Marosvasarhelyi Radio Romania" tvg-logo="https://www.marosvasarhelyiradio.ro/wp-content/uploads/2019/03/radio-logo-white.svg" tvg-country="RO" tvg-language="Hungarian" group-title="Music",Marosvasarhelyi Radio Romania
+https://stream3.srr.ro/live/radio-muresm/playlist.m3u8
 #EXTINF:-1 tvg-id="Minimax.hu@SD" tvg-name="Minimax" tvg-logo="https://i.imgur.com/WWOlm1x.png" tvg-country="HU" tvg-language="Hungarian" group-title="Kids",Minimax
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F120.0.0.0%20Safari%2F537.36
 #EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F120.0.0.0%20Safari%2F537.36
 http://88.212.7.14/live/minimax_hun/index.m3u8
+#EXTINF:-1 tvg-id="MISATV.ro@Hungarian" tvg-name="MISA TV Hungarian" tvg-logo="https://i.imgur.com/2RxQNm6.png" tvg-country="RO" tvg-language="Hungarian" group-title="Religious",MISA TV Hungarian
+https://vidl.youniverse.name:5050/MSTV/hungarian_360p/playlist.m3u8
 #EXTINF:-1 tvg-id="MoziPlus.hu@SD" tvg-name="Mozi+" tvg-logo="https://i.imgur.com/LtCnPFJ.png" tvg-country="HU" tvg-language="Hungarian" group-title="Movies",Mozi+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
@@ -398,5 +402,3 @@ https://cloudfront44.lexanetwork.com:1344/freerelay/zegtv.sdp/playlist.m3u8
 #EXTKODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
 #EXTKODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F130.0.0.0%20Safari%2F537.36
 http://88.212.7.14/live/zenebutik/index.m3u8
-#EXTINF:-1 tvg-id="OzdiVarosiTV.hu@SD" tvg-name="Ózdi Városi TV" tvg-logo="https://i.imgur.com/t0Aq3UD.png" tvg-country="HU" tvg-language="Hungarian" group-title="General",Ózdi Városi TV
-http://stream.nmih.hu:7980/live.m3u8

@@ -1,6 +1,4 @@
 #EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz"
-#EXTINF:-1 tvg-language="English;Hindi;Tamil;Telugu" group-title="Multi-audio · Native players",Discovery Channel India · English, Hindi, Tamil, Telugu
-http://45.251.32.131:8096/DISCOVERY_HD/index.m3u8
 #EXTINF:-1 tvg-language="Hindi;English" group-title="Multi-audio · Native players",Sansad TV 2 HD · Hindi, English
 https://fta.ektv.in/live/298/master.m3u8
 #EXTINF:-1 tvg-language="English;Urdu;French;German;Arabic;Russian;Swedish;Spanish" group-title="Multi-audio · Native players",MTA2 Europe · English, Urdu, French, German, Arabic, Russian, Swedish, Spanish
@@ -35,12 +33,16 @@ https://streaming.onnethn.com/CINEMAX/playlist.m3u8
 https://streaming.onnethn.com/HGTV/index.m3u8
 #EXTINF:-1 tvg-language="English;Spanish" group-title="Multi-audio · Native players",History · English, Spanish
 https://streaming.onnethn.com/HISTORY_HD/playlist.m3u8
+#EXTINF:-1 tvg-language="English;Urdu;French;German;Arabic;Bengali" group-title="Multi-audio · Native players",MTA4 Africa · English, Urdu, French, German, Arabic, Bengali
+https://chlivemta.akamaized.net/hls/live/2010555/mtaafrica1/playlist.m3u8
+#EXTINF:-1 tvg-language="English;Urdu;French;German;Arabic;Bengali" group-title="Multi-audio · Native players",MTA5 Africa · English, Urdu, French, German, Arabic, Bengali
+https://chlivemta.akamaized.net/hls/live/2010555/mtaafrica2/playlist.m3u8
 #EXTINF:-1 tvg-language="Ukrainian;Russian" group-title="Multi-audio · Native players",PLUSPLUS HD · Ukrainian, Russian
 https://iptv.prosto.tv/ch066/index.m3u8
 #EXTINF:-1 tvg-language="English;Russian" group-title="Multi-audio · Native players",Sea TV · English, Russian
 https://iptv.prosto.tv/ch238/index.m3u8
-#EXTINF:-1 tvg-language="Kazakh;Russian" group-title="Multi-audio · Native players",Silk Way Cinema · Kazakh, Russian
-https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8
+#EXTINF:-1 tvg-language="Kannada;Tamil" group-title="Multi-audio · Native players",Sri Sankara · Kannada, Tamil
+https://mumt05.tangotv.in/87NeALx2SRISANKARA/index.m3u8
 #EXTINF:-1 tvg-language="English;Spanish" group-title="Multi-audio · Native players",Studio Universal Latin America Mexico · English, Spanish
 https://streaming.onnethn.com/STUDIO_UNIVERSAL_HD/playlist.m3u8
 #EXTINF:-1 tvg-language="English;Spanish" group-title="Multi-audio · Native players",TLC Latin America Mexico · English, Spanish
