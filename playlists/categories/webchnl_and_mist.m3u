@@ -1,16 +1,16 @@
 #EXTM3U url-tvg="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz" x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://i.mjh.nz/all/epg.xml.gz,https://dearbulut.github.io/iptv/epg/in.xml.gz,https://dearbulut.github.io/iptv/epg/ca.xml.gz"
 #EXTINF:-1 tvg-id="C6.1.151.ersatztv.org" tvg-name="biwi" tvg-logo="https://iptv.toonix.ink/channelLogos/Custom/Webchannel/Biwi.png" tvg-country="US" tvg-language="English" group-title="webchnl and mist",biwi [1080p]
 https://cdn.whiplash.cc/whiplash-biwi/index.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="Blitz" tvg-logo="https://iptv.toonix.ink/channelLogos/Custom/Webchannel/Xenon.png" tvg-country="US" tvg-language="English" group-title="webchnl and mist",Blitz [1080p]
-https://toy.vcdn.fyi/xenon/index.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="Blitz [Mirror 2]" tvg-logo="https://api.mistlive.tv/api/v1.5/image/bcac8f00-9744-4dde-96f1-f51efa2705f9?width=192&height=192&fit=inside" tvg-country="US" tvg-language="English" group-title="webchnl and mist",Blitz [Mirror 2] [1080p]
-https://watch.mistlive.tv/hls/vortex/playlist.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="Blitz [Mirror 3]" tvg-logo="https://iptv.toonix.ink/channelLogos/Custom/Webchannel/DOTWAVE.png" tvg-country="US" tvg-language="English" group-title="webchnl and mist",Blitz [Mirror 3] [1080p]
-https://toy.vcdn.fyi/tertiary-dotwave/index.m3u8
 #EXTINF:-1 tvg-id="C420.246.ersatztv.org" tvg-name="Crossrift" tvg-logo="https://iptv.toonix.ink/channelLogos/Custom/Webchannel/CROSSRIFT.png" tvg-country="US" tvg-language="English" group-title="webchnl and mist",Crossrift [1080p]
 https://toy.vcdn.fyi/crossrift/index.m3u8
 #EXTINF:-1 tvg-id="C352.250.ersatztv.org" tvg-name="Deflect" tvg-logo="https://iptv.toonix.ink/channelLogos/Custom/Webchannel/Deflect.png" tvg-country="US" tvg-language="English" group-title="webchnl and mist",Deflect [480p]
 https://toy.vcdn.fyi/deflect/index.m3u8
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="DIJIT" tvg-logo="https://static.wikitide.net/indietvwiki/thumb/3/3e/Blitzlogo2025.png/799px-Blitzlogo2025.png" tvg-country="US" tvg-language="English" group-title="webchnl and mist",DIJIT [1080p]
+https://watch.mistlive.tv/hls/blitz/playlist.m3u8
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="DIJIT [Mirror 2]" tvg-logo="https://iptv.toonix.ink/channelLogos/Custom/Webchannel/Xenon.png" tvg-country="US" tvg-language="English" group-title="webchnl and mist",DIJIT [Mirror 2] [1080p]
+https://toy.vcdn.fyi/xenon/index.m3u8
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="DIJIT [Mirror 3]" tvg-logo="https://iptv.toonix.ink/channelLogos/Custom/Webchannel/DOTWAVE.png" tvg-country="US" tvg-language="English" group-title="webchnl and mist",DIJIT [Mirror 3] [1080p]
+https://toy.vcdn.fyi/tertiary-dotwave/index.m3u8
 #EXTINF:-1 tvg-id="magicaltv.iptv.mistweather.com" tvg-name="Magical" tvg-logo="https://api.mistweather.com/api/v1.5/image/18e66fa7-34c7-4ee8-9c4c-74397d936664?width=192&height=192&fit=inside" tvg-country="US" tvg-language="English" group-title="webchnl and mist",Magical [720p]
 https://watch.mistlive.tv/hls/magicaltv/playlist.m3u8
 #EXTINF:-1 tvg-id="Music.Dummy.us" tvg-name="MRSAT" tvg-logo="https://iptv.toonix.ink/channelLogos/Custom/Webchannel/ReggaetonRecords.png" tvg-country="US" tvg-language="English" group-title="webchnl and mist",MRSAT [1080p]
@@ -29,5 +29,3 @@ https://toy.vcdn.fyi/tertiary-volt/index.m3u8
 https://toy.vcdn.fyi/boomreborn/index.m3u8
 #EXTINF:-1 tvg-id="yub" tvg-name="Yub Network" tvg-logo="https://iptv.toonix.ink/channelLogos/Custom/Webchannel/TheYub.png" tvg-country="US" tvg-language="English" group-title="webchnl and mist",Yub Network [720p]
 https://toy.vcdn.fyi/tertiary-yub/index.m3u8
-#EXTINF:-1 tvg-id="zenith" tvg-name="zén!th" tvg-logo="https://iptv.toonix.ink/channelLogos/Custom/Webchannel/ZEN1TH.png" tvg-country="US" tvg-language="English" group-title="webchnl and mist",zén!th [1080p]
-https://live.azenagroup.com/zenith/index.m3u8
